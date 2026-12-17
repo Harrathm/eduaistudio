@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "الأعضاء اللمفاوية: مركزية وثانوية",
+  "durationSeconds": 22.0,
+  "durationFrames": 660,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/immunite-fr-S05-diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S05-diagram ../../output/immunite-fr/render/scenes/S05.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S05-diagram ../../output/immunite-fr/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [
+    "tissue"
+  ],
+  "componentsUsed": [
+    "ComparisonSplit",
+    "DiagramLabel",
+    "CounterStat",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "جدول مقارنة أعضاء بمواضع وتوقيتات → Remotion؛ F12 (الأيام 3/5/7) توثيق تضخم العقد",
+  "engineSpecific": {
+    "compositionId": "immunite-fr-S05-diagram"
+  }
+}

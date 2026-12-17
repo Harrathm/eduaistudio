@@ -1,0 +1,890 @@
+{
+  "$comment": "EDUAI Motion Studio v2 — Unit 2: فهرس مكتبة الموشن غرافيك. يقرأه motion-designer وstoryboard-architect قبل تصميم أي مشهد: إن وُجد مكوّن يفي بالغرض فيُستعمل، ولا يُنشأ مكوّن جديد إلا بعد إدراجه هنا. التحقيق الآلي للقواعد: npm run verify (scripts/eduai-verify.mjs).",
+  "version": "2.6.0",
+  "rules": [
+    "أقصى 12 كلمة في عنصر نصي واحد",
+    "مكوّن مهيمن واحد لكل مشهد + مكوّنات مساعدة",
+    "الألوان من نطاقات المفهوم فقط عبر domainColor — لا ألوان خام",
+    "انتقال بين كل مشهدين: transitions.in/out في storyboard.json تحدد نوع TransitionStack"
+  ],
+  "categories": {
+    "titles": {
+      "description": "ظهور العناوين والتسميات الكبيرة",
+      "components": [
+        {
+          "id": "AnimatedTitle",
+          "file": "src/components/AnimatedTitle.tsx",
+          "useCase": "عنوان مشهد أو درس بانزلاق وارتداد + خط سفلي متدرج",
+          "props": [
+            "title",
+            "subtitle?",
+            "align?(left|right|center)",
+            "domain?",
+            "size?",
+            "delay?",
+            "color?",
+            "rise?",
+            "underline?",
+            "easing?(spring|expo)",
+            "enterFrames?"
+          ]
+        },
+        {
+          "id": "ChapterCard",
+          "file": "src/components/ChapterCard.tsx",
+          "useCase": "فاصل فصل جديد برقم الفصل وأيقونة نطاقه",
+          "props": [
+            "number",
+            "title",
+            "domain?"
+          ]
+        },
+        {
+          "id": "LowerThird",
+          "file": "src/components/LowerThird.tsx",
+          "useCase": "شريط سفلي لتعريف مفهوم أو مرجع أثناء الشرح",
+          "props": [
+            "title",
+            "subtitle?",
+            "icon?",
+            "domain?",
+            "delay?",
+            "side?(right|left)"
+          ]
+        },
+        {
+          "id": "TypewriterText",
+          "file": "src/components/TypewriterText.tsx",
+          "useCase": "كشف تدريجي للنص حرفا حرفا (تعريف أو مصطلح مفتاحي) بلا مؤشر وامض",
+          "props": [
+            "text",
+            "delay?",
+            "framesPerChar?",
+            "size?",
+            "color?",
+            "font?(heading|body)",
+            "align?(left|right|center)",
+            "weight?",
+            "dir?(rtl|ltr)",
+            "style?"
+          ],
+          "newIn": "2.3.0"
+        }
+      ]
+    },
+    "diagram": {
+      "description": "الأسهم والتسميات والبطاقات الشرحية",
+      "components": [
+        {
+          "id": "SmartArrow",
+          "file": "src/components/SmartArrow.tsx",
+          "useCase": "سهم من نقطة إلى نقطة مع تسمية — يشير يساراً في التسلسلات RTL",
+          "props": [
+            "from",
+            "to",
+            "label?",
+            "domain?",
+            "dashed?"
+          ]
+        },
+        {
+          "id": "DiagramLabel",
+          "file": "src/components/DiagramLabel.tsx",
+          "useCase": "تسمية مع خط استدلال على عنصر تخطيطي",
+          "props": [
+            "text",
+            "anchor",
+            "side?",
+            "domain?"
+          ]
+        },
+        {
+          "id": "CalloutBadge",
+          "file": "src/components/CalloutBadge.tsx",
+          "useCase": "شارة توضيحية بنبرة (info/success/warning/danger)",
+          "props": [
+            "text",
+            "tone?",
+            "icon?",
+            "delay?"
+          ]
+        },
+        {
+          "id": "CounterStat",
+          "file": "src/components/CounterStat.tsx",
+          "useCase": "إحصائية بعدّاد متصاعد وتوهج رقمي",
+          "props": [
+            "to",
+            "from?",
+            "decimals?",
+            "suffix?",
+            "prefix?",
+            "label?",
+            "domain?",
+            "countFrames?",
+            "delay?",
+            "groupThousands?"
+          ]
+        },
+        {
+          "id": "FormulaCard",
+          "file": "src/components/FormulaCard.tsx",
+          "useCase": "معادلة/قانون يُكشف تدريجياً على بطاقة زجاجية",
+          "props": [
+            "formula",
+            "caption?",
+            "delay?"
+          ]
+        },
+        {
+          "id": "QuizCard",
+          "file": "src/components/QuizCard.tsx",
+          "useCase": "سؤال تقييمي مصغر مع خيارات تظهر تباعاً",
+          "props": [
+            "question",
+            "options[]",
+            "correctIndex",
+            "revealAt?",
+            "delay?",
+            "dir?(rtl|ltr)",
+            "letters[]?",
+            "explanation?"
+          ]
+        },
+        {
+          "id": "Timeline",
+          "file": "src/components/Timeline.tsx",
+          "useCase": "محور زمني أفقي بمحطات متتابعة (رأسه يميناً) — تكوّن النطائف 64 يوماً، الدورة الشهرية، مراحل الاستجابة المناعية",
+          "props": [
+            "events[{at,label,term?,icon?,domain?}]",
+            "from?",
+            "to?",
+            "unit?",
+            "domain?",
+            "width?",
+            "delay?",
+            "dir?"
+          ],
+          "newIn": "2.1"
+        },
+        {
+          "id": "GeoTimeline",
+          "file": "src/components/GeoTimeline.tsx",
+          "useCase": "السجل الجيولوجي: حقب متتابعة بملايين السنين — الأقدم يميناً (RTL)، يُكشف حقبة حقبة",
+          "props": [
+            "eras[{label,term?,myaStart?,myaEnd?,icon?}]",
+            "domain?",
+            "proportional?",
+            "delay?",
+            "rtl?"
+          ],
+          "newIn": "2.2"
+        },
+        {
+          "id": "RockCycle",
+          "file": "src/components/RockCycle.tsx",
+          "useCase": "دورة الصخور: نارية/رسوبية/تحولية على رؤوس مثلث وأسهم عمليات دائرية",
+          "props": [
+            "rocks[3]?",
+            "processes[6]?",
+            "domain?",
+            "delay?",
+            "rtl?"
+          ],
+          "newIn": "2.2"
+        },
+        {
+          "id": "StratColumn",
+          "file": "src/components/StratColumn.tsx",
+          "useCase": "العمود الطبقي: طبقات تكشف من الأسفل (الأقدم) مع أعمار جانبية وسطح عدم توافق اختياري",
+          "props": [
+            "layers[{label,age?,icon?}]",
+            "unconformityBelow?",
+            "domain?",
+            "delay?",
+            "rtl?"
+          ],
+          "newIn": "2.2"
+        },
+        {
+          "id": "PedigreeChart",
+          "file": "src/components/PedigreeChart.tsx",
+          "useCase": "الشجرة العائلية: مربعات/دوائر بأجيال ووصلات زواج ونسل — أمراض مورثة وحاملون",
+          "props": [
+            "individuals[{id,gen,sex,affected?,carrier?,label?}]",
+            "unions[{a,b,children[]}]",
+            "domain?",
+            "delay?",
+            "rtl?"
+          ],
+          "newIn": "2.2"
+        },
+        {
+          "id": "PunnettSquare",
+          "file": "src/components/PunnettSquare.tsx",
+          "useCase": "échiquier de croisement: جدول تهجين أحادي يتكشف خلية خلية مع تظليل النتيجة",
+          "props": [
+            "parentTop[]",
+            "parentSide[]",
+            "cells[][]?",
+            "highlight[]?",
+            "caption?",
+            "domain?",
+            "delay?"
+          ],
+          "newIn": "2.2"
+        },
+        {
+          "id": "PhylogenyTree",
+          "file": "src/components/PhylogenyTree.tsx",
+          "useCase": "الشجرة القرابية (cladogramme): فروع قائمة الزوايا تُرسم من الجذر مع شارات الخصائص المشتقة",
+          "props": [
+            "nodes[{id,label,term?,x,y}]",
+            "edges[{from,to,character?}]",
+            "rootId",
+            "domain?",
+            "delay?",
+            "rtl?"
+          ],
+          "newIn": "2.2"
+        },
+        {
+          "id": "DrawHighlight",
+          "file": "src/components/DrawHighlight.tsx",
+          "useCase": "تظليل مسطح خلف المحتوى يُرسم مرة واحدة (تأثير قلم تعليمي) — بلا توهج ولا حلقة",
+          "props": [
+            "children",
+            "delay?",
+            "duration?",
+            "color?",
+            "domain?",
+            "opacity?",
+            "paddingX?",
+            "paddingY?",
+            "radius?",
+            "origin?(left|right|center)",
+            "style?"
+          ],
+          "newIn": "2.3.0"
+        },
+        {
+          "id": "BadgePanel",
+          "file": "src/components/BadgePanel.tsx",
+          "useCase": "بطاقة شعار البرنامج الرسمي: خلفية Navy 85 معتمة + ملف Orange 30 + Fanion Orange 100 + نص أبيض (الخطة 2)",
+          "props": [
+            "title",
+            "subtitle?",
+            "flag?",
+            "delay?"
+          ],
+          "newIn": "2.4.0"
+        },
+        {
+          "id": "FlowArrow",
+          "file": "src/components/FlowArrow.tsx",
+          "useCase": "سهم منحني Orange 100 يُرسم ease-out-expo مع رأس سهم عند الوصول — بلا ارتداد ولا نبضة (الخطة 4)",
+          "props": [
+            "from",
+            "to",
+            "delay?",
+            "duration?",
+            "domain?"
+          ],
+          "newIn": "2.4.0"
+        }
+      ]
+    },
+    "comparison": {
+      "description": "المقارنات البصرية",
+      "components": [
+        {
+          "id": "ComparisonSplit",
+          "file": "src/components/ComparisonSplit.tsx",
+          "useCase": "شاشة مقسومة: «أ» يميناً مقابل «ب» يساراً — نطفة/بويضة، قبل/بعد البلوغ",
+          "props": [
+            "a{title,points,domain?,icon?}",
+            "b{...}",
+            "vsLabel?",
+            "delay?",
+            "delayB?",
+            "dir?(ltr|rtl)"
+          ],
+          "newIn": "2.0"
+        }
+      ]
+    },
+    "charts": {
+      "description": "الرسوم البيانية الكمية (جديدة في v2)",
+      "components": [
+        {
+          "id": "BarChart",
+          "file": "src/components/BarChart.tsx",
+          "useCase": "أعمدة أفقية تنمو من اليمين — تركيز FSH/LH، أعداد، مقارنات كمية (≤5 أعمدة)",
+          "props": [
+            "data[{label,value,unit?}]",
+            "maxValue?",
+            "domain?",
+            "height?",
+            "showValues?",
+            "delay?"
+          ],
+          "newIn": "2.0"
+        },
+        {
+          "id": "LineChart",
+          "file": "src/components/LineChart.tsx",
+          "useCase": "منحنى يُرسم تدريجياً مع عتبة اختيارية — تطور هرمون، منحنى حرارة",
+          "props": [
+            "points[{x,y}]",
+            "maxValue?",
+            "domain?",
+            "width?",
+            "height?",
+            "threshold{value,label?}?",
+            "delay?"
+          ],
+          "newIn": "2.0"
+        }
+      ]
+    },
+    "sync": {
+      "description": "التزامن مع التعليق الصوتي (جديد في v2)",
+      "components": [
+        {
+          "id": "KineticText",
+          "file": "src/components/KineticText.tsx",
+          "useCase": "كاريوكي كلمة-بكلمة للتعاريف — يقرأ توقيتاته من voice/sync.json",
+          "props": [
+            "words[{w,start,end}]",
+            "audioOffset?",
+            "size?",
+            "domain?",
+            "highlightStyle?",
+            "align?"
+          ],
+          "newIn": "2.0",
+          "requiresUnit": "voice"
+        }
+      ]
+    },
+    "structure": {
+      "description": "الهيكل والخواتم",
+      "components": [
+        {
+          "id": "SceneShell",
+          "file": "src/components/SceneShell.tsx",
+          "useCase": "الهيكل الجامع لكل مشهد: خلفية + شريط تقدم + أزرار الفصول",
+          "props": [
+            "children",
+            "chapter?",
+            "domain?",
+            "showProgress?",
+            "quiet?",
+            "showLogo?",
+            "dir?(rtl|ltr)",
+            "texture?"
+          ]
+        },
+        {
+          "id": "HexLattice",
+          "file": "src/components/HexLattice.tsx",
+          "useCase": "خلفية جينيريك بنسيج سداسي (motif hexLattice) — شفافية ≤ 15٪ واختفاء في مدى مضبوط",
+          "props": [
+            "radius?",
+            "color?",
+            "maxOpacity?",
+            "strokeWidth?",
+            "fadeInAt?",
+            "fadeInFrames?",
+            "fadeOutAt?",
+            "fadeOutFrames?"
+          ],
+          "newIn": "2.3.0"
+        },
+        {
+          "id": "SummaryMap",
+          "file": "src/components/SummaryMap.tsx",
+          "useCase": "خريطة ذهنية لملخص الدرس قبل الخاتمة",
+          "props": [
+            "center",
+            "branches[]"
+          ]
+        },
+        {
+          "id": "EndCard",
+          "file": "src/components/EndCard.tsx",
+          "useCase": "خاتمة وCTA (اشتراك/الدرس التالي)",
+          "props": [
+            "lessonTitle?",
+            "cta?",
+            "nextLesson?",
+            "dir?(rtl|ltr)",
+            "nextLessonLabel?",
+            "footer?"
+          ]
+        },
+        {
+          "id": "CTAPill",
+          "file": "src/components/CTAPill.tsx",
+          "useCase": "Pastille piena Orange 100 مع نص Navy 100 — زر الاتصال_call_to_action النهائي (الخطة 6)",
+          "props": [
+            "label",
+            "delay?",
+            "domain?"
+          ],
+          "newIn": "2.4.0"
+        },
+        {
+          "id": "FooterBand",
+          "file": "src/components/FooterBand.tsx",
+          "useCase": "Bandeau calligraphié en bas de l'écran de fin (plan 6). Affiche « علوم الحياة والأرض » avec l'URL eduai.learning.",
+          "props": [
+            "delay?"
+          ],
+          "newIn": "2.6.0"
+        }
+      ]
+    },
+    "transitions": {
+      "description": "الانتقالات بين المشاهد (جديد في v2)",
+      "components": [
+        {
+          "id": "TransitionStack",
+          "file": "src/components/TransitionStack.tsx",
+          "useCase": "طبقة انتقال: fade / slide(RTL) / zoom / wipe / glow — تُربط بـ transitions.in/out في storyboard.json",
+          "props": [
+            "kind?",
+            "direction?(out|in)",
+            "color?",
+            "duration?"
+          ],
+          "newIn": "2.0",
+          "helper": "afterTransition(delayFrames) لإزاحة عناصر المشهد التالي"
+        },
+        {
+          "id": "FadeSlide",
+          "file": "src/components/FadeSlide.tsx",
+          "useCase": "دخول موحد: تلاشٍ وانزلاق بحركة ease-out-expo لبلوك أو بطاقة",
+          "props": [
+            "children",
+            "delay?",
+            "duration?",
+            "direction?(up|down|left|right)",
+            "distance?",
+            "style?"
+          ],
+          "newIn": "2.3.0"
+        },
+        {
+          "id": "StaggerReveal",
+          "file": "src/components/StaggerReveal.tsx",
+          "useCase": "كشف متتال لقائمة عناصر بالتأخير الرسمي — خطوات وبطاقات وشرائح",
+          "props": [
+            "children",
+            "delay?",
+            "stagger?",
+            "duration?",
+            "direction?(up|down|left|right)",
+            "distance?",
+            "gap?",
+            "layout?(column|row)",
+            "style?"
+          ],
+          "newIn": "2.3.0"
+        }
+      ]
+    },
+    "media": {
+      "description": "الوسائط والأيقونات",
+      "components": [
+        {
+          "id": "Icon",
+          "file": "src/components/Icon.tsx",
+          "useCase": "أيقونة من كتالوج assets/icons (بذرة ثابتة للعد والتناسق)",
+          "props": [
+            "name",
+            "size?",
+            "color?"
+          ]
+        }
+      ]
+    },
+    "effects": {
+      "description": "مؤثرات حركة قابلة لإعادة الاستخدام (دخول، تتابع، كشف نص، تمييز) — مبنية على منحنى ease-out-expo بلا ارتداد",
+      "components": [
+        {
+          "id": "FadeSlide",
+          "file": "src/components/FadeSlide.tsx",
+          "useCase": "دخول عنصر بظهور + انزلاق (أعلى/أسفل/يسار/يمين) بمنحنى ease-out-expo — بديل نظيف لكل ظهور يدوي",
+          "props": [
+            "children",
+            "delay?",
+            "duration?",
+            "direction?(up|down|left|right)",
+            "distance?",
+            "style?"
+          ]
+        },
+        {
+          "id": "StaggerReveal",
+          "file": "src/components/StaggerReveal.tsx",
+          "useCase": "كشف قائمة عناصر بتتابع STAGGER الرسمي (خطوات، نقاط، بطاقات) — دخول واحد ثم ثبات",
+          "props": [
+            "children",
+            "delay?",
+            "stagger?",
+            "duration?",
+            "direction?(up|down|left|right)",
+            "distance?",
+            "gap?",
+            "layout?(column|row)",
+            "style?"
+          ]
+        },
+        {
+          "id": "TypewriterText",
+          "file": "src/components/TypewriterText.tsx",
+          "useCase": "كشف نص حرفاً بحرف بشكل حتمي (بلا مؤشر وامض) — لتعريف أو مصطلح مفتاحي",
+          "props": [
+            "text",
+            "delay?",
+            "framesPerChar?",
+            "size?",
+            "color?",
+            "font?(heading|body)",
+            "align?(left|right|center)",
+            "weight?",
+            "dir?(rtl|ltr)",
+            "style?"
+          ]
+        },
+        {
+          "id": "DrawHighlight",
+          "file": "src/components/DrawHighlight.tsx",
+          "useCase": "تمييز مسطح يُرسم خلف النص مرة واحدة ثم يثبت (marker تحريري) — بلا هالة ولا تدرج",
+          "props": [
+            "children",
+            "delay?",
+            "duration?",
+            "color?",
+            "domain?",
+            "opacity?",
+            "paddingX?",
+            "paddingY?",
+            "radius?",
+            "origin?(left|right|center)",
+            "style?"
+          ]
+        }
+      ]
+    },
+    "motifs": {
+      "description": "Motifs légers du langage visuel design v2 (puces, cartes de résultat) — réutilisables hors scénarios métiers",
+      "components": [
+        {
+          "id": "ChipRow",
+          "file": "src/components/ChipRow.tsx",
+          "useCase": "Rangée de puces révélées avec le suivi officiel — vocabulaire, piliers, annonces",
+          "props": [
+            "chips[]",
+            "domain?",
+            "delay?",
+            "gap?",
+            "dir?(rtl|ltr)",
+            "align?(center|left|right)",
+            "size?",
+            "delays?",
+            "dir?(ltr|rtl)"
+          ],
+          "newIn": "2.4.0"
+        },
+        {
+          "id": "ScoreCard",
+          "file": "src/components/ScoreCard.tsx",
+          "useCase": "Carte de résultat / récapitulatif : titre, points avec puce d'accent et chiffre-clé (plan 5 synthèse)",
+          "props": [
+            "title",
+            "points[{label,value?,domain?}]",
+            "domain?",
+            "delay?",
+            "gap?"
+          ],
+          "newIn": "2.4.0"
+        },
+        {
+          "id": "Circuit",
+          "file": "src/components/Circuit.tsx",
+          "useCase": "Tracé circuit qui s'illumine nœud par nœud (plan 1, générique) — dernier nœud Orange 100 sur la coiffe de diplômé",
+          "props": [
+            "points[{x,y}]",
+            "width?",
+            "height?",
+            "viewBox?",
+            "delay?",
+            "drawDuration?",
+            "nodeStagger?",
+            "nodeRadius?",
+            "color?",
+            "activeColor?",
+            "style?"
+          ],
+          "newIn": "2.6.0"
+        },
+        {
+          "id": "Characters",
+          "file": "src/components/Characters.tsx",
+          "useCase": "Duo stylisé (enseignante-élève) en aplats, cluster latéral des accroches",
+          "props": [
+            "delay?",
+            "stagger?",
+            "size?",
+            "style?"
+          ],
+          "newIn": "2.6.0"
+        },
+        {
+          "id": "ChatBubbles",
+          "file": "src/components/ChatBubbles.tsx",
+          "useCase": "Bulle de dialogue plate (réponse tuteur IA), texte blanc sur Navy 85",
+          "props": [
+            "text",
+            "delay?",
+            "domain?",
+            "maxWidth?",
+            "style?"
+          ],
+          "newIn": "2.6.0"
+        },
+        {
+          "id": "MicroCamera",
+          "file": "src/components/MicroCamera.tsx",
+          "useCase": "Wrapper zoom lent (Ken Burns ≤ 110 %, ease-out-expo) pour scruter un détail d'un visuel",
+          "props": [
+            "children",
+            "zoomFrom?",
+            "zoomTo?",
+            "delay?",
+            "duration?",
+            "style?"
+          ],
+          "newIn": "2.6.0"
+        },
+        {
+          "id": "InsetVignette",
+          "file": "src/components/InsetVignette.tsx",
+          "useCase": "Inset circulaire avec vignette pour détails d'embryon ou zone d'intérêt",
+          "props": [
+            "children",
+            "radius?",
+            "blur?",
+            "delay?",
+            "duration?",
+            "style?"
+          ],
+          "newIn": "2.7.0"
+        },
+        {
+          "id": "Mascot",
+          "file": "src/components/Mascot.tsx",
+          "useCase": "Mascotte discrète en bas à droite de l'écran de fin (plan 6). Pastille ronde avec icône blanche stylisée.",
+          "props": [
+            "delay?"
+          ],
+          "newIn": "2.6.0"
+        }
+      ]
+    },
+    "motion": {
+      "description": "حركات توقيعية v3.9 — primitives de mouvement",
+      "components": [
+        {
+          "id": "TracePath",
+          "file": "src/components/TracePath.tsx",
+          "useCase": "رسم مسار SVG تدريجيا بمزامنة مع الصوت — مسارات وعمليات وحدود (v3.9)",
+          "props": [
+            "d",
+            "width?",
+            "height?",
+            "viewBox?",
+            "color?",
+            "strokeWidth?",
+            "delay?",
+            "drawDuration?",
+            "style?"
+          ],
+          "newIn": "2.5.0"
+        },
+        {
+          "id": "NodeFlow",
+          "file": "src/components/NodeFlow.tsx",
+          "useCase": "محطات مرقمة تتفعل بالتتابع على إيقاع الكلمات — مسارات وخطوات (v3.9)",
+          "props": [
+            "steps[{label,sub?}]",
+            "domain?",
+            "delay?",
+            "delays?",
+            "dir?",
+            "nodeSize?",
+            "style?"
+          ],
+          "newIn": "2.5.0"
+        },
+        {
+          "id": "ChapterRail",
+          "file": "src/components/ChapterRail.tsx",
+          "useCase": "شريط تقدم فصول ثابت أعلى المشهد — مقاطع وتعبئة حسب التقدم (v3.9)",
+          "props": [
+            "chapters",
+            "current",
+            "progress?",
+            "dir?",
+            "showLabel?",
+            "style?"
+          ],
+          "newIn": "2.5.0"
+        },
+        {
+          "id": "KineticTitle",
+          "file": "src/components/KineticTitle.tsx",
+          "useCase": "عنوان يُبنى كلمة كلمة بتتابع رسمي مع خط سفلي مرسوم (v3.9)",
+          "props": [
+            "title",
+            "align?",
+            "color?",
+            "size?",
+            "delay?",
+            "wordStagger?",
+            "underline?",
+            "dir?",
+            "style?"
+          ],
+          "newIn": "2.5.0"
+        },
+        {
+          "id": "ThresholdGauge",
+          "file": "src/components/ThresholdGauge.tsx",
+          "useCase": "مقياس عمودي متحرك للعتبات والقياسات — عدّاد وتعبئة وعلامة عتبة (v3.9)",
+          "props": [
+            "label",
+            "value",
+            "min",
+            "max",
+            "unit?",
+            "threshold?",
+            "domain?",
+            "delay?",
+            "height?",
+            "decimals?",
+            "style?"
+          ],
+          "newIn": "2.5.0"
+        }
+      ]
+    },
+    "scienceLab": {
+      "description": "Profil alternatif Science Lab (paillasse claire, motionforge) — config/eduai.theme.science-lab.json; activation scène par scène via SCIENCE_LAB (theme.ts). Le magenta ne marque que le changement; aplats et filets seuls (anti-slop v3.8)",
+      "components": [
+        {
+          "id": "LabShell",
+          "file": "src/components/LabShell.tsx",
+          "useCase": "conteneur de scène clair du profil: paillasse #EDF4F1 + filet de réflexion + pastille chapitre + progression support (v1 profil)",
+          "props": [
+            "children",
+            "chapter?",
+            "showProgress?",
+            "showLogo?",
+            "dir?",
+            "quiet?"
+          ],
+          "newIn": "2.6.0"
+        },
+        {
+          "id": "LeaderLabel",
+          "file": "src/components/LeaderLabel.tsx",
+          "useCase": "label nu sur ligne de rappel tracée 0,3 s — point d'ancrage, texte Atkinson 700, active = magenta (règle du changement)",
+          "props": [
+            "x",
+            "y",
+            "text",
+            "term?",
+            "side?",
+            "length?",
+            "delay?",
+            "active?",
+            "size?"
+          ],
+          "newIn": "2.6.0"
+        },
+        {
+          "id": "MeasurementCallout",
+          "file": "src/components/MeasurementCallout.tsx",
+          "useCase": "crochet de mesure tracé du ménisque au trait + valeur qui s'écrit avec chiffres significatifs (« 25.0 mL »)",
+          "props": [
+            "x",
+            "top",
+            "bottom",
+            "value",
+            "caption?",
+            "side?",
+            "delay?"
+          ],
+          "newIn": "2.6.0"
+        },
+        {
+          "id": "IndicatorVial",
+          "file": "src/components/IndicatorVial.tsx",
+          "useCase": "bécher vecteur: contour ink tracé 0,8 s + ménisque + virage d'indicateur vers magenta + goutte + graduations",
+          "props": [
+            "width?",
+            "delay?",
+            "fill?",
+            "flipAt?",
+            "flipFrames?",
+            "colorFrom?",
+            "colorTo?",
+            "showDrop?",
+            "scaleTicks?",
+            "caption?"
+          ],
+          "newIn": "2.6.0"
+        },
+        {
+          "id": "MoleculeInset",
+          "file": "src/components/MoleculeInset.tsx",
+          "useCase": "inset circulaire ball-and-stick avec rotation y (projection cos), couleurs CPK strictes, bâtons 0,24 du diamètre",
+          "props": [
+            "atoms",
+            "bonds",
+            "size?",
+            "spinDegPerSec?",
+            "atomRadius?",
+            "delay?",
+            "showSymbols?",
+            "caption?"
+          ],
+          "newIn": "2.6.0"
+        },
+        {
+          "id": "SpeedBadge",
+          "file": "src/components/SpeedBadge.tsx",
+          "useCase": "pastille mono de vitesse (« ×8 ») obligatoire sur tout footage accéléré du profil",
+          "props": [
+            "factor?",
+            "label?",
+            "delay?"
+          ],
+          "newIn": "2.6.0"
+        }
+      ]
+    }
+  },
+  "deprecated": [],
+  "contributionRules": {
+    "newComponent": [
+      "ملف واحد src/components/<Name>.tsx بـ props موثقة بالعربية",
+      "لا ألوان خام: domainColor/stateColor فقط",
+      "إضافة فهرس هنا + سطر في docs/COMPONENTS.md",
+      "اختبار ضمن مشهد قبل اعتماده في storyboard"
+    ]
+  }
+}

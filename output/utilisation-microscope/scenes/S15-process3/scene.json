@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S15",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "الخطوة 1: تثبيت المحضر",
+  "durationSeconds": 12.5,
+  "durationFrames": 375,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S15-process.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S15-process ../../output/utilisation-microscope/previews/utilisation-microscope-S15-process.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S15-process ../../output/utilisation-microscope/render/scenes/S15.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S15.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel",
+    "Icon"
+  ],
+  "status": "draft",
+  "notes": "الخطوة 1 من الوثيقة مع تحسين مركزية العينة المربوط بمشهد مركز المجال لاحق (S20).",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S15-process"
+  }
+}

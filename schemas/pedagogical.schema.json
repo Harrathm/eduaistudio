@@ -1,0 +1,98 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "schemas/pedagogical.schema.json",
+  "title": "Pedagogical Blueprint — bleuprint pédagogique (problématique / démarche / progression)",
+  "description": "Livrable du Pedagogical Designer (étapes 4-5 du pipeline v3.9). Problématique centrale, démarche scientifique assouplie, situations pédagogiques, traitement des misconceptions.",
+  "type": "object",
+  "required": [
+    "$schema", "kind", "version", "slug", "problematique", "demarcheScientifique"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/pedagogical.schema.json" },
+    "kind": { "type": "string", "const": "eduai-pedagogical-blueprint" },
+    "version": { "type": "integer", "minimum": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "lessonId": { "type": "string", "minLength": 3 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "problematique": {
+      "type": "string",
+      "minLength": 20,
+      "description": "Question centrale à laquelle la leçon répond (échec du Bac tunisien si non posée)"
+    },
+    "demarcheScientifique": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["etape", "description"],
+        "properties": {
+          "etape": {
+            "type": "string",
+            "enum": ["observation", "problematique", "hypothese", "investigation", "resultats", "interpretation", "conclusion"],
+            "description": "Étape de la démarche scientifique (assouplie selon le sujet)"
+          },
+          "description": { "type": "string", "minLength": 10 },
+                        "sceneLinks": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^S[0-9]{2}$" },
+            "description": "Scènes Sxx qui illustrent cette étape"
+          }
+        }
+      },
+      "description": "Démarche scientifique structurant la progression de la leçon"
+    },
+    "situationsPedagogiques": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["titre", "description", "objectif"],
+        "properties": {
+          "titre": { "type": "string", "minLength": 5 },
+          "description": { "type": "string", "minLength": 10 },
+                        "objectif": { "type": "string", "minLength": 5 },
+          "sceneLinks": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^S[0-9]{2}$" }
+          }
+        }
+      },
+      "description": "Situations pédagogiques concrètes pour l'élève"
+    },
+    "misconceptionsTraitees": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["wrong", "correct", "source"],
+        "properties": {
+          "wrong": { "type": "string", "minLength": 5, "description": "Conception erronée fréquente des élèves" },
+          "correct": { "type": "string", "minLength": 5, "description": "Correction scientifique apportée" },
+          "source": { "type": "string", "minLength": 3, "description": "Source de la correction (manuel, programme, académique)" },
+                        "sceneLinks": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^S[0-9]{2}$" },
+            "description": "Scènes Sxx qui corrigent cette misconception"
+          }
+        }
+      },
+      "description": "Conceptions erronées identifiées et leur correction dans la leçon"
+    },
+    "progression": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ordre", "titre", "objectif"],
+        "properties": {
+          "ordre": { "type": "integer", "minimum": 1 },
+                        "titre": { "type": "string", "minLength": 3 },
+          "objectif": { "type": "string", "minLength": 5 },
+                        "sceneLinks": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^S[0-9]{2}$" }
+          }
+        }
+      },
+      "description": "Progression séquentielle de la leçon (ordres 1…N)"
+    },
+    "dureeEstimeeMinutes": { "type": "integer", "minimum": 10 },
+    "notesPedagogiques": { "type": "string", "minLength": 5 }
+  }
+}

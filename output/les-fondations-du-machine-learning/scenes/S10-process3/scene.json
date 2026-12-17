@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "manim",
+  "title": "Boucle agent-environnement (RL)",
+  "durationSeconds": 41.5,
+  "durationFrames": 1245,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/les-fondations-du-machine-learning/render/media output/les-fondations-du-machine-learning/scenes/S10-process3/scene.py S10ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/les-fondations-du-machine-learning/render/media output/les-fondations-du-machine-learning/scenes/S10-process3/scene.py S10ProcessScene",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/diagram_scene.py"
+  ],
+  "status": "previewed",
+  "notes": "Boucle à cinq composants (source p.18) animée séquentiellement — Manim pour le cycle fléché et le retour de récompense",
+  "inputHash": "35489feaab36b0ef",
+  "engineSpecific": {
+    "sceneClass": "S10ProcessScene"
+  }
+}

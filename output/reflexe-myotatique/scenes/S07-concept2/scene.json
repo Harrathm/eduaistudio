@@ -1,0 +1,34 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S07",
+  "lessonSlug": "reflexe-myotatique",
+  "engine": "remotion",
+  "title": "الغليون 뿌리 الظهرية مقابل القرن الظهرية",
+  "durationSeconds": 40.0,
+  "durationFrames": 1200,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/reflexe-myotatique/S07_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S07_concept ../../output/reflexe-myotatique/render/scenes/S07.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S07_concept ../../output/reflexe-myotatique/render/scenes/S07.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S07.mp4",
+  "assetsUsed": [
+    "cell",
+    "layers",
+    "alert-triangle",
+    "bone"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "ComparisonSplit",
+    "SmartArrow",
+    "CalloutBadge",
+    "LowerThird",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "مقارنة LTR بين الغليون (خارج النخاع) والقرن الظهرية (داخل المادة الرمادية) مع تصحيح المغالطة عبر CalloutBadge warning + LowerThird؛ الأسهم نحو اليمين.",
+  "engineSpecific": {
+    "compositionId": "S07_concept"
+  }
+}

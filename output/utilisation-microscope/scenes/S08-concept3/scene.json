@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "قاعدة الحمل الآمن",
+  "durationSeconds": 16.5,
+  "durationFrames": 495,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S08-concept.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S08-concept ../../output/utilisation-microscope/previews/utilisation-microscope-S08-concept.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S08-concept ../../output/utilisation-microscope/render/scenes/S08.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "CalloutBadge",
+    "Icon"
+  ],
+  "status": "draft",
+  "notes": "سلوك سلامة مدرسي قياسي — يخدم الهدف الخامس ويمنع خسارة الأجهزة.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S08-concept"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "fonction-reproductrice-homme",
+  "engine": "remotion",
+  "title": "خريطة الملخص",
+  "durationSeconds": 40.0,
+  "durationFrames": 1200,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/fonction-reproductrice-homme/S12-summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S12-summary ../../output/fonction-reproductrice-homme/render/scenes/S12.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "Blender render",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [
+    "testis",
+    "dna",
+    "sperm",
+    "hormone"
+  ],
+  "componentsUsed": [
+    "SummaryMap",
+    "SceneShell"
+  ],
+  "status": "final",
+  "notes": "خريطة بستة فروع تثبت الدرس في الذاكرة البصرية وتخدم مراجعة البكالوريا | Integrated into final video 238s | Rendered",
+  "engineSpecific": {
+    "compositionId": "S12-summary"
+  }
+}

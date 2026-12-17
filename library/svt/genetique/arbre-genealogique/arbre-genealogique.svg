@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Tajawal, 'Noto Sans Arabic', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="f-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF8C42"/></marker>
+    <marker id="f-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFB347"/></marker>
+    <marker id="f-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFCF8D"/></marker>
+    <marker id="f-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker>
+  </defs>
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+  <text x="1860" y="104" text-anchor="end" font-size="52" font-weight="700" fill="#FFFFFF">الشجرة العائلية — انتقال صفة جسمية متنحية</text>
+  <text x="1860" y="148" text-anchor="end" font-size="25" fill="#C4B5A5">Arbre généalogique — transmission autosomique récessive</text>
+  <text x="1850" y="208" text-anchor="end" font-size="22" font-weight="600" fill="#C4B5A5" opacity="1.0">الجيل الأول</text>
+  <rect x="787.0" y="217.0" width="46" height="46" rx="3" fill="none" stroke="#FFB347" stroke-width="3" opacity="1.0"/>
+  <circle cx="1110" cy="240" r="26" fill="#FF6B2B" stroke="#FF6B2B" stroke-width="3" opacity="1.0"/>
+  <line x1="810" y1="240" x2="810" y2="300" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="1110" y1="240" x2="1110" y2="300" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="810" y1="300" x2="1110" y2="300" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="960" y1="300" x2="960" y2="360" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="740" y1="360" x2="1180" y2="360" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="740" y1="360" x2="740" y2="400" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="885" y1="360" x2="885" y2="400" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="1035" y1="360" x2="1035" y2="400" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="1180" y1="360" x2="1180" y2="400" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <text x="1850" y="388" text-anchor="end" font-size="22" font-weight="600" fill="#C4B5A5" opacity="1.0">الجيل الثاني</text>
+  <rect x="717.0" y="407.0" width="46" height="46" rx="3" fill="none" stroke="#FFB347" stroke-width="3" opacity="1.0"/>
+  <circle cx="885" cy="430" r="26" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="1.0"/>
+  <rect x="1012.0" y="407.0" width="46" height="46" rx="3" fill="none" stroke="#FFB347" stroke-width="3" opacity="1.0"/>
+  <circle cx="1180" cy="430" r="26" fill="none" stroke="#FFB347" stroke-width="3" opacity="1.0"/>
+  <rect x="1337.0" y="407.0" width="46" height="46" rx="3" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="1.0"/>
+  <line x1="1180" y1="430" x2="1180" y2="500" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="1360" y1="430" x2="1360" y2="500" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="1180" y1="500" x2="1360" y2="500" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <text x="1270.0" y="480" text-anchor="middle" font-size="20" font-weight="700" fill="#FFB347" opacity="1.0">Aa × Aa</text>
+  <text x="1850" y="590" text-anchor="end" font-size="22" font-weight="600" fill="#C4B5A5" opacity="1.0">الجيل الثالث</text>
+  <line x1="1270.0" y1="500" x2="1270.0" y2="560" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="1170.0" y1="560" x2="1370.0" y2="560" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <line x1="1170.0" y1="560" x2="1170.0" y2="620" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <circle cx="1170.0" cy="650" r="26" fill="none" stroke="#FFB347" stroke-width="3" opacity="1.0"/>
+  <line x1="1270.0" y1="560" x2="1270.0" y2="620" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <rect x="1247.0" y="627.0" width="46" height="46" rx="3" fill="#FF6B2B" stroke="#FF6B2B" stroke-width="3" opacity="1.0"/>
+  <line x1="1370.0" y1="560" x2="1370.0" y2="620" stroke="#C4B5A5" stroke-width="2" opacity="0.7"/>
+  <rect x="1347.0" y="627.0" width="46" height="46" rx="3" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="1.0"/>
+  <text x="810" y="310" text-anchor="middle" font-size="20" font-weight="700" fill="#FFB347" opacity="1.0">Aa</text>
+  <text x="1110" y="310" text-anchor="middle" font-size="20" font-weight="700" fill="#FF6B2B" opacity="1.0">aa</text>
+  <text x="1270.0" y="712" text-anchor="middle" font-size="21" font-weight="600" fill="#FF6B2B" opacity="1.0">aa — مصاب (فرصة 25% عند زواج حاملين)</text>
+  <text x="1850" y="800" text-anchor="end" font-size="24" font-weight="700" fill="#FFFFFF" opacity="1.0">مفتاح القراءة</text>
+  <rect x="1744" y="827.0" width="46" height="46" rx="3" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="1.0"/>
+  <text x="1770" y="858" text-anchor="end" font-size="21" font-weight="400" fill="#FFFFFF" opacity="1.0">ذكر سليم</text>
+  <circle cx="1590" cy="850" r="26" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="1.0"/>
+  <text x="1570" y="858" text-anchor="end" font-size="21" font-weight="400" fill="#FFFFFF" opacity="1.0">أنثى سليمة</text>
+  <rect x="1314" y="827.0" width="46" height="46" rx="3" fill="#FF6B2B" stroke="#FF6B2B" stroke-width="3" opacity="1.0"/>
+  <text x="1340" y="858" text-anchor="end" font-size="21" font-weight="400" fill="#FF6B2B" opacity="1.0">مصاب (مظهر الطرز)</text>
+  <rect x="1024" y="827.0" width="46" height="46" rx="3" fill="none" stroke="#FFB347" stroke-width="3" opacity="1.0"/>
+  <text x="1050" y="858" text-anchor="end" font-size="21" font-weight="400" fill="#FFB347" opacity="1.0">حامل سليم (هجين Aa)</text>
+  <text x="1850" y="940" text-anchor="end" font-size="22" font-weight="600" fill="#FF8C42" opacity="1.0">الصفة تظهر عند المتشابهين فقط (aa) وتقدّم من الأبوين الحاملين — لا تتأثر بالجنس</text>
+  <text x="1860" y="1032" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">نموذج الأمراض المتنحية الجسمية: كثير الخلايا (Albinisme)، البيلة الفينيل كيتونية — الكتاب ص 126-135</text>
+  <line x1="60" y1="1002" x2="1860" y2="1002" stroke="#C4B5A5" stroke-width="1" opacity="0.25"/>
+</svg>

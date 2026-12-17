@@ -1,0 +1,757 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "la-meiose-capsule-fr",
+  "language": "fr-FR",
+  "languageKey": "fr",
+  "provider": "edge-tts",
+  "voiceId": "fr-FR-DeniseNeural",
+  "rate": "-4%",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "Saviez-vous qu'une seule cellule peut produire quatre cellules différentes et uniques ? La méiose est une division cellulaire qui crée la vie, la diversité et l'unicité de chaque être vivant.",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "durationSeconds": 11.64,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Saviez-vous",
+          "start": 0.75,
+          "end": 1.381
+        },
+        {
+          "w": "qu'une",
+          "start": 1.418,
+          "end": 1.762
+        },
+        {
+          "w": "seule",
+          "start": 1.798,
+          "end": 2.085
+        },
+        {
+          "w": "cellule",
+          "start": 2.121,
+          "end": 2.523
+        },
+        {
+          "w": "peut",
+          "start": 2.559,
+          "end": 2.789
+        },
+        {
+          "w": "produire",
+          "start": 2.825,
+          "end": 3.284
+        },
+        {
+          "w": "quatre",
+          "start": 3.321,
+          "end": 3.665
+        },
+        {
+          "w": "cellules",
+          "start": 3.701,
+          "end": 4.16
+        },
+        {
+          "w": "différentes",
+          "start": 4.197,
+          "end": 4.828
+        },
+        {
+          "w": "et",
+          "start": 4.864,
+          "end": 4.979
+        },
+        {
+          "w": "uniques",
+          "start": 5.015,
+          "end": 5.417
+        },
+        {
+          "w": "La",
+          "start": 5.453,
+          "end": 5.568
+        },
+        {
+          "w": "méiose",
+          "start": 5.604,
+          "end": 5.948
+        },
+        {
+          "w": "est",
+          "start": 5.985,
+          "end": 6.157
+        },
+        {
+          "w": "une",
+          "start": 6.193,
+          "end": 6.365
+        },
+        {
+          "w": "division",
+          "start": 6.401,
+          "end": 6.861
+        },
+        {
+          "w": "cellulaire",
+          "start": 6.897,
+          "end": 7.471
+        },
+        {
+          "w": "qui",
+          "start": 7.507,
+          "end": 7.679
+        },
+        {
+          "w": "crée",
+          "start": 7.715,
+          "end": 7.945
+        },
+        {
+          "w": "la",
+          "start": 7.981,
+          "end": 8.096
+        },
+        {
+          "w": "vie",
+          "start": 8.132,
+          "end": 8.304
+        },
+        {
+          "w": "la",
+          "start": 8.341,
+          "end": 8.455
+        },
+        {
+          "w": "diversité",
+          "start": 8.492,
+          "end": 9.008
+        },
+        {
+          "w": "et",
+          "start": 9.044,
+          "end": 9.159
+        },
+        {
+          "w": "l'unicité",
+          "start": 9.195,
+          "end": 9.712
+        },
+        {
+          "w": "de",
+          "start": 9.748,
+          "end": 9.863
+        },
+        {
+          "w": "chaque",
+          "start": 9.899,
+          "end": 10.244
+        },
+        {
+          "w": "être",
+          "start": 10.28,
+          "end": 10.509
+        },
+        {
+          "w": "vivant",
+          "start": 10.546,
+          "end": 10.89
+        }
+      ],
+      "wordsCount": 29
+    },
+    {
+      "sceneId": "S02",
+      "type": "concept",
+      "text": "La méiose est une division cellulaire réductionnelle qui transforme une cellule diploïde 2n en cellules haploïdes n. Elle réduit le nombre de chromosomes de moitié pour préparer la reproduction sexuée.",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "durationSeconds": 12.7,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "La",
+          "start": 0.75,
+          "end": 0.868
+        },
+        {
+          "w": "méiose",
+          "start": 0.906,
+          "end": 1.26
+        },
+        {
+          "w": "est",
+          "start": 1.299,
+          "end": 1.475
+        },
+        {
+          "w": "une",
+          "start": 1.514,
+          "end": 1.691
+        },
+        {
+          "w": "division",
+          "start": 1.729,
+          "end": 2.201
+        },
+        {
+          "w": "cellulaire",
+          "start": 2.239,
+          "end": 2.829
+        },
+        {
+          "w": "réductionnelle",
+          "start": 2.867,
+          "end": 3.692
+        },
+        {
+          "w": "qui",
+          "start": 3.731,
+          "end": 3.908
+        },
+        {
+          "w": "transforme",
+          "start": 3.946,
+          "end": 4.536
+        },
+        {
+          "w": "une",
+          "start": 4.574,
+          "end": 4.751
+        },
+        {
+          "w": "cellule",
+          "start": 4.79,
+          "end": 5.202
+        },
+        {
+          "w": "diploïde",
+          "start": 5.241,
+          "end": 5.712
+        },
+        {
+          "w": "2n",
+          "start": 5.751,
+          "end": 5.868
+        },
+        {
+          "w": "en",
+          "start": 5.907,
+          "end": 6.025
+        },
+        {
+          "w": "cellules",
+          "start": 6.064,
+          "end": 6.535
+        },
+        {
+          "w": "haploïdes",
+          "start": 6.574,
+          "end": 7.104
+        },
+        {
+          "w": "n",
+          "start": 7.142,
+          "end": 7.26
+        },
+        {
+          "w": "Elle",
+          "start": 7.299,
+          "end": 7.535
+        },
+        {
+          "w": "réduit",
+          "start": 7.573,
+          "end": 7.927
+        },
+        {
+          "w": "le",
+          "start": 7.965,
+          "end": 8.083
+        },
+        {
+          "w": "nombre",
+          "start": 8.122,
+          "end": 8.475
+        },
+        {
+          "w": "de",
+          "start": 8.514,
+          "end": 8.632
+        },
+        {
+          "w": "chromosomes",
+          "start": 8.671,
+          "end": 9.319
+        },
+        {
+          "w": "de",
+          "start": 9.357,
+          "end": 9.475
+        },
+        {
+          "w": "moitié",
+          "start": 9.514,
+          "end": 9.867
+        },
+        {
+          "w": "pour",
+          "start": 9.906,
+          "end": 10.142
+        },
+        {
+          "w": "préparer",
+          "start": 10.18,
+          "end": 10.652
+        },
+        {
+          "w": "la",
+          "start": 10.69,
+          "end": 10.808
+        },
+        {
+          "w": "reproduction",
+          "start": 10.847,
+          "end": 11.554
+        },
+        {
+          "w": "sexuée",
+          "start": 11.592,
+          "end": 11.946
+        }
+      ],
+      "wordsCount": 30
+    },
+    {
+      "sceneId": "S03",
+      "type": "process",
+      "text": "Deux divisions successives sans réplication d'ADN entre elles. La méiose I sépare les paires homologues, puis la méiose II sépare les chromatides sœurs, aboutissant à quatre cellules filles haploïdes.",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "durationSeconds": 12.79,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Deux",
+          "start": 0.75,
+          "end": 0.989
+        },
+        {
+          "w": "divisions",
+          "start": 1.029,
+          "end": 1.567
+        },
+        {
+          "w": "successives",
+          "start": 1.608,
+          "end": 2.265
+        },
+        {
+          "w": "sans",
+          "start": 2.306,
+          "end": 2.545
+        },
+        {
+          "w": "réplication",
+          "start": 2.585,
+          "end": 3.243
+        },
+        {
+          "w": "d'ADN",
+          "start": 3.283,
+          "end": 3.582
+        },
+        {
+          "w": "entre",
+          "start": 3.622,
+          "end": 3.921
+        },
+        {
+          "w": "elles",
+          "start": 3.962,
+          "end": 4.26
+        },
+        {
+          "w": "La",
+          "start": 4.301,
+          "end": 4.42
+        },
+        {
+          "w": "méiose",
+          "start": 4.461,
+          "end": 4.819
+        },
+        {
+          "w": "I",
+          "start": 4.86,
+          "end": 4.979
+        },
+        {
+          "w": "sépare",
+          "start": 5.02,
+          "end": 5.378
+        },
+        {
+          "w": "les",
+          "start": 5.419,
+          "end": 5.598
+        },
+        {
+          "w": "paires",
+          "start": 5.638,
+          "end": 5.997
+        },
+        {
+          "w": "homologues",
+          "start": 6.037,
+          "end": 6.635
+        },
+        {
+          "w": "puis",
+          "start": 6.675,
+          "end": 6.915
+        },
+        {
+          "w": "la",
+          "start": 6.955,
+          "end": 7.074
+        },
+        {
+          "w": "méiose",
+          "start": 7.115,
+          "end": 7.473
+        },
+        {
+          "w": "II",
+          "start": 7.514,
+          "end": 7.633
+        },
+        {
+          "w": "sépare",
+          "start": 7.674,
+          "end": 8.032
+        },
+        {
+          "w": "les",
+          "start": 8.073,
+          "end": 8.252
+        },
+        {
+          "w": "chromatides",
+          "start": 8.292,
+          "end": 8.95
+        },
+        {
+          "w": "sœurs",
+          "start": 8.99,
+          "end": 9.289
+        },
+        {
+          "w": "aboutissant",
+          "start": 9.33,
+          "end": 9.987
+        },
+        {
+          "w": "à",
+          "start": 10.027,
+          "end": 10.147
+        },
+        {
+          "w": "quatre",
+          "start": 10.187,
+          "end": 10.546
+        },
+        {
+          "w": "cellules",
+          "start": 10.586,
+          "end": 11.065
+        },
+        {
+          "w": "filles",
+          "start": 11.105,
+          "end": 11.464
+        },
+        {
+          "w": "haploïdes",
+          "start": 11.504,
+          "end": 12.042
+        }
+      ],
+      "wordsCount": 29
+    },
+    {
+      "sceneId": "S04",
+      "type": "concept",
+      "text": "Résultat : quatre cellules haploïdes génétiquement différentes, produites à partir d'une seule cellule mère diploïde. Ces cellules deviennent les gamètes de la reproduction sexuée.",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "durationSeconds": 10.15,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Résultat",
+          "start": 0.75,
+          "end": 1.154
+        },
+        {
+          "w": "quatre",
+          "start": 1.194,
+          "end": 1.497
+        },
+        {
+          "w": "cellules",
+          "start": 1.536,
+          "end": 1.94
+        },
+        {
+          "w": "haploïdes",
+          "start": 1.98,
+          "end": 2.435
+        },
+        {
+          "w": "génétiquement",
+          "start": 2.474,
+          "end": 3.131
+        },
+        {
+          "w": "différentes",
+          "start": 3.17,
+          "end": 3.726
+        },
+        {
+          "w": "produites",
+          "start": 3.766,
+          "end": 4.22
+        },
+        {
+          "w": "à",
+          "start": 4.26,
+          "end": 4.361
+        },
+        {
+          "w": "partir",
+          "start": 4.4,
+          "end": 4.703
+        },
+        {
+          "w": "d'une",
+          "start": 4.743,
+          "end": 4.995
+        },
+        {
+          "w": "seule",
+          "start": 5.035,
+          "end": 5.287
+        },
+        {
+          "w": "cellule",
+          "start": 5.327,
+          "end": 5.68
+        },
+        {
+          "w": "mère",
+          "start": 5.72,
+          "end": 5.922
+        },
+        {
+          "w": "diploïde",
+          "start": 5.961,
+          "end": 6.366
+        },
+        {
+          "w": "Ces",
+          "start": 6.405,
+          "end": 6.556
+        },
+        {
+          "w": "cellules",
+          "start": 6.596,
+          "end": 7.0
+        },
+        {
+          "w": "deviennent",
+          "start": 7.039,
+          "end": 7.545
+        },
+        {
+          "w": "les",
+          "start": 7.584,
+          "end": 7.736
+        },
+        {
+          "w": "gamètes",
+          "start": 7.775,
+          "end": 8.129
+        },
+        {
+          "w": "de",
+          "start": 8.168,
+          "end": 8.269
+        },
+        {
+          "w": "la",
+          "start": 8.309,
+          "end": 8.41
+        },
+        {
+          "w": "reproduction",
+          "start": 8.449,
+          "end": 9.055
+        },
+        {
+          "w": "sexuée",
+          "start": 9.095,
+          "end": 9.398
+        }
+      ],
+      "wordsCount": 23
+    },
+    {
+      "sceneId": "S05",
+      "type": "outro",
+      "text": "La méiose assure la diversité génétique par le crossing-over et l'assortiment indépendant. C'est le fondement de la reproduction sexuée et de l'évolution des espèces vivantes.",
+      "textFile": "voice/S05.txt",
+      "audioFile": "voice/S05.mp3",
+      "durationSeconds": 11.18,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "La",
+          "start": 0.75,
+          "end": 0.867
+        },
+        {
+          "w": "méiose",
+          "start": 0.907,
+          "end": 1.258
+        },
+        {
+          "w": "assure",
+          "start": 1.299,
+          "end": 1.65
+        },
+        {
+          "w": "la",
+          "start": 1.69,
+          "end": 1.807
+        },
+        {
+          "w": "diversité",
+          "start": 1.847,
+          "end": 2.374
+        },
+        {
+          "w": "génétique",
+          "start": 2.414,
+          "end": 2.941
+        },
+        {
+          "w": "par",
+          "start": 2.981,
+          "end": 3.156
+        },
+        {
+          "w": "le",
+          "start": 3.197,
+          "end": 3.314
+        },
+        {
+          "w": "crossing-over",
+          "start": 3.354,
+          "end": 4.114
+        },
+        {
+          "w": "et",
+          "start": 4.155,
+          "end": 4.272
+        },
+        {
+          "w": "l'assortiment",
+          "start": 4.312,
+          "end": 5.073
+        },
+        {
+          "w": "indépendant",
+          "start": 5.113,
+          "end": 5.756
+        },
+        {
+          "w": "C'est",
+          "start": 5.797,
+          "end": 6.089
+        },
+        {
+          "w": "le",
+          "start": 6.13,
+          "end": 6.247
+        },
+        {
+          "w": "fondement",
+          "start": 6.287,
+          "end": 6.813
+        },
+        {
+          "w": "de",
+          "start": 6.854,
+          "end": 6.971
+        },
+        {
+          "w": "la",
+          "start": 7.011,
+          "end": 7.128
+        },
+        {
+          "w": "reproduction",
+          "start": 7.168,
+          "end": 7.87
+        },
+        {
+          "w": "sexuée",
+          "start": 7.911,
+          "end": 8.262
+        },
+        {
+          "w": "et",
+          "start": 8.302,
+          "end": 8.419
+        },
+        {
+          "w": "de",
+          "start": 8.459,
+          "end": 8.576
+        },
+        {
+          "w": "l'évolution",
+          "start": 8.617,
+          "end": 9.26
+        },
+        {
+          "w": "des",
+          "start": 9.3,
+          "end": 9.476
+        },
+        {
+          "w": "espèces",
+          "start": 9.516,
+          "end": 9.926
+        },
+        {
+          "w": "vivantes",
+          "start": 9.966,
+          "end": 10.434
+        }
+      ],
+      "wordsCount": 25
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 5,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

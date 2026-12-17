@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Tajawal, 'Noto Sans Arabic', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/>
+    </marker>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+
+  <!-- العنوان -->
+  <text x="1840" y="110" text-anchor="end" font-size="54" font-weight="700" fill="#FFFFFF">الجهاز المناعي — نظرة عامة</text>
+  <text x="1840" y="154" text-anchor="end" font-size="26" fill="#C4B5A5">Vue d'ensemble du système immunitaire</text>
+
+  <!-- ==================== 1) الحواجز الدفاعية (يمين) ==================== -->
+  <path d="M 1860,260 C 1700,340 1700,600 1860,700" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-opacity="0.45" stroke-linecap="round"/>
+  <text x="1800" y="430" text-anchor="end" font-size="32" font-weight="700" fill="#FFFFFF">الحواجز الدفاعية</text>
+  <text x="1800" y="466" text-anchor="end" font-size="22" fill="#C4B5A5">Barrières : peau, muqueuses</text>
+
+  <!-- ميكروب ممرض ياخترق الحاجز -->
+  <g>
+    <circle cx="1560" cy="470" r="42" fill="#FF6B2B" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2"/>
+    <g stroke="#FF6B2B" stroke-width="5" stroke-linecap="round">
+      <line x1="1560" y1="415" x2="1560" y2="395"/>
+      <line x1="1605" y1="445" x2="1622" y2="432"/>
+      <line x1="1605" y1="495" x2="1622" y2="508"/>
+      <line x1="1560" y1="525" x2="1560" y2="545"/>
+      <line x1="1515" y1="495" x2="1498" y2="508"/>
+      <line x1="1515" y1="445" x2="1498" y2="432"/>
+    </g>
+    <line x1="1500" y1="430" x2="1420" y2="410" stroke="#8A7A6E" stroke-width="2"/>
+    <text x="1412" y="402" text-anchor="end" font-size="30" font-weight="700" fill="#FF6B2B">ميكروب ممرض</text>
+    <text x="1412" y="434" text-anchor="end" font-size="20" fill="#C4B5A5">Pathogène</text>
+  </g>
+
+  <!-- سهم الاختراق -->
+  <path d="M 1660,470 C 1600,470 1560,470 1520,470" fill="none" stroke="#FF6B2B" stroke-width="6" marker-end="url(#flow)" opacity="0.75"/>
+
+  <!-- ==================== 2) المناعة الطبيعية (وسط) ==================== -->
+  <text x="1230" y="250" text-anchor="end" font-size="34" font-weight="700" fill="#FFFFFF">المناعة الطبيعية (غير النوعية)</text>
+  <text x="1230" y="286" text-anchor="end" font-size="22" fill="#C4B5A5">Immunité innée — phagocytose</text>
+
+  <!-- البلعم الكبير: كتلة غير منتظمة بأقدام كاذبة -->
+  <g fill="#FFF8F0">
+    <ellipse cx="1230" cy="500" rx="135" ry="100"/>
+    <ellipse cx="1120" cy="450" rx="55" ry="42"/>
+    <ellipse cx="1345" cy="545" rx="52" ry="40"/>
+    <ellipse cx="1160" cy="590" rx="48" ry="34"/>
+  </g>
+  <ellipse cx="1250" cy="470" rx="34" ry="26" fill="#0D1B2A"/>
+  <circle cx="1190" cy="520" r="9" fill="#FFB347"/>
+  <circle cx="1290" cy="540" r="9" fill="#FFB347"/>
+
+  <!-- بكتيريا داخل الكأس البلعمي -->
+  <rect x="1290" y="420" width="86" height="30" rx="15" fill="#FF6B2B" transform="rotate(-24 1333 435)"/>
+  <path d="M 1290,427 C 1258,414 1240,404 1222,392" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-opacity="0.85"/>
+
+  <line x1="1230" y1="615" x2="1230" y2="665" stroke="#8A7A6E" stroke-width="2"/>
+  <text x="1230" y="700" text-anchor="middle" font-size="30" font-weight="700" fill="#FFF8F0">البلعم الكبير</text>
+  <text x="1230" y="732" text-anchor="middle" font-size="20" fill="#C4B5A5">Macrophage — phagocytose</text>
+
+  <!-- سهم نحو المناعة النوعية -->
+  <path d="M 1060,500 C 990,500 950,500 900,500" fill="none" stroke="#FF6B2B" stroke-width="6" marker-end="url(#flow)"/>
+  <text x="980" y="470" text-anchor="middle" font-size="24" font-weight="700" fill="#FF6B2B">عرض المستضد</text>
+  <text x="980" y="540" text-anchor="middle" font-size="20" fill="#C4B5A5">Présentation de l'antigène</text>
+
+  <!-- ==================== 3) المناعة النوعية (يسار) ==================== -->
+  <text x="620" y="250" text-anchor="end" font-size="34" font-weight="700" fill="#FFFFFF">المناعة النوعية</text>
+  <text x="620" y="286" text-anchor="end" font-size="22" fill="#C4B5A5">Immunité adaptative</text>
+
+  <!-- العقدة اللمفية: حبة فاصولي بجريبات ومخاطية -->
+  <ellipse cx="620" cy="500" rx="120" ry="95" fill="#FF8C42" fill-opacity="0.22" stroke="#FF8C42" stroke-width="4"/>
+  <ellipse cx="620" cy="500" rx="66" ry="52" fill="#FFF8F0" fill-opacity="0.55"/>
+  <circle cx="565" cy="450" r="16" fill="#C4B5A5"/>
+  <circle cx="675" cy="450" r="14" fill="#C4B5A5"/>
+  <circle cx="665" cy="555" r="12" fill="#C4B5A5"/>
+  <line x1="620" y1="610" x2="620" y2="665" stroke="#8A7A6E" stroke-width="2"/>
+  <text x="620" y="700" text-anchor="middle" font-size="30" font-weight="700" fill="#FF8C42">العقدة اللمفية</text>
+  <text x="620" y="732" text-anchor="middle" font-size="20" fill="#C4B5A5">Ganglion lymphatique</text>
+
+  <!-- اللمفاوية T -->
+  <circle cx="330" cy="360" r="52" fill="#C4B5A5"/>
+  <circle cx="348" cy="352" r="20" fill="#0D1B2A"/>
+  <g stroke="#FFB347" stroke-width="5" stroke-linecap="round">
+    <line x1="292" y1="330" x2="278" y2="316"/>
+    <line x1="312" y1="312" x2="305" y2="294"/>
+    <line x1="365" y1="315" x2="374" y2="297"/>
+  </g>
+  <line x1="330" y1="430" x2="330" y2="458" stroke="#8A7A6E" stroke-width="2"/>
+  <text x="330" y="492" text-anchor="middle" font-size="28" font-weight="700" fill="#C4B5A5">اللمفاوية T</text>
+  <text x="330" y="522" text-anchor="middle" font-size="19" fill="#C4B5A5">Lymphocyte T (CD4)</text>
+
+  <!-- اللمفاوية B -->
+  <circle cx="330" cy="640" r="52" fill="#FF8C42"/>
+  <circle cx="315" cy="632" r="20" fill="#0D1B2A"/>
+  <g stroke="#FFB347" stroke-width="5" stroke-linecap="round">
+    <line x1="300" y1="600" x2="292" y2="584"/>
+    <line x1="360" y1="600" x2="368" y2="584"/>
+    <line x1="330" y1="592" x2="330" y2="576"/>
+  </g>
+  <line x1="330" y1="712" x2="330" y2="738" stroke="#8A7A6E" stroke-width="2"/>
+  <text x="330" y="772" text-anchor="middle" font-size="28" font-weight="700" fill="#FF8C42">اللمفاوية B</text>
+  <text x="330" y="802" text-anchor="middle" font-size="19" fill="#C4B5A5">Lymphocyte B</text>
+
+  <!-- الجسم المضاد Y -->
+  <g stroke="#FFB347" stroke-width="11" stroke-linecap="round" fill="none">
+    <path d="M 150,880 L 150,930"/>
+    <path d="M 150,930 C 150,955 128,962 118,985"/>
+    <path d="M 150,930 C 150,955 172,962 182,985"/>
+  </g>
+  <circle cx="118" cy="988" r="9" fill="#FFB347"/>
+  <circle cx="182" cy="988" r="9" fill="#FFB347"/>
+  <line x1="150" y1="845" x2="150" y2="868" stroke="#8A7A6E" stroke-width="2"/>
+  <text x="255" y="905" text-anchor="middle" font-size="28" font-weight="700" fill="#FFB347">الجسم المضاد</text>
+  <text x="255" y="937" text-anchor="middle" font-size="19" fill="#C4B5A5">Anticorps (IgG)</text>
+
+  <!-- تنشيط LB → إفراز الأجسام المضادة -->
+  <path d="M 390,660 C 300,720 230,790 180,860" fill="none" stroke="#FFB347" stroke-width="5" marker-end="url(#flow)" opacity="0.8"/>
+  <text x="330" y="820" text-anchor="middle" font-size="21" fill="#C4B5A5">إفراز / Sécrétion</text>
+
+  <!-- ==================== الشريط السفلي ==================== -->
+  <rect x="60" y="990" width="1800" height="60" rx="14" fill="#1A2E4A"/>
+  <text x="1840" y="1028" text-anchor="end" font-size="24" fill="#C4B5A5">خطوات متكاملة: حاجز → بلعمة → عرض المستضد → تنشيط اللمفاويات → أجسام مضادة نوعية وذاكرة مناعية</text>
+</svg>

@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-reponse-deux-voies",
+  "title": {
+    "fr": "Réponse immunitaire spécifique — les deux voies humorale et cellulaire",
+    "ar": "الاستجابة المناعية النوعية — المساران الخلطي والخلووي"
+  },
+  "domain": "svt",
+  "chapter": "deroulement-reponse-immunitaire",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — deroulement reponse immunitaire",
+  "tags": [
+    "reponse-immunitaire",
+    "voie-humorale",
+    "voie-cellulaire",
+    "lt4",
+    "interleukines",
+    "cooperation"
+  ],
+  "asset": {
+    "file": "reponse-immunitaire-deux-voies.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "reponse-immunitaire-deux-voies.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "deroulement-reponse-immunitaire",
+      "roles": [
+        "schéma de synthèse du ch.3 thème 5 : coopération LT4/LB/LT8"
+      ]
+    },
+    {
+      "video": "vaccination",
+      "roles": [
+        "mémoire immunitaire au bout des deux voies"
+      ]
+    },
+    {
+      "video": "vihsida",
+      "roles": [
+        "ce que casse le VIH : la cellule pivot LT4"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, §42.2 Adaptive Immune Response",
+      "url": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response",
+      "publisher": "OpenStax"
+    },
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, §21.4 The Adaptive Immune Response: B Lymphocytes and Antibodies",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "deroulement-reponse-immunitaire",
+    "harvested": "2026-12-02"
+  },
+  "notes": "LT4 في القلب يغذي المسارين: LB → بلازموسيت → أجسام مضادة (خلطي)، وLT8 → تحلل الخلايا المصابة (خلووي). · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 3 : Le déroulement de la réponse immunitaire spécifique، ص 306-326"
+}

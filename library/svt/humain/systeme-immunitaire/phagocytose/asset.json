@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-phagocytose",
+  "title": {
+    "fr": "Phagocytose — séquence d'englobement d'une bactérie opsonisée",
+    "ar": "البلعمة — تعاقب ابتلاع بكتيريا مغطاة بالأجسام المضادة"
+  },
+  "domain": "svt",
+  "chapter": "reponse-immunitaire",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La réponse immunitaire",
+  "tags": [
+    "phagocytose",
+    "opsonine",
+    "lysosome",
+    "immunite-innee"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/immunity.py",
+    "function": "build_phagocytosis_scene",
+    "params": {
+      "stage": "engulfing",
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview --stage engulfing"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "phagocytose.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "immunite-innee",
+      "roles": [
+        "séquence complète : approche → ligand → englobement → digestion"
+      ]
+    },
+    {
+      "video": "phagocytose",
+      "roles": [
+        "acteur principal de la leçon dédiée"
+      ]
+    },
+    {
+      "video": "reponse-inflammatoire",
+      "roles": [
+        "rôle de l'opsonisation par les anticorps"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Microbiology, §17.4 Pathogen Recognition and Phagocytosis",
+      "url": "https://openstax.org/books/microbiology/pages/17-4-pathogen-recognition-and-phagocytosis",
+      "publisher": "OpenStax"
+    },
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, §21.2 Barrier Defenses and the Innate Immune Response",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "reponse-immunitaire",
+    "harvested": "2026-12-01"
+  },
+  "notes": "أربع وضعيات جاهزة (--stage approach|bound|engulfing|digest) + دالة animate_engulf(t) تمرّ بالدورة كاملة في إطارات المشهد."
+}

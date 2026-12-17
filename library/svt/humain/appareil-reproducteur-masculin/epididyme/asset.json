@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-epididyme",
+  "title": { "fr": "Épididyme — canal spiralé (tête, corps, queue)", "ar": "البربخ — القناة الملتوية (رأس، جسم، ذيل)" },
+  "domain": "svt",
+  "chapter": "reproduction-humaine",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": ["4eme-sciences-experimentales"],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La fonction reproductrice chez l'homme",
+  "tags": ["epididyme", "maturation-spermatozoides", "stockage", "voies-genitales"],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/organs.py",
+    "function": "build_epididymis",
+    "params": { "scale": 1.0 },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": { "build": "build.py", "model": "epididyme.blend", "preview": "preview.png" },
+  "reuseFor": [
+    { "video": "trajet-des-spermatozoides", "roles": ["étape 2 du parcours", "temps de migration (≈ 12-20 jours)"] },
+    { "video": "spermatogenese", "roles": ["finalisation du parcours des gamètes"] },
+    { "video": "structure-du-testicule", "roles": ["annexe externe au pôle supérieur"] },
+    { "video": "organisation-du-tube-seminifere", "roles": ["continuité tubules → rete testis → épididyme"] }
+  ],
+  "sources": [
+    { "title": "OpenStax — Anatomy and Physiology 2e, §27.1 Anatomy and Physiology of the Testicular Reproductive System", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system", "publisher": "OpenStax" },
+    { "title": "OpenStax — Biology 2e, §43.3 Human Reproductive Anatomy and Gametogenesis", "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis", "publisher": "OpenStax" }
+  ],
+  "review": { "status": "pending", "reviewer": "scientific-reviewer" },
+  "origin": { "lesson": "fonction-reproductrice-homme", "harvested": "2026-11-28" },
+  "notes": "بنّاء جديد (v2.1) — يجب عرض preview.png على scientific-reviewer قبل اعتماد status=validated. الحلزون يعبر 16 لفة تقريبية دلالة على طول القناة (≈ 6 م ملفوفة) وليس تمثيلاً ميكانيكياً دقيقاً."
+}

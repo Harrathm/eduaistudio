@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "خلايا المناعة ومستقبلاتها",
+  "durationSeconds": 28.0,
+  "durationFrames": 840,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/immunite-fr-S04-diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S04-diagram ../../output/immunite-fr/render/scenes/S04.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S04-diagram ../../output/immunite-fr/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [
+    "cell"
+  ],
+  "componentsUsed": [
+    "DiagramLabel",
+    "CounterStat",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "تخطيط خلايا ومستقبلات بتسميات وأسهم → Remotion؛ F01 (1 لمفوسيت/700) الرقم الموثق",
+  "engineSpecific": {
+    "compositionId": "immunite-fr-S04-diagram"
+  }
+}

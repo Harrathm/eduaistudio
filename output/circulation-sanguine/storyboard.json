@@ -1,0 +1,580 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "SVT9-CIRCULATION",
+  "slug": "circulation-sanguine",
+  "title": "الدورة الدموية",
+  "titleFr": "La circulation sanguine",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 480.0,
+  "voiceoverLanguage": "ar",
+  "voiceoverWordsTotal": 780,
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "مقدمة: بنية الجهاز الدوري",
+      "domain": "anatomy"
+    },
+    {
+      "id": "C2",
+      "title": "الدورة الدموية الكبرى",
+      "domain": "biology"
+    },
+    {
+      "id": "C3",
+      "title": "الدورة الدموية الصغرى",
+      "domain": "biology"
+    },
+    {
+      "id": "C4",
+      "title": "ضغط الدم والأوعية",
+      "domain": "hormone"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0.0,
+      "duration": 22.0,
+      "chapter": null,
+      "title": "افتتاحية مثيرة",
+      "visualDescription": "خلفية مختبر هادئة، عنوان الدرس يهبط بارتداد خفيف، ثم ظهور عداد متصاعد يتوقف عند 7500 مع توهج أخضر وأيقونة قلب نابض.",
+      "animationNotes": "AnimatedTitle بارتداد spring ثم CounterStat بعد 40 إطار؛ أيقونة heart تنبض بتوهج secondary؛ تلاشي نظيف في النهاية.",
+      "onScreenText": {
+        "ar": "7500 لتر من الدم يومياً",
+        "terms": [
+          "Cœur"
+        ]
+      },
+      "voiceover": {
+        "ar": "هل تعلم أن القلب يضخ حوالي 7500 لتر من الدم يومياً؟ كيف يحدث هذا التدفق؟ تابع معي لتكتشف أسرار الدورة الدموية بإصرار.",
+        "words": 31
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "heart"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "عدّاد متصاعد يعطي صدمة رقمية تفتح فضول التلميذ في أول ثوانٍ"
+    },
+    {
+      "id": "S02",
+      "type": "objectives",
+      "engine": "remotion",
+      "start": 22.0,
+      "duration": 23.0,
+      "chapter": null,
+      "title": "بطاقة الأهداف",
+      "visualDescription": "ثلاث بطاقات زجاجية بأيقونات (القلب، الشرايين، الوريدات) تظهر تباعاً بفارق 4 إطارات، كل بطاقة تحمل هدفاً من أهداف الدرس الأربعة الكبرى.",
+      "animationNotes": "CalloutBadge بأربعة نغمات مختلفة بتتابع stagger قياسي؛ سطر ختالي يذكر الأدوات البصرية.",
+      "onScreenText": {
+        "ar": "أهداف الدرس: بنية، دورة كبرى، دورة صغرى، ضغط الدم",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "في هذا الدرس، سنتعرف على بنية الجهاز الدوري، ثم الدورة الدموية الكبرى إلى الرئتين، والدورة الدموية الصغرى إلى الجسم، وأخيراً كيف نقيس وننظم ضغط الدم بدقة.",
+        "words": 39
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "heart"
+        },
+        {
+          "type": "icon",
+          "ref": "artery"
+        },
+        {
+          "type": "icon",
+          "ref": "vein"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "بطاقات أهداف بأيقونات تجعل التلميذ يعرف خريطة الرحلة قبل الانطلاق"
+    },
+    {
+      "id": "S03",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 45.0,
+      "duration": 45.0,
+      "chapter": "C1",
+      "title": "بنية الجهاز الدوري",
+      "visualDescription": "مخطط تشريحي ملون للجهاز الدوري بالكامل: القلب في المنتصف، الشرايين تخرج للأطراف، والوريدات للعودة، شعيرات دقيقة تربط بين الشرايين والوريدات. سهم كبير يظهر مسار تدفق الدم.",
+      "animationNotes": "DiagramLabel بخمس نقاط بتتابع 16 إطار؛ SmartArrow يرسم المسار الشامل بلون anatomy؛ LowerThird يقدم عنوان الفصل.",
+      "onScreenText": {
+        "ar": "الجهاز الدوري: قلب، شرايين، وريدات، شعيرات",
+        "terms": [
+          "Cœur",
+          "Artères",
+          "Veines",
+          "Capillaires"
+        ]
+      },
+      "voiceover": {
+        "ar": "يتكون الجهاز الدوري من قلب وضغط دم وأوعية دموية. القلب يضخ الدم، والشرايين تنقل الدم المؤكسج للأعضاء، والوريدات تنقل الدم للقلب، والشعيرات هي المكان Exchange gaz الأساسي بين الدم والأنسجة.",
+        "words": 76
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "heart"
+        },
+        {
+          "type": "icon",
+          "ref": "artery"
+        },
+        {
+          "type": "icon",
+          "ref": "vein"
+        },
+        {
+          "type": "icon",
+          "ref": "capillary"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "المخطط التشريحي الشامل يعطي الصورة الكاملة للجهاز في البداية"
+    },
+    {
+      "id": "S04",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 90.0,
+      "duration": 45.0,
+      "chapter": "C2",
+      "title": "الدورة الدموية الكبرى (إلى الرئتين)",
+      "visualDescription": "رسوم متحركة للدورة الدموية الكبرى: القلب يضخ الدم المؤكسج نحو الشريان الرئوي إلى الرئتين، ثم يعود عبر الوريد الرئوي. الأسهم الخضراء للأكسجين، والحمراء لثاني أكسيد الكربون.",
+      "animationNotes": "SmartArrow بأربعة ألوان ترسم المسار؛ DiagramLabel ثلاث تسميات؛TransitionStack فade في و slide خارج.",
+      "onScreenText": {
+        "ar": "الدورة الدموية الكبرى:heart → lungs → heart",
+        "terms": [
+          "Cirulation majeure"
+        ]
+      },
+      "voiceover": {
+        "ar": "تُعرف الدورة الدموية الكبرى بأنها مسار تدفق الدم من القلب إلى الرئتين وللعودة. يضخ القلب الدم المؤكسج باتجاه الشريان الرئوي إلى الرئتين، حيث يطلق الأكسجين ويأخذ ثاني أكسيد الكربون، ثم يعود الدم عبر الوريد الرئوي للأذين الأيسر.",
+        "words": 75
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "heart"
+        },
+        {
+          "type": "icon",
+          "ref": "lungs"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "توضيح مساري للدورة الكبرى باللونين الأخضر والأحمر يجعل التمييز واضحاً"
+    },
+    {
+      "id": "S05",
+      "type": "process",
+      "engine": "remotion",
+      "start": 135.0,
+      "duration": 45.0,
+      "chapter": "C2",
+      "title": "الدورة الدموية الصغرى (إلى الجسم)",
+      "visualDescription": "رسوم متحركة للدورة الدموية الصغرى: القلب يضخ الدم عبر الأورطة للأعضاء والعضلات، دخول للشعيرات، Exchange gaz، regreso عبر الأوردة الصغيرة للقلب.",
+      "animationNotes": "SmartArrow طويلة من中心到四周؛ CalloutBadge تشير لنقاط Exchange؛ CounterStat لضغط الدم.",
+      "onScreenText": {
+        "ar": "الدورة الدموية الصغرى: heart → body → heart",
+        "terms": [
+          "Cirulation mineure"
+        ]
+      },
+      "voiceover": {
+        "ar": "تتفرع الأورطة لتصل لجميع أعضاء الجسم، تدخل الشعيرات، خروج الأكسجين للدخول ثاني أكسيد الكربون، عودة الدم عبر الوريدات للأذين الأيمن. الدورة تغذي جميع tissues.",
+        "words": 75
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "heart"
+        },
+        {
+          "type": "icon",
+          "ref": "body"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "توضيح الدورة الصغرى في الجسم يظهر التوزيع الواسع"
+    },
+    {
+      "id": "S06",
+      "type": "process",
+      "engine": "manim",
+      "start": 180.0,
+      "duration": 45.0,
+      "chapter": "C3",
+      "title": "آلية تبادل الغازات",
+      "visualDescription": "رسوم متحركة Manim لعمليةexchange في الشعيرات: دم أحمر غني بالأكسجين يتدفق نحو الشعيرة، ودم أزرق ثاني أكسيد الكربون يتدفق للاتجاه العكسي، أسهم وتسميات التوضيح.",
+      "animationNotes": "قالب process_scene.py: LaggedStart للخلايا، الأسهم، التسميات؛ Circumscribe علىmoment exchange.",
+      "onScreenText": {
+        "ar": "تبادل الأكسجين وثاني أكسيد الكربون",
+        "terms": [
+          "Oxygène",
+          "Dioxyde de carbone"
+        ]
+      },
+      "voiceover": {
+        "ar": "تتم عمليةexchange في الشعيرات الدموية حيث تلتقي الدم مع الأنسجة. الأكسجين يخرج للخلايا، وثاني أكسيد الكربونيدخل للدم. عملية مستمرة تغذي الخلايا وتزيل النفايات. terms françaises: Oxygène et Dioxyde de carbone.",
+        "words": 75
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "engines/manim/templates/process_scene.py"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "محرك Manim للدقة في الحركة العلمية"
+    },
+    {
+      "id": "S07",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 225.0,
+      "duration": 45.0,
+      "chapter": "C3",
+      "title": "أنواع الأوعية الدموية",
+      "visualDescription": "مقارنة بين الشريان (جدار سميك)، الوريدة (جدار رفيع بصمامات)، والشعيرية (بدقيقة جداً). تسميات لكل نوع مع إبراز الفرق البنائي.",
+      "animationNotes": "SmartArrow ثلاث أسهم لألوانtypes؛ DiagramLabel ثلاث تسميات؛ CounterStat يقارن عدد الطبقات.",
+      "onScreenText": {
+        "ar": "شرايين - وريدات - شعيرات",
+        "terms": [
+          "Artères",
+          "Veines",
+          "Capillaires"
+        ]
+      },
+      "voiceover": {
+        "ar": "تنوع الأوعية الدموية يناسب وظائفها: الشريان يتحمل الضغط العالي، والوريدة لها صمامات لمنع الرجوع، والشعيرية توفر مساحة كبرى لـ exchange. كل Type له خصائصه البنائية.",
+        "words": 75
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "artery"
+        },
+        {
+          "type": "icon",
+          "ref": "vein"
+        },
+        {
+          "type": "icon",
+          "ref": "capillary"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مقارنة بصرية بين الأنواع الثلاثة"
+    },
+    {
+      "id": "S08",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 270.0,
+      "duration": 45.0,
+      "chapter": "C4",
+      "title": "قياس وضبط ضغط الدم",
+      "visualDescription": "عملية قياس الضغط: cuff على الذراع، مضخة هواء، مقياس يظهر 120/80، سهم للضغط الانقبضي والانبساطي، ونبضات القلب المتزامنة.",
+      "animationNotes": "LowerThird لعنوان القياس؛ CounterStat للرقمين 120/80؛ SmartArrow للقيم على المقياس.",
+      "onScreenText": {
+        "ar": "ضغط الدم: 120/80 مم زئبق",
+        "terms": [
+          "Pression artérielle"
+        ]
+      },
+      "voiceover": {
+        "ar": "يتم وضع الكم على الذراع وضخ الهواء لسد الشريان، ثم تدريجي إطلاق الهواء. الضغط الانقبضي 120 عندما يبدأ الدم التدفق، والانبساطي 80 عندما يرتخي القلب. القراءة الطبيعية 120/80 لأي قراءة أعلى فقد تحتاج تغيير نمط الحياة.",
+        "words": 75
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "heart"
+        },
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "توضيح آلية القياس العملية"
+    },
+    {
+      "id": "S09",
+      "type": "process",
+      "engine": "manim",
+      "start": 315.0,
+      "duration": 45.0,
+      "chapter": "C4",
+      "title": "عوامل تأثير ضغط الدم",
+      "visualDescription": "رسوم متحركة ManIM: grafique يظهر العلاقة بين العمر والضغط، أيقونات للض النفسي، الملح، الرياضة، أسهم للعلاقة (زيادة/تقليل)، وخلاصة أن النمط الحياتي هو المفتاح.",
+      "animationNotes": "قالب diagram_scene.py: العقد تنبض، الأسهم بقيم الزيادة والنقصان، Confirmation ختامية على ثنائية salt/exercise.",
+      "onScreenText": {
+        "ar": "عوامل: Age, Stress, Salt, Sport",
+        "terms": [
+          "Age",
+          "Stress",
+          "Sel",
+          "Sport"
+        ]
+      },
+      "voiceover": {
+        "ar": "تتأثر بضغط الدم عوامل: العمر (يزيد طبيعاً)، الضغط النفسي، تناول الملح، النمط الخامل. الرياضة والنظام الصحي يساعدان على الحفاظ على ضغط طبيعي. grafique يظهر trend صاعد مع العمر، وأسهم تنبه للتحسين.",
+        "words": 75
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "engines/manim/templates/diagram_scene.py"
+        },
+        {
+          "type": "icon",
+          "ref": "hormone"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "محور ManIM يوضح العوامل بسهولة بصرية"
+    },
+    {
+      "id": "S10",
+      "type": "quiz",
+      "engine": "remotion",
+      "start": 360.0,
+      "duration": 30.0,
+      "chapter": null,
+      "title": "سؤال تقييمي",
+      "visualDescription": "بطاقة سؤال: أيّ عامل لا يؤثر بشكل كبير على ضغط الدم؟ Options: العمر، الجنس، الملح، النشاط. الإجابة الصحيحة تتوهج أخضر بعد 10 ثوانٍ مع أيقونة صح.",
+      "animationNotes": "QuizCard مع revealAt=900 إطار؛ Options: العمر، الجنس، الملح، النشاط؛ الصحيح: التأثير محدود للجنس.",
+      "onScreenText": {
+        "ar": "سؤال: أيّ factor لا affects ضغط الدم؟",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "سؤال سريع: أيّ عامل من التالي لا يؤثر بشكل كبير على ضغط الدم؟ العمر، الجنس، الملح، و Level النشاط؟ الإجابة: التأثير محدود للجنس. تذكر ما تعلمناه قبل أن تجيب.",
+        "words": 46
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "QuizCard"
+        },
+        {
+          "type": "icon",
+          "ref": "check-circle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "تقويم تكويني قبل الملخص"
+    },
+    {
+      "id": "S11",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 390.0,
+      "duration": 45.0,
+      "chapter": null,
+      "title": "خريطة الملخص",
+      "visualDescription": "خريطة ذهنية: العقدة المركزية «الدورة الدموية» وستة فروع: الكبرى، الصغرى، أنواع الأوعية، قياس الضغط، عوامل التأثير، Quiz. خطوط STAGGER وتوهج مركزي.",
+      "animationNotes": "SummaryMap بستة فروع STAGGER؛ توهج مركزي نبضي؛ لون biology للفروع.",
+      "onScreenText": {
+        "ar": "خريطة الدروس: الدورة الدموية الشاملة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "لتلخص: الجهاز الدوري يتكون من قلب وأوعية في دائرتين: كبرى للصغار وصغرى للجسم. أنواع الأوعية تختلف في البنية لضغط الدم 120/80. العوامل تشمل العمر والنمط الحياتي. احتفظ بالخريطة فهي مفتاح التمارين.",
+        "words": 75
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SummaryMap"
+        },
+        {
+          "type": "icon",
+          "ref": "heart"
+        },
+        {
+          "type": "icon",
+          "ref": "lungs"
+        },
+        {
+          "type": "icon",
+          "ref": "artery"
+        },
+        {
+          "type": "icon",
+          "ref": "vein"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خريطة بستة فروع تثبت الدرس في الذاكرة"
+    },
+    {
+      "id": "S12",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 435.0,
+      "duration": 45.0,
+      "chapter": null,
+      "title": "الخاتمة",
+      "visualDescription": "شعار القناة بنبض توهج، دعوة اشتراك، وبطاقة الدرس القادم: الدورة الدموية عند المرأة.",
+      "animationNotes": "EndCard مع نبض sin بطيء؛ بطاقة الدرس القادم متأخرة بـ 20 إطار.",
+      "onScreenText": {
+        "ar": "اشترك — الدرس القادم: الدورة الدموية عند المرأة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "وصلنا لنهاية درس الدورة الدموية. اشترك في قناة EDUAI Learning، والدرس القادم: الدورة الدموية عند المرأة. شاركه مع زملائك. نراكم قريباً بإذن الله.",
+        "words": 63
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "EndCard"
+        },
+        {
+          "type": "icon",
+          "ref": "graduation-cap"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خاتمة بشعار ودعوة اشتراك واستمرارية القناة"
+    }
+  ]
+}

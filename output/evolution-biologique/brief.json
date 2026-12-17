@@ -1,0 +1,378 @@
+{
+ "$schema": "schemas/brief.schema.json",
+ "kind": "eduai-project-brief",
+ "version": 1,
+ "generatedAt": "2026-12-16",
+ "slug": "evolution-biologique",
+ "language": {
+  "key": "fr",
+  "direction": "ltr",
+  "voiceTag": "fr-FR",
+  "wpm": 150
+ },
+ "format": {
+  "name": "brand-standard",
+  "totalDuration": {
+   "min": 100,
+   "max": 125,
+   "target": 120
+  },
+  "sceneBounds": {
+   "min": 2.5,
+   "max": 6
+  },
+  "voiceoverWords": {
+   "ar": {
+    "min": 150,
+    "max": 225
+   },
+   "fr": {
+    "min": 175,
+    "max": 260
+   },
+   "en": {
+    "min": 175,
+    "max": 260
+   }
+  },
+  "quizScenes": {
+   "enabled": false,
+   "comment": "لا تقييم في صيغة الدقيقتين — التقييم يذهب إلى التمرين المرافق"
+  },
+  "plans": [
+   {
+    "plan": 1,
+    "sceneType": "intro",
+    "window": {
+     "start": 0,
+     "end": 3
+    },
+    "duration": {
+     "min": 2.5,
+     "max": 3
+    }
+   },
+   {
+    "plan": 2,
+    "sceneType": "hook",
+    "window": {
+     "start": 3,
+     "end": 20
+    },
+    "duration": {
+     "min": 12,
+     "max": 17
+    }
+   },
+   {
+    "plan": 3,
+    "sceneType": [
+     "concept",
+     "diagram"
+    ],
+    "window": {
+     "start": 20,
+     "end": 50
+    },
+    "duration": {
+     "min": 25,
+     "max": 30
+    }
+   },
+   {
+    "plan": 4,
+    "sceneType": [
+     "process",
+     "formula",
+     "comparison",
+     "3d"
+    ],
+    "window": {
+     "start": 50,
+     "end": 90
+    },
+    "duration": {
+     "min": 35,
+     "max": 40
+    }
+   },
+   {
+    "plan": 5,
+    "sceneType": "summary",
+    "window": {
+     "start": 90,
+     "end": 110
+    },
+    "duration": {
+     "min": 15,
+     "max": 20
+    }
+   },
+   {
+    "plan": 6,
+    "sceneType": "outro",
+    "window": {
+     "start": 110,
+     "end": 120
+    },
+    "duration": {
+     "min": 8,
+     "max": 10
+    }
+   }
+  ]
+ },
+ "motion": {
+  "easingName": "ease-out-expo",
+  "staggerFrames": 6,
+  "zoomMax": 1.1,
+  "cutCadenceSeconds": {
+   "min": 3,
+   "max": 5
+  },
+  "genericMaxFrames": 90
+ },
+ "brand": {
+  "bgDeep": "#0D1B2A",
+  "bgSurface": "#1A2E4A",
+  "primary": "#FF6B2B",
+  "primarySoft": "#FF8C42",
+  "textPrimary": "#FFFFFF",
+  "textSecondary": "#FFF8F0",
+  "typography": {
+   "heading": {
+    "family": "Cormorant Garamond",
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "letterSpacingEm": -0.005
+   },
+   "body": {
+    "family": "DM Sans",
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ]
+   },
+   "direction": "rtl",
+   "directionNote": "La direction suit la langue du cours (RTL arabe / LTR fr-en) — charte 2026, typographie latine Cormorant Garamond + DM Sans avec repli arabe Tajawal",
+   "sizes": {
+    "hero": 96,
+    "title": 72,
+    "subtitle": 44,
+    "label": 38,
+    "caption": 30,
+    "chip": 26
+   }
+  }
+ },
+ "lessonReady": true,
+ "storyboardReady": true,
+ "sceneIndex": [
+  {
+   "id": "S01",
+   "type": "intro",
+   "engine": "remotion",
+   "plan": 1,
+   "duration": 3.0,
+   "words": 4,
+   "chapter": "",
+   "title": "Générique d'ouverture"
+  },
+  {
+   "id": "S02",
+   "type": "hook",
+   "engine": "remotion",
+   "plan": 2,
+   "duration": 6.0,
+   "words": 12,
+   "chapter": "",
+   "title": "Accroche — ancêtre commun"
+  },
+  {
+   "id": "S03",
+   "type": "hook",
+   "engine": "remotion",
+   "plan": 2,
+   "duration": 6.0,
+   "words": 12,
+   "chapter": "",
+   "title": "Chiffre clé — membre antérieur"
+  },
+  {
+   "id": "S04",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 10,
+   "chapter": "Définition et phylogénie",
+   "title": "Définition — évolution biologique"
+  },
+  {
+   "id": "S05",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 13,
+   "chapter": "Définition et phylogénie",
+   "title": "Définition — phylogénie"
+  },
+  {
+   "id": "S06",
+   "type": "diagram",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 13,
+   "chapter": "Anatomie comparée",
+   "title": "Membre antérieur — organes homologues"
+  },
+  {
+   "id": "S07",
+   "type": "diagram",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 12,
+   "chapter": "Anatomie comparée",
+   "title": "Cœur des vertébrés — complexification"
+  },
+  {
+   "id": "S08",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 13,
+   "chapter": "Anatomie comparée",
+   "title": "Complexification — déduction"
+  },
+  {
+   "id": "S09",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 13,
+   "chapter": "Embryologie comparée",
+   "title": "Embryologie — stade précoce"
+  },
+  {
+   "id": "S10",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 12,
+   "chapter": "Embryologie comparée",
+   "title": "Embryologie — divergence et déduction"
+  },
+  {
+   "id": "S11",
+   "type": "formula",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 12,
+   "chapter": "Biologie moléculaire et arbre phylogénétique",
+   "title": "Biologie moléculaire — 13 acides aminés"
+  },
+  {
+   "id": "S12",
+   "type": "formula",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 13,
+   "chapter": "Biologie moléculaire et arbre phylogénétique",
+   "title": "Différences moléculaires — 1 / 3 / 2"
+  },
+  {
+   "id": "S13",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 12,
+   "chapter": "Biologie moléculaire et arbre phylogénétique",
+   "title": "Principe — ancêtre plus éloigné"
+  },
+  {
+   "id": "S14",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 13,
+   "chapter": "Biologie moléculaire et arbre phylogénétique",
+   "title": "Arbre phylogénétique — A1 et A2"
+  },
+  {
+   "id": "S15",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": 5,
+   "duration": 6.0,
+   "words": 9,
+   "chapter": "",
+   "title": "Synthèse — points clés (1)"
+  },
+  {
+   "id": "S16",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": 5,
+   "duration": 6.0,
+   "words": 10,
+   "chapter": "",
+   "title": "Synthèse — points clés (2)"
+  },
+  {
+   "id": "S17",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": 5,
+   "duration": 6.0,
+   "words": 11,
+   "chapter": "",
+   "title": "Synthèse — arbre phylogénétique"
+  },
+  {
+   "id": "S18",
+   "type": "outro",
+   "engine": "remotion",
+   "plan": 6,
+   "duration": 5.0,
+   "words": 9,
+   "chapter": "",
+   "title": "Conclusion — message de clôture"
+  },
+  {
+   "id": "S19",
+   "type": "outro",
+   "engine": "remotion",
+   "plan": 6,
+   "duration": 5.0,
+   "words": 7,
+   "chapter": "",
+   "title": "Conclusion — appel à l'action"
+  }
+ ],
+ "totals": {
+  "scenes": 19,
+  "approved": 19,
+  "durationSeconds": 109.0,
+  "words": 210
+ },
+ "storyboardHash": "d1f6658cc21a6e43",
+ "stale": true
+}

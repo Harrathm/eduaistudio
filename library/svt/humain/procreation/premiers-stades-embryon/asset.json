@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-embryon-premiers-stades",
+  "title": {
+    "fr": "Premiers stades embryonnaires — zygote à blastocyste (5 étapes)",
+    "ar": "الأطوار الجنينية الأولى — من البيضة إلى الكيسة الأريمية (5 مراحل)"
+  },
+  "domain": "svt",
+  "chapter": "procreation",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — procreation",
+  "tags": [
+    "zygote",
+    "segmentation",
+    "morula",
+    "blastocyste",
+    "nidation"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/reproduction.py",
+    "function": "build_early_embryo",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview --stage zygote"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "premiers-stades-embryon.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "procreation",
+      "roles": [
+        "les 5 stades en transition morphing — doc du manuel ch.3"
+      ]
+    },
+    {
+      "video": "fecondation-in-vitro",
+      "roles": [
+        "transfert de l'embryon au stade blastocyste (FIVETE)"
+      ]
+    },
+    {
+      "video": "diagnostic-prenatal",
+      "roles": [
+        "prélèvement sur le blastocyste — amniocentèse"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, ch.43 Animal Reproduction and Development",
+      "url": "https://openstax.org/books/biology-2e/pages/43-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "procreation",
+    "harvested": "2026-12-02"
+  },
+  "notes": "النواوان المشيجيان في طور البيضة متوهجان بلونين مختلفين (كهرماني/أزرق ثلجي) لشرح استرجاع الصيغة 2n=46. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 3 : La procréation، ص 57-66"
+}

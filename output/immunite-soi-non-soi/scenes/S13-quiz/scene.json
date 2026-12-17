@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "سؤال تقييمي",
+  "durationSeconds": 21.0,
+  "durationFrames": 630,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S13_quiz.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S13-quiz ../../output/immunite-soi-non-soi/scenes/S13-quiz/preview.mp4 --frames=0-45 --scale=0.5 --timeout=60000",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S13-quiz ../../output/immunite-soi-non-soi/render/scenes/S13.mp4 --codec=h264 --crf=18 --timeout=60000",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [
+    "check-circle",
+    "alert-triangle"
+  ],
+  "componentsUsed": [
+    "QuizCard",
+    "CalloutBadge"
+  ],
+  "status": "previewed",
+  "notes": "سؤال تقييمي مصغر بكشف مؤجل ينشط الاسترجاع قبل الملخص؛ يستعمل keyTerms وحقائق موثقة F01/F03/F13 ويصحح تصوراً شائعاً",
+  "engineSpecific": {
+    "compositionId": "immunite-S13-quiz"
+  }
+}

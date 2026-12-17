@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-vue-appareil-masculin",
+  "title": { "fr": "Vue générale de l'appareil reproducteur masculin (schéma étiqueté)", "ar": "الجهاز التناسلي الرجالي — مخطط عام موسوم" },
+  "domain": "svt",
+  "chapter": "reproduction-humaine",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": ["4eme-sciences-experimentales"],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La fonction reproductrice chez l'homme",
+  "tags": ["appareil-genital-masculin", "schema-general", "rtl", "diagramme"],
+  "asset": {
+    "file": "male-reproductive-system.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": { "build": "male-reproductive-system.svg" },
+  "reuseFor": [
+    { "video": "structure-du-testicule", "roles": ["opener : localiser le testicule dans l'ensemble"] },
+    { "video": "organisation-du-tube-seminifere", "roles": ["repère d'ouverture avant le zoom"] },
+    { "video": "spermatogenese", "roles": ["contexte : où se déroule la spermatogenèse"] },
+    { "video": "trajet-des-spermatozoides", "roles": ["carte du parcours affichée en continu"] },
+    { "video": "fonction-endocrine-du-testicule", "roles": ["repère anatomique avant l'axe hormonal"] }
+  ],
+  "sources": [
+    { "title": "OpenStax — Anatomy and Physiology 2e, §27.1 Anatomy and Physiology of the Testicular Reproductive System", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system", "publisher": "OpenStax" },
+    { "title": "OpenStax — Biology 2e, §43.3 Human Reproductive Anatomy and Gametogenesis", "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis", "publisher": "OpenStax" },
+    { "title": "Remotion — Render your video (référence d'implémentation)", "url": "https://www.remotion.dev/docs/render", "publisher": "Remotion" },
+    { "title": "Remotion — Composition (référence d'implémentation)", "url": "https://www.remotion.dev/docs/composition", "publisher": "Remotion" }
+  ],
+  "review": { "status": "pending", "reviewer": "scientific-reviewer" },
+  "origin": { "lesson": "fonction-reproductrice-homme", "harvested": "2026-11-28" },
+  "notes": "مخطط مبسّط بألوان الهوية (كحلي المختبر) وبنسب تعليمية — ليس رسماً تشريحياً دقيقاً. يُستهلك في Remotion عبر staticFile() ثم تُركَّب فوقه تسميات تفاعلية من U2 (DiagramLabel + SmartArrow) عند الحاجة للتحريك."
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "reflexe-myotatique",
+  "engine": "remotion",
+  "title": "الخاتمة",
+  "durationSeconds": 12.0,
+  "durationFrames": 360,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/reflexe-myotatique/S12_outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S12_outro ../../output/reflexe-myotatique/render/scenes/S12.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S12_outro ../../output/reflexe-myotatique/render/scenes/S12.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [
+    "graduation-cap"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "EndCard",
+    "CalloutBadge",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "خاتمة فرنسية: شعار EDUAI Learning بنبض + CTA اشتراك + بطاقة الدرس القادم (CalloutBadge بدل حقل nextLesson ذي البادئة العربية).",
+  "engineSpecific": {
+    "compositionId": "S12_outro"
+  }
+}

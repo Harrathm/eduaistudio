@@ -1,0 +1,348 @@
+{
+  "chapter": "t3-evolution-biologique",
+  "count": 19,
+  "images": [
+    {
+      "id": "p141-0597-schema",
+      "file": "images/p141-0597-schema.jpg",
+      "page": 141,
+      "pages": [
+        141
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Empreintes génétiques, électrophorèse d'ADN",
+        "ar": "بصمات وراثية، كهرباء صبغية للحمض النووي"
+      },
+      "size": [
+        671,
+        689
+      ]
+    },
+    {
+      "id": "p141-0604-schema",
+      "file": "images/p141-0604-schema.jpg",
+      "page": 141,
+      "pages": [
+        141
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique d'une maladie héréditaire",
+        "ar": "شجرة عائلية لمرض وراثي"
+      },
+      "size": [
+        283,
+        207
+      ]
+    },
+    {
+      "id": "p141-0605-schema",
+      "file": "images/p141-0605-schema.jpg",
+      "page": 141,
+      "pages": [
+        141
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Résultats d'électrophorèse, migration de témoins",
+        "ar": "نتائج الكهرباء الصبغية، هجوم الشواهد"
+      },
+      "size": [
+        473,
+        267
+      ]
+    },
+    {
+      "id": "p141-0617-schema",
+      "file": "images/p141-0617-schema.jpg",
+      "page": 141,
+      "pages": [
+        141
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique d'une hérédité liée au sexe",
+        "ar": "شجرة عائلية لوراثة مرتبطة بالجنس"
+      },
+      "size": [
+        942,
+        484
+      ]
+    },
+    {
+      "id": "p141-0621-photo",
+      "file": "images/p141-0621-photo.jpg",
+      "page": 141,
+      "pages": [
+        141
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Portrait de Charles Darwin",
+        "ar": "صورة تذكارية لتشارلز داروين"
+      },
+      "size": [
+        336,
+        375
+      ]
+    },
+    {
+      "id": "p142-0609-schema",
+      "file": "images/p142-0609-schema.jpg",
+      "page": 142,
+      "pages": [
+        142
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique avec symbols génétiques",
+        "ar": "شجرة عائلية برموز وراثية"
+      },
+      "size": [
+        470,
+        369
+      ]
+    },
+    {
+      "id": "p142-0625-schema",
+      "file": "images/p142-0625-schema.jpg",
+      "page": 142,
+      "pages": [
+        142
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre phylogénétique illustré du vivant",
+        "ar": "شجرة تصنيف تفرعي للكائنات الحية"
+      },
+      "size": [
+        857,
+        915
+      ]
+    },
+    {
+      "id": "p144-0632-schema",
+      "file": "images/p144-0632-schema.jpg",
+      "page": 144,
+      "pages": [
+        144
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Comparaison de membres d'vertébrés (homologie)",
+        "ar": "مقارنة أطراف الفقاريات (تشابه أصل)"
+      },
+      "size": [
+        677,
+        550
+      ]
+    },
+    {
+      "id": "p145-0633-schema",
+      "file": "images/p145-0633-schema.jpg",
+      "page": 145,
+      "pages": [
+        145
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Cœurs comparés de vertébrés (anatomie comparée)",
+        "ar": "قلوب مقارنة للفقاريات (تشريح مقارن)"
+      },
+      "size": [
+        945,
+        256
+      ]
+    },
+    {
+      "id": "p145-0637-schema",
+      "file": "images/p145-0637-schema.jpg",
+      "page": 145,
+      "pages": [
+        145
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Embryons comparés de différentes espèces",
+        "ar": "أجنة مقارنة لأنواع مختلفة"
+      },
+      "size": [
+        447,
+        344
+      ]
+    },
+    {
+      "id": "p147-0644-schema",
+      "file": "images/p147-0644-schema.jpg",
+      "page": 147,
+      "pages": [
+        147
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre phylogénétique de la lignée humaine",
+        "ar": "شجرة تصنيف تفرعي للسلالة البشرية"
+      },
+      "size": [
+        921,
+        1007
+      ]
+    },
+    {
+      "id": "p148-0648-photo",
+      "file": "images/p148-0648-photo.jpg",
+      "page": 148,
+      "pages": [
+        148
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Specimens de papillons (Biston betularia)",
+        "ar": "عينات فراشيات (Biston betularia)"
+      },
+      "size": [
+        740,
+        844
+      ]
+    },
+    {
+      "id": "p149-0652-schema",
+      "file": "images/p149-0652-schema.jpg",
+      "page": 149,
+      "pages": [
+        149
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Évolution du membre antérieur (série)",
+        "ar": "تطور الطرف الأمامي (سلسلة)"
+      },
+      "size": [
+        947,
+        568
+      ]
+    },
+    {
+      "id": "p151-0659-photo",
+      "file": "images/p151-0659-photo.jpg",
+      "page": 151,
+      "pages": [
+        151
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Papillon sur écorce de bouleau (mélanisme industriel)",
+        "ar": "فراشة على لحاء البتول (الصبغية الصناعية)"
+      },
+      "size": [
+        227,
+        174
+      ]
+    },
+    {
+      "id": "p151-0660-photo",
+      "file": "images/p151-0660-photo.jpg",
+      "page": 151,
+      "pages": [
+        151
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Papillon melanic sur fond naturel",
+        "ar": "فراشة سوداء على خلفية طبيعية"
+      },
+      "size": [
+        270,
+        174
+      ]
+    },
+    {
+      "id": "p152-0664-schema",
+      "file": "images/p152-0664-schema.jpg",
+      "page": 152,
+      "pages": [
+        152
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Hybridation et sélection naturelle chez les pinsons",
+        "ar": "التهجين والانتخاب الطبيعي عند العصافير"
+      },
+      "size": [
+        406,
+        475
+      ]
+    },
+    {
+      "id": "p153-0668-schema",
+      "file": "images/p153-0668-schema.jpg",
+      "page": 153,
+      "pages": [
+        153
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma d'évolution moléculaire (protéines)",
+        "ar": "مخطط تطور جزيئي (بروتينات)"
+      },
+      "size": [
+        280,
+        617
+      ]
+    },
+    {
+      "id": "p158-0684-schema",
+      "file": "images/p158-0684-schema.jpg",
+      "page": 158,
+      "pages": [
+        158
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Membres comparés de vertébrés (homologie)",
+        "ar": "أطراف مقارنة للفقاريات (تشابه أصل)"
+      },
+      "size": [
+        836,
+        330
+      ]
+    },
+    {
+      "id": "p160-0692-schema",
+      "file": "images/p160-0692-schema.jpg",
+      "page": 160,
+      "pages": [
+        160
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Comparaison de squelettes de membres antérieurs",
+        "ar": "مقارعة هيكلية للأطراف الأمامية"
+      },
+      "size": [
+        569,
+        375
+      ]
+    }
+  ]
+}

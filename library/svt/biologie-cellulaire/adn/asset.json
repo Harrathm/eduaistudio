@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/asset.manifest.schema.json",
+  "id": "svt-cellule-adn",
+  "title": {
+    "fr": "ADN — double hélice et appariement des bases (A=T, G≡C)",
+    "ar": "الحمض النووي ADN — اللولب المزدوج وتزاوج القواعد A=T وG≡C"
+  },
+  "domain": "svt",
+  "chapter": "genetique-moleculaire",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — Génétique : structure de l'ADN",
+  "tags": [
+    "adn",
+    "double-helice",
+    "bases-azotees",
+    "liaisons-hydrogene"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/molecular.py",
+    "function": "build_dna_helix",
+    "params": {
+      "base_pairs": 14,
+      "turns": 1.75,
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "adn.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "structure-de-ladn",
+      "roles": [
+        "acteur principal 3D : rotation de la double hélice"
+      ]
+    },
+    {
+      "video": "replication-de-ladn",
+      "roles": [
+        "séquence complémentaire montrée par paires de bases"
+      ]
+    },
+    {
+      "video": "mutations",
+      "roles": [
+        "support visuel avant la substitution de base"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, §14.2 DNA Structure and Sequencing",
+      "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "expression-du-gene",
+    "harvested": "2026-12-01"
+  },
+  "notes": "درجات السلّم بلونين: A=T كهرماني وG≡C أخضر + دالة animate_rotate(t) لتدوير اللولب دون parenting."
+}

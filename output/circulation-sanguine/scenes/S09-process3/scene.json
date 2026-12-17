@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "circulation-sanguine",
+  "engine": "manim",
+  "title": "عوامل تأثير ضغط الدم",
+  "durationSeconds": 45.0,
+  "durationFrames": 1350,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/circulation-sanguine/render/media output/circulation-sanguine/scenes/S09-process3/scene.py S09ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/circulation-sanguine/render/media output/circulation-sanguine/scenes/S09-process3/scene.py S09ProcessScene",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [
+    "hormone"
+  ],
+  "componentsUsed": [
+    "engines/manim/templates/diagram_scene.py"
+  ],
+  "status": "draft",
+  "notes": "محور ManIM يوضح العوامل بسهولة بصرية",
+  "engineSpecific": {
+    "sceneClass": "S09ProcessScene"
+  }
+}

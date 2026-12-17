@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "افتتاحية — عالم ينتظر من يفتحه",
+  "durationSeconds": 12.0,
+  "durationFrames": 360,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S01-intro.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S01-intro ../../output/utilisation-microscope/previews/utilisation-microscope-S01-intro.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S01-intro ../../output/utilisation-microscope/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "Icon",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "Hook تشويقي يقارن قدرة العين البشرية بقوة الجهاز — AnimatedTitle الرسمي للافتتاحيات.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S01-intro"
+  }
+}

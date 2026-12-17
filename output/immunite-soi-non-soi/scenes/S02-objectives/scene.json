@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "بطاقة الأهداف",
+  "durationSeconds": 15.0,
+  "durationFrames": 450,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S02_objectives.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S02-objectives ../../output/immunite-soi-non-soi/scenes/S02-objectives/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S02-objectives ../../output/immunite-soi-non-soi/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [
+    "target"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "CalloutBadge",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "بطاقة أهداف بأيقونات تعطي التلميذ خريطة الرحلة قبل الانطلاق — مبدأ التوقع؛ Remotion. معرّف التركيبة = immunite-S02-objectives (انظر ملاحظة S01).",
+  "engineSpecific": {
+    "compositionId": "immunite-S02-objectives"
+  }
+}

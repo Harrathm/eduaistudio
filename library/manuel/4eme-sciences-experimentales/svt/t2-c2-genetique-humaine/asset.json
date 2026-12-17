@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "manuel-t2c2-images",
+  "title": {
+    "fr": "Images du manuel — La génétique humaine (T2·C2)",
+    "ar": "صور الكتاب المدرسي — الوراثة البشرية"
+  },
+  "domain": "manuel",
+  "chapter": "t2-c2-genetique-humaine",
+  "type": "reference-image",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La génétique humaine",
+  "tags": [
+    "manuel-scolaire",
+    "reference-visuelle",
+    "genetique-humaine",
+    "schema",
+    "photo",
+    "micrographie"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/plates.py",
+    "function": "build_reference_plate",
+    "params": {
+      "plate_width": 10.0,
+      "emission_strength": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview --engine cycles"
+  },
+  "files": {
+    "build": "build.py",
+    "manifest": "images.json"
+  },
+  "images": {
+    "manifest": "images.json",
+    "dir": "images",
+    "count": 25,
+    "types": {
+      "schema": 14,
+      "photo": 7,
+      "micrographie": 4
+    },
+    "pages": [
+      113,
+      140
+    ]
+  },
+  "reuseFor": [
+    {
+      "video": "genetique-humaine",
+      "roles": [
+        "plaque document — montrer la figure du manuel à l'écran",
+        "référence de vérité pour reconstruire le schéma en 3D",
+        "comparaison avant/après : manuel ↔ animation EDUAI"
+      ]
+    },
+    {
+      "video": "revision-genetique-humaine",
+      "roles": [
+        "support de révision fidèle au manuel (Bac)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010 (images extraites, pages 113–140)",
+      "url": "https://www.cnp.tn/",
+      "publisher": "Centre National Pédagogique, Tunisie"
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "reviewer": "scientific-reviewer"
+  },
+  "origin": {
+    "lesson": "genetique-humaine",
+    "harvested": "2026-12-04",
+    "pipeline": "extraction iLovePDF → rattachement aux pages (empreinte perceptive + corrélation croisée sur pages rendues) → classification VLM (type + description FR) → traduction AR"
+  },
+  "notes": "25 images rattachées à ce chapitre, vérifiées page par page. Types : schema=14, photo=7, micrographie=4. Les images p.5/81/161/264 (pages d'ouverture d'axe) sont rattachées au premier chapitre de l'axe."
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "schemas/social-export.schema.json",
+  "lessonSlug": "immunite-soi-non-soi",
+  "source": "master\\immunite-soi-non-soi_youtube-1080p.mp4",
+  "exports": {
+    "youtube": "social\\immunite-soi-non-soi_youtube.mp4",
+    "facebook": "social\\immunite-soi-non-soi_facebook.mp4",
+    "reels": "social\\immunite-soi-non-soi_reels.mp4",
+    "tiktok": "social\\immunite-soi-non-soi_tiktok.mp4"
+  },
+  "thumbnails": "social/thumbnails",
+  "status": "exported"
+}

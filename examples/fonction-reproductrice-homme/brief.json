@@ -1,0 +1,314 @@
+{
+ "$schema": "schemas/brief.schema.json",
+ "kind": "eduai-project-brief",
+ "version": 1,
+ "generatedAt": "2026-12-10",
+ "slug": "fonction-reproductrice-homme",
+ "language": {
+  "key": "ar",
+  "direction": "rtl",
+  "voiceTag": "ar-TN",
+  "wpm": 130
+ },
+ "format": {
+  "name": "brand-standard",
+  "totalDuration": {
+   "min": 100,
+   "max": 125,
+   "target": 120
+  },
+  "sceneBounds": {
+   "min": 2.5,
+   "max": 6
+  },
+  "voiceoverWords": {
+   "ar": {
+    "min": 150,
+    "max": 225
+   },
+   "fr": {
+    "min": 175,
+    "max": 260
+   },
+   "en": {
+    "min": 175,
+    "max": 260
+   }
+  },
+  "quizScenes": {
+   "enabled": false,
+   "comment": "لا تقييم في صيغة الدقيقتين — التقييم يذهب إلى التمرين المرافق"
+  },
+  "plans": [
+   {
+    "plan": 1,
+    "sceneType": "intro",
+    "window": {
+     "start": 0,
+     "end": 3
+    },
+    "duration": {
+     "min": 2.5,
+     "max": 3
+    }
+   },
+   {
+    "plan": 2,
+    "sceneType": "hook",
+    "window": {
+     "start": 3,
+     "end": 20
+    },
+    "duration": {
+     "min": 12,
+     "max": 17
+    }
+   },
+   {
+    "plan": 3,
+    "sceneType": [
+     "concept",
+     "diagram"
+    ],
+    "window": {
+     "start": 20,
+     "end": 50
+    },
+    "duration": {
+     "min": 25,
+     "max": 30
+    }
+   },
+   {
+    "plan": 4,
+    "sceneType": [
+     "process",
+     "formula",
+     "comparison",
+     "3d"
+    ],
+    "window": {
+     "start": 50,
+     "end": 90
+    },
+    "duration": {
+     "min": 35,
+     "max": 40
+    }
+   },
+   {
+    "plan": 5,
+    "sceneType": "summary",
+    "window": {
+     "start": 90,
+     "end": 110
+    },
+    "duration": {
+     "min": 15,
+     "max": 20
+    }
+   },
+   {
+    "plan": 6,
+    "sceneType": "outro",
+    "window": {
+     "start": 110,
+     "end": 120
+    },
+    "duration": {
+     "min": 8,
+     "max": 10
+    }
+   }
+  ]
+ },
+ "motion": {
+  "easingName": "ease-out-expo",
+  "staggerFrames": 6,
+  "zoomMax": 1.1,
+  "cutCadenceSeconds": {
+   "min": 3,
+   "max": 5
+  },
+  "genericMaxFrames": 90
+ },
+ "brand": {
+  "bgDeep": "#0D1B2A",
+  "bgSurface": "#1A2E4A",
+  "primary": "#FF6B2B",
+  "primarySoft": "#FF8C42",
+  "textPrimary": "#FFFFFF",
+  "textSecondary": "#FFF8F0",
+  "typography": {
+   "heading": {
+    "family": "Playfair Display",
+    "weights": [
+     700,
+     800
+    ],
+    "letterSpacingEm": -0.005
+   },
+   "body": {
+    "family": "Inter",
+    "weights": [
+     400,
+     500,
+     600,
+     800
+    ]
+   },
+   "direction": "rtl",
+   "directionNote": "La direction suit la langue du cours (RTL arabe / LTR fr-en) — charte 2026, typographie latine Playfair + Inter avec repli arabe Cairo + Tajawal",
+   "sizes": {
+    "hero": 96,
+    "title": 72,
+    "subtitle": 44,
+    "label": 38,
+    "caption": 30,
+    "chip": 26
+   }
+  }
+ },
+ "lessonReady": true,
+ "storyboardReady": true,
+ "sceneIndex": [
+  {
+   "id": "S01",
+   "type": "intro",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 10.5,
+   "words": 19,
+   "chapter": "",
+   "title": "افتتاحية مدهشة"
+  },
+  {
+   "id": "S02",
+   "type": "objectives",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 16.0,
+   "words": 31,
+   "chapter": "",
+   "title": "بطاقة الأهداف"
+  },
+  {
+   "id": "S03",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 44.0,
+   "words": 92,
+   "chapter": "البلوغ والصفات الجنسية",
+   "title": "البلوغ والصفات الجنسية"
+  },
+  {
+   "id": "S04",
+   "type": "diagram",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 43.5,
+   "words": 91,
+   "chapter": "بنية الجهاز التناسلي الرجالي",
+   "title": "التشريح الكامل للجهاز التناسلي"
+  },
+  {
+   "id": "S05",
+   "type": "3d",
+   "engine": "blender",
+   "plan": null,
+   "duration": 41.5,
+   "words": 87,
+   "chapter": "بنية الجهاز التناسلي الرجالي",
+   "title": "مقطع الخصية ثلاثي الأبعاد"
+  },
+  {
+   "id": "S06",
+   "type": "process",
+   "engine": "manim",
+   "plan": null,
+   "duration": 45,
+   "words": 97,
+   "chapter": "تكوّن النطائف والمني",
+   "title": "تكوّن النطائف (Spermatogenèse)"
+  },
+  {
+   "id": "S07",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 26.5,
+   "words": 54,
+   "chapter": "تكوّن النطائف والمني",
+   "title": "بنية النطفة"
+  },
+  {
+   "id": "S08",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 32.5,
+   "words": 67,
+   "chapter": "تكوّن النطائف والمني",
+   "title": "تشكل المني (Sperme)"
+  },
+  {
+   "id": "S09",
+   "type": "process",
+   "engine": "manim",
+   "plan": null,
+   "duration": 30.0,
+   "words": 62,
+   "chapter": "التنظيم الهرموني",
+   "title": "المحور الهرموني"
+  },
+  {
+   "id": "S10",
+   "type": "process",
+   "engine": "manim",
+   "plan": null,
+   "duration": 28.5,
+   "words": 58,
+   "chapter": "التنظيم الهرموني",
+   "title": "الرجع السلبي"
+  },
+  {
+   "id": "S11",
+   "type": "quiz",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 22.0,
+   "words": 33,
+   "chapter": "",
+   "title": "سؤال تقييمي"
+  },
+  {
+   "id": "S12",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 34.5,
+   "words": 72,
+   "chapter": "",
+   "title": "خريطة الملخص"
+  },
+  {
+   "id": "S13",
+   "type": "outro",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 12.5,
+   "words": 24,
+   "chapter": "",
+   "title": "الخاتمة"
+  }
+ ],
+ "totals": {
+  "scenes": 13,
+  "approved": 13,
+  "durationSeconds": 387.0,
+  "words": 787
+ },
+ "storyboardHash": "cea9ca75816799af",
+ "stale": false
+}

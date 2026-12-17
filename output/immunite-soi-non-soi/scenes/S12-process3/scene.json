@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "manim",
+  "title": "الذات المعدلة تُعتبر لاذات",
+  "durationSeconds": 30.0,
+  "durationFrames": 900,
+  "entryFile": "scene.py",
+  "previewCommand": "python -m manim -ql --media_dir output/immunite-soi-non-soi/render/media output/immunite-soi-non-soi/scenes/S12-process3/scene.py S12ProcessScene",
+  "renderCommand": "python -m manim -qh --format=mp4 --media_dir output/immunite-soi-non-soi/render/media output/immunite-soi-non-soi/scenes/S12-process3/scene.py S12ProcessScene",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py",
+    "CalloutBadge"
+  ],
+  "status": "previewed",
+  "notes": "آلية تفتيت وعرض طرفة + تفرع تسامح/رفض بدقة → Manim حصراً؛ المفهوم المقترح في lesson.json محرك manim",
+  "engineSpecific": {
+    "sceneClass": "S12ProcessScene"
+  }
+}

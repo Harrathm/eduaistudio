@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "الإعداد 2: الإضاءة",
+  "durationSeconds": 11.5,
+  "durationFrames": 345,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S13-process.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S13-process ../../output/utilisation-microscope/previews/utilisation-microscope-S13-process.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S13-process ../../output/utilisation-microscope/render/scenes/S13.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "Icon",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "الخطوة الثانية من الوثيقة — التدرج المرئي يجعل الهدف «إضاءة كاملة» ملموساً.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S13-process"
+  }
+}

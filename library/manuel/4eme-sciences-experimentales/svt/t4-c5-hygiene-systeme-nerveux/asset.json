@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "manuel-t4c5-images",
+  "title": {
+    "fr": "Images du manuel — L'hygiène du système nerveux (T4·C5)",
+    "ar": "صور الكتاب المدرسي — نظافة الجهاز العصبي"
+  },
+  "domain": "manuel",
+  "chapter": "t4-c5-hygiene-systeme-nerveux",
+  "type": "reference-image",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — L'hygiène du système nerveux",
+  "tags": [
+    "manuel-scolaire",
+    "reference-visuelle",
+    "hygiene-systeme-nerveux",
+    "photo",
+    "schema"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/plates.py",
+    "function": "build_reference_plate",
+    "params": {
+      "plate_width": 10.0,
+      "emission_strength": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview --engine cycles"
+  },
+  "files": {
+    "build": "build.py",
+    "manifest": "images.json"
+  },
+  "images": {
+    "manifest": "images.json",
+    "dir": "images",
+    "count": 10,
+    "types": {
+      "photo": 6,
+      "schema": 4
+    },
+    "pages": [
+      249,
+      263
+    ]
+  },
+  "reuseFor": [
+    {
+      "video": "hygiene-systeme-nerveux",
+      "roles": [
+        "plaque document — montrer la figure du manuel à l'écran",
+        "référence de vérité pour reconstruire le schéma en 3D",
+        "comparaison avant/après : manuel ↔ animation EDUAI"
+      ]
+    },
+    {
+      "video": "revision-hygiene-systeme-nerveux",
+      "roles": [
+        "support de révision fidèle au manuel (Bac)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010 (images extraites, pages 249–263)",
+      "url": "https://www.cnp.tn/",
+      "publisher": "Centre National Pédagogique, Tunisie"
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "reviewer": "scientific-reviewer"
+  },
+  "origin": {
+    "lesson": "hygiene-systeme-nerveux",
+    "harvested": "2026-12-04",
+    "pipeline": "extraction iLovePDF → rattachement aux pages (empreinte perceptive + corrélation croisée sur pages rendues) → classification VLM (type + description FR) → traduction AR"
+  },
+  "notes": "10 images rattachées à ce chapitre, vérifiées page par page. Types : photo=6, schema=4. Les images p.5/81/161/264 (pages d'ouverture d'axe) sont rattachées au premier chapitre de l'axe."
+}

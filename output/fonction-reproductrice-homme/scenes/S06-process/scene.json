@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "fonction-reproductrice-homme",
+  "engine": "manim",
+  "title": "تكوّن النطائف: من 2n إلى n",
+  "durationSeconds": 40.5,
+  "durationFrames": 1215,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/fonction-reproductrice-homme/render/media output/fonction-reproductrice-homme/scenes/S06-process/scene.py S06ProcessScene",
+  "renderCommand": "Manim render",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [
+    "sperm",
+    "chromosome"
+  ],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py",
+    "SceneShell"
+  ],
+  "status": "final",
+  "notes": "تسلسل خلوي بصيغ صبغية دقيقة: ترتيب الحروف والرموز يفرض محرك Manim | Integrated into final video 238s | Rendered",
+  "engineSpecific": {
+    "sceneClass": "S06ProcessScene"
+  }
+}

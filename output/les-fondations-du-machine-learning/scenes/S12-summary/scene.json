@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "remotion",
+  "title": "Synthèse : carte récapitulative des 3 types",
+  "durationSeconds": 37.0,
+  "durationFrames": 1110,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/les-fondations-du-machine-learning/S12_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S12-summary ../../output/les-fondations-du-machine-learning/render/scenes/S12.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S12-summary ../../output/les-fondations-du-machine-learning/render/scenes/S12.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SummaryMap",
+    "KineticText"
+  ],
+  "status": "previewed",
+  "notes": "Synthèse comparative 3 colonnes avec boucle RL Agent ↔ Environnement — Remotion SummaryMap",
+  "inputHash": "b59a804e5e4cfef9",
+  "engineSpecific": {
+    "compositionId": "S12-summary"
+  }
+}

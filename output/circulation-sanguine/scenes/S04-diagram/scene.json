@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "circulation-sanguine",
+  "engine": "remotion",
+  "title": "الدورة الدموية الكبرى (إلى الرئتين)",
+  "durationSeconds": 45.0,
+  "durationFrames": 1350,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/circulation-sanguine/S04_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04_diagram ../../output/circulation-sanguine/render/scenes/S04.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04_diagram ../../output/circulation-sanguine/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [
+    "heart",
+    "lungs"
+  ],
+  "componentsUsed": [
+    "SmartArrow",
+    "DiagramLabel"
+  ],
+  "status": "draft",
+  "notes": "توضيح مساري للدورة الكبرى باللونين الأخضر والأحمر يجعل التمييز واضحاً",
+  "engineSpecific": {
+    "compositionId": "S04_diagram"
+  }
+}

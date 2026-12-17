@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "la-structure-du-sol",
+  "engine": "remotion",
+  "title": "اختبار الأملاح المعدنية",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-structure-du-sol/S08_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s08-process ../../output/la-structure-du-sol/scenes/S08-process/preview.mp4 --frames=0-1 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s08-process ../../output/la-structure-du-sol/render/scenes/S08.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [],
+  "componentsUsed": ["SceneShell", "NodeFlow", "MicroCamera", "TransitionStack"],
+  "inputHash": "b0c1d2e3f4a5b6c7",
+  "status": "previewed",
+  "notes": "اختبار الأملاح المعدنية — La structure du sol (6,0 s, ar, RTL). Ajout d'acide, bulles, NodeFlow 4 éléments stagger 6, MicroCamera zoom 110%, transitions cut-in / cut-out. Un seul accent Orange 100. Prévisualisation frames 0-1 rendus, compilation OK.",
+  "engineSpecific": {
+    "compositionId": "la-structure-du-sol-s08-process"
+  }
+}

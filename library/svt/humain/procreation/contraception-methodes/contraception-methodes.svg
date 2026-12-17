@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Tajawal, 'Noto Sans Arabic', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="f-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF8C42"/></marker>
+    <marker id="f-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFB347"/></marker>
+    <marker id="f-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFCF8D"/></marker>
+    <marker id="f-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker>
+  </defs>
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+  <text x="1860" y="104" text-anchor="end" font-size="52" font-weight="700" fill="#FFFFFF">وسائل منع الحمل — الآلية ومقارنة الفعالية</text>
+  <text x="1860" y="148" text-anchor="end" font-size="25" fill="#C4B5A5">Méthodes contraceptives — mécanismes et efficacité</text>
+  <rect x="1020" y="204" width="840" height="204" rx="18" fill="#1A2E4A" stroke="#FF6B2B" stroke-width="2" opacity="0.97"/>
+  <path d="M 1774,250 L 1826,250 L 1814,322 Q 1800,338 1786,322 Z" fill="none" stroke="#FF6B2B" stroke-width="5"/>
+  <text x="1740" y="250" text-anchor="end" font-size="29" font-weight="700" fill="#FFFFFF" opacity="1.0">الواقي الذكري</text>
+  <text x="1740" y="280" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">Préservatif</text>
+  <text x="1750" y="322" text-anchor="end" font-size="22" font-weight="400" fill="#FF6B2B" opacity="1.0">حاجز ميكانيكي يمنع لقاء النطاف بالبييضة</text>
+  <text x="1750" y="358" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">فعالية عالية + حماية من الأمراض المنقولة جنسياً</text>
+  <rect x="140" y="204" width="840" height="204" rx="18" fill="#1A2E4A" stroke="#FF6B2B" stroke-width="2" opacity="0.97"/>
+  <path d="M 894,250 L 946,250 L 934,322 Q 920,338 906,322 Z" fill="none" stroke="#FF6B2B" stroke-width="5"/>
+  <text x="860" y="250" text-anchor="end" font-size="29" font-weight="700" fill="#FFFFFF" opacity="1.0">الواقي الأنثوي</text>
+  <text x="860" y="280" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">Préservatif féminin</text>
+  <text x="870" y="322" text-anchor="end" font-size="22" font-weight="400" fill="#FF6B2B" opacity="1.0">حاجز داخلي يُثبَّت قبل الجماع</text>
+  <text x="870" y="358" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">خيار بلا هرمونات</text>
+  <rect x="1020" y="442" width="840" height="204" rx="18" fill="#1A2E4A" stroke="#FFB347" stroke-width="2" opacity="0.97"/>
+  <circle cx="1800" cy="526" r="28" fill="none" stroke="#FFB347" stroke-width="5" opacity="1.0"/>
+  <text x="1800" y="534" text-anchor="middle" font-size="25" font-weight="700" fill="#FFB347" opacity="1.0">Rx</text>
+  <text x="1740" y="488" text-anchor="end" font-size="29" font-weight="700" fill="#FFFFFF" opacity="1.0">الحبة المركّبة</text>
+  <text x="1740" y="518" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">Pilule combinée (œstro+progest)</text>
+  <text x="1750" y="560" text-anchor="end" font-size="22" font-weight="400" fill="#FFB347" opacity="1.0">توقف الإباضة عبر تثبيط ذروة LH</text>
+  <text x="1750" y="596" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">إيقاف التنظيم الطبيعي للدورة</text>
+  <rect x="140" y="442" width="840" height="204" rx="18" fill="#1A2E4A" stroke="#FFB347" stroke-width="2" opacity="0.97"/>
+  <circle cx="920" cy="526" r="28" fill="none" stroke="#FFB347" stroke-width="5" opacity="1.0"/>
+  <text x="920" y="534" text-anchor="middle" font-size="25" font-weight="700" fill="#FFB347" opacity="1.0">Rx</text>
+  <text x="860" y="488" text-anchor="end" font-size="29" font-weight="700" fill="#FFFFFF" opacity="1.0">الحبة الصغرى</text>
+  <text x="860" y="518" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">Micro-pilule (progestatif seul)</text>
+  <text x="870" y="560" text-anchor="end" font-size="22" font-weight="400" fill="#FFB347" opacity="1.0">تُكثّف المخاط العنقي وتُضعف حركة النطاف</text>
+  <text x="870" y="596" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">مناسبة أثناء الإرضاع</text>
+  <rect x="1020" y="680" width="840" height="204" rx="18" fill="#1A2E4A" stroke="#FF8C42" stroke-width="2" opacity="0.97"/>
+  <path d="M 1770,752 h 60 v 24 h -60 z" fill="none" stroke="#FF8C42" stroke-width="5"/>
+  <line x1="1800" y1="734" x2="1800" y2="792" stroke="#FF8C42" stroke-width="5" opacity="1"/>
+  <text x="1740" y="726" text-anchor="end" font-size="29" font-weight="700" fill="#FFFFFF" opacity="1.0">اللولب النحاسي</text>
+  <text x="1740" y="756" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">DIU / stérilet</text>
+  <text x="1750" y="798" text-anchor="end" font-size="22" font-weight="400" fill="#FF8C42" opacity="1.0">وسط سامّ للنطاف يمنع الإلقاح</text>
+  <text x="1750" y="834" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">مفعول طويل (5-10 سنوات)</text>
+  <rect x="140" y="680" width="840" height="204" rx="18" fill="#1A2E4A" stroke="#FF8C42" stroke-width="2" opacity="0.97"/>
+  <path d="M 890,752 h 60 v 24 h -60 z" fill="none" stroke="#FF8C42" stroke-width="5"/>
+  <line x1="920" y1="734" x2="920" y2="792" stroke="#FF8C42" stroke-width="5" opacity="1"/>
+  <text x="860" y="726" text-anchor="end" font-size="29" font-weight="700" fill="#FFFFFF" opacity="1.0">الزرعة تحت الجلد</text>
+  <text x="860" y="756" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">Implant contraceptif</text>
+  <text x="870" y="798" text-anchor="end" font-size="22" font-weight="400" fill="#FF8C42" opacity="1.0">إفراز مستمر للبروجستيرون يمنع الإباضة</text>
+  <text x="870" y="834" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">3 سنوات دون متابعة يومية</text>
+  <text x="1860" y="940" text-anchor="end" font-size="23" font-weight="600" fill="#FFB347" opacity="1.0">⚠ كل الوسائل لا تحمي من الأمراض المنقولة جنسياً إلا الواقي — الكتاب المدرسي ص 67-72</text>
+  <text x="1860" y="1032" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">الحبة تُغيّب الإباضة عبر رجوعاً سالباً هرمونياً — نفس منطق تنظيم الدورة</text>
+  <line x1="60" y1="1002" x2="1860" y2="1002" stroke="#C4B5A5" stroke-width="1" opacity="0.25"/>
+</svg>

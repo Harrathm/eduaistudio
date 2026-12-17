@@ -1,0 +1,32 @@
+{
+  "$comment": "EDUAI Motion Studio v2 — Unit 6: قوالب بيانات النشر لكل منصة. يملؤها social-exporter من storyboard ويعرضها على المستخدم للمراجعة قبل الرفع — الأتمتة نصف: التوليد آلي، النشر يدوي.",
+  "version": "2.0.0",
+  "youtube": {
+    "titleTemplate": "{titleAr} | SVT 4ème Sciences Expérimentales — EDUAI Learning",
+    "descriptionTemplate": {
+      "intro": "{hookAr}\n\n{objectivesAr}\n\n⏱ الفصول:",
+      "chapters": "  {timecode} {chapterTitle}",
+      "outro": "\n📚 المنهاج التونسي — علوم الحياة والأرض (السنة الرابعة علوم تجريبية)\n🔔 اشترك في EDUAI Learning لدروس جديدة كل أسبوع\n#SVT #BacSciences #تونس"
+    },
+    "chaptersFrom": "storyboard.chapters + أول مشهد من كل فصل",
+    "tagsTemplate": ["SVT", "علوم الحياة والأرض", "باكالوريا", "4ème sciences expérimentales", "{termFr}", "EDUAI Learning", "تونس"]
+  },
+  "facebook": {
+    "titleTemplate": "{titleAr} — شرح مبسط بالرسوم المتحركة",
+    "descriptionTemplate": "{hookAr}\n\nالدرس كاملاً على قناتنا في يوتيوب 🔗 في التعليق الأول.\n#SVT #تونس #باكالوريا",
+    "note": "اربط رابط يوتيوب في تعليق مثبت (سياسة فيسبوك تقلل ظهور الروابط الخارجية في المنشور)"
+  },
+  "reels": {
+    "captionTemplate": "{hookAr} 🧬\n\nالمقطع الكامل في القناة\n#SVT #علوم #مراجعة_باك #تونس #reels",
+    "note": "أول 3 ثوانٍ حاسمة — مشهد الـ Hook هو أول مقطع في النسخة المختصرة أصلاً"
+  },
+  "tiktok": {
+    "captionTemplate": "{hookAr} 🧬 هل ستذكر هذا في الباك؟\n\n#SVT #باكالوريا_تونس #علوم_الحياة #fyp #تعلم_معي",
+    "note": "أضف سؤالاً في التعليق المثبت لرفع التفاعل: «أي جزء تريد شرحه في فيديو قادم؟»"
+  },
+  "publishingPolicy": [
+    "لا يرفع أي ملف آلياً إلى أي منصة — الأداة تولد البيانات والملفات فقط",
+    "راجع المستخدم العناوين والوسوم دائماً قبل النشر (بوابة بشرية)",
+    "انشر reels/tiktok في أوقات ذروة تونس: 13:00-14:00 و20:00-22:30"
+  ]
+}

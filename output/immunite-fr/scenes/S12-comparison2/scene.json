@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "الاستجابة الأولية والثانوية والذاكرة",
+  "durationSeconds": 31.5,
+  "durationFrames": 945,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/immunite-fr-S12-comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S12-comparison ../../output/immunite-fr/render/scenes/S12.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S12-comparison ../../output/immunite-fr/render/scenes/S12.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [
+    "dna"
+  ],
+  "componentsUsed": [
+    "LineChart",
+    "CounterStat",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "منحنى تطور زمني بمقارنة أولية/ثانوية → Remotion LineChart؛ F04 (12 يوماً) وF05 (6 أيام) وF07 (40 سنة) كلها موثقة كمدد تجارب الكتاب",
+  "engineSpecific": {
+    "compositionId": "immunite-fr-S12-comparison"
+  }
+}

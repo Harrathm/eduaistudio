@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "la-structure-du-sol",
+  "engine": "remotion",
+  "title": "اختبار الطين",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-structure-du-sol/S05_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s05-diagram ../../output/la-structure-du-sol/scenes/S05-diagram/preview.mp4 --frames=0-1 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s05-diagram ../../output/la-structure-du-sol/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [],
+  "componentsUsed": ["SceneShell", "DiagramLabel", "MicroCamera", "TransitionStack"],
+  "inputHash": "e7b2c3d4f5a6b7c8",
+  "status": "previewed",
+  "notes": "اختبار الطين — La structure du sol (6,0 s, ar, RTL). Ajout d'eau à l'argile, labels DiagramLabel, MicroCamera zoom 110%, transitions cut-in / cut-out. Un seul accent Orange 100. Prévisualisation frames 0-1 rendus, compilation OK.",
+  "engineSpecific": {
+    "compositionId": "la-structure-du-sol-s05-diagram"
+  }
+}

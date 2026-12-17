@@ -1,0 +1,742 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "svt-4e-sci-tn-immunite-soi-non-soi",
+  "slug": "immunite-soi-non-soi",
+  "title": "المناعة: الذات واللاذات (Immunité : soi et non soi)",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 389.0,
+  "voiceoverLanguage": "ar",
+  "voiceoverWordsTotal": 793,
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "الذات واللاذات",
+      "domain": "biology"
+    },
+    {
+      "id": "C02",
+      "title": "العلامات الجزيئية للذات في الدم — نظام ABO",
+      "domain": "biology"
+    },
+    {
+      "id": "C03",
+      "title": "عامل الريسوس والمناعة المكتسبة",
+      "domain": "biology"
+    },
+    {
+      "id": "C04",
+      "title": "العلامات النسيجية HLA والتوافق النسيجي والطعم",
+      "domain": "genetics"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "chapter": null,
+      "title": "افتتاحية مدهشة",
+      "visualDescription": "خلفية مختبر كحلية هادئة؛ عنوان الدرس «المناعة: الذات واللاذات» يهبط بارتداد خفيف، ثم عدّاد عملاق يتصاعد حتى 85 مع رمز % وعلامة Rh+، وأيقونة خلية نابضة بجانبه مع توهج ناعم.",
+      "animationNotes": "AnimatedTitle بارتداد spring؛ CounterStat يعد إلى 85 بعد 40 إطاراً مع suffix=% وlabel=من الأفراد Rh+؛ أيقونة cell تنبض؛ تلاشي نظيف fade في النهاية.",
+      "onScreenText": {
+        "ar": "85% من الأفراد Rh+",
+        "terms": [
+          "facteur Rhésus"
+        ]
+      },
+      "voiceover": {
+        "ar": "هل تعلم أن 85% من الأفراد يملكون علامة الريسوس (facteur Rhésus) Rh+ على كرياتهم الحمراء؟",
+        "words": 15
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        },
+        {
+          "type": "icon",
+          "ref": "cell"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F04"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "صدمة رقمية من حقيقة موثقة F04 تفتح فضول التلميذ في أول ثوانٍ؛ Remotion للعنوان والعدّاد",
+      "duration": 8.5,
+      "start": 0.0
+    },
+    {
+      "id": "S02",
+      "type": "objectives",
+      "engine": "remotion",
+      "chapter": null,
+      "title": "بطاقة الأهداف",
+      "visualDescription": "بطاقة أهداف الدرس بأيقونة target؛ أربع شارات CalloutBadge تظهر تباعاً بفارق إطارات، كل شارة هدف رئيسي: الذات واللاذات، المستضد والجسم المضاد، فصائل الدم والنقل، التوافق النسيجي والذات المعدلة.",
+      "animationNotes": "CalloutBadge بتتابع stagger قياسي؛ أيقونة target تظهر أولاً؛ خط سفلي متدرج تحت العنوان؛ انتقال fade.",
+      "onScreenText": {
+        "ar": "أهداف الدرس",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "في هذا الدرس، ستميّز بين الذات (soi) واللاذات (non soi). ستتعرف على المستضد والجسم المضاد. ستحدد فصائل الدم، وعامل الريسوس، وقاعدة النقل. ستكتشف التوافق النسيجي، والعلامات النسيجية، والذات المعدلة.",
+        "words": 29
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "icon",
+          "ref": "target"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "بطاقة أهداف بأيقونات تعطي التلميذ خريطة الرحلة قبل الانطلاق — مبدأ التوقع؛ Remotion",
+      "duration": 15.0,
+      "start": 8.5
+    },
+    {
+      "id": "S03",
+      "type": "concept",
+      "engine": "remotion",
+      "chapter": "C01",
+      "title": "الذات واللاذات",
+      "visualDescription": "منصة أمنية عند بوابة خلية (الرؤية المجازية المعتمدة): بطاقة هوية جزيئية على الخلية تُفحص؛ الذات بطاقة خضراء تُمرَّر داخلاً، واللاذات بطاقة حمراء تُعزل ويُطلق إنذار. شارة فصل C01 وChapterCard عنوان الفصل أعلى اليمين.",
+      "animationNotes": "ChapterCard لفتح الفصل C01؛ بطاقة HLA-style تنزلق وتُفحص؛ SmartArrow يساراً للذات وشارة danger للاذات؛ CalloutBadge للتسامح؛ fade.",
+      "onScreenText": {
+        "ar": "الذات واللاذات",
+        "terms": [
+          "soi",
+          "non soi"
+        ]
+      },
+      "voiceover": {
+        "ar": "الجهاز المناعي يميّز بين ما يخص كائنك، وهو الذات. وبين ما هو أجنبي عنك، وهو اللاذات. الذات تحمل علامات جزيئية خاصة بك. هذه علامات الذات (marqueur moléculaire du soi)، فلا يهاجمها الجهاز المناعي. هذه الحالة تسمى التسامح (tolérance)، أي عدم الاستجابة. اللاذات كل جزيء أو خلية أجنبية، فيُطلق الجهاز المناعي استجابة مناعية لإزالتها. وتذكر أن حمايتك الفطرية تبدأ بحواجز، وتفاعل التهابي، وبلعمة؛ أي مناعة فطرية (immunité naturelle).",
+        "words": 67
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "icon",
+          "ref": "cell"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "تخطيط تشريحي/مفاهيمي بتسميات وأسهم → Remotion؛ الرؤية المجازية المستخرجة من lesson.json تُثبّت التمييز",
+      "duration": 32.5,
+      "start": 23.5
+    },
+    {
+      "id": "S04",
+      "type": "diagram",
+      "engine": "remotion",
+      "chapter": "C01",
+      "title": "المستضد والجسم المضاد",
+      "visualDescription": "جزيء مستضد كبير بتسلسلات بارزة محددة (محددات مستضدية épitopes)، أمامه جسم مضاد Y يرتبط بدقة بمحدد واحد بلون مطابق؛ DiagramLabel موصولة لكل عنصر؛ مثالان صغيران: anti-A مع agglutinogène A في سياق عام.",
+      "animationNotes": "رسم SVG للمستضد يظهر بقناع كشف؛ المحددات تنبض؛ الجسم المضاد Y ينزلق ويرتبط بالمحدد؛ DiagramLabel تباعاً؛ KineticText للتعريف إن توفر voice.json.",
+      "onScreenText": {
+        "ar": "مستضد + محدد مستضدي + جسم مضاد",
+        "terms": [
+          "antigène",
+          "déterminant antigénique",
+          "anticorps"
+        ]
+      },
+      "voiceover": {
+        "ar": "المستضد (antigène) جزيء متعرّف عليه، من أصل ميكروبي أو غيره، حر أو محمول على خلية. بعضه يطلق استجابة مناعية. المحدد المستضدي (déterminant antigénique) هو التسلسل السكري أو البروتيدي المحدد. يرتبط به الجسم المضاد، ويسمى أيضاً épitope. والجسم المضاد (anticorps) بروتين تنتجه الجهاز المناعي. يتعرف بنوعية على مستضد بعينه، ويرتبط به لتعطيله أو تمييزه.",
+        "words": 53
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "KineticText"
+        },
+        {
+          "type": "icon",
+          "ref": "atom"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مخطط تشريحي جزيئي بتسميات موصولة → Remotion؛ الترميز المزدوج يسهّل حفظ المصطلحات",
+      "duration": 26.0,
+      "start": 56.0
+    },
+    {
+      "id": "S05",
+      "type": "diagram",
+      "engine": "remotion",
+      "chapter": "C02",
+      "title": "فصائل الدم في نظام ABO",
+      "visualDescription": "ChapterCard فتح فصل C02؛ أربع بطاقات فصائل A وB وAB وO، كل كرية حمراء تحمل علامات غشائية ملونة A/B وبلازما فيها أضداد anti-A/anti-B؛ جدول توازن صغير لكل فصيلة (ما على الكريات + ما في البلازما).",
+      "animationNotes": "الأربع بطاقات تدخل بتتابع؛ SmartArrow من الكريات إلى البلازما؛ شارة CounterStat الرقم 4؛ تسميات DiagramLabel؛ fade.",
+      "onScreenText": {
+        "ar": "A · B · AB · O",
+        "terms": [
+          "système ABO",
+          "agglutinogène",
+          "agglutinine"
+        ]
+      },
+      "voiceover": {
+        "ar": "النظام ABO (système ABO) يضم أربع فصائل دم: A و B و AB و O. على غشاء الكريات الحمراء توجد مستضدات غشائية. مستضد التلحم (agglutinogène) نوعان: agglutinogène A و agglutinogène B، وهي علامات الذات. وفي البلازما توجد أضداد التلحم (agglutinine) نوعان، agglutinine anti-A و agglutinine anti-B. الفصيلة تُحدَّد بتوازن ما على الكريات وما في البلازما.",
+        "words": 55
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01",
+        "F02",
+        "F03"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "مقارنة بنيتين/أربع بنيات جنباً إلى جنب → Remotion؛ الأرقام من F01 وF02 وF03",
+      "duration": 27.0,
+      "start": 82.0
+    },
+    {
+      "id": "S06",
+      "type": "process",
+      "engine": "manim",
+      "chapter": "C02",
+      "title": "رد التلحم (agglutination)",
+      "visualDescription": "تسلسل آلية تحريكية Manim: كريات حمراء حرة تسبح، ثم مستضد التلحم (علامة صغيرة ملونة) على كرية المتبرع يلتقي ضده المقابل (مفتاح) في دم غير متوافق، فتتجاذب الكريات وتتكتل كالفيلكروف في عقدة حبيبية مانعة للدورة.",
+      "animationNotes": "قالب process_scene.py: LaggedStart للكريات ثم الاقتران ثم التكتل؛ Circumscribe على أول عقدة؛ شارة تحذير ثم تصحيح (warning→success) للخطأ الشائع؛ خلفية كحلية مطابقة.",
+      "onScreenText": {
+        "ar": "التلحم: مستضد + ضد مقابل",
+        "terms": [
+          "agglutination",
+          "agglutinogène",
+          "agglutinine"
+        ]
+      },
+      "voiceover": {
+        "ar": "عند لقاء مستضد التلحم لدى المتبرع مع ضده المقابل في دم المستقبل. تتكتل الكريات الحمراء في كتل حبيبية. هذا هو التلحم (agglutination)، أو تلحم الدم (hémagglutination). التكتلات تعطل الدورة الدموية، وقد تكون مميتة. الخطأ الشائع أن التلحم يحدث بسبب أجسام المتبرع؛ الحقيقة أنه عند اللقاء لدى المستقبل.",
+        "words": 47
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "engines/manim/templates/process_scene.py"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "آلية خلوية متسلسلة بدقة علمية في الحركة (لقاء ثم تكتل) → Manim حصراً؛ لا خلط محركين",
+      "duration": 23.0,
+      "start": 109.0
+    },
+    {
+      "id": "S07",
+      "type": "comparison",
+      "engine": "remotion",
+      "chapter": "C02",
+      "title": "قاعدة النقل الدموي",
+      "visualDescription": "شاشة مقسومة ComparisonSplit بين نقل آمن ونقل ممنوع، وجدول تبادل متبرع↔مستقبل للفصائل ABO مع عمود عامل الريسوس؛ شارة تنبيه للخطأ الشائع ثم تصحيحه؛ مثال O مقابل A.",
+      "animationNotes": "ComparisonSplit RTL «آمن» يميناً و«ممنوع» يساراً؛ جدول خلايا تظهر تباعاً؛ CalloutBadge warning→success للتصورات الخاطئة؛ SmartArrow للتدفق.",
+      "onScreenText": {
+        "ar": "لا تلتقي مستضدات المتبرع بأضداد المستقبل",
+        "terms": [
+          "transfusion sanguine",
+          "système ABO",
+          "facteur Rhésus"
+        ]
+      },
+      "voiceover": {
+        "ar": "النقل الدموي (transfusion sanguine) يشترط التوافق في ABO وعامل الريسوس. القاعدة الذهبية: لا تلتقي مستضدات المتبرع مع أضدادها لدى المستقبل. ما لدى المتبرع من أجسام مضادة مخفف بدمه لدى المستقبل فلا يضر. المستقبل O لا يقبل سوى دم O. رغم أن فصيلته خالية من المستضدات، لأن بلازمته تحوي anti-A و anti-B. المستقبل AB عام القبول، لكن المتبرع AB لا يتبرع إلا لمستقبل AB.",
+        "words": 63
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F13",
+        "F01",
+        "F03"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "قاعدة توافق قابلة للمسح + تصحيح تصورات خاطئة → Remotion ComparisonSplit؛ F13 القاعدة الموثقة",
+      "duration": 30.5,
+      "start": 132.0
+    },
+    {
+      "id": "S08",
+      "type": "concept",
+      "engine": "remotion",
+      "chapter": "C03",
+      "title": "عامل الريسوس",
+      "visualDescription": "ChapterCard فتح فصل C03؛ كرية حمراء بعلامة Rh+ ملونة مقابل كرية بدونها Rh-، عدّاد 85% Rh+، شارة توضح أن anti-D ليست فطرية لدى Rh- بل تظهر بعد تعرض Rh+، وتذكير بمراعاة ABO وريسوس معاً.",
+      "animationNotes": "عدّاد CounterStat 85%؛ تبديل بطاقتين Rh+/Rh-؛ CalloutBadge للحقيقة عن anti-D؛ SmartArrow التعرض→التكوين؛ fade.",
+      "onScreenText": {
+        "ar": "Rh+ 85% · Rh- بلا anti-D فطرية",
+        "terms": [
+          "facteur Rhésus",
+          "anticorps",
+          "système ABO"
+        ]
+      },
+      "voiceover": {
+        "ar": "عامل الريسوس مستضد غشائي مستقل عن نظام ABO. من يملكه Rh+، ونسبته 85% من الأفراد، ومن يفتقر إليه Rh-. لا توجد أضداد anti-D فطرية لدى Rh-؛ تظهر فقط بعد تعرضه لعامل Rh+. لا يُنقل الدم Rh+ لمستقبل Rh-، وإلا تكونت لديه anti-D وحدث تلحم. لهذا يجب مراعاة التوافق في ABO وعامل الريسوس معاً.",
+        "words": 53
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F04"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "مفهوم تسويق قاعدة + عدّاد + شارة تصحيح → Remotion؛ F04 الرقم الموثق؛ تصحيح التصور الشائع",
+      "duration": 26.0,
+      "start": 162.5
+    },
+    {
+      "id": "S09",
+      "type": "process",
+      "engine": "remotion",
+      "chapter": "C03",
+      "title": "عدم التوافق Rh والمناعة المكتسبة",
+      "visualDescription": "خط زمني أفقي من اليمين لليسار: أم Rh- وجنين Rh+ ← خلط دموي عند الولادة الأولى ← تكوّن anti-D لدى الأم ← حمل ثانٍ بجنين Rh+ ← تلحم كريات الجنين؛ خطوة الوقاية بحقن anti-D خلال 72 ساعة؛ شارة تصحيح تصور شائع.",
+      "animationNotes": "أيقونات الأم/الجنين (embryo) تظهر تباعاً؛ SmartArrow يساراً؛ عدّاد 72ساعة؛ CalloutBadge للوقاية warning→success؛ CounterStat.",
+      "onScreenText": {
+        "ar": "أم Rh- + جنين Rh+ + anti-D",
+        "terms": [
+          "facteur Rhésus",
+          "anticorps",
+          "agglutination"
+        ]
+      },
+      "voiceover": {
+        "ar": "الحالة الخطرة: أم Rh- وجنين Rh+ إذا كان الأب Rh+. في الولادة الأولى يخلط دم الجنين فتتكون لدى الأم anti-D. في الحمل الثاني بجنين Rh+ تعبر هذه الأجسام إلى الجنين فتتلحم كرياته الحمراء. مسببة نقص دم وتحللاً. هذا مرض الأنيميا الانحلالية لدى حديثي الولادة (maladie hémolytique du nouveau-né). الولادة الأولى آمنة عادة. الوقاية بحقن الأم Rh- بمضادات anti-D خلال 72 ساعة بعد الولادة.",
+        "words": 63
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "icon",
+          "ref": "embryo"
+        },
+        {
+          "type": "icon",
+          "ref": "syringe"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F05",
+        "F12"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "مسار زمني آلي + وقاية → Remotion (الدقة العلمية محفوظة)؛ F05 حقن anti-D خلال 72 ساعة وF12 السيناريو الموثق",
+      "duration": 30.5,
+      "start": 188.5
+    },
+    {
+      "id": "S10",
+      "type": "3d",
+      "engine": "blender",
+      "chapter": "C04",
+      "title": "العلامات النسيجية HLA",
+      "visualDescription": "المشهد المجسم الوحيد: خلية جسمية مجسمة (build_somatic_cell من U1 cells.py) بغشاء ونواة وعضيات، أشعة كرومية صغيرة ملونة على الغشاء تمثل بروتينات HLA؛ الكاميرا تدور ببطء وتتقرب (turntable + dolly-in)؛ ChapterCard فتح فصل C04؛ تسميات Remotion فوق المقطع في الدمج.",
+      "animationNotes": "انطلاقاً من engines/blender/library/cells.py: build_somatic_cell؛ نبض خفيف لأشعة HLA؛ خلفية كحلية set_world_background؛ DiagramLabel ثلاث تسميات موصولة (HLA classe I، HLA classe II، علامة الذات)؛ مدة 20–40 ثانية.",
+      "onScreenText": {
+        "ar": "HLA: بطاقة هوية فريدة لكل فرد",
+        "terms": [
+          "HLA",
+          "marqueur moléculaire du soi",
+          "histocompatibilité"
+        ]
+      },
+      "voiceover": {
+        "ar": "العلامات النسيجية للذات بروتينات سكرية تسمى مستضدات التوافق HLA (Human Leucocyte Antigen). هي علامات الذات الجزيئية الخاصة بكل فرد، عدا التوأم المتماثل. في 1956، اكتشف الطبيب Jean Dausset هذه العلامات على الكريات البيضاء. ثم ثبت أن كل خلية حاوية لنواة تحملها. يوجد HLA classe I على كل خلية حاوية لنواة. و HLA classe II على خلايا المناعة. تطابق هذه العلامات هو أساس التوافق النسيجي (histocompatibilité).",
+        "words": 65
+      },
+      "assets": [
+        {
+          "type": "model",
+          "ref": "engines/blender/library/cells.py"
+        },
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F06",
+        "F10"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "خلية مجسمة بأشعة غشائية → Blender (المشهد المجسم الوحيد، 20–40ث)؛ النموذج الجاهز build_somatic_cell من U1؛ تسميات Remotion في الدمج؛ F06+F10",
+      "duration": 31.5,
+      "start": 219.0
+    },
+    {
+      "id": "S11",
+      "type": "diagram",
+      "engine": "remotion",
+      "chapter": "C04",
+      "title": "المركب الرئيسي CMH والطعم",
+      "visualDescription": "منطقة على الذراع القصير للكروموسوم 6 المكبّرة، أربعة مواضع جينية A B C D، كل موضع أليلات متعددة، توزيع classe I (A,B,C) وclasse II (D)؛ شاشة مقسومة متبرع↔مستقبل تُظهر قبول/رفض الطعم؛ أنواع الطعم الخمسة؛ شارة تصحيح «ليست المجموعة الدموية وحدها».",
+      "animationNotes": "تكبير الكروموسوم 6؛ المواضع تظهر تباعاً؛ ComparisonSplit متطابق/غير متطابق؛ شارات أنواع الطعم؛ CalloutBadge warning→success؛ fade.",
+      "onScreenText": {
+        "ar": "CMH: جينات A B C D على الكروموسوم 6",
+        "terms": [
+          "CMH",
+          "HLA",
+          "histocompatibilité",
+          "greffe"
+        ]
+      },
+      "voiceover": {
+        "ar": "المركب الرئيسي للتوافق النسيجي CMH (Complexe Majeur d'Histocompatibilité) يتحكم في تصنيع HLA. يتكون من أربعة جينات A و B و C و D. تقع على الذراع القصير للكروموسوم 6. الجينات A و B و C تتحكم في classe I، والجين D في classe II. الجينات متعددة الأشكال، فكل فرد له تركيبة أليلات فريدة. كل جزيء HLA يتكون من سلسلتين. تطابق العلامات في الطعم (greffe) يؤدي إلى القبول، وعدم التطابق إلى الرفض. القبول لا يعتمد على المجموعة الدموية وحدها. أنواع الطعم خمسة. autogreffe، homogreffe، isogreffe، allogreffe، xénogreffe. التوأم المتماثل يتطابق معه HLA فتُقبل الأطعمة بينهما.",
+        "words": 94
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "icon",
+          "ref": "chromosome"
+        },
+        {
+          "type": "icon",
+          "ref": "dna"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "تخطيط تشريحي جيني + مقارنة قبول/رفض → Remotion؛ F07 الجينات الأربعة وF08 الكروموسوم 6 وF09 سلسلتان؛ تصحيح التصور الشائع",
+      "duration": 45.0,
+      "start": 250.5
+    },
+    {
+      "id": "S12",
+      "type": "process",
+      "engine": "manim",
+      "chapter": "C04",
+      "title": "الذات المعدلة تُعتبر لاذات",
+      "visualDescription": "تسلسل Manim داخل خلية: بروتين → تفتيت إلى طرفات (peptides) → تحميل طرفة غريبة/متحورة على HLA → طردة HLA-peptide على الغشاء → الجهاز المناعي يتعرف كلاذات ويطلق استجابة مناعية نوعية ورفضاً؛ مقابل خلية سليمة طردة ذات → تسامح.",
+      "animationNotes": "قالب process_scene.py: سلسلة بروتين تتفكك LaggedStart؛ طرفة تدخل قناة HLA؛ مفتاح التعرف؛ تفرعان تسامح/رفض؛ Circumscribe؛ CalloutBadge تصحيح تصور شائع.",
+      "onScreenText": {
+        "ar": "HLA-peptide غريب = لاذات",
+        "terms": [
+          "soi modifié",
+          "HLA",
+          "tolérance",
+          "non soi"
+        ]
+      },
+      "voiceover": {
+        "ar": "الخلايا المعدلة أو المصابة بالفيروس أو السرطانية لم تعد متحملة؛ تسمى الذات المعدلة (soi modifié). داخل الخلية، تُفتت البروتينات إلى طرفات. تُعرض طرفة غريبة أو متحورة مع HLA على سطح الخلية. المركب HLA-peptide هذا يُعترف به الجهاز المناعي كلاذات، فيُطلق استجابة مناعية نوعية ورفضاً. أما الخلية السليمة التي تعرض طرفة ذات فتخضع للتسامح. إذن ليس كل ما هو من جسمك متحملاً أبداً.",
+        "words": 62
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "engines/manim/templates/process_scene.py"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "آلية تفتيت وعرض طرفة + تفرع تسامح/رفض بدقة → Manim حصراً؛ المفهوم المقترح في lesson.json محرك manim",
+      "duration": 30.0,
+      "start": 295.5
+    },
+    {
+      "id": "S13",
+      "type": "quiz",
+      "engine": "remotion",
+      "chapter": null,
+      "title": "سؤال تقييمي",
+      "visualDescription": "بطاقة QuizCard: «مريض فصيلته O، هل يمكنه استقبال دم من شخص من فصيلة A؟» أربعة خيارات تظهر تباعاً؛ بعد 12 ثانية الخيار الصحيح «لا، يحدث تلحم» يتوهج أخضر مع أيقونة check-circle والخاطئة تخفت؛ شارة تذكير بالقاعدة.",
+      "animationNotes": "QuizCard revealAt بعد ~360 إطاراً؛ الخيارات: نعم يقبل / لا يحدث تلحم / فقط مع Rh- / إن كان Rh+؛ الصحيح الثاني؛ CalloutBadge تصحيح؛ fade.",
+      "onScreenText": {
+        "ar": "مريض O يستقبل دم A؟",
+        "terms": [
+          "système ABO",
+          "agglutinine",
+          "agglutinogène",
+          "agglutination"
+        ]
+      },
+      "voiceover": {
+        "ar": "سؤال سريع قبل الملخص. مريض فصيلته O، هل يمكنه استقبال دم من شخص من فصيلة A؟ فكر قليلاً. الإجابة: لا. المستقبل O يحوي agglutinine anti-A، ودم المتبرع A يحمل agglutinogène A، فيحدث تلحم. القاعدة: لا تلتقي مستضدات المتبرع مع أضدادها لدى المستقبل.",
+        "words": 42
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "QuizCard"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "icon",
+          "ref": "check-circle"
+        },
+        {
+          "type": "icon",
+          "ref": "alert-triangle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01",
+        "F03",
+        "F13"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "سؤال تقييمي مصغر بكشف مؤجل ينشط الاسترجاع قبل الملخص؛ يستعمل keyTerms وحقائق موثقة F01/F03/F13 ويصحح تصوراً شائعاً",
+      "duration": 21.0,
+      "start": 325.5
+    },
+    {
+      "id": "S14",
+      "type": "summary",
+      "engine": "remotion",
+      "chapter": null,
+      "title": "خريطة الملخص",
+      "visualDescription": "خريطة SummaryMap: مركز «المناعة: الذات واللاذات» وستة فروع بأيقونات: الذات/اللاذات والتسامح؛ المستضد والجسم المضاد؛ نظام ABO وعامل الريسوس؛ التلحم وقاعدة النقل؛ HLA وCMH والتوافق النسيجي والطعم؛ الذات المعدلة. خطوط الوصل تُرسم تباعاً.",
+      "animationNotes": "SummaryMap ستة فروع stagger؛ توهج مركزي هادئ؛ أيقونات cell, shield-like check-circle, bacteria, dna, tissue؛ لون biology؛ fade.",
+      "onScreenText": {
+        "ar": "خريطة الدرس: ستة أفكار أساسية",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "لنلخص. الجهاز المناعي يميّز بين الذات واللاذات بعلامات جزيئية، ويتحمل الذات بتسامح. المستضد يطلق استجابة، والجسم المضاد يرتبط بمحدد مستضدي. نظام ABO بأربع فصائل، وعامل الريسوس، والتلحم عند الخطأ، وقاعدة النقل. العلامات النسيجية HLA والمركب CMH يحددان التوافق النسيجي وقبول الطعم. الذات المعدلة تُعتبر لاذات. بهذا نكون غطينا الأهداف التي حددناها في البداية. احتفظ بهذه الخريطة، فهي مفتاح تمارين الفصل. وتذكّر القاعدة الذهبية للنقل الدموي والتوافق النسيجي.",
+        "words": 67
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SummaryMap"
+        },
+        {
+          "type": "icon",
+          "ref": "cell"
+        },
+        {
+          "type": "icon",
+          "ref": "check-circle"
+        },
+        {
+          "type": "icon",
+          "ref": "bacteria"
+        },
+        {
+          "type": "icon",
+          "ref": "dna"
+        },
+        {
+          "type": "icon",
+          "ref": "tissue"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خريطة ذهنية بستة فروع تثبت الدرس وتربط الأهداف؛ summaryBeforeOutro → Remotion SummaryMap",
+      "duration": 32.5,
+      "start": 346.5
+    },
+    {
+      "id": "S15",
+      "type": "outro",
+      "engine": "remotion",
+      "chapter": null,
+      "title": "الخاتمة",
+      "visualDescription": "شعار قناة EDUAI Learning بنبض توهج، بطاقة شكر واشتراك، تذكير بعنوان الدرس «المناعة: الذات واللاذات»، وبطاقة الدرس القادم؛ شارة graduation-cap.",
+      "animationNotes": "EndCard مع نبض sin للشعار assets/brand/logo.svg؛ دعوة اشتراك؛ بطاقة الدرس القادم تدخل متأخرة 30 إطاراً؛ إيقاف شريط التقدم.",
+      "onScreenText": {
+        "ar": "اشترك في EDUAI Learning",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "وصلنا إلى نهاية الدرس. لا تنس الاشتراك في قناة EDUAI Learning، وشاركه مع زملائك في القسم. نراكم قريباً.",
+        "words": 18
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "EndCard"
+        },
+        {
+          "type": "icon",
+          "ref": "graduation-cap"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خاتمة بشعار وCTA واشتراك؛ 8–12 ثانية؛ Remotion EndCard",
+      "duration": 10.0,
+      "start": 379.0
+    }
+  ]
+}

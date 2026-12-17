@@ -1,0 +1,726 @@
+{
+  "chapter": "t5-c3-deroulement-reponse-immunitaire",
+  "count": 40,
+  "images": [
+    {
+      "id": "p306-1369-photo",
+      "file": "images/p306-1369-photo.jpg",
+      "page": 306,
+      "pages": [
+        306
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Macrophage observé en microscopie électronique",
+        "ar": "بلعمية مرصودة بالمجهر الإلكتروني"
+      },
+      "size": [
+        485,
+        265
+      ]
+    },
+    {
+      "id": "p306-1370-photo",
+      "file": "images/p306-1370-photo.jpg",
+      "page": 306,
+      "pages": [
+        306
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Interaction entre lymphocyte et cellule présentatrice",
+        "ar": "تفاعل بين لمفاويات وخلية مقدمة"
+      },
+      "size": [
+        271,
+        350
+      ]
+    },
+    {
+      "id": "p308-1378-schema",
+      "file": "images/p308-1378-schema.jpg",
+      "page": 308,
+      "pages": [
+        308
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Présentation d'antigène au lymphocyte T4 par CPA",
+        "ar": "تقديم مستضد لللمفاويات T4 بواسطة خلية مقدمة"
+      },
+      "size": [
+        456,
+        260
+      ]
+    },
+    {
+      "id": "p308-1380-schema",
+      "file": "images/p308-1380-schema.jpg",
+      "page": 308,
+      "pages": [
+        308
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Activation des lymphocytes T4 et T8 par une CPA",
+        "ar": "تنشيط اللمفاويات T4 وT8 بواسطة خلية مقدمة"
+      },
+      "size": [
+        432,
+        260
+      ]
+    },
+    {
+      "id": "p308-1379-micrographie",
+      "file": "images/p308-1379-micrographie.jpg",
+      "page": 308,
+      "pages": [
+        308
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule immunitaire en microscopie électronique",
+        "ar": "خلية مناعية مرصودة بالمجهر الإلكتروني"
+      },
+      "size": [
+        388,
+        231
+      ]
+    },
+    {
+      "id": "p308-1377-photo",
+      "file": "images/p308-1377-photo.jpg",
+      "page": 308,
+      "pages": [
+        308
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Macrophage en phagocytose (microscopie électronique)",
+        "ar": "بلعمية أثناء البلعمة (مجهر إلكتروني)"
+      },
+      "size": [
+        429,
+        260
+      ]
+    },
+    {
+      "id": "p309-1385-schema",
+      "file": "images/p309-1385-schema.jpg",
+      "page": 309,
+      "pages": [
+        309
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Collaboration cellulaire entre cellule présentatrice et lymphocyte",
+        "ar": "تعاون خلوية بين خلية مقدمة ولنفاويات"
+      },
+      "size": [
+        464,
+        600
+      ]
+    },
+    {
+      "id": "p309-1386-schema",
+      "file": "images/p309-1386-schema.jpg",
+      "page": 309,
+      "pages": [
+        309
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Sélection clonale et multiplication des lymphocytes B",
+        "ar": "الانتخاب النسلي وتضاعف اللمفاويات B"
+      },
+      "size": [
+        314,
+        484
+      ]
+    },
+    {
+      "id": "p309-1384-micrographie",
+      "file": "images/p309-1384-micrographie.jpg",
+      "page": 309,
+      "pages": [
+        309
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Lymphocytes observés en microscopie optique",
+        "ar": "لمفاويات مرصودة بالمجهر البصري"
+      },
+      "size": [
+        470,
+        313
+      ]
+    },
+    {
+      "id": "p310-1391-schema",
+      "file": "images/p310-1391-schema.jpg",
+      "page": 310,
+      "pages": [
+        310
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma d'une cellule présentatrice d'antigène",
+        "ar": "مخطط لخلية مقدمة للمستضد"
+      },
+      "size": [
+        444,
+        299
+      ]
+    },
+    {
+      "id": "p310-1390-micrographie",
+      "file": "images/p310-1390-micrographie.jpg",
+      "page": 310,
+      "pages": [
+        310
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Macrophage en microscopie électronique",
+        "ar": "بلعمية بالمجهر الإلكتروني"
+      },
+      "size": [
+        470,
+        300
+      ]
+    },
+    {
+      "id": "p311-1396-schema",
+      "file": "images/p311-1396-schema.jpg",
+      "page": 311,
+      "pages": [
+        311
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Prolifération clonale des lymphocytes après activation",
+        "ar": "التضاعف النسلي لللمفاويات بعد التنشيط"
+      },
+      "size": [
+        553,
+        601
+      ]
+    },
+    {
+      "id": "p311-1395-photo",
+      "file": "images/p311-1395-photo.jpg",
+      "page": 311,
+      "pages": [
+        311
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Macrophanie de cellule immunitaire en MEB colorée",
+        "ar": "صورة مجهرية ملونة لخلية مناعية"
+      },
+      "size": [
+        281,
+        286
+      ]
+    },
+    {
+      "id": "p312-1402-schema",
+      "file": "images/p312-1402-schema.jpg",
+      "page": 312,
+      "pages": [
+        312
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Étapes de la phagocytose d'une bactérie",
+        "ar": "مراحل البلعمة لبكتيريا"
+      },
+      "size": [
+        470,
+        266
+      ]
+    },
+    {
+      "id": "p312-1400-micrographie",
+      "file": "images/p312-1400-micrographie.jpg",
+      "page": 312,
+      "pages": [
+        312
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule immunitaire en microscopie électronique colorée",
+        "ar": "خلية مناعية مرصودة بالمجهر الإلكتروني الملون"
+      },
+      "size": [
+        238,
+        284
+      ]
+    },
+    {
+      "id": "p312-1407-micrographie",
+      "file": "images/p312-1407-micrographie.jpg",
+      "page": 312,
+      "pages": [
+        312
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Macrophage avant et après phagocytose en MET",
+        "ar": "بلعمية قبل وبعد البلعمة بالمجهر الإلكتروني"
+      },
+      "size": [
+        373,
+        299
+      ]
+    },
+    {
+      "id": "p312-1408-micrographie",
+      "file": "images/p312-1408-micrographie.jpg",
+      "page": 312,
+      "pages": [
+        312
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule sanguine en microscopie électronique",
+        "ar": "خلية دموية بالمجهر الإلكتروني"
+      },
+      "size": [
+        470,
+        291
+      ]
+    },
+    {
+      "id": "p312-1401-photo",
+      "file": "images/p312-1401-photo.jpg",
+      "page": 312,
+      "pages": [
+        312
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Macrophage phagocytant des bactéries en MEB",
+        "ar": "بلعمية تبلع بكتيريا بالمجهر الإلكتروني"
+      },
+      "size": [
+        361,
+        299
+      ]
+    },
+    {
+      "id": "p313-1409-schema",
+      "file": "images/p313-1409-schema.jpg",
+      "page": 313,
+      "pages": [
+        313
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Phagocytose et présentation de l'antigène",
+        "ar": "البلعمة وعرض المستضد"
+      },
+      "size": [
+        377,
+        299
+      ]
+    },
+    {
+      "id": "p313-1410-schema",
+      "file": "images/p313-1410-schema.jpg",
+      "page": 313,
+      "pages": [
+        313
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Libération d'anticorps et fixation sur cibles",
+        "ar": "إطلاق الأجسام المضادة والارتباط بأهدافها"
+      },
+      "size": [
+        413,
+        315
+      ]
+    },
+    {
+      "id": "p314-1414-schema",
+      "file": "images/p314-1414-schema.jpg",
+      "page": 314,
+      "pages": [
+        314
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Expérience d'injection chez la souris",
+        "ar": "تجربة حقن عند الفأر"
+      },
+      "size": [
+        589,
+        188
+      ]
+    },
+    {
+      "id": "p315-1418-schema",
+      "file": "images/p315-1418-schema.jpg",
+      "page": 315,
+      "pages": [
+        315
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Culture de cellules avec marqueurs immunitaires",
+        "ar": "ثقافة خلايا مع علامات مناعية"
+      },
+      "size": [
+        653,
+        213
+      ]
+    },
+    {
+      "id": "p315-1419-schema",
+      "file": "images/p315-1419-schema.jpg",
+      "page": 315,
+      "pages": [
+        315
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Transfert de sérum entre deux vaisseaux",
+        "ar": "نقل مصل بين وعائين دمويين"
+      },
+      "size": [
+        553,
+        253
+      ]
+    },
+    {
+      "id": "p316-1423-schema",
+      "file": "images/p316-1423-schema.jpg",
+      "page": 316,
+      "pages": [
+        316
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Amplification clonale des lymphocytes B et T",
+        "ar": "التضاعف النسلي لللمفاويات B وT"
+      },
+      "size": [
+        729,
+        1094
+      ]
+    },
+    {
+      "id": "p316-1440-schema",
+      "file": "images/p316-1440-schema.jpg",
+      "page": 316,
+      "pages": [
+        316
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Amplification clonale et différenciation des lymphocytes",
+        "ar": "التضاعف النسلي والتمييز لللمفاويات"
+      },
+      "size": [
+        748,
+        1123
+      ]
+    },
+    {
+      "id": "p317-1427-schema",
+      "file": "images/p317-1427-schema.jpg",
+      "page": 317,
+      "pages": [
+        317
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Collaboration LB, LT4, LT8 et interleukines",
+        "ar": "تعاون LB، LT4، LT8 والإنترلوكينات"
+      },
+      "size": [
+        737,
+        356
+      ]
+    },
+    {
+      "id": "p322-1444-schema",
+      "file": "images/p322-1444-schema.jpg",
+      "page": 322,
+      "pages": [
+        322
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma d'expérience d'immunisation et transfert chez souris",
+        "ar": "مخطط لتجربة تحصين ونقل عند الفأر"
+      },
+      "size": [
+        336,
+        309
+      ]
+    },
+    {
+      "id": "p322-1445-schema",
+      "file": "images/p322-1445-schema.jpg",
+      "page": 322,
+      "pages": [
+        322
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Injection d'antigène par seringue chez une souris",
+        "ar": "حقن مستضد بالحقنة عند فأر"
+      },
+      "size": [
+        140,
+        88
+      ]
+    },
+    {
+      "id": "p322-1446-schema",
+      "file": "images/p322-1446-schema.jpg",
+      "page": 322,
+      "pages": [
+        322
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris recevant deux antigènes différents (flèches)",
+        "ar": "فأر يتلقى مستضدين مختلفين (أسهم)"
+      },
+      "size": [
+        130,
+        80
+      ]
+    },
+    {
+      "id": "p322-1447-schema",
+      "file": "images/p322-1447-schema.jpg",
+      "page": 322,
+      "pages": [
+        322
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris présentant antigène marqué et anticorps",
+        "ar": "فأر يحمل مستضداً ماركاً وجسماً مضاداً"
+      },
+      "size": [
+        139,
+        60
+      ]
+    },
+    {
+      "id": "p322-1448-schema",
+      "file": "images/p322-1448-schema.jpg",
+      "page": 322,
+      "pages": [
+        322
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris avec deux antigènes marqués opposés",
+        "ar": "فأر بمستضدين ماركين متقابلين"
+      },
+      "size": [
+        125,
+        82
+      ]
+    },
+    {
+      "id": "p322-1449-schema",
+      "file": "images/p322-1449-schema.jpg",
+      "page": 322,
+      "pages": [
+        322
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris avec anticorps fixé sur antigène",
+        "ar": "فأر بجسم مضاد مربوط بالمستضد"
+      },
+      "size": [
+        141,
+        83
+      ]
+    },
+    {
+      "id": "p323-1453-schema",
+      "file": "images/p323-1453-schema.jpg",
+      "page": 323,
+      "pages": [
+        323
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris avec flèche indiquant micro-organisme pathogène",
+        "ar": "فأر بسهم يشير إلى كائن دقيري ممرض"
+      },
+      "size": [
+        118,
+        120
+      ]
+    },
+    {
+      "id": "p323-1454-schema",
+      "file": "images/p323-1454-schema.jpg",
+      "page": 323,
+      "pages": [
+        323
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris recevant un antigène (flèche rouge)",
+        "ar": "فأر يتلقى مستضداً (سهم أحمر)"
+      },
+      "size": [
+        159,
+        121
+      ]
+    },
+    {
+      "id": "p323-1455-schema",
+      "file": "images/p323-1455-schema.jpg",
+      "page": 323,
+      "pages": [
+        323
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris porteuse d'un antigène marqué",
+        "ar": "فأر يحمل مستضداً ماركاً"
+      },
+      "size": [
+        169,
+        113
+      ]
+    },
+    {
+      "id": "p323-1456-schema",
+      "file": "images/p323-1456-schema.jpg",
+      "page": 323,
+      "pages": [
+        323
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Injection d'antigène chez souris marquée",
+        "ar": "حقن مستضد عند فأر مارك"
+      },
+      "size": [
+        176,
+        116
+      ]
+    },
+    {
+      "id": "p323-1457-schema",
+      "file": "images/p323-1457-schema.jpg",
+      "page": 323,
+      "pages": [
+        323
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Injection et présence d'anticorps chez souris",
+        "ar": "الحقن والوجود لجسم مضاد عند فأر"
+      },
+      "size": [
+        176,
+        115
+      ]
+    },
+    {
+      "id": "p324-1461-micrographie",
+      "file": "images/p324-1461-micrographie.jpg",
+      "page": 324,
+      "pages": [
+        324
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Vue au microscope d'une cellule phagocytaire",
+        "ar": "منظور مجهري لخلية بلعومية"
+      },
+      "size": [
+        264,
+        403
+      ]
+    },
+    {
+      "id": "p324-1462-micrographie",
+      "file": "images/p324-1462-micrographie.jpg",
+      "page": 324,
+      "pages": [
+        324
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Macrohage en phagocytose observé au MEB",
+        "ar": "بلعمية أثناء البلعمة مرصودة بالمجهر الإلكتروني"
+      },
+      "size": [
+        282,
+        403
+      ]
+    },
+    {
+      "id": "p324-1463-micrographie",
+      "file": "images/p324-1463-micrographie.jpg",
+      "page": 324,
+      "pages": [
+        324
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Macrophage émettant des pseudopodes au MEB",
+        "ar": "بلعمية تطلع أقداماً وهمية بالمجهر الإلكتروني"
+      },
+      "size": [
+        313,
+        382
+      ]
+    }
+  ]
+}

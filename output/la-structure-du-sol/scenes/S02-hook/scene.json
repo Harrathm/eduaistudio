@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "la-structure-du-sol",
+  "engine": "remotion",
+  "title": "الإشكالية — composant التربة",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-structure-du-sol/S02_hook.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s02-hook ../../output/la-structure-du-sol/scenes/S02-hook/preview.mp4 --frames=0-1 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s02-hook ../../output/la-structure-du-sol/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [],
+  "componentsUsed": ["SceneShell", "BadgePanel", "KineticTitle", "Characters", "ChatBubbles", "TransitionStack"],
+  "inputHash": "65add6dd741bf9a5",
+  "status": "previewed",
+  "notes": "Accroche / Problématique — La structure du sol (6,0 s, ar, RTL). Badge « البرنامج الرسمي التونسي » en tête de colonne, question élève blanc 72 px soulignée Orange 100 (un seul accent fort), duo enseignante-élève cluster latéral (gauche RTL), bulle tuteur IA à 400 ms (frame 22), question mot à mot KineticTitle, transitions fade-in / slide-out. Prévisualisation OK (frames 0-1 rendus, 0 erreur de compilation).",
+  "engineSpecific": {
+    "compositionId": "la-structure-du-sol-s02-hook"
+  }
+}

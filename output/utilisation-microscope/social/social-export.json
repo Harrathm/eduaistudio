@@ -1,0 +1,13 @@
+{
+  "$schema": "schemas/social-export.schema.json",
+  "lessonSlug": "utilisation-microscope",
+  "source": "master\\utilisation-microscope_youtube-1080p.mp4",
+  "exports": {
+    "youtube": "social\\utilisation-microscope_youtube.mp4",
+    "facebook": "social\\utilisation-microscope_facebook.mp4",
+    "reels": "social\\utilisation-microscope_reels.mp4",
+    "tiktok": "social\\utilisation-microscope_tiktok.mp4"
+  },
+  "thumbnails": "social/thumbnails",
+  "status": "exported"
+}

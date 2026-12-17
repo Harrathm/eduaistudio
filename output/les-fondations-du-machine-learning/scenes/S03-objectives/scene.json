@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "remotion",
+  "title": "Objectifs de la leçon",
+  "durationSeconds": 36.5,
+  "durationFrames": 1095,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/les-fondations-du-machine-learning/S03_objectives.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03-objectives ../../output/les-fondations-du-machine-learning/render/scenes/S03.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03-objectives ../../output/les-fondations-du-machine-learning/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "ChapterCard",
+    "KineticText"
+  ],
+  "status": "previewed",
+  "notes": "Carte d'objectifs alignée sur lesson.json.objectives (5 items, composants RL corrigés) — Remotion ChapterCard + KineticText",
+  "inputHash": "0271b0e963fde6e9",
+  "engineSpecific": {
+    "compositionId": "S03-objectives"
+  }
+}

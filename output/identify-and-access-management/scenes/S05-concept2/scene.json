@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "identify-and-access-management",
+  "engine": "remotion",
+  "title": "Authentication factors: know, have, are",
+  "durationSeconds": 44.5,
+  "durationFrames": 1335,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/identify-and-access-management/S05_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s05-concept ../../output/identify-and-access-management/render/scenes/S05.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s05-concept ../../output/identify-and-access-management/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [
+    "phone",
+    "fingerprint"
+  ],
+  "componentsUsed": [
+    "DiagramLabel"
+  ],
+  "status": "draft",
+  "notes": "Stacked sequential badges are simple Remotion DiagramLabel animation; no 3D or cellular precision needed.",
+  "inputHash": "3b60703eb733ea3d",
+  "engineSpecific": {
+    "compositionId": "identify-and-access-management-s05-concept"
+  }
+}

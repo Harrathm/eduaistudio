@@ -1,0 +1,268 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "SVT4SE-EVOLUTION-DEMO",
+  "slug": "evolution-biologique-demo",
+  "title": "Preuves de l'évolution biologique",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "totalDuration": 105.0,
+  "voiceoverLanguage": "fr",
+  "voiceoverWordsTotal": 300,
+  "format": "brand-standard",
+  "chapters": [
+    { "id": "C1", "title": "Preuves de l'évolution", "domain": "biology" }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0.0,
+      "duration": 15.0,
+      "chapter": "C1",
+      "title": "Accroche",
+      "visualDescription": "Titre du cours apparaît sur fond kaki, un arbre évolutif se dessine lentement à l'arrière-plan.",
+      "animationNotes": "AnimatedTitle puis apparition progressive des branches de l'arbre.",
+      "onScreenText": {
+        "fr": "Preuves de l'évolution biologique",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Comment savons-nous que les espèces évoluent ? Nous allons examiner quatre preuves convergentes.",
+        "words": 17
+      },
+      "assets": [],
+      "transitions": {
+        "in": "fade",
+        "out": "slide",
+        "in_justification": "Ouverture douce du cours",
+        "out_justification": "Glissement vers la première preuve pour maintenir le rythme",
+        "prepares_next_scene": "Présente la problématique des preuves d'évolution",
+        "visual_continuity_in": "aucun (première scène)",
+        "visual_continuity_out": "arbre évolutif en arrière-plan conservé"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Ouverture du cours, pose la problématique",
+      "learningObjective": "Situer la problématique de l'évolution",
+      "concepts": [],
+      "dependsOn": [],
+      "addressesMisconceptions": [],
+      "visualRefs": [],
+      "narrativeRole": "accroche et énoncé de la problématique",
+      "continuity_constraints": [
+        { "type": "narrative", "description": "La problématique doit être posée avant toute preuve", "enforced_by": "Continuity Engine" }
+      ]
+    },
+    {
+      "id": "S02",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 15.0,
+      "duration": 18.0,
+      "chapter": "C1",
+      "title": "Anatomie comparée",
+      "visualDescription": "Superposition des membres antérieurs de cinq vertébrés avec os colorés identiques par position.",
+      "animationNotes": "DiagramLabel sur chaque os, SmartArrow souligne la correspondance.",
+      "onScreenText": {
+        "fr": "Membres antérieurs : même plan d'organisation",
+        "terms": ["Structure homologue"]
+      },
+      "voiceover": {
+        "fr": "Le membre antérieur des vertébrés tétrapodes partage le même plan d'organisation, quelle que soit sa fonction.",
+        "words": 21
+      },
+      "assets": [],
+      "transitions": {
+        "in": "slide",
+        "out": "slide",
+        "in_justification": "Glissement cohérent avec la sortie de S01",
+        "out_justification": "Prépare le passage à l'embryologie par glissement",
+        "prepares_next_scene": "Montre l'homologie macroscopique avant l'homologie embryonnaire",
+        "visual_continuity_in": "arbre évolutif conservé",
+        "visual_continuity_out": "couleurs des os homologues conservées pour la suite"
+      },
+      "factsUsed": ["F01"],
+      "reviewStatus": "approved",
+      "rationale": "Première preuve : homologie anatomique",
+      "learningObjective": "Identifier les structures homologues chez les vertébrés",
+      "concepts": ["C01-anatomie-comparee"],
+      "dependsOn": ["S01"],
+      "addressesMisconceptions": ["L'homme descend du singe actuel."],
+      "visualRefs": ["V01"],
+      "narrativeRole": "première preuve : homologie macroscopique",
+      "continuity_constraints": [
+        { "type": "visual", "description": "Conserver les couleurs des os établies en S01", "enforced_by": "Visual Continuity Director" },
+        { "type": "scientific", "description": "F01 doit être affichée avec sa définition exacte", "enforced_by": "Continuity Engine" }
+      ]
+    },
+    {
+      "id": "S03",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 33.0,
+      "duration": 18.0,
+      "chapter": "C1",
+      "title": "Homologie embryologique",
+      "visualDescription": "Superposition d'embryons de poisson, amphibien, oiseau, mammifère avec fentes branchiales et queue mises en évidence.",
+      "animationNotes": "CalloutBadge sur chaque stade embryonnaire, surbrillance des fentes branchiales.",
+      "onScreenText": {
+        "fr": "Embryons de vertébrés : similitudes précoces",
+        "terms": ["Homologie embryologique"]
+      },
+      "voiceover": {
+        "fr": "Les embryons de vertébrés présentent des fentes branchiales et une queue au stade précoce, révélant une ascendance commune.",
+        "words": 23
+      },
+      "assets": [],
+      "transitions": {
+        "in": "slide",
+        "out": "slide",
+        "in_justification": "Poursuit le glissement horizontal initié en S02",
+        "out_justification": "Prépare le passage à la biologie moléculaire",
+        "prepares_next_scene": "Passe de l'homologie visible à l'homologie moléculaire invisible",
+        "visual_continuity_in": "couleurs des os homologues de S02 réutilisées pour les stades",
+        "visual_continuity_out": "style de superposition conservé pour la molécule"
+      },
+      "factsUsed": ["F02"],
+      "reviewStatus": "approved",
+      "rationale": "Deuxième preuve : homologie embryonnaire",
+      "learningObjective": "Expliquer l'homologie embryologique comme preuve d'évolution",
+      "concepts": ["C02-embryologie"],
+      "dependsOn": ["S02"],
+      "addressesMisconceptions": [],
+      "visualRefs": ["V02"],
+      "narrativeRole": "deuxième preuve : homologie embryonnaire",
+      "continuity_constraints": [
+        { "type": "visual", "description": "Style de superposition cohérent avec S02", "enforced_by": "Visual Continuity Director" },
+        { "type": "scientific", "description": "F02 affichée avec sa définition exacte", "enforced_by": "Continuity Engine" }
+      ]
+    },
+    {
+      "id": "S04",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 51.0,
+      "duration": 18.0,
+      "chapter": "C1",
+      "title": "Biologie moléculaire",
+      "visualDescription": "Deux chaînes d'acides aminés (cytochrome c) alignées, un seul acide aminé différent entre humain et chimpanzé.",
+      "animationNotes": "SmartArrow souligne l'acide aminé différent, compteur de différences.",
+      "onScreenText": {
+        "fr": "Cytochrome c : 1 différence sur 104 acides aminés",
+        "terms": ["Séquence protéique"]
+      },
+      "voiceover": {
+        "fr": "La cytochrome c de l'homme et du chimpanzé diffère d'un seul acide aminé sur 104, preuve d'une parenté très proche.",
+        "words": 25
+      },
+      "assets": [],
+      "transitions": {
+        "in": "slide",
+        "out": "slide",
+        "in_justification": "Maintient le glissement horizontal établi",
+        "out_justification": "Ouvre vers la synthèse phylogénétique",
+        "prepares_next_scene": "Fournit les données pour construire l'arbre phylogénétique",
+        "visual_continuity_in": "style de superposition de S03 réutilisé pour les chaînes",
+        "visual_continuity_out": "code couleur des acides aminés conservé"
+      },
+      "factsUsed": ["F03"],
+      "reviewStatus": "approved",
+      "rationale": "Troisième preuve : homologie moléculaire",
+      "learningObjective": "Relier les homologies moléculaires à la parenté entre espèces",
+      "concepts": ["C03-biologie-moleculaire"],
+      "dependsOn": ["S03"],
+      "addressesMisconceptions": [],
+      "visualRefs": ["V03"],
+      "narrativeRole": "troisième preuve : homologie moléculaire",
+      "continuity_constraints": [
+        { "type": "visual", "description": "Code couleur des acides aminés cohérent", "enforced_by": "Visual Continuity Director" },
+        { "type": "scientific", "description": "F03 affichée avec sa définition exacte", "enforced_by": "Continuity Engine" }
+      ]
+    },
+    {
+      "id": "S05",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 69.0,
+      "duration": 18.0,
+      "chapter": "C1",
+      "title": "Arbre phylogénétique",
+      "visualDescription": "Arbre avec nœuds et branches, quatre espèces positionnées selon les caractères dérivés partagés.",
+      "animationNotes": "PhylogenyTree se construit branche par branche, labels d'espèces apparaissent.",
+      "onScreenText": {
+        "fr": "Arbre phylogénétique des vertébrés",
+        "terms": ["Arbre phylogénétique"]
+      },
+      "voiceover": {
+        "fr": "À partir des caractères dérivés partagés, nous construisons l'arbre phylogénétique qui représente les parentes.",
+        "words": 23
+      },
+      "assets": [],
+      "transitions": {
+        "in": "slide",
+        "out": "fade",
+        "in_justification": "Poursuit le glissement depuis S04",
+        "out_justification": "Fondu vers la synthèse pour marquer la conclusion",
+        "prepares_next_scene": "Fournit l'arbre complet pour la synthèse finale",
+        "visual_continuity_in": "code couleur des acides aminés de S04 réutilisé pour les branches",
+        "visual_continuity_out": "arbre complet conservé comme fond de la synthèse"
+      },
+      "factsUsed": ["F04"],
+      "reviewStatus": "approved",
+      "rationale": "Construction de l'arbre phylogénétique",
+      "learningObjective": "Construire un arbre phylogénétique à partir de caractères partagés",
+      "concepts": ["C04-arbre-phylogenetique"],
+      "dependsOn": ["S04"],
+      "addressesMisconceptions": [],
+      "visualRefs": ["V04"],
+      "narrativeRole": "synthèse structurante : arbre phylogénétique",
+      "continuity_constraints": [
+        { "type": "visual", "description": "Arbre conservé en fond pour S06", "enforced_by": "Visual Continuity Director" },
+        { "type": "scientific", "description": "F04 (synapomorphie) expliquée avant construction", "enforced_by": "Continuity Engine" }
+      ]
+    },
+    {
+      "id": "S06",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 87.0,
+      "duration": 18.0,
+      "chapter": "C1",
+      "title": "Synthèse évolutive",
+      "visualDescription": "Arbre complet avec temps, récapitulatif des quatre preuves convergent vers l'ascendance commune.",
+      "animationNotes": "SummaryMap récapitule les preuves, LowerThird conclut.",
+      "onScreenText": {
+        "fr": "Ascendance commune : preuves convergentes",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Anatomie, embryologie, biologie moléculaire et phylogénétique convergent toutes vers une même conclusion : l'ascendance commune.",
+        "words": 24
+      },
+      "assets": [],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fondu depuis l'arbre de S05 pour marquer la conclusion",
+        "out_justification": "Clôture du cours en douceur",
+        "prepares_next_scene": "aucun (dernière scène)",
+        "visual_continuity_in": "arbre complet de S05 conservé en fond",
+        "visual_continuity_out": "aucun"
+      },
+      "factsUsed": ["F05"],
+      "reviewStatus": "approved",
+      "rationale": "Synthèse finale et conclusion",
+      "learningObjective": "Synthétiser les preuves en une histoire évolutive cohérente",
+      "concepts": ["C05-synthesis-evolutive"],
+      "dependsOn": ["S05"],
+      "addressesMisconceptions": ["L'évolution a un but vers le « plus parfait »."],
+      "visualRefs": ["V04"],
+      "narrativeRole": "résolution de la problématique, conclusion",
+      "continuity_constraints": [
+        { "type": "narrative", "description": "La synthèse doit répondre à la problématique de S01", "enforced_by": "Continuity Engine" },
+        { "type": "scientific", "description": "F05 (arbre révisable) mentionnée", "enforced_by": "Continuity Engine" }
+      ]
+    }
+  ]
+}

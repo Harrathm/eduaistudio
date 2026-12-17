@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S16",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "الخاتمة",
+  "durationSeconds": 11.0,
+  "durationFrames": 330,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/immunite-fr-S16-outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S16-outro ../../output/immunite-fr/render/scenes/S16.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S16-outro ../../output/immunite-fr/render/scenes/S16.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S16.mp4",
+  "assetsUsed": [
+    "graduation-cap"
+  ],
+  "componentsUsed": [
+    "EndCard"
+  ],
+  "status": "draft",
+  "notes": "خاتمة بشعار وCTA واشتراك ضمن 8–12 ثانية؛ Remotion EndCard",
+  "engineSpecific": {
+    "compositionId": "immunite-fr-S16-outro"
+  }
+}

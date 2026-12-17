@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S18",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Conclusion — message de clôture",
+  "durationSeconds": 5.0,
+  "durationFrames": 150,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S18_outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s18-outro ../../output/evolution-biologique/scenes/S18-outro/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s18-outro ../../output/evolution-biologique/scenes/S18-outro/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S18.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "EndCard",
+    "KineticTitle",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S18 conclusion message clôture (5,0 s, fr, LTR) : Navy sobre, HexLattice 8 % ; EndCard logo + chapitre/niveau ; KineticTitle 'C'est la fin du cours' apparaît frame 12 ; fondu sortie frame 138. Zero littéral couleur/durée.",
+  "inputHash": "513ec2de68b48f15",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s18-outro"
+  }
+}

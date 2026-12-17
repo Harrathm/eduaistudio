@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "remotion",
+  "title": "Hook : une machine peut-elle apprendre seule ?",
+  "durationSeconds": 31.0,
+  "durationFrames": 930,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/les-fondations-du-machine-learning/S02_hook.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S02-hook ../../output/les-fondations-du-machine-learning/render/scenes/S02.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S02-hook ../../output/les-fondations-du-machine-learning/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [
+    "chat",
+    "car",
+    "checkerboard"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "CounterStat"
+  ],
+  "status": "previewed",
+  "notes": "Hook par question concrète + repère historique vérifié (Samuel, 1959) — Remotion pour texte animé et icônes légères",
+  "inputHash": "9c96b453262a92a7",
+  "engineSpecific": {
+    "compositionId": "S02-hook"
+  }
+}

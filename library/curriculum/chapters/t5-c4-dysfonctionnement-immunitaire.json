@@ -1,0 +1,354 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t5-c4-dysfonctionnement-immunitaire",
+  "lessonId": "SVT4SE-DYSFONCTIONNEMENT",
+  "slug": "dysfonctionnement-immunitaire",
+  "theme": {
+    "id": "t5",
+    "title": {
+      "fr": "L'immunité",
+      "ar": "المناعة"
+    }
+  },
+  "chapter": {
+    "number": 4,
+    "pages": {
+      "start": 327,
+      "end": 339
+    }
+  },
+  "title": {
+    "fr": "Le dysfonctionnement du système immunitaire",
+    "ar": "اختلال جهاز المناعة"
+  },
+  "durationTargetSec": 420,
+  "objectives": [
+    "Définir l'allergie et l'allergène",
+    "Reconnaître les caractères d'une réaction allergique",
+    "Expliquer le mécanisme de l'allergie",
+    "Identifier l'agent de la maladie du SIDA et expliquer son mode d'action",
+    "Reconnaître modes de contagion du SIDA et mesures de prévention"
+  ],
+  "questions": [
+    "لماذا يهاجم الجسمُ موادَّ غير مؤذية (الحساسية)؟",
+    "كيف يدمر VIH جهاز المناعة نفسه؟",
+    "كيف نحمي أنفسنا من SIDA؟"
+  ],
+  "prerequisites": [
+    "سير الاستجابة النوعية (الفصل الثالث)",
+    "بنية الجسم المضاد (IgE واحدة من غلوبوليناته)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "المؤرج",
+      "fr": "Allergène",
+      "definition": "مستضد غير مؤذٍ يثير استجابة مفرطة: طلع، غبار، أغذية، بنسلين، لسعات"
+    },
+    {
+      "ar": "الرجعية (الحساسية)",
+      "fr": "Allergie (hypersensibilité)",
+      "definition": "استجابة مناعية مفرطة ضد مؤرج: تحسيس أول ثم رجعية عند التماس الثاني — IgE وخلايا الصواري"
+    },
+    {
+      "ar": "خلايا الصواري",
+      "fr": "Mastocytes",
+      "definition": "خلايا نسيجية تحمل مستقبلات IgE؛ عند تجسيس المؤرج لها تُفرغ حويصلاتها حوامل الهيستامين"
+    },
+    {
+      "ar": "الهيستامين",
+      "fr": "Histamine",
+      "definition": "وسيط الرجعية: توسيع أوعية، تقلص عضلات ملساء، حكة — منه أعراض الحساسية (وصدمة التأرج)"
+    },
+    {
+      "ar": "VIH",
+      "fr": "VIH (virus de l'immunodéficience humaine)",
+      "definition": "فيروس رجعي يهاجم LT4 والبلعميات عبر مستقبل CD4: ARN ← ADN بالمستنسخة العكسية ← بروفيروس متكامل"
+    },
+    {
+      "ar": "المصلانية",
+      "fr": "Séropositivité",
+      "definition": "وجود أجسام مضادة مضادة للـVIH في المصل: حامل قد يبقى سليماً سنوات قبل SIDA"
+    },
+    {
+      "ar": "SIDA",
+      "fr": "SIDA (syndrome d'immunodéficience acquise)",
+      "definition": "انهيار المناعة بفناء LT4: أمراض انتهازية تقتل المصاب"
+    },
+    {
+      "ar": "الأمراض الإنهزامية",
+      "fr": "Maladies opportunistes",
+      "definition": "إصابات يصدها الجسم السليم عادة وتفتك عند المنهار مناعياً"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "آلية الرجعية",
+      "type": "process",
+      "visualMetaphor": "لوحتان: تماس أول (تحسيس: LB ← بلازموسيت IgE ← خلايا صواري محسسة) وتماس ثانٍ (تجسيس ← إفراغ هيستامين ← أعراض)",
+      "engineSuggestion": "remotion",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-anticorps"
+      ]
+    },
+    {
+      "name": "دورة VIH",
+      "type": "process",
+      "visualMetaphor": "تسع محطات حول LT4: تثبت CD4 ← دخول ← نسخ عكسي ← تكامل بروفيروس ← نسخ وترجمة ← تجميع ← تبرعم",
+      "engineSuggestion": "remotion",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-cycle-vih",
+        "svt-immunite-virus"
+      ]
+    },
+    {
+      "name": "انهيار المناعة",
+      "type": "data",
+      "visualMetaphor": "منحنى LT4 الزمنية: سنوات هدوء ثم انحدار نحو الصفر وتفشي الأمراض الإنهزامية",
+      "engineSuggestion": "remotion",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-reponse-deux-voies"
+      ]
+    },
+    {
+      "name": "الوقاية",
+      "type": "application",
+      "visualMetaphor": "بطاقات سلوكية: واقٍ، سرنجات معقمة، فحص الدم، عدم تبادل أمشاط الحلاقة — وحدود اللقاح",
+      "engineSuggestion": "remotion",
+      "domain": "sante",
+      "assets": [
+        "svt-immunite-cycle-vih"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": null,
+      "unit": null,
+      "statementAr": "VIH فيروس رجعي: ARN يُنسخ إلى ADN بالمستنسخة العكسية ثم يتكامل كبروفيروس في ADN الخلية",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "يستهدف VIH الخلايا الحاملة CD4: LT4 والبلعميات — أي قادة الاستجابة أنفسهم",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "انتقال VIH: علاقات جنسية، سرنجات ملوثة، دم منقول، من الأم إلى الجنين",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "المصاب مصلاني قد يبقى حاملاً سليماً سنوات قبل ظهور SIDA — الفحص وحده يكشف",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": null,
+      "unit": null,
+      "statementAr": "الرجعية فورية النشوء عند التماس الثاني: إفراغ هيستامين في غضون دقائق",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "الرجعية (الحساسية)",
+      "summary": "تحسيس أول بصمت ثم انفجار عند الثاني: IgE وخلايا الصواري والهيستامين",
+      "relatedConcepts": [
+        "آلية الرجعية"
+      ]
+    },
+    {
+      "heading": "VIH: بنية واستهداف",
+      "summary": "فيروس رجعي بغلاف وقفيصة وARN مزدوج ومستنسخة عكسية؛ يستهدف CD4",
+      "relatedConcepts": [
+        "دورة VIH"
+      ]
+    },
+    {
+      "heading": "دورة التكاثر والانهيار",
+      "summary": "من التثبت إلى التبرعم؛ فناء تدريجي لـLT4 حتى SIDA والأمراض الإنهزامية",
+      "relatedConcepts": [
+        "دورة VIH",
+        "انهيار المناعة"
+      ]
+    },
+    {
+      "heading": "الانتقال والوقاية",
+      "summary": "مسالك العدوى الأربعة وحواجزها؛ التضامن مع المصابين ومحاربة التمييز",
+      "relatedConcepts": [
+        "الوقاية"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: جهاز يخطئ الهدف",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "لقطة لسعة نحلة ثم تورّم مقلق — حين يستهدف الدفاعُ ما لا يستحق",
+      "animationNotes": "مؤثرات تورم؛ سؤال معلق",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "التحسيس: التماس الأول",
+      "type": "process",
+      "engine": "remotion",
+      "durationSec": 55,
+      "visualDescription": "مؤرج أول: LB تتحول لبلازموسيت IgE تحسّس خلايا الصواري بتسليحها بالمستقبلات — هدوء تام",
+      "animationNotes": "مخطط تماس أول بصمت؛ عدّاد IgE",
+      "assets": [
+        "svt-immunite-anticorps"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "الرجعية: التماس الثاني",
+      "type": "process",
+      "engine": "remotion",
+      "durationSec": 55,
+      "visualDescription": "مؤرج ثانٍ يجسّ اثنتين من IgE على صارية: إفراغ الهيستامين وأعراضه وصدمة التأرج",
+      "animationNotes": "انفجار حويصلات؛ أيقونات أعراض (احمرار/ضيق)",
+      "assets": []
+    },
+    {
+      "id": "S04",
+      "title": "VIH: بنية فيروس هدفه الدفاع",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 50,
+      "visualDescription": "فيروس مغلف بأشواك gp120 وARN مزدوج ومستنسخة عكسية — وبجانبه LT4 بمستقبل CD4",
+      "animationNotes": "دوران الفيروس؛ تقريب على gp120/CD4",
+      "assets": [
+        "svt-immunite-virus"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "دورة VIH الكاملة",
+      "type": "process",
+      "engine": "remotion",
+      "durationSec": 85,
+      "visualDescription": "تسع محطات مرقمة حول LT4 من التثبت إلى التبرعم والانتشار — دورة الكتاب كاملة",
+      "animationNotes": "مسار رقمي متحرك؛ توهج البروفيروس داخل النواة",
+      "assets": [
+        "svt-immunite-cycle-vih"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "انهيار LT4 نحو SIDA",
+      "type": "data",
+      "engine": "remotion",
+      "durationSec": 55,
+      "visualDescription": "منحنى زمني: LT4 تهبط على سنوات، أجسام مضادة ترتفع ثم تشهد هي الأخرى الانهيار، وأمراض انتهازية تظهر",
+      "animationNotes": "LineChart متعدد؛ شريط زمني بالسنوات",
+      "assets": [
+        "svt-immunite-reponse-deux-voies"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "الوقاية والتضامن",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "بطاقات مسالك العدوى وحواجزها الأربعة؛ رسالة: المصاب مواطن لا خطر — التمييز هو الخطر",
+      "animationNotes": "أيقونات حماية؛ رسالة ختامية إنسانية",
+      "assets": [
+        "svt-immunite-cycle-vih"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "خلاصة الكتاب كاملاً",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 30,
+      "visualDescription": "من الذات واللاذات إلى الفعلة إلى السير إلى الاختلال — خريطة المحور الخامس والكتاب",
+      "animationNotes": "KineticText متدرج؛ شاشة ختام كبرى",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "يلعب الهيستامين في الرجعية دور:",
+      "options": [
+        "جسم مضاد حيادي",
+        "وسيط يفرغ من خلايا الصواري فيحدث الأعراض",
+        "مستضد ممرض",
+        "إنترلوكين منظمة"
+      ],
+      "answer": 1,
+      "explanation": "تجسيس المؤرج لخلايا الصواري المحسسة ← إفراغ الهيستامين ← توسع أوعية وأعراض الرجعية."
+    },
+    {
+      "question": "يستهدف VIH أساساً:",
+      "options": [
+        "الكريات الحمراء",
+        "اللمفاويات T4 الحاملة CD4",
+        "العصبونات",
+        "خلايا الكبد"
+      ],
+      "answer": 1,
+      "explanation": "بروتين gp120 يرتبط بـCD4 على LT4 والبلعميات: تدمير القادة المناعيين أنفسهم."
+    },
+    {
+      "question": "لا ينتقل VIH عبر:",
+      "options": [
+        "العلاقات الجنسية غير المحمية",
+        "السرنجات المشتركة",
+        "المصافحة والمعانسة العادية",
+        "من الأم الحاملة إلى جنينها"
+      ],
+      "answer": 2,
+      "explanation": "العدوى بالسوائل (دم، إفرازات جنسيّة، حليب/مشيمة) — المعاملة اليومية آمنة والتمييز ظلم."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-immunite-cycle-vih",
+      "svt-immunite-virus",
+      "svt-immunite-anticorps",
+      "svt-immunite-reponse-deux-voies",
+      "svt-immunite-vue-generale",
+      "svt-cellule-synthese-proteines"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن الحساسية 'ضعف مناعة'",
+      "correct": "بل استجابة مفرطة غير موجهة"
+    },
+    {
+      "wrong": "الظن أن المصاب بالVIH مريض SIDA فوراً",
+      "correct": "الحامل السليم قد يمضي سنوات"
+    },
+    {
+      "wrong": "الاعتقاد بانتقال VIH بالمصافحة أو الحشرات",
+      "correct": "مستحيل علمياً"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

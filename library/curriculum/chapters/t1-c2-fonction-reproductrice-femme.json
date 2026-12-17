@@ -1,0 +1,384 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t1-c2-fonction-reproductrice-femme",
+  "lessonId": "SVT4SE-REPRO-FEMME",
+  "slug": "fonction-reproductrice-femme",
+  "theme": {
+    "id": "t1",
+    "title": {
+      "fr": "Reproduction humaine et santé",
+      "ar": "التكاثر البشري والصحة"
+    }
+  },
+  "chapter": {
+    "number": 2,
+    "pages": {
+      "start": 26,
+      "end": 56
+    }
+  },
+  "title": {
+    "fr": "La fonction reproductrice chez la femme",
+    "ar": "الوظيفة التناسلية عند المرأة"
+  },
+  "durationTargetSec": 480,
+  "objectives": [
+    "Reconnaître l'organisation de l'appareil reproducteur de la femme",
+    "Reconnaître les caractéristiques cytologiques du gamète femelle",
+    "Expliquer la formation de l'ovule (ovogenèse)",
+    "Décrire le cycle sexuel chez la femme",
+    "Expliquer le mécanisme de régulation du cycle sexuel"
+  ],
+  "questions": [
+    "Comment fonctionne l'appareil génital de la femme ?",
+    "Comment se fait la formation des gamètes femelles ?",
+    "Quelle est l'origine de la menstruation ?",
+    "Quels mécanismes assurent la régulation cyclique de l'appareil génital ?"
+  ],
+  "prerequisites": [
+    "المحور الهرموني الوطاء-النخامي (من الفصل الأول)",
+    "الانقسام الاختزالي وتشكيل الأمشاج"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الجريب",
+      "fr": "Follicule ovarien",
+      "definition": "بنية مبيضية من خلايا جريبية تحتضن بييضة: من جريب ابتدائي إلى جريب دي غراف الناضج"
+    },
+    {
+      "ar": "الإباضة",
+      "fr": "Ovulation",
+      "definition": "انفجار الجريب الناضج منتصف الدورة (اليوم 14) وتحرر بييضة II محاطة بالمنطقة الشفافة والتاج الإشعاعي"
+    },
+    {
+      "ar": "بييضة II",
+      "fr": "Ovocyte II",
+      "definition": "الخلية الجنسية الأنثوية المحررة عند الإباضة: متوقفة في الطور الثاني للاختزالي (n=23) ولا يكتمل انقسامها إلا عند الإلقاح"
+    },
+    {
+      "ar": "تكوّن الجريبات",
+      "fr": "Folliculogenèse",
+      "definition": "تعاقب: ابتدائي ← أولي ← ثانوي ← تجويفي ← دي غراف، تحت تأثير FSH"
+    },
+    {
+      "ar": "الجسم الأصفر",
+      "fr": "Corps jaune",
+      "definition": "ما تبقى من الجريب بعد الإباضة: يفرز البروجسترون (وأقل من الإستروجينات)؛ يضمر دون إلقاح"
+    },
+    {
+      "ar": "الدورة الرحمية",
+      "fr": "Cycle utérin",
+      "definition": "تعاقب بطانة الرحم: طمث ← تكاثر تحت الإستروجينات ← إفراز تحت البروجسترون استعداداً للتعشيش"
+    },
+    {
+      "ar": "الطرف الأنثوي للانقسام",
+      "fr": "Globule polaire",
+      "definition": "خلية صغيرة تنتج عن انقسام غير متكافئ للبييضة: الأول قبل الإباضة والثاني بعد الإلقاح"
+    },
+    {
+      "ar": "سن اليأس",
+      "fr": "Ménopause",
+      "definition": "توقف الدورات (45-55 سنة) نتيجة استنفاد المخزون الجريبي"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "بنية الجهاز التناسلي الأنثوي",
+      "type": "structure",
+      "visualMetaphor": "نظرة أمامية وجانبية ثلاثية الأبعاد: مبيضان وبوقان مهدبان ورحم كمثري ومهبل",
+      "engineSuggestion": "blender",
+      "domain": "anatomy",
+      "assets": [
+        "svt-humain-appareil-feminin"
+      ]
+    },
+    {
+      "name": "التكوّن الجريبي",
+      "type": "process",
+      "visualMetaphor": "قشرة مبيض تتعاقب فيها خمس محطات جريبية متزايدة الحجم حتى الإباضة ثم الجسم الأصفر",
+      "engineSuggestion": "blender",
+      "domain": "anatomy",
+      "assets": [
+        "svt-humain-ovaire-coupe",
+        "svt-humain-follicule-de-graaf"
+      ]
+    },
+    {
+      "name": "بييضة II",
+      "type": "structure",
+      "visualMetaphor": "كرة عملاقة (100 ميكرومتر): سيتوبلازم غني + منطقة شفافة + تاج إشعاعي + كتلة نووية في الطور II",
+      "engineSuggestion": "blender",
+      "domain": "cell",
+      "assets": [
+        "svt-humain-follicule-de-graaf"
+      ]
+    },
+    {
+      "name": "الدورة الجنسية المزدوجة",
+      "type": "data",
+      "visualMetaphor": "منحنيات LH/FSH/الإستروجينات/البروجسترون فوق شريط بطانة الرحم ومحطات الجريبات على 28 يوماً",
+      "engineSuggestion": "remotion",
+      "domain": "hormone",
+      "assets": [
+        "svt-humain-cycle-sexuel"
+      ]
+    },
+    {
+      "name": "تنظيم الدورة",
+      "type": "regulation",
+      "visualMetaphor": "رجوع موجب: الإستروجين الذروي يفجّر LH؛ رجوع سالب: البروجسترون يكبح المحور — تذبذب مزدوج",
+      "engineSuggestion": "hybrid",
+      "domain": "hormone",
+      "assets": [
+        "svt-humain-cycle-sexuel"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "28 / 14",
+      "unit": "يوماً",
+      "statementAr": "تدوم الدورة الجنسية حوالي 28 يوماً وتحدث الإباضة منتصفها نحو اليوم 14",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "100",
+      "unit": "µm",
+      "statementAr": "قطر البييضة المحررة عند الإباضة حوالي 100 ميكرومتر",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "7×10⁶ → 400",
+      "unit": null,
+      "statementAr": "مخزون الجريبات: نحو 7 ملايين أوفيضة جنينية ← مليون عند الولادة ← 40 ألفاً عند البلوغ ← نحو 400 بييضة تُباض طوال الحياة الإنجابية",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "45-55",
+      "unit": "سنة",
+      "statementAr": "تتوقف الدورة عند سن اليأس بين 45 و55 سنة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "11-12",
+      "unit": "سنة",
+      "statementAr": "يبدأ البلوغ عند الأنثى حوالي 11-12 سنة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "بنية الجهاز التناسلي الأنثوي",
+      "summary": "مبيضان (الغددتان) + بوقان ببوق مهدب يستقبل البييضة + رحم بعضلاته وبطانته + مهبل",
+      "relatedConcepts": [
+        "بنية الجهاز التناسلي الأنثوي"
+      ]
+    },
+    {
+      "heading": "البييضة II",
+      "summary": "خلية كروية كبيرة محاطة بالمنطقة الشفافة والتاج الإشعاعي، نواتها متوقفة في الطور الثاني للاختزالي — تكتمل بتخصيبها فقط",
+      "relatedConcepts": [
+        "بييضة II"
+      ]
+    },
+    {
+      "heading": "التكوّن الجريبي وتكوّن البييضات",
+      "summary": "من الجريب الابتدائي إلى دي غراف تحت FSH؛ المراحل الأولى قبل الولادة وبتوقفات مميزة (طور أول ثم طور ثانٍ)",
+      "relatedConcepts": [
+        "التكوّن الجريبي"
+      ]
+    },
+    {
+      "heading": "الدورة المبيضية والدورة الرحمية",
+      "summary": "طور جريبي (إستروجينات ← تكاثر البطانة) ثم طور أصفر (بروجسترون ← إفرازية)؛ دون إلقاح يضمر الجسم الأصفر فينزل الطمث",
+      "relatedConcepts": [
+        "الدورة الجنسية المزدوجة"
+      ]
+    },
+    {
+      "heading": "تنظيم الدورة",
+      "summary": "محور وطائي-نخامي: FSH يحفز الجريب، ذروة الإستروجينات تُطلق ذروة LH فتحدث الإباضة، ثم البروجسترون يكبح المحور حتى ضمور الجسم الأصفر ودورة جديدة",
+      "relatedConcepts": [
+        "تنظيم الدورة"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: 400 بييضة فقط",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "عدّاد تنازلي هائل من 7 ملايين يتوقف عند 400 مع أيقونة بييضة متوهجة — ندرة الخلية الأنثوية",
+      "animationNotes": "CounterStat تنازلي؛ نقطة تحول درامية عند التوقف",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "بنية الجهاز التناسلي الأنثوي",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 55,
+      "visualDescription": "نموذج ثلاثي الأبعاد: مبيضان لوزيان، بوقان ببوقين مهدبين يحتضنان المبيضين، رحم كمثري بعنق ومهبل، والمثانة شفافة أمامياً",
+      "animationNotes": "دوران كامل؛ تكبير على البوق المهدب أثناء شرح الالتقاط",
+      "assets": [
+        "svt-humain-appareil-feminin"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "داخل المبيض: تعاقب الجريبات",
+      "type": "process",
+      "engine": "blender",
+      "durationSec": 70,
+      "visualDescription": "قشرة مبيض تُضاء تباعاً: جريب ابتدائي ← أولي ← ثانوي ← تجويفي ← دي غراف ثم جسم أصفر متوهج",
+      "animationNotes": "إضاءة متتابعة لكل طور مع لافتته؛ جولة كاميرا بطول القشرة",
+      "assets": [
+        "svt-humain-ovaire-coupe"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "جريب دي غراف عن قرب",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 45,
+      "visualDescription": "مقطع جريب ناضج: أغلفة، حبيبات، جوف مليء بسائل، تلة بيضية تحمل البييضة داخل المنطقة الشفافة",
+      "animationNotes": "شفافية الأغلفة تتزايد لكشف القلب؛ نبضة LH تشق الجدار",
+      "assets": [
+        "svt-humain-follicule-de-graaf"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "الإباضة والبييضة II",
+      "type": "process",
+      "engine": "blender",
+      "durationSec": 40,
+      "visualDescription": "تحرر بييضة II (100 µm) مع تاجها الإشعاعي وارتداد نواتها في الطور الثاني",
+      "animationNotes": "كاميرا تتبع البييضة من الجريب إلى بداية البوق",
+      "assets": [
+        "svt-humain-appareil-feminin"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "الدورة المزدوجة 28 يوماً",
+      "type": "data",
+      "engine": "remotion",
+      "durationSec": 80,
+      "visualDescription": "مخطط الدورة: منحنيات LH/FSH/الإستروجينات/البروجسترون فوق شريط بطانة الرحم ومحطات جريبية — ذروة LH عند اليوم 14",
+      "animationNotes": "LineChart تدريجي لكل هرمون بلونه؛ مزامنة المؤشر الزمني مع شريط البطانة",
+      "assets": [
+        "svt-humain-cycle-sexuel"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "تنظيم الدورة: رجوع موجب ثم سالب",
+      "type": "regulation",
+      "engine": "hybrid",
+      "durationSec": 65,
+      "visualDescription": "ذروة الإستروجينات تفجّر LH (رجوع موجب نادر) ثم البروجسترون يكبح المحور (رجوع سالب) — قلب الدرس",
+      "animationNotes": "سهمان متعاكسان اللون فوق المحور؛ بطاقة استثناء الارجاع الموجب",
+      "assets": [
+        "svt-humain-cycle-sexuel"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "تطبيق باك: قراءة منحنيات هرمونية",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 35,
+      "visualDescription": "منحنيات امرأة: أين الإباضة؟ أين الحمل المحتمل؟ أين خلل الدورة؟",
+      "animationNotes": "مؤشر تفاعلي يتحرك ويوقف الزمن عند الأحداث",
+      "assets": [
+        "svt-humain-cycle-sexuel"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "خلاصة الفصل",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "خريطة ذهادية: جهاز ← جريبات ← دورة مزدوجة ← تنظيم مزدوج الارجاع",
+      "animationNotes": "KineticText؛ شاشة ختام",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "لماذا تُعدّ بييضة II خلية غير مكتملة الانقسام الاختزالي؟",
+      "options": [
+        "لأنها لم تدخل الانقسام أصلاً",
+        "لأنها متوقفة في الطور الثاني وتكتمل فقط عند الإلقاح",
+        "لأنها ثنائية الصيغة (2n)",
+        "لأنها فقدت نواتها"
+      ],
+      "answer": 1,
+      "explanation": "البييضة تخرج متوقفة في الطور الثاني (ميتافاز II)؛ دخول النطفة يعيد تشغيل الانقسام فيتشكل الكرية القطبية الثانية."
+    },
+    {
+      "question": "يُطلق على ارتفاع الإستروجينات قبل الإباضة تأثيره على إفراز LH اسم:",
+      "options": [
+        "رجوع سالب",
+        "رجوع موجب",
+        "تثبيط تنافسي",
+        "تحييد مناعي"
+      ],
+      "answer": 1,
+      "explanation": "ذروة الإستروجينات تحفز (لا تُكبح) ذروة LH — حالة نادرة من الرجوع الموجب تُفضي إلى الإباضة."
+    },
+    {
+      "question": "ينزل الطمث عندما:",
+      "options": [
+        "يصل البروجسترون ذروته",
+        "يضمر الجسم الأصفر فيهبط البروجسترون",
+        "ترتفع FSH",
+        "تحدث الإباضة"
+      ],
+      "answer": 1,
+      "explanation": "ضمور الجسم الأصفر = سقوط البروجسترون = انسلاخ البطانة الإفرازية: هذا هو الطمث."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-humain-appareil-feminin",
+      "svt-humain-ovaire-coupe",
+      "svt-humain-follicule-de-graaf",
+      "svt-humain-cycle-sexuel",
+      "svt-humain-fecondation"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن الإباضة تحدث في كل مبيض بالتناوب الصارم شهرياً",
+      "correct": "المبيضان يعملان معاً تحت نفس التنظيم الهرموني وقد تتبادل الأدوار دون انتظام صارم"
+    },
+    {
+      "wrong": "خلط البييضة I بالبييضة II",
+      "correct": "الأولى داخل الجريب بلا انقسام مكتمل (2n) والثانية هي المحررة عند الإباضة (n متوقفة في الطور الثاني)"
+    },
+    {
+      "wrong": "الظن أن الطمث هو 'خسارة دم ملوث'",
+      "correct": "بل انسلاخ بطانة رحمية هرموني المنشأ"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

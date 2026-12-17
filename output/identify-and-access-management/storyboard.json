@@ -1,0 +1,851 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "INFO4SE-IAM-01",
+  "slug": "identify-and-access-management",
+  "title": "Identity and Access Management (IAM): Authentication, Authorisation and Access Control",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "format": "lesson-full",
+  "voiceoverLanguage": "en",
+  "totalDuration": 378.0,
+  "voiceoverWordsTotal": 906,
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "Foundations: identity, authentication, authorization"
+    },
+    {
+      "id": "C2",
+      "title": "Authentication factors and multi-factor authentication (MFA)"
+    },
+    {
+      "id": "C3",
+      "title": "Authorisation models: RBAC and least privilege"
+    },
+    {
+      "id": "C4",
+      "title": "Identity provider and single sign-on (SSO)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "hook",
+      "engine": "remotion",
+      "start": 0.0,
+      "duration": 12.0,
+      "chapter": null,
+      "title": "Hook: 90% of breaches start with stolen credentials",
+      "visualDescription": "Cold open on navy #0D1B2A background: an orange #FF6B2B shield pulses center-screen while a large counter counts 0 to 90% with the label 'of breaches start with stolen credentials'; EDUAI Learning logotype bottom-right; kinetic title 'Identity and Access Management — who are you, and what may you do?' fades in.",
+      "animationNotes": "AnimatedTitle spring entrance; CounterStat counts up over about 60 frames; shield pulses with a slow sine ease; first cut respects the 3-5 s cadence; no glow transitions per brand rules.",
+      "onScreenText": {
+        "en": "Most breaches start with stolen credentials",
+        "terms": []
+      },
+      "voiceover": {
+        "en": "Most breaches today start with stolen credentials. Who are you — and what exactly are you allowed to do in any system at all?",
+        "words": 24
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "shield"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Cold open with the stake, no greeting — per the anti-slop rule the video starts on the problem.",
+        "out_justification": "Fade hands the stake to the objectives card, which converts the hook into a learning contract.",
+        "prepares_next_scene": "The 'who / what' framing prepares S02's objectives and S03's identity/authentication/authorization definitions.",
+        "visual_continuity_in": "none — opening scene",
+        "visual_continuity_out": "Shield icon and 90% statistic reappear as risk context in S07 and S10."
+      },
+      "factsUsed": [
+        "F04"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "A striking statistic (F04) creates immediate stakes in the first 8-12 seconds; a Remotion counter plus title is the cheapest engine.",
+      "learning_objective": "Create immediate stakes: show that stolen credentials drive most breaches, and pose the two core IAM questions (who are you, and what may you do).",
+      "scientific_concepts": [
+        "Authentication vs. Authorisation"
+      ],
+      "prerequisites": [],
+      "incoming_context": "",
+      "outgoing_context": "The 'who / what' framing that S02 turns into lesson objectives and S03 answers with definitions.",
+      "continuity_constraints": [
+        {
+          "type": "narrative",
+          "description": "Opening must state a stake, not a greeting (anti-slop rule v3.8)",
+          "enforced_by": "human"
+        },
+        {
+          "type": "temporal",
+          "description": "Hook duration within 8-12 s",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "scientific",
+          "description": "F04 cited with its 'low' confidence flag preserved",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "type": "objectives",
+      "engine": "remotion",
+      "start": 12.0,
+      "duration": 20.5,
+      "chapter": null,
+      "title": "Objectives: what you will master in this lesson",
+      "visualDescription": "Checklist card titled 'By the end of this lesson' on surface panel #1A2E4A; six objective lines fade in one by one with orange checkmarks; four chapter chips C1-C4 slide in below with their titles.",
+      "animationNotes": "KineticText lines appear with 6-frame stagger; checkmarks pop with ease-out-expo scale; chapter chips slide in; cut cadence respected between line groups.",
+      "onScreenText": {
+        "en": "By the end: IAM, authn vs authz, MFA, RBAC, least privilege, SSO",
+        "terms": [
+          "Authentication",
+          "Authorisation",
+          "Multi-factor authentication (MFA)",
+          "Role-based access control (RBAC)",
+          "Principle of least privilege",
+          "Single sign-on (SSO)"
+        ]
+      },
+      "voiceover": {
+        "en": "In this lesson you will define identity and access management, separate authentication from authorization, and compare MFA, RBAC, least privilege and single sign-on. You will see how one login opens many services, and why least privilege protects accounts. You will see how access reviews catch privilege creep early.",
+        "words": 48
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "KineticText"
+        },
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fade continues the hook's stake into a promise of mastery.",
+        "out_justification": "Fade clears the contract before C1 begins defining terms.",
+        "prepares_next_scene": "Lists the four chapters C1-C4 so the learner knows which objective each chapter answers, starting with definitions in S03.",
+        "visual_continuity_in": "Shield motif from S01 retained as card accent color",
+        "visual_continuity_out": "Chapter chips C1-C4 become the navigation skeleton for S03-S09."
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Objectives card converts the hook into a learning contract; KineticText and ChapterCard are native Remotion components.",
+      "learning_objective": "State the four lesson objectives so the learner knows exactly what mastery looks like.",
+      "scientific_concepts": [
+        "Authentication vs. Authorisation",
+        "Authentication factors and MFA",
+        "RBAC and least privilege",
+        "Identity provider and SSO flow"
+      ],
+      "prerequisites": [
+        "S01"
+      ],
+      "incoming_context": "Why now: the hook posed the stake, so we convert it into a contract. Link to S01: takes the 'who are you / what may you do' questions and lists them as objectives. Prepares next: announces C1-C4, starting with definitions in S03.",
+      "outgoing_context": "Four objectives mapped to chapters C1-C4; the learner expects definitions first, then factors, then models, then SSO.",
+      "continuity_constraints": [
+        {
+          "type": "pedagogical",
+          "description": "Objectives match lesson.json objectives in sense",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "narrative",
+          "description": "Contract language echoes the hook's two questions",
+          "enforced_by": "human"
+        },
+        {
+          "type": "temporal",
+          "description": "Objectives card within the lesson-full band",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 32.5,
+      "duration": 44.5,
+      "chapter": "C1",
+      "title": "Foundations: identity, authentication, authorization",
+      "visualDescription": "Split screen: left side shows an ID badge checked at a gate (identification and authentication); right side shows a keycard opening only specific doors (authorization). Labels for Identification, Authentication, Authorisation and Digital identity appear as lower thirds, with definitions beside each label.",
+      "animationNotes": "DiagramLabel entries appear with 6-frame stagger; SmartArrow draws the badge-to-gate path; ComparisonSplit container; ease-out-expo easing; lower thirds for key terms.",
+      "onScreenText": {
+        "en": "Authentication = who you are; Authorisation = what you may do",
+        "terms": [
+          "Identification",
+          "Authentication",
+          "Authorisation",
+          "Digital identity"
+        ]
+      },
+      "voiceover": {
+        "en": "Identity and access management, IAM, controls who enters a system and what they may do once inside. It begins with identification: claiming an identity, typically by typing a username. Next comes authentication: proving the claimed identity is genuine with a password, a token, or biometric evidence. Authentication answers: who are you? Then authorization: what may an authenticated user access or do? These are two separate, sequential steps — never the same one. A digital identity is the set of attributes and credentials uniquely representing a user, device or service. Confusing them is a mistake that leaves accounts over-privileged or wrongly blocked, and it seriously weakens controls that follow.",
+        "words": 108
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "fade",
+        "in_justification": "Slide opens the chapter after the contract, keeping energy up.",
+        "out_justification": "Fade out so the split-screen comparison in S04 starts clean.",
+        "prepares_next_scene": "Defines identification/authentication/authorization, which S04 contrasts in depth with the same gate/keycard metaphor.",
+        "visual_continuity_in": "Chapter chip C1 highlighted from S02",
+        "visual_continuity_out": "Split-screen layout carries into S04's comparison panel."
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Definitions plus a fixed visual metaphor suit Remotion DiagramLabel/SmartArrow; no cellular precision is needed, so not Manim.",
+      "learning_objective": "Define identification, authentication, authorization and digital identity, and show they are separate sequential steps.",
+      "scientific_concepts": [
+        "Authentication vs. Authorisation"
+      ],
+      "prerequisites": [
+        "S02"
+      ],
+      "incoming_context": "Why now: after the contract, terms must be defined before they are compared. Link to S02: answers objective 1 (define IAM, distinguish authentication vs authorization). Prepares next: S04 deepens the distinction.",
+      "outgoing_context": "Working definitions of identification/authentication/authorization/digital identity plus the rule: separate, sequential steps.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "Definitions match lesson.json keyTerms verbatim",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Split screen: left = authentication gate, right = authorization doors",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "44.5 s within scene bounds [4, 45]",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "type": "comparison",
+      "engine": "remotion",
+      "start": 77.0,
+      "duration": 45.0,
+      "chapter": "C1",
+      "title": "Authentication vs. authorization — separate steps",
+      "visualDescription": "ComparisonSplit: left panel 'Authentication — prove who you are' with password and fingerprint icons; right panel 'Authorisation — what you may access' with folder and door icons; checklist marks the misconception 'not the same step' and the student/teacher access example.",
+      "animationNotes": "Panels slide in; icons pop with 6-frame stagger; checkmarks animate; cut cadence respected inside panels.",
+      "onScreenText": {
+        "en": "Prove who you are — then check what you may do",
+        "terms": [
+          "Authentication",
+          "Authorisation"
+        ]
+      },
+      "voiceover": {
+        "en": "Authentication and authorization are often confused, but they are distinct steps. Authentication proves who you are — with a password, a token, or a fingerprint. Authorisation then decides what you may access: a student may read a course, while a teacher may edit it. One step verifies identity; the next grants permission. Skipping authorization after authentication is a security gap. A badge at the gate proves identity; a keycard opens only specific doors. A student reads a course but cannot edit it; a teacher edits; an administrator manages users. Excessive privileges amplify mistakes and compromised-account damage every time. Remove rights when a role changes — no exceptions, no delays.",
+        "words": 109
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "icon",
+          "ref": "badge"
+        },
+        {
+          "type": "icon",
+          "ref": "keycard"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fade preserves the split-screen metaphor introduced in S03.",
+        "out_justification": "Fade clears the metaphor before S05's stacked factor badges.",
+        "prepares_next_scene": "The 'separate steps' rule prepares S05's factor stack (evidence for authentication only).",
+        "visual_continuity_in": "Gate/keycard metaphor from S03",
+        "visual_continuity_out": "Badge and keycard icons reappear in S06's login flow."
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "A structural comparison of two models is exactly what ComparisonSplit was built for in Remotion.",
+      "learning_objective": "Distinguish authentication from authorization with concrete examples and reject the 'same step' misconception.",
+      "scientific_concepts": [
+        "Authentication vs. Authorisation"
+      ],
+      "prerequisites": [
+        "S03"
+      ],
+      "incoming_context": "Why now: terms are defined, so they can be contrasted. Link to S03: applies the definitions to a gate vs doors metaphor. Prepares next: the student/teacher example foreshadows roles in S07.",
+      "outgoing_context": "Authentication = verify identity; authorization = decide permissions; example: student reads, teacher edits.",
+      "continuity_constraints": [
+        {
+          "type": "pedagogical",
+          "description": "Directly addresses misconception 'authentication and authorization are the same step'",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Left/right panel color coding stays consistent with S03",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "45.0 s within scene bounds [4, 45]",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 122.0,
+      "duration": 44.5,
+      "chapter": "C2",
+      "title": "Authentication factors: know, have, are",
+      "visualDescription": "Three stacked badges labeled 'Know' (password), 'Have' (phone or token), 'Are' (fingerprint) light up in sequence; a one-time code appears on a phone screen; MFA is defined as two or more independent factors.",
+      "animationNotes": "Badges light sequentially with 6-frame stagger; phone screen slides in; ease-out-expo pops; cut cadence respected.",
+      "onScreenText": {
+        "en": "MFA: something you know + have + are",
+        "terms": [
+          "Multi-factor authentication (MFA)"
+        ]
+      },
+      "voiceover": {
+        "en": "Authentication factors come in three categories. Something you know — a password or PIN. Something you have — a phone, a security token, or a smart card. Something you are — a fingerprint, face, or iris. Multi-factor authentication requires evidence from two or more independent categories. A password plus a phone code is MFA; two passwords are not. Each factor must be independent, so compromising one does not compromise the others. A strong password alone is not enough: passwords can be phished, leaked or guessed. Adding an independent second factor greatly reduces account-takeover risk, because an attacker who steals your password still lacks your phone or your fingerprint.",
+        "words": 108
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "icon",
+          "ref": "phone"
+        },
+        {
+          "type": "icon",
+          "ref": "fingerprint"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fade keeps focus on the new factor badges after the comparison panel.",
+        "out_justification": "Fade clears badges before the MFA login flow in S06.",
+        "prepares_next_scene": "Defines the three factors, which S06 strings into a live login sequence.",
+        "visual_continuity_in": "Badge visual language from S04's keycard",
+        "visual_continuity_out": "Phone badge and OTP screen carry into S06."
+      },
+      "factsUsed": [
+        "F02"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Stacked sequential badges are simple Remotion DiagramLabel animation; no 3D or cellular precision needed.",
+      "learning_objective": "Name the three authentication factors and define MFA as two or more independent factors.",
+      "scientific_concepts": [
+        "Authentication factors and MFA"
+      ],
+      "prerequisites": [
+        "S03"
+      ],
+      "incoming_context": "Why now: after proving authentication is not authorization, we strengthen authentication itself. Link to S03: authentication was 'proving who you are'; now we show how. Prepares next: S06 walks through a concrete MFA login.",
+      "outgoing_context": "Three factors (knowledge, possession, inherence) plus the MFA rule: two or more independent factors.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "F02 statement: evidence from two or more independent categories",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "narrative",
+          "description": "Password-weakness misconception addressed before the MFA fix",
+          "enforced_by": "human"
+        },
+        {
+          "type": "temporal",
+          "description": "44.5 s within scene bounds [4, 45]",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "type": "process",
+      "engine": "remotion",
+      "start": 166.5,
+      "duration": 44.5,
+      "chapter": "C2",
+      "title": "MFA in action: password plus one-time code",
+      "visualDescription": "Login flow: username and password entered, phone shows a one-time code, code entered, green check grants access; red X if the code is missing or wrong; the OTP expires after a short time limit.",
+      "animationNotes": "SmartArrow draws the flow form to phone to form to check; process-style sequencing in Remotion; 6-frame stagger between steps.",
+      "onScreenText": {
+        "en": "Two independent factors block stolen passwords",
+        "terms": [
+          "One-time code"
+        ]
+      },
+      "voiceover": {
+        "en": "Watch MFA in action. The user types a username and password — factor one, something they know. The system then asks for a second factor: a one-time code shown on their phone. The user enters the code within the time limit. Only when both factors succeed is access granted. If the phone code is missing or wrong, the door stays closed, even with a correct password. The code expires after a short time limit, so a stolen code is quickly useless for an attacker. The two factors travel through different channels — your computer and your phone — which is why stealing one factor is never enough every single time.",
+        "words": 108
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "icon",
+          "ref": "login-form"
+        },
+        {
+          "type": "icon",
+          "ref": "phone"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fade follows the factor badges directly into their use.",
+        "out_justification": "Fade ends the process demo before RBAC in S07.",
+        "prepares_next_scene": "Shows MFA blocking stolen credentials, which S07 contrasts with excessive privileges.",
+        "visual_continuity_in": "Phone badge from S05",
+        "visual_continuity_out": "Green check / red X pattern reused in S08 quiz feedback."
+      },
+      "factsUsed": [
+        "F02"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "A sequential login flow with arrows is Remotion SmartArrow territory; Manim would be overkill.",
+      "learning_objective": "Walk through one complete MFA login and show why stolen passwords alone no longer suffice.",
+      "scientific_concepts": [
+        "Authentication factors and MFA"
+      ],
+      "prerequisites": [
+        "S05"
+      ],
+      "incoming_context": "Why now: the factors are named, so they can be used. Link to S05: takes the three badges and runs them through a login. Prepares next: the 'stolen password blocked' idea sets up S07's privilege risks.",
+      "outgoing_context": "MFA flow: password plus time-limited OTP on independent channels; access granted only when both succeed.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "OTP expiry and independent channels match F02 / MFA guidance",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Green check / red X = success/failure visual grammar",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "44.5 s within scene bounds [4, 45]",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "type": "comparison",
+      "engine": "remotion",
+      "start": 211.0,
+      "duration": 44.5,
+      "chapter": "C3",
+      "title": "RBAC and least privilege: minimum keys",
+      "visualDescription": "Role-based keyring with admin, teacher and student roles; a slider removes unnecessary keys until only the minimum set remains; checklist refutes the claim that admin rights for all cause no harm.",
+      "animationNotes": "ComparisonSplit panels; keyring icons pop with stagger; slider animates with ease-out-expo; keys drop out one by one.",
+      "onScreenText": {
+        "en": "Least privilege: only the access needed for the task",
+        "terms": [
+          "Role-based access control (RBAC)",
+          "Principle of least privilege"
+        ]
+      },
+      "voiceover": {
+        "en": "Role-based access control, or RBAC, assigns permissions to roles, not to individuals. A student, a teacher and an administrator each hold a different role, and receive only the permissions that role needs. The principle of least privilege goes further: grant each user or process only the minimum access required for its legitimate tasks, and nothing more. Giving everyone administrator rights makes nothing easier — it amplifies mistakes and the damage of a compromised account. Permissions travel with the role. When roles change, access changes with it — no edits, no privileges. Review access rights each term to keep them aligned with each role and nothing beyond that role.",
+        "words": 108
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "icon",
+          "ref": "keyring"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fade shifts from the MFA flow to the authorization model cleanly.",
+        "out_justification": "Fade clears the keyring before the quiz applies both models.",
+        "prepares_next_scene": "RBAC and least privilege set up the quiz question and the SSO chapter that follows.",
+        "visual_continuity_in": "Keycard icon language from S04 and S06",
+        "visual_continuity_out": "Role concept carries into S09's services accepting IdP tokens."
+      },
+      "factsUsed": [
+        "F03"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "A role keyring with slider is a Remotion ComparisonSplit animation; no physical object volume, so not Blender.",
+      "learning_objective": "Explain RBAC and least privilege, and show why excessive privileges amplify damage.",
+      "scientific_concepts": [
+        "RBAC and least privilege"
+      ],
+      "prerequisites": [
+        "S03",
+        "S04"
+      ],
+      "incoming_context": "Why now: after authentication (including MFA), we finish authorization. Link to S04: applies the student/teacher example to roles. Prepares next: roles prepare S09's services accepting IdP tokens.",
+      "outgoing_context": "Permissions travel with roles; least privilege means minimum access; review rights when roles change.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "F03 least-privilege statement matches NIST AC-6",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "Refutes misconception 'admin rights for all causes no harm'",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "temporal",
+          "description": "44.5 s within scene bounds [4, 45]",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "type": "quiz",
+      "engine": "remotion",
+      "start": 255.5,
+      "duration": 26.5,
+      "chapter": null,
+      "title": "Knowledge check",
+      "visualDescription": "QuizCard: question 'Which step answers what may you do?' with options A authentication, B authorization, C identification, D single sign-on; answer B is revealed after a pause with a one-line justification.",
+      "animationNotes": "QuizCard component; options fade in with stagger; answer reveal pops on the pause; no auto-advance.",
+      "onScreenText": {
+        "en": "Quiz: which step answers 'what may you do?'",
+        "terms": [
+          "Authentication",
+          "Authorisation",
+          "Identification",
+          "Single sign-on (SSO)"
+        ]
+      },
+      "voiceover": {
+        "en": "Knowledge check. Which step answers the question 'what may you do?' Is it A: authentication, B: authorization, C: identification, or D: single sign-on? Take a moment — the answer comes after the pause. The correct answer is B: authorization. Authentication proves who you are; authorization decides what you may do. They are separate steps, checked in order, every time, for every user.",
+        "words": 62
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "QuizCard"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fade marks the break between teaching and retrieval practice.",
+        "out_justification": "Fade out after the answer, before SSO builds on authorization.",
+        "prepares_next_scene": "The quiz answer (authorization) bridges to S09's IdP, which grants access via tokens.",
+        "visual_continuity_in": "Green check / red X grammar from S06",
+        "visual_continuity_out": "Quiz card style echoes SummaryMap nodes in S10."
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "QuizCard is a native Remotion component; no scene-code complexity.",
+      "learning_objective": "Retrieve the authentication vs authorization distinction and give immediate feedback.",
+      "scientific_concepts": [
+        "Authentication vs. Authorisation"
+      ],
+      "prerequisites": [
+        "S03",
+        "S04",
+        "S07"
+      ],
+      "incoming_context": "Why now: three chapters taught, so retrieval practice consolidates. Link to S04/S07: the question draws on both. Prepares next: the answer 'authorization' bridges to S09's token-based access.",
+      "outgoing_context": "Confirmed distinction: authentication = who, authorization = what, with justification.",
+      "continuity_constraints": [
+        {
+          "type": "pedagogical",
+          "description": "Quiz before summary per lesson-full structure",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "temporal",
+          "description": "Quiz within 20-28 s (26.5 s)",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "type": "process",
+      "engine": "remotion",
+      "start": 282.0,
+      "duration": 44.5,
+      "chapter": "C4",
+      "title": "Identity provider and SSO: one login, many services",
+      "visualDescription": "User logs in once at a central identity provider and receives a token; the same token opens the doors of several connected service apps (learning portal, library, gradebook, mailbox); arrow flow User to IdP to token to services.",
+      "animationNotes": "SmartArrow flow User to IdP to token to Service A/B/C; tokens fade between apps; 6-frame stagger; ease-out-expo.",
+      "onScreenText": {
+        "en": "SSO: log in once at the IdP, access many services",
+        "terms": [
+          "Identity provider (IdP)",
+          "Single sign-on (SSO)"
+        ]
+      },
+      "voiceover": {
+        "en": "Single sign-on, or SSO, lets you log in once at a trusted identity provider and reach several services without signing in again. The identity provider authenticates you and issues a token. Each service accepts that token as proof, so you are not asked for your password everywhere. In practice, the user opens the learning portal, is redirected to the identity provider, logs in there, and returns with a token that opens the library, the gradebook and the mailbox in one go. SSO cuts password reuse and improves security. One strong gateway replaces many weak ones, and session timeouts limit how long a stolen token stays valid for users.",
+        "words": 108
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "icon",
+          "ref": "token"
+        },
+        {
+          "type": "icon",
+          "ref": "portal"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fade starts the final chapter after the quiz break.",
+        "out_justification": "Fade clears the SSO flow before the summary map.",
+        "prepares_next_scene": "One IdP plus many services sets up the summary map's final node.",
+        "visual_continuity_in": "Token icon language continues from S06's OTP",
+        "visual_continuity_out": "Service-app doors echo S04's authorization doors."
+      },
+      "factsUsed": [
+        "F05"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "A federation flow with arrows is Remotion SmartArrow territory; no 3D volume required.",
+      "learning_objective": "Explain how an IdP authenticates once and issues tokens enabling single sign-on across services.",
+      "scientific_concepts": [
+        "Identity provider and SSO flow"
+      ],
+      "prerequisites": [
+        "S03",
+        "S04",
+        "S07"
+      ],
+      "incoming_context": "Why now: after authentication and authorization models, we show how identity scales across services. Link to S04/S07: authorization decisions now happen per service via tokens. Prepares next: S10 summarizes all five essentials.",
+      "outgoing_context": "SSO = one login at the IdP, token accepted by multiple services; reduces password reuse; stronger with MFA.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "F05 SSO statement matches NIST 800-63 / OIDC-SAML federation",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Arrow flow direction consistent with S06 SmartArrow grammar",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "44.5 s within scene bounds [4, 45]",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 326.5,
+      "duration": 39.5,
+      "chapter": null,
+      "title": "Summary map: five IAM essentials",
+      "visualDescription": "SummaryMap with five nodes: Identification to Authentication to Authorisation to MFA to RBAC/least privilege to SSO; key terms appear under each node; the four misconception flags are crossed out.",
+      "animationNotes": "SummaryMap nodes fade in with 6-frame stagger; connecting lines draw with SmartArrow; cross-out marks pop on misconceptions.",
+      "onScreenText": {
+        "en": "IAM essentials: identify, authenticate, authorize, MFA, least privilege, SSO",
+        "terms": [
+          "Identification",
+          "Authentication",
+          "Authorisation",
+          "Multi-factor authentication (MFA)",
+          "Principle of least privilege",
+          "Single sign-on (SSO)"
+        ]
+      },
+      "voiceover": {
+        "en": "Here is what to remember. IAM manages identity and access. Identification claims who you are. Authentication proves it. Authorisation decides what you may do. Multi-factor authentication asks for two independent factors — something you know, have or are. Role-based access control grants permissions through roles. Least privilege means minimum access only. Single sign-on means one login at the identity provider for many services. The risks are weak or stolen credentials and excessive privileges; the fixes are MFA, access reviews and least privilege. Review who has access each term, and remove rights when a role changes.",
+        "words": 95
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SummaryMap"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fade opens the recap after the last chapter.",
+        "out_justification": "Fade leads directly into the outro call to action.",
+        "prepares_next_scene": "The recap arms the learner for the outro's subscription call to action.",
+        "visual_continuity_in": "Node style echoes the QuizCard from S08",
+        "visual_continuity_out": "All key terms carry into the outro's closing line."
+      },
+      "factsUsed": [
+        "F01",
+        "F02",
+        "F03",
+        "F05"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "SummaryMap is the purpose-built Remotion component for recaps.",
+      "learning_objective": "Recap all five IAM essentials and the main mitigations (MFA, access reviews, least privilege).",
+      "scientific_concepts": [
+        "Authentication vs. Authorisation",
+        "Authentication factors and MFA",
+        "RBAC and least privilege",
+        "Identity provider and SSO flow"
+      ],
+      "prerequisites": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S09"
+      ],
+      "incoming_context": "Why now: all chapters taught, so we consolidate before closing. Link to S03-S09: every node traces to a taught fact. Prepares next: the outro converts the recap into a subscription call to action.",
+      "outgoing_context": "Five essentials plus mitigations: weak or stolen credentials and excessive privileges are the risks; MFA, reviews and least privilege are the fixes.",
+      "continuity_constraints": [
+        {
+          "type": "pedagogical",
+          "description": "Summary precedes outro per lesson-full structure",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "temporal",
+          "description": "Summary within 28-40 s (39.5 s)",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 366.0,
+      "duration": 12.0,
+      "chapter": null,
+      "title": "Outro: keep your access safe",
+      "visualDescription": "EDUAI Learning logotype with a slow glow pulse, subscription call-to-action card, and a next-lesson teaser card: IAM risks and mitigations.",
+      "animationNotes": "EndCard with slow sine pulse on the logo; subscribe card fades in; next-lesson card enters after 30 frames.",
+      "onScreenText": {
+        "en": "Subscribe — next lesson: IAM risks and mitigations",
+        "terms": []
+      },
+      "voiceover": {
+        "en": "That is IAM: know who is in, and limit what they can do. Subscribe for the next lesson on IAM risks. See you soon, all learners.",
+        "words": 26
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "EndCard"
+        },
+        {
+          "type": "icon",
+          "ref": "graduation-cap"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "Fade turns the recap into a closing call to action.",
+        "out_justification": "Fade ends the video on the channel brand and next lesson.",
+        "prepares_next_scene": "none — final scene; teases the next IAM lesson.",
+        "visual_continuity_in": "All key terms carried from S10 into the closing line",
+        "visual_continuity_out": "Channel brand persists as end card."
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Outro with logo, subscribe CTA and next-lesson link — standard channel continuity.",
+      "learning_objective": "Close with a memorable one-line takeaway and a subscription call to action.",
+      "scientific_concepts": [],
+      "prerequisites": [
+        "S10"
+      ],
+      "incoming_context": "Why now: the recap is complete, so the video closes. Link to S10: the takeaway repeats its core line. Prepares next: none — final scene.",
+      "outgoing_context": "One-line IAM takeaway plus next-lesson teaser.",
+      "continuity_constraints": [
+        {
+          "type": "temporal",
+          "description": "Outro within 8-12 s (12.0 s)",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "No new facts introduced in the closing scene",
+          "enforced_by": "human"
+        }
+      ]
+    }
+  ]
+}

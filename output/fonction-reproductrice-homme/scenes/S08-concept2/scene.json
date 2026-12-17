@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "fonction-reproductrice-homme",
+  "engine": "remotion",
+  "title": "بنية النطيفة",
+  "durationSeconds": 27.0,
+  "durationFrames": 810,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/fonction-reproductrice-homme/S08-concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S08-concept ../../output/fonction-reproductrice-homme/render/scenes/S08.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "Blender render",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [
+    "sperm",
+    "mitochondria"
+  ],
+  "componentsUsed": [
+    "DiagramLabel",
+    "CounterStat",
+    "SceneShell"
+  ],
+  "status": "final",
+  "notes": "Preview rendered via Remotion | Integrated into final video 238s | Rendered",
+  "engineSpecific": {
+    "compositionId": "S08-concept"
+  }
+}

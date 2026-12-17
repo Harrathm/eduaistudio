@@ -1,0 +1,72 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "SVT4SE-EVOLUTION-DEMO",
+  "slug": "storyboard-v3-demo",
+  "language": "fr",
+  "title": "Preuves de l'évolution biologique",
+  "titleFr": "Preuves de l'évolution biologique",
+  "subject": "biology",
+  "level": "4ème année secondaire — Sciences expérimentales",
+  "country": "Tunisia",
+  "durationTarget": { "min": 100, "max": 125 },
+  "objectives": [
+    "Identifier les preuves d'évolution issues de l'anatomie comparée",
+    "Expliquer le rôle de l'embryologie comme preuve d'évolution",
+    "Relier les homologies moléculaires à la parenté entre espèces",
+    "Construire un arbre phylogénétique à partir de caractères partagés",
+    "Synthétiser les preuves en une histoire évolutive cohérente"
+  ],
+  "prerequisites": [
+    "Notion d'espèce et de population",
+    "Bases de l'anatomie des vertébrés"
+  ],
+  "keyTerms": [
+    {
+      "ar": "هياكل متجانسة",
+      "fr": "Structure homologue",
+      "definition": "Organes de même origine embryonnaire et même plan d'organisation, remplissant des fonctions différentes chez des espèces apparentées."
+    },
+    {
+      "ar": "شجرة Viel",
+      "fr": "Arbre phylogénétique",
+      "definition": "Représentation des relations de parenté entre espèces, construite à partir de caractères dérivés partagés."
+    },
+    {
+      "ar": "تشابه جنيني",
+      "fr": "Homologie embryologique",
+      "definition": "Similitudes entre les embryons de vertébrés différents révélant une ascendance commune."
+    },
+    {
+      "ar": "تسلسل بروتين",
+      "fr": "Séquence protéique",
+      "definition": "Ordre des acides aminés dans une protéine ; plus deux séquences sont proches, plus les espèces sont apparentées."
+    }
+  ],
+  "concepts": [
+    { "name": "C01-anatomie-comparee", "type": "comparison", "visualMetaphor": "superposition de membres vertébrés", "engineSuggestion": "remotion", "domain": "biology" },
+    { "name": "C02-embryologie", "type": "process", "visualMetaphor": "superposition d'embryons de vertébrés", "engineSuggestion": "remotion", "domain": "biology" },
+    { "name": "C03-biologie-moleculaire", "type": "structure", "visualMetaphor": "chaîne d'acides aminés alignée", "engineSuggestion": "remotion", "domain": "biology" },
+    { "name": "C04-arbre-phylogenetique", "type": "structure", "visualMetaphor": "arbre avec branches et nœuds", "engineSuggestion": "remotion", "domain": "biology" },
+    { "name": "C05-synthesis-evolutive", "type": "cycle", "visualMetaphor": "arbre complet avec temps", "engineSuggestion": "remotion", "domain": "biology" }
+  ],
+  "facts": [
+    { "id": "F01", "value": "Le membre antérieur des vertébrés tétrapodes partage le même plan d'organisation (1 os proximal, 2 os distaux, carpaux, métacarpiens, phalanges).", "unit": "", "statementFr": "Le membre antérieur des vertébrés tétrapodes partage le même plan d'organisation.", "source": "manuel SVT 4ème Sciences Expérimentales, Tunisie", "confidence": "high" },
+    { "id": "F02", "value": "Les embryons de vertébrés (poisson, amphibien, oiseau, mammifère) présentent des fentes branchiales et une queue au stade précoce.", "unit": "", "statementFr": "Les embryons de vertébrés présentent des fentes branchiales et une queue au stade précoce.", "source": "manuel SVT 4ème Sciences Expérimentales, Tunisie", "confidence": "high" },
+    { "id": "F03", "value": "La cytochrome c de l'homme et du chimpanzé diffère d'un seul acide aminé sur 104.", "unit": "", "statementFr": "La cytochrome c de l'homme et du chimpanzé diffère d'un seul acide aminé sur 104.", "source": "manuel SVT 4ème Sciences Expérimentales, Tunisie", "confidence": "high" },
+    { "id": "F04", "value": "Un caractère dérivé partagé (synapomorphie) indique une ascendance commune.", "unit": "", "statementFr": "Un caractère dérivé partagé indique une ascendance commune.", "source": "manuel SVT 4ème Sciences Expérimentales, Tunisie", "confidence": "high" },
+    { "id": "F05", "value": "L'arbre phylogénétique est une hypothèse de parenté révisable à la lumière de nouvelles données.", "unit": "", "statementFr": "L'arbre phylogénétique est une hypothèse de parenté révisable.", "source": "manuel SVT 4ème Sciences Expérimentales, Tunisie", "confidence": "high" }
+  ],
+  "sections": [
+    { "heading": "Anatomie comparée", "summary": "Structures homologues chez les vertébrés", "relatedConcepts": ["C01-anatomie-comparee"] },
+    { "heading": "Embryologie", "summary": "Homologies entre embryons de vertébrés", "relatedConcepts": ["C02-embryologie"] },
+    { "heading": "Biologie moléculaire", "summary": "Homologies de séquences protéiques", "relatedConcepts": ["C03-biologie-moleculaire"] },
+    { "heading": "Arbre phylogénétique", "summary": "Représentation des parentes", "relatedConcepts": ["C04-arbre-phylogenetique", "C05-synthesis-evolutive"] }
+  ],
+  "misconceptions": [
+    { "wrong": "L'homme descend du singe actuel.", "correct": "L'homme et le singe actuel partagent un ancêtre commun." },
+    { "wrong": "L'évolution a un but ou une direction vers le « plus parfait ».", "correct": "L'évolution n'a pas de direction prédéterminée ; elle est contingente." }
+  ],
+  "references": [
+    { "title": "Manuel SVT 4ème Sciences Expérimentales", "source": "Ministère de l'Éducation, Tunisie", "url": "" }
+  ]
+}

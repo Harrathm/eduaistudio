@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S19",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Boucle métriques et itération",
+  "durationSeconds": 5.0,
+  "durationFrames": 150,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S19_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s19-summary3 ../../output/creation-cours-en-ligne/scenes/S19-summary3/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s19-summary3 ../../output/creation-cours-en-ligne/render/scenes/S19.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S19.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "ChipRow",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Boucle métriques et itération — 4 badges ChipRow stagger 6, titre Playfair 72 blanc centré, fondu croisé 8 frames ease-out-expo, sortie fondu.",
+  "inputHash": "1198c30ed63a213b",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s19-summary3"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "engine": "remotion",
+  "title": "Objectifs de la semaine",
+  "durationSeconds": 16.5,
+  "durationFrames": 495,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/machine-learning-en-une-semaine/S02_objectives.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S02-objectives ../../output/machine-learning-en-une-semaine/render/scenes/S02.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S02-objectives ../../output/machine-learning-en-une-semaine/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [
+    "target"
+  ],
+  "componentsUsed": [
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "Badge d'objectifs par icônes pour que le spectateur connaisse la carte du voyage avant de partir.",
+  "engineSpecific": {
+    "compositionId": "S02-objectives"
+  }
+}

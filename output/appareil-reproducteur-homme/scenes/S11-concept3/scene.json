@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "engine": "remotion",
+  "title": "L'épididyme : mûrir et stocker",
+  "durationSeconds": 25.5,
+  "durationFrames": 765,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/appareil-reproducteur-homme/S11_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s11-concept ../../output/appareil-reproducteur-homme/scenes/S11-concept3/preview.mp4 --frames=0-90 --scale=0.5 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s11-concept ../../output/appareil-reproducteur-homme/render/scenes/S11.mp4 --codec=h264 --crf=18 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [
+    "sperm"
+  ],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SmartArrow",
+    "Icon",
+    "SceneShell",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Conduit unique déroulé en trois zones avec pastilles de rôle : tracé 2D Remotion suffisant, sans volume ; F08 énoncé sans chiffre.",
+  "inputHash": "518fae65fcf5a396",
+  "engineSpecific": {
+    "compositionId": "appareil-reproducteur-homme-s11-concept"
+  }
+}

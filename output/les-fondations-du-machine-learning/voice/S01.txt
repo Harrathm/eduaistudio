@@ -1,0 +1,1 @@
+Bienvenue dans la série Apprentissage automatique avec Python. Premier module : les fondations du machine learning. Comment une machine peut-elle apprendre sans qu'on lui dicte chaque réponse ? C'est notre point de départ.

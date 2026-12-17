@@ -1,0 +1,397 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "SVT4SE-GENETIQUE-HUMAINE",
+  "slug": "genetique-humaine",
+  "title": "الوراثة البشرية — الكروموسومات وشجرة النسب",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "totalDuration": 120.0,
+  "format": "brand-standard",
+  "voiceoverLanguage": "ar",
+  "voiceoverWordsTotal": 202,
+  "chapters": [
+    { "id": "C1", "title": "الكروموسومات والكارْيوتيب", "domain": "genetics" },
+    { "id": "C2", "title": "شجرة النسب وأنماط الانتقال", "domain": "genetics" }
+  ],
+  "scenes": [
+    {
+      "id": "S01", "type": "intro", "plan": 1, "engine": "remotion",
+      "start": 0.0, "duration": 3.0, "chapter": null,
+      "title": "جينيريك العلامة",
+      "visualDescription": "لوحة 01 — جينيريك العلامة (≤ 90 إطاراً): كحلي 100 مع شبكة سداسية جزيئية خافتة (≤ 15٪) تتلاشى؛ مسار دارة يضيء عقدة-عقدة حتى العقدة البرتقالية 100 فوق قبعة التخرج، هالة برتقالية وحيدة خلف شعار EDUAI Learning (جزء AI مائل برتقالي). [design v2: circuit · hexLattice]",
+      "animationNotes": "عقد الدارة تضيء تباعاً 0-0.8 ث، رسم المسار 0.8-1.6 ث، قبعة التخرج 1.6-2.4 ث، الشعار يهبط بـ ease-out-expo ويتوقف بنبضة عقدة 2.4-3.0 ث — بلا ارتداد.",
+      "onScreenText": { "ar": "EDUAI Learning", "terms": [] },
+      "voiceover": { "ar": "الجينيريك الموسيقي وحده — الدخول الصوتي بعد الثانية الثالثة", "words": 0 },
+      "assets": [
+        { "type": "component", "ref": "AnimatedTitle" },
+        { "type": "icon", "ref": "graduation-cap" }
+      ],
+      "transitions": { "in": "none", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "دخول العلامة القياسي: هوية صوتية وبصرية في أقل من 3 ثوانٍ ثم المحتوى مباشرة"
+    },
+    {
+      "id": "S02", "type": "hook", "plan": 2, "engine": "remotion",
+      "start": 3.0, "duration": 6.0, "chapter": null,
+      "title": "سؤال العائلة",
+      "visualDescription": "لوحة 02 — العمود الفقري المركزي: شارة «البرنامج الرسمي التونسي» (لوحة كحلية 85 بإطار برتقالي 30 وعلم رسمي صغير) تعلو سؤال التلميذ بخط أبيض 72 نقطة مسطَّر ببرتقالي 100، وثنائية المعلمة (حجاب برتقالي 100، نظارة، سترة كحلية) والتلميذ (تيشيرت كحلي 65 ودفتر) في العنقود الجانبي. [design v2: badgePanel · characters]",
+      "animationNotes": "الشارة تظهر أولاً (12 إطاراً)، السؤال ينزلق بمرسام برتقالي يرسم نفسه 400 مللي ثانية، الثنائي يظهر بفارق 6 إطارات — ease-out-expo في كل شيء.",
+      "onScreenText": { "ar": "لماذا يشبهك أخوك ويختلف عنك؟", "terms": [] },
+      "voiceover": { "ar": "لماذا يشبهك أخوك في بعض الصفات ويختلف عنك في أخرى؟", "words": 10 },
+      "assets": [
+        { "type": "component", "ref": "AnimatedTitle" },
+        { "type": "component", "ref": "CalloutBadge" },
+        { "type": "icon", "ref": "lightbulb" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "سؤال من حياة التلميذ التونسي يفتح الفضول ويُظهر مرجعية البرنامج الرسمي في اللحظة الأولى"
+    },
+    {
+      "id": "S03", "type": "hook", "plan": 2, "engine": "remotion",
+      "start": 9.0, "duration": 6.0, "chapter": null,
+      "title": "الرقم المفتاح: 46",
+      "visualDescription": "الرقم 46 بحجم بطولي برتقالي 60 على كحلي 100 يتوسط الشاشة، أيقونة كروموسوم خطية تنبض تحته بهالة برتقالية 30، وعدّاد متصاعد يقفز عند العتبة — نقطة التركيز الوحيدة. [design v2: chipRow إعلانية أسفل الشاشة]",
+      "animationNotes": "العدّاد يصعد بتسارع ease-out-expo ويتوقف بدقة عند 46 مع نبضة توهج واحدة، الأيقونة تتنفس بمقياس ≤ 110٪.",
+      "onScreenText": { "ar": "46 كروموسوماً في كل خلية", "terms": ["Chromosome"] },
+      "voiceover": { "ar": "الجواب مختبئ داخل نواة كل خلية من خلايا جسمك.", "words": 9 },
+      "assets": [
+        { "type": "component", "ref": "CounterStat" },
+        { "type": "icon", "ref": "chromosome" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F01"],
+      "reviewStatus": "approved",
+      "rationale": "صدمة رقمية مبكرة تختصر الدرس كله في معطى واحد مذهل"
+    },
+    {
+      "id": "S04", "type": "hook", "plan": 2, "engine": "remotion",
+      "start": 15.0, "duration": 5.0, "chapter": null,
+      "title": "خريطة الدرس",
+      "visualDescription": "ثلاث بطاقات كحلية 85 بزوايا 10-16 نقطة (الكروموسومات ← شجرة النسب ← الخلاصة) تتكشف تباعاً، أسهم ذكية برتقالية 30 تربطها، وأيقونة خطية برتقالية 60 أمام كل عنوان — إعلان الرحلة. [design v2: chipRow · flowArrow]",
+      "animationNotes": "البطاقات تظهر بفارق 6 إطارات، الأسهم ترسم نفسها 400 مللي ثانية لكل واحدة — لا ارتداد.",
+      "onScreenText": { "ar": "الكروموسومات · شجرة النسب · الخلاصة", "terms": [] },
+      "voiceover": { "ar": "خطة الدرس: الكروموسومات، ثم شجرة النسب، ثم الخلاصة.", "words": 8 },
+      "assets": [
+        { "type": "component", "ref": "ChapterCard" },
+        { "type": "component", "ref": "SmartArrow" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "إعلان البنية يمنح التلميذ خريطة ذهنية قبل الغوص — عادة بيداغوجية ثابتة في القناة"
+    },
+    {
+      "id": "S05", "type": "concept", "plan": 3, "engine": "remotion",
+      "start": 20.0, "duration": 6.0, "chapter": "C1",
+      "title": "الكروموسوم: التعريف الأول",
+      "visualDescription": "لوحة 03 — مسح برتقالي 60 سريع (12 إطاراً) يفتح الفصل الأول: عنوان «الكروموسومات» بخط 72 نقطة فوق شريط سفلي كحلي 85 بمرسام برتقالي 3 نقاط، وأيقونة كروموسوم خطية على اليمين تنتظر التسمية. [design v2: lowerThird]",
+      "animationNotes": "المسح يجتاح أفقياً مرة واحدة، العنوان يهبط بـ ease-out-expo، الشريط السفلي ينزلق 300 مللي ثانية.",
+      "onScreenText": { "ar": "الفصل الأول: الكروموسومات", "terms": ["Chromosome"] },
+      "voiceover": { "ar": "نبدأ بالمكون الأساسي للوراثة عند الإنسان: الكروموسوم (Chromosome)، ما هو بالضبط؟", "words": 9 },
+      "assets": [
+        { "type": "component", "ref": "LowerThird" },
+        { "type": "component", "ref": "AnimatedTitle" },
+        { "type": "icon", "ref": "chromosome" }
+      ],
+      "transitions": { "in": "slide", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "افتتاح الفصل بطقوس القناة البصرية: مسح + شريط سفلي + مصطلح فرنسي بين قوسين عند أول ورود"
+    },
+    {
+      "id": "S06", "type": "diagram", "plan": 3, "engine": "remotion",
+      "start": 26.0, "duration": 6.0, "chapter": "C1",
+      "title": "الملاحظة المجهرية",
+      "visualDescription": "ميكروسкоп مصور بخطوط كحلية 65 ولوحة كريمية ومسند برتقالي 80 (زاوية يسار)، يكبّر صورة خلايا مصبوغة داخل إطار عدسة دائري؛ خطوط قائد بيضاء 30٪ تلتقط الكروموسومات بعقد مرساة برتقالية 100 قطر 6 نقاط. [design v2: microscope · leaderLine]",
+      "animationNotes": "التكبير يمرح بمراحل ثلاث (كل مرحلة ≤ 110٪)، خطوط القائد تنبثق بفارق 6 إطارات مع تسمياتها الكريمية.",
+      "onScreenText": { "ar": "من المجهر إلى الكارْيوتيب (Caryotype)", "terms": ["Caryotype"] },
+      "voiceover": { "ar": "من صورة الخلايا نُعدّ الكروموسومات ونرتّبها: هذا هو الكارْيوتيب (Caryotype).", "words": 9 },
+      "assets": [
+        { "type": "component", "ref": "DiagramLabel" },
+        { "type": "icon", "ref": "microscope" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F03"],
+      "reviewStatus": "approved",
+      "rationale": "الملاحظة المجهرية مدخل المنهج التجريبي — الميكروسкоп يعيد لحظة الكشف في المخبر"
+    },
+    {
+      "id": "S07", "type": "concept", "plan": 3, "engine": "remotion",
+      "start": 32.0, "duration": 6.0, "chapter": "C1",
+      "title": "معجم المفاهيم",
+      "visualDescription": "ثلاث بطاقات مصطلحات كحلية 85 بأيقونات خطية برتقالية 60: الحمض النووي (ADN)، الجين (Gène)، والصفة (Caractère) — تتكشف تباعاً بفارق 6 إطارات، النص كريمي 30 نقطة. [design v2: chipRow]",
+      "animationNotes": "ظهور البطاقات بفارق 6 إطارات مع دوران خفيف للأيقونات عند الاستقرار (≤ 110٪)، لا ارتداد.",
+      "onScreenText": { "ar": "ADN · جين · صفة", "terms": ["ADN", "Gène", "Caractère"] },
+      "voiceover": { "ar": "ثلاثة مصطلحات لا بد منها: الحمض النووي (ADN)، الجين (Gène)، والصفة (Caractère).", "words": 9 },
+      "assets": [
+        { "type": "component", "ref": "KineticText" },
+        { "type": "icon", "ref": "dna" },
+        { "type": "icon", "ref": "lightbulb" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "المعجم الأساسي قبل أي شرح آلي — المصطلحات الفرنسية إلزامية للامتحان"
+    },
+    {
+      "id": "S08", "type": "diagram", "plan": 3, "engine": "remotion",
+      "start": 38.0, "duration": 6.0, "chapter": "C1",
+      "title": "من ADN إلى الكروموسوم",
+      "visualDescription": "سلسلة تكبير ثلاثية المستويات: شريط مزدوج كريمي بحواف برتقالية 30 يلتف حلزونياً ثم يلتف ثانية فيشكل ذراعاً كروموسومياً X-shaped؛ عقدة برتقالية 100 تتموضع عند مقطع الجين مع وسم بخط قائد أبيض 30٪. [design v2: dnaHelix · leaderLine · flowArrow]",
+      "animationNotes": "التكبير ينتقل بين المستويات بذوبان متقاطع 8 إطارات، العقدة تنبض مرة عند الاستقرار، خط القائد يرسم نفسه 400 مللي ثانية.",
+      "onScreenText": { "ar": "الجين مقطع من ADN", "terms": ["Gène", "ADN"] },
+      "voiceover": { "ar": "تخيل خيطاً طويلاً من الحمض النووي يلتف ليشكل الكروموسوم: الجين مقطع منه.", "words": 12 },
+      "assets": [
+        { "type": "component", "ref": "DiagramLabel" },
+        { "type": "component", "ref": "SmartArrow" },
+        { "type": "icon", "ref": "dna" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F02"],
+      "reviewStatus": "approved",
+      "rationale": "الربط المكاني ADN←كروموسوم يحسم أشيع خلط مفاهيمي في الوحدة"
+    },
+    {
+      "id": "S09", "type": "concept", "plan": 3, "engine": "remotion",
+      "start": 44.0, "duration": 6.0, "chapter": "C1",
+      "title": "ميراث العائلة التونسية",
+      "visualDescription": "ميدالية دائرية بإطار برتقالي 100 قطرها 3 نقاط وهالة دافئة تحيط بظلال عائلة تونسية ثلاثية الأجيال (جدّان، أبناء، أحفاد) بألوان اللوحة: كحلي 65 وبرتقالي 30 وكريمي — تجذير الوراثة في السياق التونسي. [design v2: vignetteInset · characters]",
+      "animationNotes": "الميدالية تتوسع من 90٪ إلى 100٪ بـ ease-out-expo، ظلال الأجيال تظهر بتتابع 6 إطارات من الأجداد نحو الأحفاد.",
+      "onScreenText": { "ar": "الصفات تنتقل عبر الأجيال", "terms": ["Hérédité"] },
+      "voiceover": { "ar": "هكذا تنتقل الصفات في العائلات التونسية جيلاً بعد جيل.", "words": 9 },
+      "assets": [
+        { "type": "component", "ref": "AnimatedTitle" },
+        { "type": "icon", "ref": "lightbulb" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F05"],
+      "reviewStatus": "approved",
+      "rationale": "ميدالية الواحة البصرية تحوّل المفهوم المجرد إلى مشهد عائلي مألوف لدى التلميذ التونسي"
+    },
+    {
+      "id": "S10", "type": "process", "plan": 4, "engine": "remotion",
+      "start": 50.0, "duration": 5.5, "chapter": "C2",
+      "title": "الفصل الثاني: شجرة النسب",
+      "visualDescription": "لوحة 04 — مسح برتقالي 60 يفتح الفصل الثاني: عنوان «شجرة النسب» بخط 72 نقطة وشريط سفلي كحلي 85 بمرسام برتقالي، وثلاثية الرموز (مربع ذكر، دائرة أنثى، خط زواج أفقي) تظهر معنونة بخطوط قائد. [design v2: lowerThird · leaderLine]",
+      "animationNotes": "نفس طقس افتتاح الفصل الأول (اتساق الهوية): مسح 12 إطاراً، هبوط العنوان، انزلاق الشريط 300 مللي ثانية.",
+      "onScreenText": { "ar": "الفصل الثاني: شجرة النسب", "terms": ["Arbre généalogique"] },
+      "voiceover": { "ar": "ننتقل الآن إلى الأداة المنهجية: شجرة النسب (Arbre généalogique) تكشف كيف تنتقل الصفات.", "words": 11 },
+      "assets": [
+        { "type": "component", "ref": "LowerThird" },
+        { "type": "component", "ref": "DiagramLabel" }
+      ],
+      "transitions": { "in": "slide", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "اتساق طقس افتتاح الفصول يعمّق هوية القناة — التلميذ يتعرف البنية قبل سماعها"
+    },
+    {
+      "id": "S11", "type": "process", "plan": 4, "engine": "remotion",
+      "start": 55.5, "duration": 5.5, "chapter": "C2",
+      "title": "بناء الشجرة خطوة بخطوة",
+      "visualDescription": "مسطرة أجيال كحلية 85 أفقية بثلاثة صفوف؛ مربع ذكر كريمي ودائرة أنثى كريمية يتصلان بخط زواج أبيض 30٪، ثم خطوط نزول عمودية تفرّخ رموز الجيل الثاني — العقد تتوالى بفارق 6 إطارات. [design v2: flowArrow]",
+      "animationNotes": "الرموز تُبنى بتسلسل منطقي (زواج ← نزول ← أبناء)، كل عنصر ينزلق من فوق بـ ease-out-expo ويتوقف بدقة.",
+      "onScreenText": { "ar": "الرموز: مربع ذكر · دائرة أنثى", "terms": [] },
+      "voiceover": { "ar": "كل رمز له معنى: الذكر مربع، والأنثى دائرة، والزواج خط أفقي.", "words": 11 },
+      "assets": [
+        { "type": "component", "ref": "KineticText" },
+        { "type": "component", "ref": "SmartArrow" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "بناء الشجرة أمام عين التلميذ أفضل من عرضها جاهزة — مهارة الرسم مطلوبة في الامتحان"
+    },
+    {
+      "id": "S12", "type": "diagram", "plan": 4, "engine": "remotion",
+      "start": 61.0, "duration": 5.5, "chapter": "C2",
+      "title": "تتبع صفة عبر الأجيال",
+      "visualDescription": "الشجرة نفسها تُلوَّن حياً: الأفراد ظاهري الصفة بعقد برتقالية 100 ممتلئة، والناقلون الصامتون بحدود كريمية متقطعة؛ سهم ذكي برتقالي 100 يرسم مسار انتقال الصفة من الجدّ إلى أحد الأحفاد مع تعليق استنتاج. [design v2: flowArrow · leaderLine]",
+      "animationNotes": "التلوين يتقدم جيلاً بعد جيل (فارق 6 إطارات)، السهم الذكي يرسم مساره 400 مللي ثانية ويومض عند كل عقدة يمر بها.",
+      "onScreenText": { "ar": "من ظهرت عنده الصفة؟ ومن حملها؟", "terms": [] },
+      "voiceover": { "ar": "نتتبع الصفة عبر الأجيال: من ظهرت عنده ومن حملها صامتة؟", "words": 10 },
+      "assets": [
+        { "type": "component", "ref": "SmartArrow" },
+        { "type": "component", "ref": "DiagramLabel" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F05"],
+      "reviewStatus": "approved",
+      "rationale": "التلوين التدريجي يحوّل الشجرة الثابتة إلى تحليل حي — جوهر منهجية السؤال البكتوري"
+    },
+    {
+      "id": "S13", "type": "3d", "plan": 4, "engine": "blender",
+      "start": 66.5, "duration": 6.0, "chapter": "C2",
+      "title": "داخل الحمض النووي — لقطة ثلاثية الأبعاد",
+      "visualDescription": "مشهد Blender الوحيد بمظهر رندرات المجهر: شريط مزدوج ملتف متوهج (كريمي يتحدر إلى برتقالي 30) بأعمدة قواعد متصلة وعقد مضيئة برتقالية 100، عمق ميدان f/2.4 بؤرة على لفة واحدة، جزيئات بوكيه عائمة وضباب حجمي كحلي خافت — كله داخل لوحة العلامة. [design v2: dnaHelix]",
+      "animationNotes": "دوران بطيء للكاميرا حول المحور (≤ 110٪ تكبير)، النبض الضوئي للعقد بتردد هادئ، بوكيه يطفو ببطء — ease-out-expo في حركة الدخول.",
+      "onScreenText": { "ar": "اللولب المزدوج — ADN", "terms": ["ADN"] },
+      "voiceover": { "ar": "لقطة ثلاثية الأبعاد: الشريط المزدوج للحمض النووي يلتف مثل سلم حلزوني.", "words": 11 },
+      "assets": [
+        { "type": "model", "ref": "dna_double_helix" },
+        { "type": "icon", "ref": "dna" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F02"],
+      "reviewStatus": "approved",
+      "rationale": "اللقطة الثلاثية الأبعاد الوحيدة للفيديو: التوهج والشفافية وعمق الميدان تخدم الإبهار العلمي عند ذروة الفصل"
+    },
+    {
+      "id": "S14", "type": "formula", "plan": 4, "engine": "remotion",
+      "start": 72.5, "duration": 6.0, "chapter": "C2",
+      "title": "الصيغة الصبغية 2n = 46",
+      "visualDescription": "بطاقة معادلة كحلية 85 بإطار كحلي 65: 2n = 46 بخط ضخم أبيض، وتحتها تفكيك عددي 23 + 23 بأرقام برتقالية 60 تتبدل بفارق 6 إطارات بين الزوج الجسدي والزوج الجنسي. [design v2: scoreCard كقالب بطاقة]",
+      "animationNotes": "المعادلة تستقر أولاً بـ ease-out-expo ثم التفكيك يتكشف، الرقمان 23 يتبادلان التوهج برتقالي 60 بهدوء.",
+      "onScreenText": { "ar": "2n = 46", "terms": ["Formule chromosomique"] },
+      "voiceover": { "ar": "النتيجة: 46 كروموسوماً في كل خلية جسدية، أي 23 زوجاً بالضبط.", "words": 11 },
+      "assets": [
+        { "type": "component", "ref": "FormulaCard" },
+        { "type": "component", "ref": "CounterStat" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F01", "F03"],
+      "reviewStatus": "approved",
+      "rationale": "الصيغة الصبغية عمود التحليل البكتوري — تثبيتها بصرياً وعددياً معاً"
+    },
+    {
+      "id": "S15", "type": "process", "plan": 4, "engine": "remotion",
+      "start": 78.5, "duration": 6.0, "chapter": "C2",
+      "title": "عندما يختل العدد — التثلث الصبغي 21",
+      "visualDescription": "كارْيوتيب مصغر يُعدّ حياً (22 زوجاً كريمية بعقد برتقالية) حتى الزوج 21: ثلاث نسخ بدل نسختين تبرز داخل مربع تنبيه برتقالي 100 بنص كحلي «47 كروموسوماً» — العدّ يتوقف بصرياً عند الاختلال. [design v2: microscope · CalloutBadge]",
+      "animationNotes": "أزواج الكارْيوتيب تستقر بسرعة (فارق 3 إطارات)، الزوج 21 ينتظر ثم يبرز بتكبير ≤ 110٪ ومربع التنبيه ينبض نبضة واحدة.",
+      "onScreenText": { "ar": "التثلث الصبغي 21: ثلاث نسخ", "terms": ["Trisomie 21"] },
+      "voiceover": { "ar": "أحياناً يختل العدد: نسخة زائدة في الزوج 21 تعطي التثلث الصبغي 21.", "words": 12 },
+      "assets": [
+        { "type": "component", "ref": "CalloutBadge" },
+        { "type": "component", "ref": "CounterStat" },
+        { "type": "icon", "ref": "chromosome" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F04"],
+      "reviewStatus": "approved",
+      "rationale": "الاختلال الصبغي يُبنى على القاعدة السليمة — الفهم قبل الحفظ في حالات الامتحان النموذجية"
+    },
+    {
+      "id": "S16", "type": "comparison", "plan": 4, "engine": "remotion",
+      "start": 84.5, "duration": 5.5, "chapter": "C2",
+      "title": "زوج متماثل أم مختلف؟",
+      "visualDescription": "انقسام عمودي للشاشة بخط أبيض 30٪: يمين زوج جسدي متماثل (كروموسومان كريميان بطولين متساويين بعقدتين برتقاليتين متقابلتين)، يسار الزوج الجنسي XY مختلف الشكل والطول؛ بطاقة استنتاج سفلية كحلية 85. [design v2: leaderLine]",
+      "animationNotes": "الجانبان يظهران بفارق 6 إطارات، خطوط القائد تكمل التسمية، بطاقة الاستنتاج تنزلق من الأسفل 300 مللي ثانية.",
+      "onScreenText": { "ar": "زوج متماثل ↔ زوج XY", "terms": ["Chromosomes homologues"] },
+      "voiceover": { "ar": "مقارنة سريعة: زوج متماثل أم مختلف؟ هذا سؤال كل تحليل وراثي.", "words": 11 },
+      "assets": [
+        { "type": "component", "ref": "ComparisonSplit" },
+        { "type": "component", "ref": "DiagramLabel" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F03"],
+      "reviewStatus": "approved",
+      "rationale": "التمييز متماثل/مختلف هو مفتاح قراءة الكارْيوتيب وسؤال متكرر في الفروض"
+    },
+    {
+      "id": "S17", "type": "summary", "plan": 5, "engine": "remotion",
+      "start": 90.0, "duration": 6.0, "chapter": "C2",
+      "title": "البطاقة المرجعية",
+      "visualDescription": "لوحة 05 — بطاقة بيضاء بزوايا 16 نقطة على كحلي 100 (قالب بطاقة النتيجة): عنوان «ما ينبغي حفظه» كحلي، وثلاث نقاط مرقمة بعقد برتقالية 100 ممتلئة بنص كحلي: الكروموسوم يحمل الجينات، الجين يرمز للصفة، والكارْيوتيب يبين العدد والشكل. [design v2: scoreCard]",
+      "animationNotes": "البطاقة تنزلق مرة واحدة بـ ease-out-expo ثم النقاط الثلاث تظهر بفارق 6 إطارات — الهدوء قبل الخاتمة.",
+      "onScreenText": { "ar": "ما ينبغي حفظه", "terms": [] },
+      "voiceover": { "ar": "الخلاصة في بطاقة: الكروموسوم يحمل الجينات، والجين يرمز للصفة.", "words": 9 },
+      "assets": [
+        { "type": "component", "ref": "SummaryMap" },
+        { "type": "icon", "ref": "check-circle" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "قالب بطاقة النتيجة يحوّل الملخص إلى مرجع بصري قابل للتصوير والحفظ"
+    },
+    {
+      "id": "S18", "type": "summary", "plan": 5, "engine": "remotion",
+      "start": 96.0, "duration": 5.5, "chapter": "C2",
+      "title": "الأرقام المفتاحية",
+      "visualDescription": "ثلاث خلايا بطاقة كحلية 85 بأرقام ضخمة برتقالية 60: «46» كروموسوماً، «23» زوجاً، «متران» من ADN — الأرقام تظهر بفارق 6 إطارات ثم تتثبت مع نبضة توهج واحدة عند الاستقرار. [design v2: scoreCard · CounterStat]",
+      "animationNotes": "عدّادات قصيرة تتوقف عند القيم النهائية، توهج برتقالي 30 خلف الرقم النشط يتناوب بهدوء — بلا ارتداد.",
+      "onScreenText": { "ar": "46 · 23 · 2م", "terms": [] },
+      "voiceover": { "ar": "الأرقام المفتاحية: 46 كروموسوماً، 23 زوجاً، ومتران من ADN.", "words": 9 },
+      "assets": [
+        { "type": "component", "ref": "CounterStat" },
+        { "type": "component", "ref": "ChapterCard" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F01", "F02", "F03"],
+      "reviewStatus": "approved",
+      "rationale": "الأرقام الثلاثة هي عصب أسئلة الاختيار من متعدد — تثبيتها بصرياً يرفع نسبة الاسترجاع"
+    },
+    {
+      "id": "S19", "type": "summary", "plan": 5, "engine": "remotion",
+      "start": 101.5, "duration": 4.5, "chapter": "C2",
+      "title": "منهجية التحليل",
+      "visualDescription": "شريط أفقي بأربع خطوات متصلة بأسهم برتقالية 30: راقب (عين) ← عدّ (كروموسوم) ← رتب (شجرة النسب) ← استنتج (مصباح) — أيقونات خطية برتقالية 60 فوق كلمات كريمية. [design v2: flowArrow]",
+      "animationNotes": "الخطوات تُرسم تباعاً بفارق 6 إطارات والأسهم ترسم نفسها 400 مللي ثانية لكل انتقال.",
+      "onScreenText": { "ar": "راقب · عدّ · رتب · استنتج", "terms": [] },
+      "voiceover": { "ar": "منهجية الدرس: راقب، عدّ، رتب، ثم استنتج.", "words": 7 },
+      "assets": [
+        { "type": "component", "ref": "SmartArrow" },
+        { "type": "component", "ref": "KineticText" },
+        { "type": "icon", "ref": "eye" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": ["F05"],
+      "reviewStatus": "approved",
+      "rationale": "المنهجية الرباعية تعطي التلميذ إجراء ثابتاً أمام أي وثيقة وراثية في الامتحان"
+    },
+    {
+      "id": "S20", "type": "summary", "plan": 5, "engine": "remotion",
+      "start": 106.0, "duration": 4.0, "chapter": "C2",
+      "title": "بطاقة النجاح",
+      "visualDescription": "بطاقة بيضاء صغيرة تنزلق: كأس برتقالي 60 فوق درجة «16/20» بأرقام برتقالية 60، وسطر «تمرينك المرافق جاهز» كحلي — الإشارة إلى التقييم المرافق خارج الفيديو. [design v2: scoreCard]",
+      "animationNotes": "هبوط البطاقة بـ ease-out-expo، الكأس يلمع بومضة واحدة، الدرجة تظهر بعد استقرار البطاقة بفارق 6 إطارات.",
+      "onScreenText": { "ar": "التمرين المرافق بانتظارك", "terms": [] },
+      "voiceover": { "ar": "التمرين المرافق بانتظارك: بطاقة النجاح لك.", "words": 6 },
+      "assets": [
+        { "type": "component", "ref": "EndCard" },
+        { "type": "icon", "ref": "target" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "جسر بصري نحو التمرين المرافق — التقييم خارج الفيديو وفق صيغة brand-standard"
+    },
+    {
+      "id": "S21", "type": "outro", "plan": 6, "engine": "remotion",
+      "start": 110.0, "duration": 5.5, "chapter": null,
+      "title": "الخاتمة والدعوة للاشتراك",
+      "visualDescription": "لوحة 06 — عودة كحلية 100 سوية: الشعار الأبيض الكامل مع تذكير «الرابعة علوم تجريبية · محور الوراثة»، المعلمة أو التميمة بجانب الزر الوحيد: «اشترك» برتقالي 100 ممتلئ بنص كحلي 100 — لا زر آخر على الشاشة. [design v2: ctaPill · characters|mascot]",
+      "animationNotes": "الشعار يظهر أولاً بهالة برتقالية هادئة، الزر ينمو من 95٪ إلى 100٪ بـ ease-out-expo مع نبضة واحدة عند الاستقرار.",
+      "onScreenText": { "ar": "اشترك في EDUAI Learning", "terms": [] },
+      "voiceover": { "ar": "نلقاك في الدرس القادم، واشترك في EDUAI Learning لتفوتك أي حصة.", "words": 11 },
+      "assets": [
+        { "type": "component", "ref": "EndCard" },
+        { "type": "icon", "ref": "graduation-cap" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "زر الاشتراك الوحيد في الفيديو كله — وضوح الدعوة دون تشتيت"
+    },
+    {
+      "id": "S22", "type": "outro", "plan": 6, "engine": "remotion",
+      "start": 115.5, "duration": 4.5, "chapter": null,
+      "title": "شارة النهاية",
+      "visualDescription": "شريط سفلي كحلي 100 (ارتفاع ≤ 12٪ من الشاشة): شعار مصغر أبيض يساراً، خط عربي «علوم الحياة والأرض» كريمي في الوسط، أيقونات المنصات (يوتيوب، جوال، PDF) بخطوط كريمية 2 نقطة يميناً مع العنوان eduai.learning — تلاشٍ نظيف. [design v2: footerBand]",
+      "animationNotes": "الشريط ينزلق من الأسفل 300 مللي ثانية، العناصر تظهر بفارق 6 إطارات، ثم تلاشٍ متقاطع نظيف إلى الأسود.",
+      "onScreenText": { "ar": "علوم الحياة والأرض · eduai.learning", "terms": [] },
+      "voiceover": { "ar": "علوم الحياة والأرض — مع EDUAI Learning، النجاح رفيقك.", "words": 8 },
+      "assets": [
+        { "type": "component", "ref": "EndCard" }
+      ],
+      "transitions": { "in": "slide", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "شريط الختام يطابق هوية القناة على يوتيوب ويغلق الفيديو بتوقيع موحد"
+    }
+  ]
+}

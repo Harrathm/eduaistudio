@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#0C1D36"/>
+      <stop offset="1" stop-color="#070F1D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#00D1FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00D1FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.12" cy="0.9" r="0.6">
+      <stop offset="0" stop-color="#3DDC97" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#3DDC97" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <rect width="1200" height="675" fill="url(#glow2)"/>
+  <g stroke="rgba(0,209,255,0.05)" stroke-width="1.5">
+    <line x1="0" y1="0" x2="0" y2="675"/>
+<line x1="96" y1="0" x2="96" y2="675"/>
+<line x1="192" y1="0" x2="192" y2="675"/>
+<line x1="288" y1="0" x2="288" y2="675"/>
+<line x1="384" y1="0" x2="384" y2="675"/>
+<line x1="480" y1="0" x2="480" y2="675"/>
+<line x1="576" y1="0" x2="576" y2="675"/>
+<line x1="672" y1="0" x2="672" y2="675"/>
+<line x1="768" y1="0" x2="768" y2="675"/>
+<line x1="864" y1="0" x2="864" y2="675"/>
+<line x1="960" y1="0" x2="960" y2="675"/>
+<line x1="1056" y1="0" x2="1056" y2="675"/>
+<line x1="1152" y1="0" x2="1152" y2="675"/>
+    <line x1="0" y1="0" x2="1200" y2="0"/>
+<line x1="0" y1="96" x2="1200" y2="96"/>
+<line x1="0" y1="192" x2="1200" y2="192"/>
+<line x1="0" y1="288" x2="1200" y2="288"/>
+<line x1="0" y1="384" x2="1200" y2="384"/>
+<line x1="0" y1="480" x2="1200" y2="480"/>
+<line x1="0" y1="576" x2="1200" y2="576"/>
+<line x1="0" y1="672" x2="1200" y2="672"/>
+  </g>
+
+  <!-- شارة المنهاج أعلى اليمين -->
+  <g direction="rtl">
+    <rect x="764" y="52" width="340" height="56.7" rx="14"
+          fill="#00D1FF" opacity="0.92"/>
+    <text x="934" y="91.15" text-anchor="middle"
+          font-family="Cairo, Tajawal, sans-serif" font-weight="700"
+          font-size="27" fill="#04121F"
+          direction="rtl">SVT • 4ème Sc. Exp</text>
+  </g>
+
+  <!-- العنوان: RTL مع anchor=start — البداية من اليمين والامتداد يساراً -->
+  <text x="1128" y="255.16" text-anchor="start" direction="rtl"
+        font-family="Cairo, Tajawal, sans-serif" font-weight="800"
+        font-size="66" fill="#F4F8FF"
+        stroke="#00000030" stroke-width="1"><tspan x="1128" dy="0">المناعة: الذات</tspan><tspan x="1128" dy="82.5">واللاذات (Immunité :</tspan><tspan x="1128" dy="82.5">soi et non soi)</tspan></text>
+
+  <!-- خط سفلي متدرج تحت آخر سطر -->
+  <rect x="648" y="443.26" width="480" height="8" rx="4"
+        fill="#00D1FF"/>
+
+  <!-- نقطة الجذب -->
+  <text x="1128" y="516.26"
+        text-anchor="start" direction="rtl"
+        font-family="Tajawal, sans-serif" font-weight="500"
+        font-size="33" fill="#C3D3E8">85% من الأفراد ‪Rh+‬</text>
+</svg>

@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-nerveux-arc-reflexe",
+  "title": {
+    "fr": "Arc réflexe myotatique — moelle, voie sensitive (Ia) et voie motrice",
+    "ar": "قوس المنعكس العضلي — النخاع والمسار الحسي والمسار المحرك"
+  },
+  "domain": "svt",
+  "chapter": "reflexe-myotatique",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — reflexe myotatique",
+  "tags": [
+    "reflexe-myotatique",
+    "moelle-epiniere",
+    "fuseau-neuromusculaire",
+    "corne-dorsale",
+    "corne-ventrale"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/neuro.py",
+    "function": "build_spinal_reflex_arc",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "arc-reflexe-myotatique.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "reflexe-myotatique",
+      "roles": [
+        "le circuit complet du réflexe rotulien (ch.2 du thème 4)"
+      ]
+    },
+    {
+      "video": "tissu-nerveux",
+      "roles": [
+        "organisation de la moelle : substance grise/blanche"
+      ]
+    },
+    {
+      "video": "integration-nerveuse",
+      "roles": [
+        "monosynaptique vs polysynaptique — le point de synapse"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, ch.12 Nervous Tissue",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "reflexe-myotatique",
+    "harvested": "2026-12-02"
+  },
+  "notes": "الفراشة الرمادية داخل المادة البيضاء، المسار الحسي سماوي والمحرك كهرماني والمشبك المركزي مرجاني متوهج — حلقة مغلقّة كما في مخطط الكتاب. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 2 : Le réflexe myotatique، ص 174-207"
+}

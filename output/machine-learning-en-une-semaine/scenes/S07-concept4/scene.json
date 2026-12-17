@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S07",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "engine": "remotion",
+  "title": "Jour 3 — Classification et le plus proche voisin",
+  "durationSeconds": 35,
+  "durationFrames": 1050,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/machine-learning-en-une-semaine/S07_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S07-concept ../../output/machine-learning-en-une-semaine/render/scenes/S07.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S07-concept ../../output/machine-learning-en-une-semaine/render/scenes/S07.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S07.mp4",
+  "assetsUsed": [
+    "check-circle"
+  ],
+  "componentsUsed": [
+    "ComparisonSplit",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "Comparaison visuelle binaire avec vote des k voisins : ComparisonSplit + SmartArrow suffisent, pas de 3D.",
+  "engineSpecific": {
+    "compositionId": "S07-concept"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "schemas/social-export.schema.json",
+  "lessonSlug": "la-meiose-capsule-fr",
+  "source": "master\\la-meiose-capsule-fr_youtube-1080p.mp4",
+  "exports": {
+    "youtube": "social\\la-meiose-capsule-fr_youtube.mp4",
+    "facebook": "social\\la-meiose-capsule-fr_facebook.mp4",
+    "reels": "social\\la-meiose-capsule-fr_reels.mp4",
+    "tiktok": "social\\la-meiose-capsule-fr_tiktok.mp4"
+  },
+  "thumbnails": "شغّل engines/social-export/thumbnails.py لتوليد المصغرات",
+  "status": "exported"
+}

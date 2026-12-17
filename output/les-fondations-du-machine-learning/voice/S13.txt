@@ -1,0 +1,1 @@
+C'est la fin de ce premier module. Abonne-toi à EDUAI Learning et partage la vidéo avec ta section. La suite aborde les algorithmes concrets : régression, classification, clustering, réseaux de neurones. Garde une question en tête : face à un nouvel exemple, de quel côté de la frontière le modèle va-t-il le placer ?

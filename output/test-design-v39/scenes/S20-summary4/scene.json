@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S20",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Synthèse — transition vers CTA",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S20_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s20-summary ../../output/test-design-v39/render/scenes/S20.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s20-summary ../../output/test-design-v39/render/scenes/S20.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S20.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [],
+  "status": "draft",
+  "notes": "Teste la transition de synthèse vers l'écran de fin CTA.",
+  "inputHash": "fab6d4fcc7aeabb6",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s20-summary"
+  }
+}

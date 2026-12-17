@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "engine": "remotion",
+  "title": "Tissu interstitiel : les cellules de Leydig",
+  "durationSeconds": 24.0,
+  "durationFrames": 720,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/appareil-reproducteur-homme/S08_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s08-concept ../../output/appareil-reproducteur-homme/scenes/S08-concept/preview.mp4 --frames=0-90 --scale=0.5 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s08-concept ../../output/appareil-reproducteur-homme/render/scenes/S08.mp4 --codec=h264 --crf=18 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [
+    "hormone"
+  ],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SmartArrow",
+    "Icon",
+    "SceneShell",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Comparaison de deux compartiments et compteur chiffré : Remotion (CounterStat) sans besoin de mouvement scientifique fin.",
+  "inputHash": "580e9d5b5812d29d",
+  "engineSpecific": {
+    "compositionId": "appareil-reproducteur-homme-s08-concept"
+  }
+}

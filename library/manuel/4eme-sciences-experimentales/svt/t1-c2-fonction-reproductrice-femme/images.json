@@ -1,0 +1,546 @@
+{
+  "chapter": "t1-c2-fonction-reproductrice-femme",
+  "count": 30,
+  "images": [
+    {
+      "id": "p028-0124-schema",
+      "file": "images/p028-0124-schema.jpg",
+      "page": 28,
+      "pages": [
+        28
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Coupe de l'appareil génital féminin en coloré",
+        "ar": "مقطع الجهاز التناسلي الأنثوي ملوناً"
+      },
+      "size": [
+        407,
+        390
+      ]
+    },
+    {
+      "id": "p028-0125-schema",
+      "file": "images/p028-0125-schema.jpg",
+      "page": 28,
+      "pages": [
+        28
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Appareil génital féminin avec légendes numérotées",
+        "ar": "الجهاز التناسلي الأنثوي مع شرائح مرقمة"
+      },
+      "size": [
+        359,
+        410
+      ]
+    },
+    {
+      "id": "p029-0114-schema",
+      "file": "images/p029-0114-schema.jpg",
+      "page": 29,
+      "pages": [
+        29
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Coupe d'un follicule ovarien mûr (dessin)",
+        "ar": "مقطع من جريب مبيضي ناضج (رسم)"
+      },
+      "size": [
+        317,
+        322
+      ]
+    },
+    {
+      "id": "p029-0131-schema",
+      "file": "images/p029-0131-schema.jpg",
+      "page": 29,
+      "pages": [
+        29
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Ovule entouré de cellules folliculaires (dessin)",
+        "ar": "بييضة محاطة بخلايا جريبية (رسم)"
+      },
+      "size": [
+        670,
+        372
+      ]
+    },
+    {
+      "id": "p029-0130-micrographie",
+      "file": "images/p029-0130-micrographie.jpg",
+      "page": 29,
+      "pages": [
+        29
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Ovocyte fécondé au microscope, embryon",
+        "ar": "بويضة ملقحة تحت المجهر، جنين"
+      },
+      "size": [
+        307,
+        303
+      ]
+    },
+    {
+      "id": "p029-0129-photo",
+      "file": "images/p029-0129-photo.jpg",
+      "page": 29,
+      "pages": [
+        29
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Fécondation in vitro : spermatozoïde et ovule",
+        "ar": "إلقاح في المختبر: نطافة وبييضة"
+      },
+      "size": [
+        619,
+        428
+      ]
+    },
+    {
+      "id": "p030-0136-schema",
+      "file": "images/p030-0136-schema.jpg",
+      "page": 30,
+      "pages": [
+        30
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Coupe d'ovaire : follicules à différents stades",
+        "ar": "مقطع مبيض: جريبات بمراحل مختلفة"
+      },
+      "size": [
+        333,
+        315
+      ]
+    },
+    {
+      "id": "p030-0135-micrographie",
+      "file": "images/p030-0135-micrographie.jpg",
+      "page": 30,
+      "pages": [
+        30
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Coupe d'ovaire avec corps jaune",
+        "ar": "مقطع مبيض مع الجسم الأصفر"
+      },
+      "size": [
+        416,
+        224
+      ]
+    },
+    {
+      "id": "p031-0140-schema",
+      "file": "images/p031-0140-schema.jpg",
+      "page": 31,
+      "pages": [
+        31
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de clonage / transfert de noyau (protocole)",
+        "ar": "مخطط للنسخ/نقل النواة (بروتوكول)"
+      },
+      "size": [
+        928,
+        1297
+      ]
+    },
+    {
+      "id": "p032-0144-schema",
+      "file": "images/p032-0144-schema.jpg",
+      "page": 32,
+      "pages": [
+        32
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Étapes de développement folliculaire dans l'ovaire",
+        "ar": "مراحل تطور الجريب في المبيض"
+      },
+      "size": [
+        557,
+        771
+      ]
+    },
+    {
+      "id": "p033-0149-schema",
+      "file": "images/p033-0149-schema.jpg",
+      "page": 33,
+      "pages": [
+        33
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure interne d'un follicule ovarien annotée",
+        "ar": "بنية داخلية للجريب المبيضي مع تعليقات"
+      },
+      "size": [
+        250,
+        259
+      ]
+    },
+    {
+      "id": "p033-0148-photo",
+      "file": "images/p033-0148-photo.jpg",
+      "page": 33,
+      "pages": [
+        33
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Coupe d'ovaire montrant follicules et corps jaune",
+        "ar": "مقطع لمبيض يظهر به الجريبان والجسم الأصفر"
+      },
+      "size": [
+        489,
+        338
+      ]
+    },
+    {
+      "id": "p034-0153-schema",
+      "file": "images/p034-0153-schema.jpg",
+      "page": 34,
+      "pages": [
+        34
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Évolution du follicule et du corps jaune au cours du cycle",
+        "ar": "تطور الجريب والجسم الأصفر خلال الدورة"
+      },
+      "size": [
+        944,
+        382
+      ]
+    },
+    {
+      "id": "p035-0157-schema",
+      "file": "images/p035-0157-schema.jpg",
+      "page": 35,
+      "pages": [
+        35
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Cycle ovarien : répartition des phases utérines et ovariennes",
+        "ar": "دورة مبيضية: توزيع المراحل الرحمية والمبيضية"
+      },
+      "size": [
+        645,
+        496
+      ]
+    },
+    {
+      "id": "p035-0158-schema",
+      "file": "images/p035-0158-schema.jpg",
+      "page": 35,
+      "pages": [
+        35
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Modifications de la muqueuse utérine durant le cycle",
+        "ar": "تعديلات بطانة الرحم خلال الدورة"
+      },
+      "size": [
+        586,
+        269
+      ]
+    },
+    {
+      "id": "p036-0162-micrographie",
+      "file": "images/p036-0162-micrographie.jpg",
+      "page": 36,
+      "pages": [
+        36
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Surface de l'endomètre au microscope électronique",
+        "ar": "سطح بطانة الرحم بالمجهر الإلكتروني"
+      },
+      "size": [
+        228,
+        207
+      ]
+    },
+    {
+      "id": "p036-0163-micrographie",
+      "file": "images/p036-0163-micrographie.jpg",
+      "page": 36,
+      "pages": [
+        36
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Fibres et structures de l'endomètre en MEB",
+        "ar": "ألياف وهياكل بطانة الرحم بالمجهر الإلكتروني الماسح"
+      },
+      "size": [
+        223,
+        207
+      ]
+    },
+    {
+      "id": "p036-0164-micrographie",
+      "file": "images/p036-0164-micrographie.jpg",
+      "page": 36,
+      "pages": [
+        36
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Architecture cellulaire de la muqueuse utérine en MEB",
+        "ar": "البنية الخلوية لبطانة الرحم بالمجهر الإلكتروني الماسح"
+      },
+      "size": [
+        218,
+        207
+      ]
+    },
+    {
+      "id": "p038-0171-schema",
+      "file": "images/p038-0171-schema.jpg",
+      "page": 38,
+      "pages": [
+        38
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Variations hormonales, utérines et thermiques du cycle",
+        "ar": "التغيرات الهرمونية والرحمية والحرارية للدورة"
+      },
+      "size": [
+        894,
+        1224
+      ]
+    },
+    {
+      "id": "p040-0182-graphique",
+      "file": "images/p040-0182-graphique.jpg",
+      "page": 40,
+      "pages": [
+        40
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Pics hormonaux et phases du cycle menstruel",
+        "ar": "الذروات الهرمونية وأطوار الدورة الشهرية"
+      },
+      "size": [
+        944,
+        616
+      ]
+    },
+    {
+      "id": "p041-0187-schema",
+      "file": "images/p041-0187-schema.jpg",
+      "page": 41,
+      "pages": [
+        41
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Développement folliculaire et phases du cycle ovarien",
+        "ar": "تطور الجريب وأطوار الدورة المبيضية"
+      },
+      "size": [
+        829,
+        342
+      ]
+    },
+    {
+      "id": "p041-0186-graphique",
+      "file": "images/p041-0186-graphique.jpg",
+      "page": 41,
+      "pages": [
+        41
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Variations de LH et FSH au cours du cycle",
+        "ar": "التغيرات في الهرمون الملوتني والمنبه للجريب خلال الدورة"
+      },
+      "size": [
+        939,
+        480
+      ]
+    },
+    {
+      "id": "p042-0191-graphique",
+      "file": "images/p042-0191-graphique.jpg",
+      "page": 42,
+      "pages": [
+        42
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Pics d'ovulation et température corporelle cyclique",
+        "ar": "ذروات الإباضة والحرارة الجسدية الدورية"
+      },
+      "size": [
+        635,
+        347
+      ]
+    },
+    {
+      "id": "p042-0192-graphique",
+      "file": "images/p042-0192-graphique.jpg",
+      "page": 42,
+      "pages": [
+        42
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Variations hormonales ovariennes et hypophysaires",
+        "ar": "التغيرات الهرمونية المبيضية والنخامية"
+      },
+      "size": [
+        892,
+        599
+      ]
+    },
+    {
+      "id": "p043-0196-graphique",
+      "file": "images/p043-0196-graphique.jpg",
+      "page": 43,
+      "pages": [
+        43
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Taux hormonaux après injections expérimentales",
+        "ar": "مستويات الهرمونات بعد حقن تجريبية"
+      },
+      "size": [
+        343,
+        465
+      ]
+    },
+    {
+      "id": "p050-0218-schema",
+      "file": "images/p050-0218-schema.jpg",
+      "page": 50,
+      "pages": [
+        50
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Régulation hormonale du cycle et phase lutéale",
+        "ar": "التنظيم الهرموني للدورة والطور الأصفر"
+      },
+      "size": [
+        942,
+        910
+      ]
+    },
+    {
+      "id": "p052-0225-graphique",
+      "file": "images/p052-0225-graphique.jpg",
+      "page": 52,
+      "pages": [
+        52
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Enregistrements hormonaux comparés mâle et femelle",
+        "ar": "تسجيلات هرمونية مقارنة بين الذكر والأنثى"
+      },
+      "size": [
+        649,
+        354
+      ]
+    },
+    {
+      "id": "p056-0240-graphique",
+      "file": "images/p056-0240-graphique.jpg",
+      "page": 56,
+      "pages": [
+        56
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Variations de LH, FSH et progestérone chez la femelle",
+        "ar": "التغيرات في الهرمون الملوتني والمنبه للجريب والبروجسترون عند الأنثى"
+      },
+      "size": [
+        476,
+        475
+      ]
+    },
+    {
+      "id": "p056-0241-graphique",
+      "file": "images/p056-0241-graphique.jpg",
+      "page": 56,
+      "pages": [
+        56
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Effet d'un implant et d'une injection sur les hormones",
+        "ar": "تأثير زرع وحقنة على الهرمونات"
+      },
+      "size": [
+        371,
+        292
+      ]
+    },
+    {
+      "id": "p056-0242-graphique",
+      "file": "images/p056-0242-graphique.jpg",
+      "page": 56,
+      "pages": [
+        56
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbes hormonales (LH, œstrogènes) au cours d'un cycle",
+        "ar": "المنحنيات الهرمونية (الهرمون الملوتني، الأستروجينات) خلال دورة"
+      },
+      "size": [
+        374,
+        325
+      ]
+    }
+  ]
+}

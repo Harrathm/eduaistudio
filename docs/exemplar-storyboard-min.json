@@ -1,0 +1,192 @@
+{
+ "$comment": "EXEMPLAIRE COMPACT v3.6 — 4 scènes extraites du storyboard de référence (examples/fonction-reproductrice-homme) pour montrer la FORME exacte attendue sans charger les 30KB de l'exemple complet. Les champs sont identiques à schemas/storyboard.schema.json. Pour la qualité rédactionnelle complète, lire l'exemple complet seulement en cas de doute.",
+ "$schema": "schemas/storyboard.schema.json",
+ "slug": "fonction-reproductrice-homme",
+ "format": null,
+ "voiceoverLanguage": "ar",
+ "totalDuration": 387.0,
+ "voiceoverWordsTotal": 787,
+ "chapters": [
+  {
+   "id": "C2",
+   "title": "بنية الجهاز التناسلي الرجالي",
+   "domain": "anatomy"
+  },
+  {
+   "id": "C3",
+   "title": "تكوّن النطائف والمني",
+   "domain": "genetics"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "type": "intro",
+   "engine": "remotion",
+   "start": 0.0,
+   "duration": 10.5,
+   "chapter": null,
+   "title": "افتتاحية مدهشة",
+   "visualDescription": "خلفية المختبر الهادئة، عنوان الدرس يهبط بارتداد خفيف، ثم عدّاد متصاعد عملاق يتوقف عند 100 مليون مع توهج أخضر زهادي وأيقونة نطفة نابضة بجانبه.",
+   "animationNotes": "AnimatedTitle بارتداد spring ثم CounterStat بعد 40 إطاراً؛ أيقونة sperm تنبض بتوهج secondary؛ تلاشي نظيف في النهاية.",
+   "onScreenText": {
+    "ar": "100,000,000+ نطفة يومياً",
+    "terms": [
+     "Spermatozoïdes"
+    ]
+   },
+   "voiceover": {
+    "ar": "هل تعلم أن جسم الرجل البالغ ينتج يومياً أكثر من مئة مليون نطفة؟ كيف يحدث هذا؟ تابع معي لتكتشف.",
+    "words": 19
+   },
+   "assets": [
+    {
+     "type": "icon",
+     "ref": "sperm"
+    },
+    {
+     "type": "component",
+     "ref": "AnimatedTitle"
+    },
+    {
+     "type": "component",
+     "ref": "CounterStat"
+    }
+   ],
+   "transitions": {
+    "in": "fade",
+    "out": "fade"
+   },
+   "factsUsed": [
+    "F01"
+   ],
+   "reviewStatus": "approved",
+   "rationale": "عدّاد متصاعد يعطي صدمة رقمية تفتح فضول التلميذ في أول عشر ثوانٍ"
+  },
+  {
+   "id": "S04",
+   "type": "diagram",
+   "engine": "remotion",
+   "start": 70.5,
+   "duration": 43.5,
+   "chapter": "C2",
+   "title": "التشريح الكامل للجهاز التناسلي",
+   "visualDescription": "مخطط تشريحي كامل للجهاز التناسلي الرجالي بأشكال SVG مبسطة، تسميات موصولة تظهر تباعاً: الخصيتان، كيس الصفن، البربخ، القناة الدافقة، الحويصلات المنوية، الموثة، الإحليل، القضيب. سهم واحد يرسم مسار النطائف من الإنتاج إلى الخروج.",
+   "animationNotes": "DiagramLabel بثماني نقاط بتتابع 12 إطاراً؛ SmartArrow يرسم المسار بلون anatomy؛ LowerThird يقدم عنوان الفصل في البداية.",
+   "onScreenText": {
+    "ar": "الجهاز التناسلي الرجالي: بنية ومسار",
+    "terms": [
+     "Testicule",
+     "Épididyme",
+     "Canal déférent",
+     "Vésicules séminales",
+     "Prostate",
+     "Urètre"
+    ]
+   },
+   "voiceover": {
+    "ar": "يتكون الجهاز التناسلي الرجالي من أعضاء أساسية. الخصيتان (Testicules) داخل كيس الصفن، وهما الغدتان التناسليتان المنتجتان للنطائف والتستوستيرون. يلتف حول كل خصية البربخ (Épididyme)، أنبوب طويل ملتف تستقبل فيه النطائف وتنضج فيه. ثم تنقل القناتان الدافقتان (Canaux déférents) النطائف نحو الإحليل. تضيف الحويصلات المنوية سائلاً غنياً بالسكريات يغذي النطائف، وتفرز الموثة سائلاً يحميها من حموضة المسالك. وأخيراً، يمر كل ذلك عبر الإحليل (Urètre) داخل القضيب ليخرج على شكل المني (Sperme). لاحظ الترتيب المنطقي للمسار: إنتاج، ثم نضج، ثم نقل، ثم إضافة السوائل. وتسهم الغدد البصلية الإحليلية أيضاً في تشكيل السائل المنوي.",
+    "words": 91
+   },
+   "assets": [
+    {
+     "type": "icon",
+     "ref": "testis"
+    },
+    {
+     "type": "component",
+     "ref": "DiagramLabel"
+    },
+    {
+     "type": "component",
+     "ref": "SmartArrow"
+    },
+    {
+     "type": "component",
+     "ref": "LowerThird"
+    }
+   ],
+   "transitions": {
+    "in": "fade",
+    "out": "fade"
+   },
+   "factsUsed": [],
+   "reviewStatus": "approved",
+   "rationale": "المخطط التشريحي بتسميات متتابعة هو الأنسب للأعضاء الثابتة — Remotion أسرع وأدق من 3D هنا"
+  },
+  {
+   "id": "S06",
+   "type": "process",
+   "engine": "manim",
+   "start": 155.5,
+   "duration": 45,
+   "chapter": "C3",
+   "title": "تكوّن النطائف (Spermatogenèse)",
+   "visualDescription": "سلسلة خلوية تتقدم من اليمين إلى اليسار: مشيجة 2n، منصفة I بـ 2n، منصفة II بـ n، نطيفة n، نطفة n. أسهم تُرسم رسماً بين المراحل مع تسميات نوع الانقسام، ثم إبراز المعادلة 2n تصبح n وشارة 64 يوماً.",
+   "animationNotes": "انطلاقاً من قالب process_scene.py: LaggedStart للخلايا ثم الأسهم ثم التسميات؛ Circumscribe على منصفة II لحظة نزول الصيغة إلى n.",
+   "onScreenText": {
+    "ar": "تكوّن النطائف: من 2n إلى n",
+    "terms": [
+     "Spermatogenèse",
+     "Méiose"
+    ]
+   },
+   "voiceover": {
+    "ar": "كيف تتكون النطفة؟ تبدأ العملية من مشيجات نطفية (Spermatogonies) ثنائية الصيغة 2n، عند جدار الأنبوب المنوي. بالانقسام الخيطي تتضاعف وتعطي منصفات منوية من الرتبة الأولى (Spermatocytes I) بصيغة 2n. ثم يحدث الانقسام الاختزالي (Méiose): تنقسم كل منصفة من الرتبة الأولى لتعطي منصفات من الرتبة الثانية (Spermatocytes II) بصيغة n، ثم تنقسم هذه بدورها إلى نطائف حديثة التشكل (Spermatides). وأخيراً، بالتمايز، تتحول النطيفة إلى نطفة (Spermatozoïde) بصيغة n، برأس وقطعة وسطية وسوط. في أثناء التمايز يفقد جزء كبير من الهيولى، وتتركز العضيات. تستغرق هذه الرحلة كلها حوالي 64 يوماً. ملاحظة مهمة: الانقسام الاختزالي هو مصدر التنوع الوراثي للأمشاج.",
+    "words": 97
+   },
+   "assets": [
+    {
+     "type": "component",
+     "ref": "engines/manim/templates/process_scene.py"
+    }
+   ],
+   "transitions": {
+    "in": "fade",
+    "out": "fade"
+   },
+   "factsUsed": [
+    "F03",
+    "F07"
+   ],
+   "reviewStatus": "approved",
+   "rationale": "تسلسل خلوي بصيغ صبغية: دقة الترتيب والرموز العلمية تفرض محرك Manim"
+  },
+  {
+   "id": "S13",
+   "type": "outro",
+   "engine": "remotion",
+   "start": 374.5,
+   "duration": 12.5,
+   "chapter": null,
+   "title": "الخاتمة",
+   "visualDescription": "شعار القناة بنبض توهج، دعوة اشتراك ببطاقة متدرجة، وبطاقة الدرس القادم: الوظيفة التناسلية عند المرأة.",
+   "animationNotes": "EndCard مع نبض sin بطيء للشعار؛ بطاقة الدرس القادم تدخل متأخرة بـ 30 إطاراً.",
+   "onScreenText": {
+    "ar": "اشترك — الدرس القادم: الوظيفة التناسلية عند المرأة",
+    "terms": []
+   },
+   "voiceover": {
+    "ar": "وصلنا إلى نهاية الدرس. لا تنس الاشتراك في قناة EDUAI Learning، والدرس القادم: الوظيفة التناسلية عند المرأة. شاركه مع زملائك في القسم. نراكم قريباً.",
+    "words": 24
+   },
+   "assets": [
+    {
+     "type": "component",
+     "ref": "EndCard"
+    },
+    {
+     "type": "icon",
+     "ref": "graduation-cap"
+    }
+   ],
+   "transitions": {
+    "in": "fade",
+    "out": "fade"
+   },
+   "factsUsed": [],
+   "reviewStatus": "approved",
+   "rationale": "خاتمة بشعار ودعوة اشتراك وربط بالدرس الموالي — استمرارية القناة"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-testicule",
+  "title": { "fr": "Testicule — structure générale", "ar": "الخصية — البنية العامة" },
+  "domain": "svt",
+  "chapter": "reproduction-humaine",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "validated",
+  "style": "hybrid",
+  "level": ["4eme-sciences-experimentales"],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La fonction reproductrice chez l'homme",
+  "tags": ["testicule", "tunica-albuginea", "tubes-seminiferes", "spermatogenese", "leydig"],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/organs.py",
+    "function": "build_testis",
+    "params": { "with_cross_section": true, "scale": 1.0 },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": { "build": "build.py", "model": "testicule.blend", "preview": "preview.png" },
+  "reuseFor": [
+    { "video": "structure-du-testicule", "roles": ["acteur principal 3D (20-30 s)", "section présentée avec tunique et tubules"] },
+    { "video": "organisation-du-tube-seminifere", "roles": ["plan d'insertion", "zoom caméra vers les tubules"] },
+    { "video": "spermatogenese", "roles": ["ouverture du chapitre", "contexte anatomique"] },
+    { "video": "trajet-des-spermatozoides", "roles": ["repère de départ du parcours"] },
+    { "video": "fonction-endocrine-du-testicule", "roles": ["cellules de Leydig mises en surbrillance"] }
+  ],
+  "sources": [
+    { "title": "OpenStax — Anatomy and Physiology 2e, §27.1 Anatomy and Physiology of the Testicular Reproductive System", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system", "publisher": "OpenStax" },
+    { "title": "OpenStax — Biology 2e, §43.3 Human Reproductive Anatomy and Gametogenesis", "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis", "publisher": "OpenStax" }
+  ],
+  "review": {
+    "status": "approved",
+    "reviewer": "scientific-reviewer",
+    "date": "2026-11-28",
+    "checklist": ["proportions conformes au manuel SVT 4e", "terminologie fr/ar vérifiée", "seed déterministe", "matériaux THEME uniquement"]
+  },
+  "origin": { "lesson": "fonction-reproductrice-homme", "harvested": "2026-11-28" },
+  "notes": "لا نصوص داخل 3D — التسميات بطبقة Remotion فوق المقطع (DiagramLabel). المقطع العرضي يكشف 7 أنابيب منوية متوهجة تصلح لدرس التنظيم الأنبوبي."
+}

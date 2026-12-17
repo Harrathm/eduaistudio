@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "la-mitose",
+  "engine": "remotion",
+  "title": "Hook : 46 chromosomes par cellule",
+  "durationSeconds": 11.5,
+  "durationFrames": 345,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-mitose/S01_intro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S01_intro ../../output/la-mitose/render/scenes/S01.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S01_intro ../../output/la-mitose/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [
+    "cell"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "CounterStat"
+  ],
+  "status": "draft",
+  "notes": "Choc numérique d'entrée (2n = 46) qui ouvre la curiosité et pose l'enjeu de conservation de la formule chromosomique.",
+  "engineSpecific": {
+    "compositionId": "S01_intro"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S19",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "الخطوة 5: الانتقال بين العدسات",
+  "durationSeconds": 11.5,
+  "durationFrames": 345,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S19-process.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S19-process ../../output/utilisation-microscope/previews/utilisation-microscope-S19-process.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S19-process ../../output/utilisation-microscope/render/scenes/S19.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S19.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "Icon",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "الحقيقة F03 من الوثيقة (ثقة high) — قلب الدرس الإجرائي.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S19-process"
+  }
+}

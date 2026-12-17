@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Tajawal, 'Noto Sans Arabic', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="f-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF8C42"/></marker>
+    <marker id="f-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFB347"/></marker>
+    <marker id="f-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFCF8D"/></marker>
+    <marker id="f-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker>
+  </defs>
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+  <text x="1860" y="104" text-anchor="end" font-size="52" font-weight="700" fill="#FFFFFF">الإخصاب طبيّ المساعد — مراحل FIVETE</text>
+  <text x="1860" y="148" text-anchor="end" font-size="25" fill="#C4B5A5">Procréation médicalement assistée — Fécondation In Vitro et Transfert d'Embryon</text>
+  <rect x="1544" y="230" width="316" height="430" rx="20" fill="#1A2E4A" stroke="#FFB347" stroke-width="2" opacity="0.97"/>
+  <circle cx="1802" cy="288" r="30" fill="#FFB347" opacity="1.0"/>
+  <text x="1802" y="298" text-anchor="middle" font-size="34" font-weight="800" fill="#0D1B2A" opacity="1.0">1</text>
+  <text x="1756" y="282" text-anchor="end" font-size="25" font-weight="700" fill="#FFFFFF" opacity="1.0">تحريض الإباضة</text>
+  <text x="1756" y="310" text-anchor="end" font-size="17" font-weight="400" fill="#C4B5A5" opacity="1.0">Stimulation ovarienne</text>
+  <circle cx="1702.0" cy="402" r="12" fill="none" stroke="#FFB347" stroke-width="4" opacity="1.0"/>
+  <circle cx="1710.0" cy="402" r="18" fill="none" stroke="#FFB347" stroke-width="4" opacity="1.0"/>
+  <circle cx="1718.0" cy="402" r="25" fill="none" stroke="#FFB347" stroke-width="4" opacity="1.0"/>
+  <text x="1840" y="488" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">علاج هرموني (FSH/LH) لتعدد</text>
+  <text x="1840" y="520" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">الجريبات الناضجة</text>
+  <line x1="1540" y1="445.0" x2="1522" y2="445.0" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85"/>
+  <rect x="1202" y="230" width="316" height="430" rx="20" fill="#1A2E4A" stroke="#FFF8F0" stroke-width="2" opacity="0.97"/>
+  <circle cx="1460" cy="288" r="30" fill="#FFF8F0" opacity="1.0"/>
+  <text x="1460" y="298" text-anchor="middle" font-size="34" font-weight="800" fill="#0D1B2A" opacity="1.0">2</text>
+  <text x="1414" y="282" text-anchor="end" font-size="25" font-weight="700" fill="#FFFFFF" opacity="1.0">سحب البييضات</text>
+  <text x="1414" y="310" text-anchor="end" font-size="17" font-weight="400" fill="#C4B5A5" opacity="1.0">Ponction ovocytaire</text>
+  <circle cx="1360.0" cy="398" r="24" fill="none" stroke="#FFF8F0" stroke-width="4" opacity="1.0"/>
+  <line x1="1300.0" y1="358" x2="1352.0" y2="390" stroke="#FFB347" stroke-width="4" marker-end="url(#f-amber)" opacity="0.85"/>
+  <text x="1498" y="488" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">استخراج ovocytes II عبر</text>
+  <text x="1498" y="520" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">الإيكوغرافيا المهبلية</text>
+  <line x1="1198" y1="445.0" x2="1180" y2="445.0" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85"/>
+  <rect x="860" y="230" width="316" height="430" rx="20" fill="#1A2E4A" stroke="#FF6B2B" stroke-width="2" opacity="0.97"/>
+  <circle cx="1118" cy="288" r="30" fill="#FF6B2B" opacity="1.0"/>
+  <text x="1118" y="298" text-anchor="middle" font-size="34" font-weight="800" fill="#0D1B2A" opacity="1.0">3</text>
+  <text x="1072" y="282" text-anchor="end" font-size="25" font-weight="700" fill="#FFFFFF" opacity="1.0">الإلقاح المخبري</text>
+  <text x="1072" y="310" text-anchor="end" font-size="17" font-weight="400" fill="#C4B5A5" opacity="1.0">Fécondation in vitro</text>
+  <circle cx="1034.0" cy="398" r="24" fill="none" stroke="#FF8C42" stroke-width="4" opacity="1.0"/>
+  <path d="M 962.0,406 q 20 -18 40 -6" fill="none" stroke="#FF6B2B" stroke-width="4"/>
+  <circle cx="960.0" cy="406" r="8" fill="#FF6B2B" opacity="1.0"/>
+  <text x="1156" y="488" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">لقاء النطاف بالبييضة في وسط مغذٍّ</text>
+  <text x="1156" y="520" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">— أو حقن نطفة واحدة (ICSI)</text>
+  <line x1="856" y1="445.0" x2="838" y2="445.0" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85"/>
+  <rect x="518" y="230" width="316" height="430" rx="20" fill="#1A2E4A" stroke="#FF8C42" stroke-width="2" opacity="0.97"/>
+  <circle cx="776" cy="288" r="30" fill="#FF8C42" opacity="1.0"/>
+  <text x="776" y="298" text-anchor="middle" font-size="34" font-weight="800" fill="#0D1B2A" opacity="1.0">4</text>
+  <text x="730" y="282" text-anchor="end" font-size="25" font-weight="700" fill="#FFFFFF" opacity="1.0">زرع الجنين</text>
+  <text x="730" y="310" text-anchor="end" font-size="17" font-weight="400" fill="#C4B5A5" opacity="1.0">Culture embryonnaire</text>
+  <circle cx="632.0" cy="390" r="13" fill="none" stroke="#FF8C42" stroke-width="3" opacity="1.0"/>
+  <circle cx="654.0" cy="406" r="13" fill="none" stroke="#FF8C42" stroke-width="3" opacity="1.0"/>
+  <circle cx="676.0" cy="390" r="13" fill="none" stroke="#FF8C42" stroke-width="3" opacity="1.0"/>
+  <circle cx="698.0" cy="406" r="13" fill="none" stroke="#FF8C42" stroke-width="3" opacity="1.0"/>
+  <circle cx="720.0" cy="390" r="13" fill="none" stroke="#FF8C42" stroke-width="3" opacity="1.0"/>
+  <text x="814" y="488" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">حضانة 2-5 أيام حتى طور الكيسة</text>
+  <text x="814" y="520" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">الأريمية</text>
+  <line x1="514" y1="445.0" x2="496" y2="445.0" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85"/>
+  <rect x="176" y="230" width="316" height="430" rx="20" fill="#1A2E4A" stroke="#FFCF8D" stroke-width="2" opacity="0.97"/>
+  <circle cx="434" cy="288" r="30" fill="#FFCF8D" opacity="1.0"/>
+  <text x="434" y="298" text-anchor="middle" font-size="34" font-weight="800" fill="#0D1B2A" opacity="1.0">5</text>
+  <text x="388" y="282" text-anchor="end" font-size="25" font-weight="700" fill="#FFFFFF" opacity="1.0">نقل الجنين</text>
+  <text x="388" y="310" text-anchor="end" font-size="17" font-weight="400" fill="#C4B5A5" opacity="1.0">Transfert utérin</text>
+  <path d="M 284.0,438 q 50 -70 100 0 q -50 40 -100 0 z" fill="none" stroke="#FFCF8D" stroke-width="4"/>
+  <circle cx="320.0" cy="404" r="9" fill="#FFCF8D" opacity="1.0"/>
+  <text x="472" y="488" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">إرجاع جنين إلى الرحم حيث يتعشّش —</text>
+  <text x="472" y="520" text-anchor="end" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">ثم فحص HCG</text>
+  <text x="1860" y="790" text-anchor="end" font-size="28" font-weight="700" fill="#FFFFFF" opacity="1.0">متى نلجأ إلى الإخصاب الطبي؟</text>
+  <text x="1824" y="838" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">•  انسداد البوقين أو ضعف عدد النطاف وحركتها (عقم مفسَّر)</text>
+  <text x="1824" y="880" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">•  إخصاب يفشل مراراً رغم فحوص طبيعية (عقم غير مفسَّر)</text>
+  <text x="1824" y="922" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">•  حالات العقم الهرموني التي لا تستجيب للعلاج الدوائي</text>
+  <text x="1860" y="1032" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">FIVETE: بلاسلار — الكتاب المدرسي ص 73-80 · نسبة النجاح تبقى جزئية والفحوص الأخلاقية واجبة</text>
+  <line x1="60" y1="1002" x2="1860" y2="1002" stroke="#C4B5A5" stroke-width="1" opacity="0.25"/>
+</svg>

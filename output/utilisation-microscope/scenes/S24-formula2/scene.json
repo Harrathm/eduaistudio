@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S24",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "مثال عملي محسوب",
+  "durationSeconds": 16.0,
+  "durationFrames": 480,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S24-formula.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S24-formula ../../output/utilisation-microscope/previews/utilisation-microscope-S24-formula.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S24-formula ../../output/utilisation-microscope/render/scenes/S24.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S24.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "CounterStat",
+    "FormulaCard"
+  ],
+  "status": "draft",
+  "notes": "الحقيقة F02 (ثقة medium، قيم مدرسية شائعة) — تطبيق حسابي متدرج يربط الحساب بالخطوة 5.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S24-formula"
+  }
+}

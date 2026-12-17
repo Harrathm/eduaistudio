@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "structure-cellule-fr-1min",
+  "engine": "remotion",
+  "title": "Une cellule invisible",
+  "durationSeconds": 12,
+  "durationFrames": 360,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/structure-cellule-fr-1min/S01_intro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S01-intro ../../output/structure-cellule-fr-1min/render/scenes/S01.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S01-intro ../../output/structure-cellule-fr-1min/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [
+    "cell",
+    "microscope"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "Icon",
+    "SceneShell"
+  ],
+  "status": "previewed",
+  "notes": "Un hook visuel installe le sujet avec des composants et icônes déjà disponibles dans Remotion.",
+  "engineSpecific": {
+    "compositionId": "S01-intro"
+  }
+}

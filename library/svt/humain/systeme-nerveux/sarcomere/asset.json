@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-nerveux-sarcomere",
+  "title": {
+    "fr": "Sarcomère — glissement actine/myosine en deux états (repos/contraction)",
+    "ar": "القسيم العضلي — انزلاق الأكتين/الميوسين في حالتي راحة وانقباض"
+  },
+  "domain": "svt",
+  "chapter": "muscle-squelettique",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — muscle squelettique",
+  "tags": [
+    "sarcomere",
+    "actine",
+    "myosine",
+    "ligne-z",
+    "theorie-filaments-glissants"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/neuro.py",
+    "function": "build_sarcomere",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview --stage rest"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "sarcomere.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "muscle-squelettique",
+      "roles": [
+        "théorie du glissement des filaments — avant/après (ch.3)"
+      ]
+    },
+    {
+      "video": "energie-musculaire",
+      "roles": [
+        "têtes de myosine = ATPases — couplage chimique/mécanique"
+      ]
+    },
+    {
+      "video": "entrainement-sportif",
+      "roles": [
+        "hypertrophie et sarcomères — extension bac"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, ch.10 The Muscular System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "muscle-squelettique",
+    "harvested": "2026-12-02"
+  },
+  "notes": "خطّا Z متوهجان أزرقاً، الأكتين سماوي والميوسين بنفسجي عصبي برؤوس كهرمانية — animate_contract(t) يمطط الانزلاق زمنياً. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 3 : Le fonctionnement du muscle squelettique، ص 218-226"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "engine": "manim",
+  "title": "Jour 2 — La descente de gradient",
+  "durationSeconds": 30,
+  "durationFrames": 900,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/machine-learning-en-une-semaine/render/media output/machine-learning-en-une-semaine/scenes/S06-process/scene.py S06ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/machine-learning-en-une-semaine/render/media output/machine-learning-en-une-semaine/scenes/S06-process/scene.py S06ProcessScene",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py"
+  ],
+  "status": "draft",
+  "notes": "Mécanisme de minimisation précis : courbe et point qui descend exigent le moteur Manim (seule scène Manim du vidéo).",
+  "engineSpecific": {
+    "sceneClass": "S06ProcessScene"
+  }
+}

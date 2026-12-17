@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "structure-cellule-fr-1min",
+  "engine": "remotion",
+  "title": "Observer l’échelle cellulaire",
+  "durationSeconds": 12.5,
+  "durationFrames": 375,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/structure-cellule-fr-1min/S04_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04-concept ../../output/structure-cellule-fr-1min/render/scenes/S04.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04-concept ../../output/structure-cellule-fr-1min/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [
+    "microscope",
+    "cell"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "CalloutBadge",
+    "Icon",
+    "SceneShell"
+  ],
+  "status": "previewed",
+  "notes": "La seule valeur numérique affichée provient du fait F01; l’icône du microscope rappelle le mode d’observation.",
+  "engineSpecific": {
+    "compositionId": "S04-concept"
+  }
+}

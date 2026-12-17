@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "engine": "remotion",
+  "title": "Hook — Apprendre le ML en une semaine",
+  "durationSeconds": 10,
+  "durationFrames": 300,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/machine-learning-en-une-semaine/S01_intro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S01-intro ../../output/machine-learning-en-une-semaine/render/scenes/S01.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S01-intro ../../output/machine-learning-en-une-semaine/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [
+    "sparkles"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "CounterStat"
+  ],
+  "status": "draft",
+  "notes": "Adresse directe au débutant avec un paradoxe (sept jours) pour créer la curiosité immédiatement.",
+  "engineSpecific": {
+    "compositionId": "S01-intro"
+  }
+}

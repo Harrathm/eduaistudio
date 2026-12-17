@@ -1,0 +1,26 @@
+# EDUAI Motion Studio v2.2 — أدوات بايثون الاختيارية
+# =====================================================
+# السكربتات الأساسية (validate / library / scene-generator / voice-sync /
+# mastering / social-export / qa_check) تعمل بمكتبة بايثون القياسية وحدها —
+# لا شيء إلزامي هنا.
+#
+# التثبيت: python -m pip install -r requirements.txt
+# (أو تلقائياً عبر scripts\setup.ps1 على ويندوز / bash scripts/setup.sh على لينكس)
+
+edge-tts>=6.1          # التعليق الصوتي الآلي رباعي اللغات (Unit 3) — مجاني بلا مفتاح
+cairosvg>=2.7          # بديل توليد المصغرات إن لم يتوفر Chromium (Unit 6)
+
+# ---------- مزايا v2.2 (كلها اختيارية وتدهور بلطف عند غيابها) ----------
+faster-whisper>=1.0    # المزامنة الدقيقة كلمة-بكلمة (sync_asr.py) — أول تشغيل
+                       # ينزّل النموذج (~460MB لsmall) ثم يعمل أوفلاين تماماً
+numpy>=1.26            # محرك المؤثرات الصوتية الإجرائية (sfx.py)
+scipy>=1.11            # مرشحات butter للمؤثرات + كتابة wav
+opencv-python>=4.9     # قص أشكال الكتاب المدرسي (scripts/cutout.py)
+pillow>=10.0           # مع opencv في cutout.py
+
+# playwright>=1.40     # المصغرات بأعلى جودة (شكل حروف عربية مضبوطة):
+#                      #   python -m pip install playwright && python -m playwright install chromium
+# manim>=0.18          # الرسوم العلمية الدقيقة — يدعم بايثون 3.10-3.12 فقط.
+#                      # إن كانت نسختك 3.13+ أنشئ بيئة منفصلة:
+#                      #   py -3.12 -m venv engines\manim\.venv
+#                      #   engines\manim\.venv\Scripts\activate && pip install manim

@@ -1,0 +1,1 @@
+cd E:\eduai-motion-studio-v3.8.1\engines\remotion2d && npx remotion render src/index.tsx evolution-biologique-s08-process ../../output/evolution-biologique/scenes/S08-process/preview.mp4 --frames=0-45 --scale=0.5

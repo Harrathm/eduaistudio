@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-genetique-caryotype",
+  "title": {
+    "fr": "Caryotype humain — 23 paires ordonnées, paire sexuelle XY ou XX",
+    "ar": "النمط النووي البشري — 23 زوجاً مرتبة والزوج الجنسي XY أو XX"
+  },
+  "domain": "svt",
+  "chapter": "genetique-humaine",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — genetique humaine",
+  "tags": [
+    "caryotype",
+    "chromosomes",
+    "autosomes",
+    "paire-sexuelle",
+    "trisomie"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/genetics.py",
+    "function": "build_karyotype",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview --sex xy"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "caryotype.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "genetique-humaine",
+      "roles": [
+        "caryotype normal 46,XY — ouverture du ch.2 thème 2"
+      ]
+    },
+    {
+      "video": "anomalies-chromosomiques",
+      "roles": [
+        "trisomie 21 : ajouter un chromosome à la paire 21"
+      ]
+    },
+    {
+      "video": "diagnostic-prenatal",
+      "roles": [
+        "support de l'amniocentèse — lecture du caryotype"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, ch.13 Modern Understandings of Inheritance",
+      "url": "https://openstax.org/books/biology-2e/pages/13-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "genetique-humaine",
+    "harvested": "2026-12-02"
+  },
+  "notes": "الصفّان 1-12 و13-22+الجنسي، السنتروميرات متوهجة خضراء، وخيار --sex يبدّل XY/XX. معامل show_homing يلوّن الأبوي/الأمي لدروس الطرز. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 2 : La génétique humaine، ص 113-125"
+}

@@ -1,0 +1,293 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t4-c4-regulation-pression-arterielle",
+  "lessonId": "SVT4SE-PRESSION-ARTERIELLE",
+  "slug": "regulation-pression-arterielle",
+  "theme": {
+    "id": "t4",
+    "title": {
+      "fr": "Neurophysiologie",
+      "ar": "الفيزيولوجيا العصبية"
+    }
+  },
+  "chapter": {
+    "number": 4,
+    "pages": {
+      "start": 227,
+      "end": 248
+    }
+  },
+  "title": {
+    "fr": "La régulation de la pression artérielle",
+    "ar": "تنظيم الضغط الدموي (الشرياني)"
+  },
+  "durationTargetSec": 420,
+  "objectives": [
+    "Définir la pression artérielle et indiquer les paramètres dont elle dépend",
+    "Identifier l'innervation cardio-vasculaire",
+    "Expliquer les mécanismes de régulation de la pression artérielle",
+    "Adopter des règles d'hygiène pour préserver le système cardiovasculaire"
+  ],
+  "questions": [
+    "ما الضغط الدموي وممّ يتحدد؟",
+    "كيف يكتشف الجسم انحراف الضغط ومن يصحّحه؟",
+    "ما الفرق بين التنظيم العصبي السريع والهرموني البطيء؟"
+  ],
+  "prerequisites": [
+    "الدورة الدموية وبنية القلب والأوعية (سنة سابقة)",
+    "منطق الرجوع السالب (المحور الأول)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الضغط الدموي",
+      "fr": "Pression artérielle",
+      "definition": "القوة التي يدفع بها الدم جدران الأوعية: يتحدد بحاصل الضرب القلبي في المقاومة المحيطية (PA = Qc × R)"
+    },
+    {
+      "ar": "المنعكس الضاغط",
+      "fr": "Baroréflexe",
+      "definition": "تنظيم عصبي لحظي: مستقبلات ضاغطة (جيوب سباتية وقوس أبهري) ← مركز بصلي ← قلب وأوعية ← رجوع سالب"
+    },
+    {
+      "ar": "المستقبلات الضاغطة",
+      "fr": "Barorécepteurs",
+      "definition": "نهايات حسية في جدران الشريان السباتي والأبهر تتحسس تمدد الجدار فترسل توتراً عصبياً متناسباً"
+    },
+    {
+      "ar": "المركز القلبي الوعائي",
+      "fr": "Centre cardiovasculaire bulbaire",
+      "definition": "مراكز البصلة الدماغية: قلبي مثبط/منبه ووعائي مضيّق — يقارن مع القيمة المرجعية ويصحح"
+    },
+    {
+      "ar": "الحاصل القلبي",
+      "fr": "Débit cardiaque",
+      "definition": "حجم الدم المدفوع في الدقيقة = التواتر × الحجم المقذوف: رافعة أولى للضغط"
+    },
+    {
+      "ar": "المقاومة المحيطية",
+      "fr": "Résistance périphérique",
+      "definition": "تقبّض أو توسّع الشرينات: رافعة ثانية للضغط — تقبّض الأوعية يرفعه والتوسّع يخفضه"
+    },
+    {
+      "ar": "الرجوع السالب",
+      "fr": "Rétroaction négative",
+      "definition": "انحراف الضغط عن المرجع يولّد تصحيحاً معاكساً يعيده: قلب حلقة مغلقة التنظيم"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "محددات الضغط",
+      "type": "reasoning",
+      "visualMetaphor": "معادلة بصرية: PA = حاصل قلبي × مقاومة محيطية — كل رافعة بأداة تشريحية",
+      "engineSuggestion": "remotion",
+      "domain": "cardio",
+      "assets": [
+        "svt-cardio-regulation-pression"
+      ]
+    },
+    {
+      "name": "حلقة المنعكس الضاغط",
+      "type": "regulation",
+      "visualMetaphor": "مستقبلات ← عصب حسي ← مركز بصلي ← عصبين محركين ← قلب وأوعية ← ضغط ← رجوع سالب",
+      "engineSuggestion": "remotion",
+      "domain": "cardio",
+      "assets": [
+        "svt-cardio-regulation-pression"
+      ]
+    },
+    {
+      "name": "سيناريو الانحرافين",
+      "type": "process",
+      "visualMetaphor": "لوحان متقابلان: ارتفاع يُصحح بالتوسيع والإبطاء، وانخفاض بالتضييق والتسريع",
+      "engineSuggestion": "remotion",
+      "domain": "cardio",
+      "assets": [
+        "svt-cardio-regulation-pression"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "120/80",
+      "unit": "mmHg",
+      "statementAr": "القيمة المرجعية للضغط الشرياني عند الراحة نحو 120/80 mmHg",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "التنظيم العصبي (منعكس ضاغط) لحظي (ثوانٍ)، والهرموني (ألدوستيرون/ADH) أبطأ ويتوسط في الحجم",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "يزيد تقبّض الشرينات من المقاومة المحيطية فيرتفع الضغط؛ ويخفضه التوسّع",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "الضغط الدموي ومحدداته",
+      "summary": "PA = Qc × R؛ قياسه السريري بالمقيض، قيم الانقباض والانبساط",
+      "relatedConcepts": [
+        "محددات الضغط"
+      ]
+    },
+    {
+      "heading": "التشريح العصبي القلبي الوعائي",
+      "summary": "مستقبلات ضاغطة، أعصاب حسيّة (عصب هيرينغ/المبهم)، مركز بصلي، تعصيب ودّي ومبهم للقلب والأوعية",
+      "relatedConcepts": [
+        "حلقة المنعكس الضاغط"
+      ]
+    },
+    {
+      "heading": "آلية المنعكس الضاغط",
+      "summary": "ارتفاع ← إيقاف القلب وتوسيع الأوعية؛ انخفاض ← تسريع القلب وتضييق الأوعية — في ثوانٍ",
+      "relatedConcepts": [
+        "سيناريو الانحرافين"
+      ]
+    },
+    {
+      "heading": "نظافة الجهاز القلبي الوعائي",
+      "summary": "ملح، تبغ، خمول، سمنة، إجهاد: عوامل ارتفاع الضغط وسبل الوقاية",
+      "relatedConcepts": []
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: مقياس الضغط يقرأ 120/80",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "جهاز قياس ينبض مع كل نبضة — ماذا تعني هذه الأرقام لجسمك؟",
+      "animationNotes": "CounterStat نبضي؛ سؤال معلق",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "معادلة الضغط",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "PA = الحاصل القلبي × المقاومة: كل حد بأداته (قلب، شرينات) وتأثيره",
+      "animationNotes": "معادلة مبنية بمكعبات؛ تحريك كل رافعة يغيّر القراءة",
+      "assets": []
+    },
+    {
+      "id": "S03",
+      "title": "حلقة المنعكس الضاغط",
+      "type": "regulation",
+      "engine": "remotion",
+      "durationSec": 80,
+      "visualDescription": "المخطط الكامل: جيوب سباتية ← عصب حسي ← مركز بصلي ← قلب/أوعية ← ضغط ← رجوع سالب مكسور المسار فوق الصناديق",
+      "animationNotes": "بناء المخطط عقدة عقدة؛ وميض المسار مع اتجاه الإشارة",
+      "assets": [
+        "svt-cardio-regulation-pression"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "سيناريو الارتفاع والانخفاض",
+      "type": "process",
+      "engine": "remotion",
+      "durationSec": 60,
+      "visualDescription": "لوحان: ارتفاع (وقوف مفاجئ/جهد) يُصحح بالتوسيع والإبطاء، وانخفاض (نزيف) بالتضييق والتسريع",
+      "animationNotes": "مؤشر ضغط يتحرك والمصححات تُضيء تباعاً",
+      "assets": [
+        "svt-cardio-regulation-pression"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "قلب ثلاثي الأبعاد في الحلقة",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 35,
+      "visualDescription": "القلب بأذينيه وبطينيه داخل الحلقة: يتسارع ويتباطأ مع الأوامر",
+      "animationNotes": "بنّاء U1 build_heart_chambers؛ تواتر نبضي متغير",
+      "assets": []
+    },
+    {
+      "id": "S06",
+      "title": "نظافة قلبية وعائية",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 40,
+      "visualDescription": "بطاقات عوامل الخطر (ملح/تبغ/خمول) مقابل عادات الوقاية — توصيات ملموسة",
+      "animationNotes": "ComparisonSplit؛ أيقونات يومية",
+      "assets": []
+    },
+    {
+      "id": "S07",
+      "title": "خلاصة الفصل",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "نفس منطق التنظيم: مرجع + مستقبلات + مركز + مصححات + رجوع سالب — قلب الحلقة",
+      "animationNotes": "KineticText؛ شاشة ختام",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "يتحدد الضغط الشرياني بـ:",
+      "options": [
+        "تواتر القلب فقط",
+        "الحاصل القلبي والمقاومة المحيطية معاً",
+        "حجم الدم فقط",
+        "الأوعية فقط"
+      ],
+      "answer": 1,
+      "explanation": "PA = Qc × R: رافعتان — قلبية (تواتر وحجم مقذوف) وعائية (تقبّض الشرينات)."
+    },
+    {
+      "question": "عند ارتفاع الضغط يثير المنعكس الضاغط:",
+      "options": [
+        "تسريع القلب وتضييق الأوعية",
+        "إبطاء القلب وتوسيع الأوعية",
+        "إفراز الألدوستيرون فوراً",
+        "إيقاف التنفس"
+      ],
+      "answer": 1,
+      "explanation": "التصحيح معاكس الانحراف: مبهم يبطئ وودّي يتراجع فتتوسع الأوعية ويعود الضغط للمرجع."
+    },
+    {
+      "question": "مستقبلات الضغط تقع في:",
+      "options": [
+        "جدران البطين",
+        "الجيوب السباتية وقوس الأبهر",
+        "الكبد",
+        "النخاع الشوكي"
+      ],
+      "answer": 1,
+      "explanation": "البارومستقبلات في مواقع استراتيجية للأوعية الكبرى: السباتي والأبهري."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-cardio-regulation-pression"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن 'الضغط' حالة ثابتة",
+      "correct": "إنه متغير خاضع لتصحيح مستمر"
+    },
+    {
+      "wrong": "خلط الأوردة بالشرينات في تحديد المقاومة المحيطية",
+      "correct": "المقاومة تصنعها الشرينات بعضلاتها الملساء: تقبّضها يرفع الضغط وتوسّعها يخفضه"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

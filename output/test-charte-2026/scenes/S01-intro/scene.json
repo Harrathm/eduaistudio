@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "test-charte-2026",
+  "engine": "remotion",
+  "title": "هوية EDUAI الجديدة",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-charte-2026/test-charte-2026-S01-intro.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx test-charte-2026-S01-intro ../../output/test-charte-2026/previews/test-charte-2026-S01-intro.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx test-charte-2026-S01-intro ../../output/test-charte-2026/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "AnimatedTitle"
+  ],
+  "status": "draft",
+  "notes": "يثبت اختبار العنوان والخط والخلفية واللون البرتقالي في أقل من ثانية واحدة.",
+  "engineSpecific": {
+    "compositionId": "test-charte-2026-S01-intro"
+  }
+}

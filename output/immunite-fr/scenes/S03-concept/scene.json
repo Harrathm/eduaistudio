@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "Le soi et le non soi",
+  "durationSeconds": 24.5,
+  "durationFrames": 735,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/S03_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03-concept ../../output/immunite-fr/render/scenes/S03.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03-concept ../../output/immunite-fr/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [
+    "cell",
+    "alert-triangle"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "DiagramLabel",
+    "SmartArrow",
+    "CalloutBadge"
+  ],
+  "status": "previewed",
+  "notes": "Le paradoxe de la greffe de peau (manuel p.266) matérialise la notion abstraite de soi/non soi dès l'ouverture du chapitre 1.",
+  "engineSpecific": {
+    "compositionId": "S03-concept"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "La mémoire immunologique",
+  "durationSeconds": 19.0,
+  "durationFrames": 570,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/S13_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S13-diagram ../../output/immunite-fr/render/scenes/S13.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S13-diagram ../../output/immunite-fr/render/scenes/S13.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [
+    "activity",
+    "syringe"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "LineChart",
+    "CalloutBadge"
+  ],
+  "status": "previewed",
+  "notes": "Les deux courbes sont données quantitativement par le manuel (document 26, p.297) : LineChart est fait pour cela.",
+  "engineSpecific": {
+    "compositionId": "S13-diagram"
+  }
+}

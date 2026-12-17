@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-virus",
+  "title": {
+    "fr": "Virus enveloppé — capside, enveloppe et spicules",
+    "ar": "فيروس مغلف — القفيصة والغلاف والأشواك السطحية"
+  },
+  "domain": "svt",
+  "chapter": "reponse-immunitaire",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La réponse immunitaire",
+  "tags": [
+    "virus",
+    "capside",
+    "spicules",
+    "arn",
+    "vihsida"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/immunity.py",
+    "function": "build_virus",
+    "params": {
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "virus.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "vihsida",
+      "roles": [
+        "structure du VIH : enveloppe, capside et ARN"
+      ]
+    },
+    {
+      "video": "vaccination",
+      "roles": [
+        "cible des anticorps : les spicules de surface"
+      ]
+    },
+    {
+      "video": "reponse-immunitaire-specifique",
+      "roles": [
+        "antigène déclencheur de la réponse adaptative"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Microbiology, §6.1 Viruses",
+      "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "reponse-immunitaire",
+    "harvested": "2026-12-01"
+  },
+  "notes": "نموذج فيروس مغلف عام على غرار الإنفلونزا — أشواك طويلة (HA) وأقصر (NA) وقطع ARN متوهجة داخل قفيصة زجاجية داكنة."
+}

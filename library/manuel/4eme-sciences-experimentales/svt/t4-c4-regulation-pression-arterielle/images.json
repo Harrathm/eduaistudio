@@ -1,0 +1,294 @@
+{
+  "chapter": "t4-c4-regulation-pression-arterielle",
+  "count": 16,
+  "images": [
+    {
+      "id": "p227-1010-photo",
+      "file": "images/p227-1010-photo.jpg",
+      "page": 227,
+      "pages": [
+        227
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Imagerie médicale colorée de l'encéphale",
+        "ar": "صورة طبية ملونة للمخ"
+      },
+      "size": [
+        255,
+        214
+      ]
+    },
+    {
+      "id": "p228-1014-photo",
+      "file": "images/p228-1014-photo.jpg",
+      "page": 228,
+      "pages": [
+        228
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Secouristes pratiquant les gestes de premiers secours",
+        "ar": "عاملو الإسعاف يؤدون إجراءات الإسعافات الأولية"
+      },
+      "size": [
+        337,
+        177
+      ]
+    },
+    {
+      "id": "p229-1018-schema",
+      "file": "images/p229-1018-schema.jpg",
+      "page": 229,
+      "pages": [
+        229
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Circulation sanguine double et embolie pulmonaire",
+        "ar": "الدورة الدمية المزدوجة والانسداد الرئوي"
+      },
+      "size": [
+        818,
+        831
+      ]
+    },
+    {
+      "id": "p231-1025-schema",
+      "file": "images/p231-1025-schema.jpg",
+      "page": 231,
+      "pages": [
+        231
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Mesure de la pression artérielle avec stéthoscope",
+        "ar": "قياس الضغط الدمي باستخدام السماعة الطبية"
+      },
+      "size": [
+        461,
+        490
+      ]
+    },
+    {
+      "id": "p232-1029-schema",
+      "file": "images/p232-1029-schema.jpg",
+      "page": 232,
+      "pages": [
+        232
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Régulation nerveuse de la pression artérielle",
+        "ar": "التنظيم العصبي للضغط الدمي"
+      },
+      "size": [
+        550,
+        580
+      ]
+    },
+    {
+      "id": "p232-1030-schema",
+      "file": "images/p232-1030-schema.jpg",
+      "page": 232,
+      "pages": [
+        232
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Réflexe barosensoriel des récepteurs carotidiens",
+        "ar": "المنعكس الحسي للضغط لمستقبلات الشريان السباتي"
+      },
+      "size": [
+        226,
+        185
+      ]
+    },
+    {
+      "id": "p233-1034-graphique",
+      "file": "images/p233-1034-graphique.jpg",
+      "page": 233,
+      "pages": [
+        233
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Enregistrements de potentiels d'action nerveux",
+        "ar": "تسجيلات كمون العمل العصبي"
+      },
+      "size": [
+        332,
+        248
+      ]
+    },
+    {
+      "id": "p234-1039-schema",
+      "file": "images/p234-1039-schema.jpg",
+      "page": 234,
+      "pages": [
+        234
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Sinus carotidien et récepteurs vasculaires",
+        "ar": "الجيب الوريدي السباتي ومستقبلات الأوعية الدموية"
+      },
+      "size": [
+        220,
+        251
+      ]
+    },
+    {
+      "id": "p234-1038-graphique",
+      "file": "images/p234-1038-graphique.jpg",
+      "page": 234,
+      "pages": [
+        234
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Potentiels d'action et activité électrique enregistrée",
+        "ar": "كمونات العمل والنشاط الكهربائي المسجل"
+      },
+      "size": [
+        312,
+        162
+      ]
+    },
+    {
+      "id": "p235-1043-schema",
+      "file": "images/p235-1043-schema.jpg",
+      "page": 235,
+      "pages": [
+        235
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Enregistrement de l'activité cardiaque et nerfs",
+        "ar": "تسجيل النشاط القلبي والأعصاب"
+      },
+      "size": [
+        414,
+        314
+      ]
+    },
+    {
+      "id": "p237-1050-schema",
+      "file": "images/p237-1050-schema.jpg",
+      "page": 237,
+      "pages": [
+        237
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "L'athérosclérose, troubles cardio-vasculaires",
+        "ar": "تصلب الشرايين، اضطرابات القلب والأوعية الدموية"
+      },
+      "size": [
+        946,
+        825
+      ]
+    },
+    {
+      "id": "p238-1054-schema",
+      "file": "images/p238-1054-schema.jpg",
+      "page": 238,
+      "pages": [
+        238
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Page texte illustrée sur les maladies cardiovasculaires",
+        "ar": "صفحة نصية مُصوّرة عن أمراض القلب والأوعية الدموية"
+      },
+      "size": [
+        806,
+        892
+      ]
+    },
+    {
+      "id": "p238-1070-schema",
+      "file": "images/p238-1070-schema.jpg",
+      "page": 238,
+      "pages": [
+        238
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Réflexe myotatique et innervation du muscle",
+        "ar": "المنعكس العضلي والتغصيب العضلي"
+      },
+      "size": [
+        854,
+        625
+      ]
+    },
+    {
+      "id": "p238-1055-tableau",
+      "file": "images/p238-1055-tableau.jpg",
+      "page": 238,
+      "pages": [
+        238
+      ],
+      "type": "tableau",
+      "typeAr": "جدول",
+      "desc": {
+        "fr": "Conseils de prévention des maladies cardiovasculaires",
+        "ar": "نصائح للوقاية من أمراض القلب والأوعية الدموية"
+      },
+      "size": [
+        579,
+        394
+      ]
+    },
+    {
+      "id": "p239-1059-schema",
+      "file": "images/p239-1059-schema.jpg",
+      "page": 239,
+      "pages": [
+        239
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Régulation nerveuse de la pression artérielle",
+        "ar": "التنظيم العصبي للضغط الدمي"
+      },
+      "size": [
+        513,
+        527
+      ]
+    },
+    {
+      "id": "p247-1089-graphique",
+      "file": "images/p247-1089-graphique.jpg",
+      "page": 247,
+      "pages": [
+        247
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Enregistrements de pressions et décharges nerveuses",
+        "ar": "تسجيلات الضغطات والإفرازات العصبية"
+      },
+      "size": [
+        680,
+        570
+      ]
+    }
+  ]
+}

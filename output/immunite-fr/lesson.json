@@ -1,0 +1,417 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "SVT4SE-IMMUNITE-FR",
+  "slug": "immunite-fr",
+  "language": "fr",
+  "title": "L'immunité",
+  "titleFr": "L'immunité : maintien de l'intégrité de l'organisme",
+  "subject": "biology",
+  "level": "4ème année secondaire — Sciences expérimentales",
+  "country": "Tunisia",
+  "durationTarget": { "min": 360, "max": 480 },
+  "objectives": [
+    "Définir la notion d'immunité spécifique et identifier ses propriétés : spécificité, mémoire immunologique, diversité et transférabilité.",
+    "Identifier les marqueurs moléculaires du soi : agglutinogènes du système ABO, facteur Rhésus et antigènes HLA, et expliquer la tolérance du soi et le rejet du non soi.",
+    "Distinguer la réponse immunitaire à médiation humorale (RIMH) et la réponse à médiation cellulaire (RIMC) et identifier leurs effecteurs.",
+    "Décrire la formation, la maturation et le stockage des cellules de l'immunité : moelle osseuse, thymus et organes lymphoïdes secondaires.",
+    "Décrire la structure de l'anticorps en relation avec sa fonction de reconnaissance spécifique.",
+    "Expliquer les étapes de la réponse immunitaire spécifique (induction, amplification et différenciation, phase effectrice) et la nécessité de la coopération cellulaire.",
+    "Expliquer le dysfonctionnement du système immunitaire : mécanisme des allergies et mode d'action du VIH dans le SIDA."
+  ],
+  "prerequisites": [
+    "Les défenses innées non spécifiques : barrières naturelles (peau, muqueuses et sécrétions), réaction inflammatoire et phagocytose (étudiées en 1ère année)",
+    "L'antigène : élément étranger (microbe, toxine, substance...) dont l'introduction dans l'organisme entraîne une réponse immunitaire",
+    "La composition du sang : hématies, leucocytes et plasma ; le sérum, partie liquide du sang coagulé",
+    "Les notions de glycoprotéine membranaire et de récepteur cellulaire"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الذات وغير الذات",
+      "fr": "Soi / Non soi",
+      "definition": "Le soi désigne les constituants de l'organisme que le système immunitaire tolère ; le non soi regroupe tout élément étranger ou modifié (antigène, cellule infectée, cellule d'allogreffe) qu'il reconnaît et élimine."
+    },
+    {
+      "ar": "المستضد",
+      "fr": "Antigène",
+      "definition": "Molécule d'origine microbienne ou autre, libre ou portée par une cellule, caractérisée par son antigénicité (être reconnu par le système immunitaire) et son immunogénicité (déclencher une réponse immunitaire spécifique)."
+    },
+    {
+      "ar": "المحدد المستضدي",
+      "fr": "Épitope (déterminant antigénique)",
+      "definition": "Partie de l'antigène, séquence glucidique ou protidique, qui détermine la réponse immunitaire spécifique ; chaque épitope est reconnu par un site de fixation complémentaire."
+    },
+    {
+      "ar": "التراص وعوامل التراص",
+      "fr": "Agglutination ; agglutinogènes et agglutinines",
+      "definition": "Agglutination : regroupement en amas des hématies accolées par leurs membranes lors d'une transfusion incompatible. Agglutinogènes A et B : glycoprotéines des hématies (antigènes) ; agglutinines anti-A et anti-B : anticorps du plasma qui ne coexistent jamais avec leur agglutinogène correspondant dans le même sang."
+    },
+    {
+      "ar": "العامل الرايسوس (Rh)",
+      "fr": "Facteur Rhésus",
+      "definition": "Antigène présent à la surface des hématies de 85 % des sujets (Rh+) ; une personne Rh- ne peut recevoir du sang Rh+, et les anticorps anti-D n'apparaissent que lorsque le facteur Rh+ est introduit chez un individu Rh-."
+    },
+    {
+      "ar": "مرض تحلل الدم عند الوليد",
+      "fr": "Maladie hémolytique du nouveau-né",
+      "definition": "Anémie grave du fœtus ou du nouveau-né Rh+, due à la lyse de ses hématies par les anticorps anti-Rh+ formés chez la mère Rh-, lors d'une seconde grossesse incompatible ; prévenue par injection d'anticorps anti-D dans les 72 heures qui suivent l'accouchement."
+    },
+    {
+      "ar": "مستضدات الكرية البيضاء البشرية (HLA)",
+      "fr": "Antigènes HLA",
+      "definition": "Glycoprotéines membranaires (Human Leucocyte Antigen) découvertes par Jean Dausset en 1956 : classe I sur toute cellule nucléée, classe II sur les cellules impliquées dans l'immunité (macrophages, lymphocytes)."
+    },
+    {
+      "ar": "معقد التوافق النسيجي الكبير (CMH)",
+      "fr": "CMH (Complexe Majeur d'Histocompatibilité)",
+      "definition": "Groupe de gènes situé sur le chromosome 6 chez l'homme et qui contrôle la synthèse des molécules HLA ; ne pas confondre le CMH (les gènes) et les HLA (les molécules qu'ils contrôlent)."
+    },
+    {
+      "ar": "الانسجام النسيجي",
+      "fr": "Histocompatibilité",
+      "definition": "Compatibilité tissulaire entre donneur et receveur : mêmes antigènes HLA, le greffon est accepté ; antigènes différents, histoincompatibilité et rejet du greffon."
+    },
+    {
+      "ar": "الطعم والطعم الخليلي",
+      "fr": "Greffon ; autogreffe, isogreffe, allogreffe, xénogreffe",
+      "definition": "Tissu ou organe transplanté. Autogreffe et isogreffe (individus génétiquement identiques) sont acceptées ; allogreffe (même espèce, individus différents) et xénogreffe (espèces différentes) sont rejetées."
+    },
+    {
+      "ar": "الأهلية المناعية",
+      "fr": "Immunocompétence",
+      "definition": "Capacité acquise par les lymphocytes au cours de leur maturation de reconnaître un épitope donné grâce à des récepteurs spécifiques : immunoglobulines de surface pour les LB, TCR pour les LT."
+    },
+    {
+      "ar": "النخاع العظمي والغدة الصعترية",
+      "fr": "Moelle osseuse ; thymus",
+      "definition": "Organes lymphoïdes primaires où mûrissent les lymphocytes : la moelle osseuse rouge forme les cellules de l'immunité et mûrit les LB, le thymus fait acquérir aux LT leur récepteur TCR."
+    },
+    {
+      "ar": "اللمفاويات البائية",
+      "fr": "Lymphocyte B (LB)",
+      "definition": "Lymphocyte qui achève sa maturation dans la moelle osseuse et porte des immunoglobulines de surface en forme de Y ; activé par l'antigène et l'IL2, il se différencie en plasmocytes sécréteurs d'anticorps et en LB mémoire."
+    },
+    {
+      "ar": "اللمفاويات التائية (LT4، LT8)",
+      "fr": "Lymphocytes T (LT4, LT8, LTa, LTc)",
+      "definition": "Lymphocytes matures dans le thymus, porteurs du TCR et des marqueurs CD4 ou CD8 : les LT4 activés deviennent LT auxiliaires (LTa), les LT8 activés deviennent LT cytotoxiques (LTc) qui lysent les cellules cibles."
+    },
+    {
+      "ar": "المستقبل التائي (TCR)",
+      "fr": "TCR (T Cell Receptor)",
+      "definition": "Récepteur des LT formé de deux chaînes peptidiques ; ses parties variables reconnaissent le peptide du non soi associé à la molécule HLA du soi : la double reconnaissance dans le contexte du soi."
+    },
+    {
+      "ar": "الخلية العارضة للمستضد",
+      "fr": "CPAg (cellule présentatrice de l'antigène)",
+      "definition": "Cellule (macrophage, LB) qui internalise l'antigène, le dégrade en peptides et expose ces peptides associés au HLA de classe II pour les présenter aux LT4."
+    },
+    {
+      "ar": "الأضداد (الأجسام المضادة)",
+      "fr": "Anticorps (immunoglobulines)",
+      "definition": "Immunoglobuline sérique en forme de Y : quatre chaînes (2 lourdes H, 2 légères L) reliées par des ponts disulfures ; extrémités variables de reconnaissance d'un épitope, fragment constant Fc assurant la fonction effectrice (opsonisation)."
+    },
+    {
+      "ar": "المعقد المناعي",
+      "fr": "Complexe immun",
+      "definition": "Association spécifique entre un antigène et les anticorps qui lui correspondent ; elle bloque la multiplication de l'antigène, diminue sa virulence et active le complément."
+    },
+    {
+      "ar": "النظام المتمم",
+      "fr": "Complément",
+      "definition": "Ensemble de protéines sériques activées par les complexes immuns ; certaines s'intègrent à la membrane de la cellule étrangère et y forment des pores entraînant sa lyse."
+    },
+    {
+      "ar": "الإنتيرلوكينات",
+      "fr": "Interleukines (IL1, IL2)",
+      "definition": "Messagers chimiques protéiques de la coopération cellulaire : l'IL1 sécrétée par le macrophage active les LT4, l'IL2 libérée par les LT4 amplifie la multiplication des LB, LT4 et LT8 spécifiques."
+    },
+    {
+      "ar": "الانتقاء والتكاثر الاستنساخي",
+      "fr": "Sélection clonale ; multiplication clonale",
+      "definition": "Sélection clonale : tri effectué par l'antigène parmi les millions de clones préexistants du répertoire immunologique. Multiplication clonale : mitoses successives du clone sélectionné, dont toutes les cellules restent spécifiques du même épitope."
+    },
+    {
+      "ar": "الذاكرة المناعية",
+      "fr": "Mémoire immunologique",
+      "definition": "Réserve de LB et LT mémoire à longue durée de vie issue du premier contact avec l'antigène ; la réponse secondaire qu'ils assurent est plus rapide, plus intense et plus durable que la réponse primaire."
+    },
+    {
+      "ar": "المعالجة بالأمصال والتلقيح",
+      "fr": "Sérothérapie ; vaccination",
+      "definition": "Sérothérapie : injection d'un sérum riche en anticorps spécifiques, immunisation passive immédiate et non durable. Vaccination : injection d'antigènes atténués (anatoxines), immunisation active et durable fondée sur la mémoire immunitaire."
+    },
+    {
+      "ar": "الخلايا الصارية وأضداد IgE",
+      "fr": "Mastocytes ; IgE",
+      "definition": "Mastocytes : cellules de la peau et des muqueuses porteuses de dizaines de milliers de récepteurs aux IgE ; sensibilisés au 1er contact, ils dégranulent au 2ème et libèrent l'histamine, médiateur de la réaction allergique."
+    },
+    {
+      "ar": "المُحسِّس (مادة تسبّب الحساسية)",
+      "fr": "Allergène",
+      "definition": "Antigène généralement inoffensif (pollen, médicaments, poussières, aliments) qui déclenche une réaction d'hypersensibilité exagérée : l'allergie, parfois mortelle (choc anaphylactique)."
+    },
+    {
+      "ar": "فيروس العوز المناعي ومتلازمة العوز المناعي المكتسب",
+      "fr": "VIH ; SIDA",
+      "definition": "Rétrovirus (2 ARN + transcriptase reverse) qui se fixe sur les récepteurs CD4 des LT4 et des macrophages ; l'ARN viral est transcrit en ADN puis le provirus s'intègre au chromosome du LT4 ; la destruction progressive des LT4 effondre l'immunité : c'est le SIDA."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Reconnaissance du soi et du non soi",
+      "type": "regulation",
+      "visualMetaphor": "Chaque cellule porte une carte d'identité (HLA) ; le système immunitaire inspecte chaque badge : badge du soi toléré, badge du non soi déclenchant l'alerte",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Compatibilité ABO et transfusions",
+      "type": "comparison",
+      "visualMetaphor": "Serrure et clé inversée : un agglutinogène ne rencontre jamais son agglutinine correspondante, sinon les hématies s'agglutinent en amas mortels",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Greffe, HLA et histocompatibilité",
+      "type": "comparison",
+      "visualMetaphor": "Un classement de compatibilité : jumeaux identiques 100 %, apparentés 50 %, inconnus 0 % — le lien génétique décide de la survie du greffon",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Structure de l'anticorps",
+      "type": "structure",
+      "visualMetaphor": "Un Y à deux mains variables qui attrapent l'épitope et une queue constante (Fc) sur laquelle grimpe le phagocyte",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Formation, maturation et stockage des lymphocytes",
+      "type": "process",
+      "visualMetaphor": "Une école à deux départements : la moelle osseuse forme les LB, le thymus diplôme les LT ; tous rejoignent leurs postes de surveillance (rate, ganglions)",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Sélection et multiplication clonale",
+      "type": "process",
+      "visualMetaphor": "L'antigène effectue un tri rigoureux parmi des millions de clones préexistants, puis le clone retenu se multiplie et se spécialise",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    },
+    {
+      "name": "Coopération cellulaire et interleukines",
+      "type": "regulation",
+      "visualMetaphor": "Un relais d'officiers : le macrophage transmet l'alerte (IL1), les LT4 relaient l'ordre général (IL2) à toutes les unités spécifiques",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    },
+    {
+      "name": "Phase effectrice humorale : neutralisation et opsonisation",
+      "type": "process",
+      "visualMetaphor": "L'anticorps étiquette le microbe (complexe immun), le complément perce sa membrane, le macrophage l'avale plus facilement (opsonisation)",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    },
+    {
+      "name": "Phase effectrice cellulaire : lyse par les LTc",
+      "type": "process",
+      "visualMetaphor": "Le LT cytotoxique colle sa cible, perce sa membrane de canaux à perforine et la laisse se vider de son contenu",
+      "engineSuggestion": "blender",
+      "domain": "biology"
+    },
+    {
+      "name": "Mémoire immunologique et réponse secondaire",
+      "type": "cycle",
+      "visualMetaphor": "Un entraînement militaire : la première bataille est lente et coûteuse, la seconde est éclair grâce aux réservistes entraînés",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Allergie : réaction exagérée",
+      "type": "process",
+      "visualMetaphor": "Une fausse alerte : un intrus inoffensif (allergène) déclenche une charge complète (IgE, mastocytes, histamine) qui abîme l'organisme",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    },
+    {
+      "name": "Mode d'action du VIH",
+      "type": "process",
+      "visualMetaphor": "Un pirate qui détourne la centrale de commandement (LT4) : ARN transformé en ADN, provirus intégré, usine réquisitionnée jusqu'à l'effondrement",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "Survie du greffon : 100 % entre vrais jumeaux ; ≈ 50 % entre apparentés ; 0 % entre non apparentés",
+      "unit": "% de survie du greffon",
+      "statementFr": "La réussite d'une greffe augmente avec le degré de parenté : acceptation totale entre vrais jumeaux, environ la moitié des succès entre apparentés, aucun succès entre non apparentés.",
+      "statementAr": "يُظهر الجدول أن نجاح الطعم يزداد بدرجة القرابة: قبول تام بين التوائم الحقيقية، ونحو نصف النجاح بين الأقارب، ولا نجاح بين غير الأقارب.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — tableau p.267 et document 6, p.273",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "85 % des sujets sont Rh+",
+      "unit": "%",
+      "statementFr": "85 % des sujets possèdent le facteur Rhésus (Rh+) à la surface de leurs hématies ; les autres sont Rh-.",
+      "statementAr": "85% من الأشخاص يحملون العامل الرايسوسي (Rh+) على سطح كرياتهم الحمراء.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — p.271",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "Prévention de la maladie hémolytique : anticorps anti-D dans les 72 h suivant l'accouchement",
+      "unit": "heures",
+      "statementFr": "La maladie hémolytique du nouveau-né est prévenue en injectant à la mère Rh- des anticorps anti-D dans les 72 heures qui suivent l'accouchement d'un enfant Rh+.",
+      "statementAr": "يُمنع مرض تحلل الدم عند الوليد بحقن الأم أضدادا من نوع anti-D في الساعات 72 الأولى بعد ولادة طفل Rh+.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — p.271",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "Rejet d'allogreffe : 12 jours au 1er contact, 4 jours au 2ème",
+      "unit": "jours",
+      "statementFr": "Lors d'une 1ère allogreffe, le greffon est rejeté en 12 jours ; lors d'une 2ème allogreffe du même donneur, le rejet ne prend que 4 jours : la réponse secondaire est plus rapide.",
+      "statementAr": "الطعم الخليلي الأول يُرفض في 12 يوماً، والطعم الثاني من نفس المعطي يُرفض في 4 أيام فقط: الاستجابة الثانوية أسرع.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — document 7, p.273",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "1 leucocyte pour 700 hématies en moyenne",
+      "unit": "rapport",
+      "statementFr": "Les leucocytes sont environ 700 fois moins nombreux que les hématies : un globule blanc pour 700 globules rouges en moyenne.",
+      "statementAr": "الكرية البيضاء أقل عددا بنحو 700 مرة من الكرية الحمراء في المتوسط.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — document 7, p.290",
+      "confidence": "high"
+    },
+    {
+      "id": "F06",
+      "value": "Lymphocytes 1 700–2 400 ; monocytes 300–600 ; granulocytes 4 500–5 000",
+      "unit": "par mm³ de sang",
+      "statementFr": "Numération sanguine moyenne : 1 700 à 2 400 lymphocytes, 300 à 600 monocytes et 4 500 à 5 000 granulocytes par mm³ de sang.",
+      "statementAr": "العد الدموي المتوسط: 1700–2400 لمفاوية، 300–600 وحيدة، و4500–5000 محببة في المليمتر المكعب من الدم.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — document 7, p.290",
+      "confidence": "high"
+    },
+    {
+      "id": "F07",
+      "value": "5 000 anticorps identiques produits par seconde et par plasmocyte",
+      "unit": "molécules/seconde",
+      "statementFr": "Un plasmocyte est capable de produire jusqu'à 5 000 molécules d'anticorps identiques par seconde.",
+      "statementAr": "البلازموسيت قادر على إنتاج ما يصل إلى 5000 جزيء جسم مضاد متماثل في الثانية الواحدة.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — p.319 (Bilan, phase effectrice)",
+      "confidence": "high"
+    },
+    {
+      "id": "F08",
+      "value": "Souris nude sans thymus : durée de vie ≈ 3 mois, greffes tolérées",
+      "unit": "mois",
+      "statementFr": "La souris nude, née sans thymus, a une durée de vie d'environ 3 mois, une immunité très faible et tolère les greffes, même celles d'espèces voisines.",
+      "statementAr": "الفأر nude المولود دون غدة صعترية يعيش نحو 3 أشهر، مناعته ضعيفة جداً ويقبل الطعوم حتى بين الأنواع المجاورة.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — documents 10 à 12, p.292",
+      "confidence": "high"
+    },
+    {
+      "id": "F09",
+      "value": "LB dans la rate (GRM) : pic de 90 000 au jour 6 (1ère injection) ; pic de 180 000 deux jours après la 2ème injection",
+      "unit": "cellules",
+      "statementFr": "Après une 2ème injection du même antigène (GRM), le nombre de LB dans la rate culmine à 180 000 en deux jours, contre un pic de 90 000 en six jours lors de la 1ère injection : la réponse secondaire est plus rapide et plus intense.",
+      "statementAr": "عند الحقن الثاني بنفس المستضد، يبلغ عدد اللمفاويات البائية في الطحال ذروة 180 ألفاً في يومين فقط، مقابل ذروة 90 ألفاً في ستة أيام عند الحقن الأول: الاستجابة الثانوية أسرع وأقوى.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — document 26, p.297",
+      "confidence": "high"
+    },
+    {
+      "id": "F10",
+      "value": "Les allergies touchent environ 10 % de la population",
+      "unit": "%",
+      "statementFr": "Les allergies sont assez courantes puisqu'elles touchent environ 10 % de la population.",
+      "statementAr": "تُصيب الحساسيات نحو 10% من السكان.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — p.330",
+      "confidence": "high"
+    },
+    {
+      "id": "F11",
+      "value": "VIH identifié en 1983 ; SIDA développé à partir de 1981",
+      "unit": "années",
+      "statementFr": "Le VIH, identifié en 1983, est la cause du SIDA, maladie qui s'est développée aux États-Unis à partir de 1981.",
+      "statementAr": "رُصد فيروس VIH سنة 1983 وهو المسبب لمرض SIDA الذي تطور انطلاقاً من سنة 1981.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — p.328 et p.331",
+      "confidence": "high"
+    },
+    {
+      "id": "F12",
+      "value": "1997 : 12 millions de victimes et 40 millions de personnes contaminées",
+      "unit": "personnes",
+      "statementFr": "Selon les données citées par le manuel, le SIDA avait fait 12 millions de victimes et contaminé 40 millions de personnes en 1997, essentiellement en Afrique.",
+      "statementAr": "بحسب أرقام الكتاب المدرسي، كان SIDA قد أوقع 12 مليون ضحية وأصاب 40 مليون شخص حتى سنة 1997، أساساً في إفريقيا.",
+      "source": "Manuel scolaire SVT 4ème Sc. Exp. (CNP, Tunisie) — p.328 (chiffre historique, à dater à l'oral)",
+      "confidence": "medium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Le soi et le non soi",
+      "summary": "Notion d'antigène (antigénicité, immunogénicité, épitope), marqueurs du soi des groupes sanguins (systèmes ABO et Rhésus) et marqueurs tissulaires HLA de classes I et II. Les greffes montrent la tolérance du soi et le rejet du non soi ; le soi modifié (cellules infectées ou cancéreuses) fait partie du non soi.",
+      "relatedConcepts": ["Reconnaissance du soi et du non soi", "Compatibilité ABO et transfusions", "Greffe, HLA et histocompatibilité"]
+    },
+    {
+      "heading": "Les acteurs de l'immunité spécifique",
+      "summary": "Propriétés de l'immunité spécifique (spécificité, mémoire, diversité, transférabilité), distinction RIMH/RIMC par expériences de transfert. Formation dans la moelle osseuse, maturation dans la moelle (LB) et le thymus (LT), stockage dans les organes lymphoïdes secondaires. Structure de l'anticorps en relation avec sa fonction.",
+      "relatedConcepts": ["Structure de l'anticorps", "Formation, maturation et stockage des lymphocytes"]
+    },
+    {
+      "heading": "Déroulement de la réponse immunitaire spécifique",
+      "summary": "Phase d'induction : présentation de l'antigène par les CPAg, sélection clonale et coopération cellulaire par les interleukines IL1 et IL2. Phase d'amplification : multiplication clonale et différenciation en plasmocytes (RIMH) et LTc (RIMC), cellules mémoire. Phase effectrice : complexe immun, complément et opsonisation côté humoral ; lyse par perforines côté cellulaire. Régulation par les LTs suppresseurs.",
+      "relatedConcepts": ["Sélection et multiplication clonale", "Coopération cellulaire et interleukines", "Phase effectrice humorale : neutralisation et opsonisation", "Phase effectrice cellulaire : lyse par les LTc", "Mémoire immunologique et réponse secondaire"]
+    },
+    {
+      "heading": "Dysfonctionnement du système immunitaire",
+      "summary": "Les allergies : réaction exagérée contre des allergènes inoffensifs, par sensibilisation des mastocytes aux IgE et libération d'histamine au second contact. Le SIDA : déficit immunitaire acquis causé par le VIH qui cible les LT4 (CD4), transcrit son ARN en ADN par la transcriptase reverse et s'intègre en provirus ; modes de contagion et mesures de prévention.",
+      "relatedConcepts": ["Allergie : réaction exagérée", "Mode d'action du VIH"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Les anticorps détruisent directement les microbes.",
+      "correct": "Les anticorps neutralisent l'antigène en formant le complexe immun ; la destruction revient au complément (lyse) et à la phagocytose facilitée par l'opsonisation."
+    },
+    {
+      "wrong": "Le rejet de greffe est une réaction humorale : le sérum suffit à le transférer.",
+      "correct": "Le rejet est une RIMC : les expériences montrent que le transfert de sérum ne transmet pas le rejet, seuls les lymphocytes vivants le transfèrent."
+    },
+    {
+      "wrong": "Un sujet séropositif est immédiatement malade du SIDA.",
+      "correct": "Après la contamination, une phase asymptomatique de plusieurs années s'installe : le provirus reste latent dans les LT4 ; le SIDA n'est déclaré que lorsque les LT4 s'effondrent et que les maladies opportunistes apparaissent."
+    },
+    {
+      "wrong": "Le vaccin contient des anticorps tout prêts.",
+      "correct": "Le vaccin contient des antigènes atténués ou inactivés (anatoxines) qui provoquent une immunisation active et durable ; les anticorps tout prêts, c'est la sérothérapie, protection immédiate mais passée."
+    },
+    {
+      "wrong": "Les LB produisent des anticorps dès qu'ils ont reconnu l'antigène, tout seuls.",
+      "correct": "La reconnaissance seule ne suffit pas : la différenciation des LB exige la coopération du macrophage et des LT4, par les interleukines IL1 et IL2 (expériences de Mosier et Claman)."
+    },
+    {
+      "wrong": "Les anticorps anti-VIH présents chez un séropositif éliminent le virus.",
+      "correct": "Les anticorps anti-VIH sont incapables de neutraliser tout le VIH situé à l'intérieur des cellules cibles ; le virus persiste et continue de détruire les LT4."
+    }
+  ],
+  "references": [
+    {
+      "title": "Sciences de la vie et de la Terre — 4ème année de l'enseignement secondaire, section Sciences Expérimentales",
+      "source": "Ministère de l'Éducation, Centre National Pédagogique, République tunisienne — Thème 5 : L'immunité (p.264–338)"
+    },
+    {
+      "title": "Programme officiel de SVT — 4ème année Sciences Expérimentales (2009)",
+      "source": "Ministère de l'Éducation, République tunisienne — Thème V : Immunité, maintien de l'intégrité de l'organisme (p.51–52)"
+    },
+    {
+      "title": "Fiche de cours sur l'immunité — SVT Bac Sciences",
+      "source": "Document de synthèse du cours (prof. Kammoun Ahmed) — bilans RIMH/RIMC, allergie et SIDA"
+    }
+  ]
+}

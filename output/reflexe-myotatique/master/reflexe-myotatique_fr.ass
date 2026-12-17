@@ -1,0 +1,164 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EDUAI,Cairo,54,&H00FFFFFF,&H00F23CA6,&H00260213,&H80000000,-1,0,0,0,100,100,0,0,1,2.4,1.2,2,90,90,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.75,0:00:03.86,EDUAI,,0,0,0,,Le marteau frappe le tendon rotulien.
+Dialogue: 0,0:00:03.90,0:00:07.20,EDUAI,,0,0,0,,La jambe se lève seule. Vous n'avez rien
+Dialogue: 0,0:00:07.25,0:00:10.45,EDUAI,,0,0,0,,décidé. Ce réflexe ne va pas au cerveau.
+Dialogue: 0,0:00:10.50,0:00:11.80,EDUAI,,0,0,0,,Il reste spinal.
+Dialogue: 0,0:00:12.25,0:00:14.09,EDUAI,,0,0,0,,Vous saurez identifier les supports
+Dialogue: 0,0:00:14.12,0:00:15.87,EDUAI,,0,0,0,,anatomiques du réflexe myotatique,
+Dialogue: 0,0:00:15.91,0:00:17.86,EDUAI,,0,0,0,,expliquer la naissance, la propagation
+Dialogue: 0,0:00:17.89,0:00:19.83,EDUAI,,0,0,0,,et la transmission du message nerveux,
+Dialogue: 0,0:00:19.86,0:00:22.21,EDUAI,,0,0,0,,et comprendre le rôle intégrateur des centres
+Dialogue: 0,0:00:22.25,0:00:23.35,EDUAI,,0,0,0,,de la moelle épinière.
+Dialogue: 0,0:00:26.25,0:00:28.42,EDUAI,,0,0,0,,Comment se manifeste le réflexe
+Dialogue: 0,0:00:28.47,0:00:30.96,EDUAI,,0,0,0,,myotatique? Un coup sec sur le tendon
+Dialogue: 0,0:00:31.00,0:00:33.55,EDUAI,,0,0,0,,rotulien étire brusquement le muscle
+Dialogue: 0,0:00:33.60,0:00:35.97,EDUAI,,0,0,0,,quadriceps. En réponse, le muscle se
+Dialogue: 0,0:00:36.01,0:00:38.52,EDUAI,,0,0,0,,contracte immédiatement, sans aucune
+Dialogue: 0,0:00:38.56,0:00:40.98,EDUAI,,0,0,0,,volonté de votre part. C'est le test
+Dialogue: 0,0:00:41.02,0:00:43.84,EDUAI,,0,0,0,,clinique du rotulien, le réflexe rotulien
+Dialogue: 0,0:00:43.88,0:00:46.28,EDUAI,,0,0,0,,classique. Même phénomène au tendon
+Dialogue: 0,0:00:46.33,0:00:49.07,EDUAI,,0,0,0,,d'Achille: un tapotement étire le muscle,
+Dialogue: 0,0:00:49.11,0:00:51.90,EDUAI,,0,0,0,,puis il se contracte. Une réaction rapide,
+Dialogue: 0,0:00:51.94,0:00:54.74,EDUAI,,0,0,0,,automatique, involontaire et protectrice,
+Dialogue: 0,0:00:54.79,0:00:57.46,EDUAI,,0,0,0,,propre au réflexe myotatique. Le centre
+Dialogue: 0,0:00:57.50,0:01:00.11,EDUAI,,0,0,0,,de ce réflexe se trouve dans la moelle
+Dialogue: 0,0:01:00.15,0:01:02.60,EDUAI,,0,0,0,,épinière, pas dans le cerveau. Chaque
+Dialogue: 0,0:01:02.64,0:01:05.43,EDUAI,,0,0,0,,composante du parcours a un rôle précis
+Dialogue: 0,0:01:05.47,0:01:08.07,EDUAI,,0,0,0,,dans cette réaction motrice. La moelle
+Dialogue: 0,0:01:08.11,0:01:09.17,EDUAI,,0,0,0,,épinière coordonne tout cela en un éclair.
+Dialogue: 0,0:01:09.25,0:01:11.97,EDUAI,,0,0,0,,Le récepteur qui déclenche tout s'appelle
+Dialogue: 0,0:01:12.02,0:01:14.53,EDUAI,,0,0,0,,le fuseau neuromusculaire. Il est niché
+Dialogue: 0,0:01:14.58,0:01:16.88,EDUAI,,0,0,0,,à l'intérieur du muscle et détecte
+Dialogue: 0,0:01:16.93,0:01:19.42,EDUAI,,0,0,0,,son étalement. Quand le tendon est tapé,
+Dialogue: 0,0:01:19.46,0:01:21.98,EDUAI,,0,0,0,,le muscle s'étire: le fuseau transforme
+Dialogue: 0,0:01:22.02,0:01:24.40,EDUAI,,0,0,0,,cette énergie mécanique en un signal
+Dialogue: 0,0:01:24.44,0:01:26.84,EDUAI,,0,0,0,,électrique, le potentiel de récepteur.
+Dialogue: 0,0:01:26.89,0:01:28.87,EDUAI,,0,0,0,,Plus l'étirement est fort, plus
+Dialogue: 0,0:01:28.92,0:01:31.76,EDUAI,,0,0,0,,le potentiel de récepteur est intense. C'est
+Dialogue: 0,0:01:31.80,0:01:34.16,EDUAI,,0,0,0,,la transduction: l'énergie mécanique
+Dialogue: 0,0:01:34.20,0:01:36.68,EDUAI,,0,0,0,,devient un message nerveux utilisable
+Dialogue: 0,0:01:36.72,0:01:39.28,EDUAI,,0,0,0,,par la moelle épinière. Ce signal voyage
+Dialogue: 0,0:01:39.32,0:01:41.79,EDUAI,,0,0,0,,ensuite le long du nerf vers la moelle
+Dialogue: 0,0:01:41.83,0:01:43.96,EDUAI,,0,0,0,,épinière. La force de l'étalement
+Dialogue: 0,0:01:44.00,0:01:46.25,EDUAI,,0,0,0,,détermine directement l'amplitude
+Dialogue: 0,0:01:46.29,0:01:49.06,EDUAI,,0,0,0,,du potentiel de récepteur. Le nerf sensitif
+Dialogue: 0,0:01:49.10,0:01:51.59,EDUAI,,0,0,0,,Ia transporte ce signal vers la moelle.
+Dialogue: 0,0:01:51.75,0:01:54.04,EDUAI,,0,0,0,,Passons à l'anatomie avec une coupe
+Dialogue: 0,0:01:54.08,0:01:56.86,EDUAI,,0,0,0,,de la moelle épinière. Au centre, la substance
+Dialogue: 0,0:01:56.90,0:01:59.17,EDUAI,,0,0,0,,grise en forme de papillon. La corne
+Dialogue: 0,0:01:59.21,0:02:01.60,EDUAI,,0,0,0,,dorsale reçoit les messages sensitifs,
+Dialogue: 0,0:02:01.64,0:02:04.18,EDUAI,,0,0,0,,et la corne ventrale émet les commandes
+Dialogue: 0,0:02:04.22,0:02:06.45,EDUAI,,0,0,0,,motrices vers le muscle. Tout autour
+Dialogue: 0,0:02:06.49,0:02:08.68,EDUAI,,0,0,0,,s'étend la substance blanche. C'est
+Dialogue: 0,0:02:08.72,0:02:11.26,EDUAI,,0,0,0,,ce centre spinal, dans la moelle épinière,
+Dialogue: 0,0:02:11.30,0:02:13.35,EDUAI,,0,0,0,,qui pilote le réflexe myotatique
+Dialogue: 0,0:02:13.39,0:02:16.34,EDUAI,,0,0,0,,sans faire appel au cerveau. Cette organisation
+Dialogue: 0,0:02:16.38,0:02:18.23,EDUAI,,0,0,0,,en cornes dorsale et ventrale
+Dialogue: 0,0:02:18.27,0:02:20.90,EDUAI,,0,0,0,,est caractéristique de la substance grise
+Dialogue: 0,0:02:20.94,0:02:21.69,EDUAI,,0,0,0,,rachidienne.
+Dialogue: 0,0:02:23.25,0:02:25.69,EDUAI,,0,0,0,,Suivons le message nerveux pas à pas.
+Dialogue: 0,0:02:25.73,0:02:28.42,EDUAI,,0,0,0,,Le muscle s'étire sous le coup du marteau.
+Dialogue: 0,0:02:28.47,0:02:30.71,EDUAI,,0,0,0,,Le fuseau neuromusculaire détecte
+Dialogue: 0,0:02:30.75,0:02:33.01,EDUAI,,0,0,0,,cet étalement et émet un potentiel
+Dialogue: 0,0:02:33.05,0:02:35.83,EDUAI,,0,0,0,,de récepteur, proportionnel à l'intensité
+Dialogue: 0,0:02:35.87,0:02:37.95,EDUAI,,0,0,0,,de l'étirement. Ce signal voyage
+Dialogue: 0,0:02:37.99,0:02:40.99,EDUAI,,0,0,0,,dans le neurone sensitif Ia jusqu'au ganglion
+Dialogue: 0,0:02:41.04,0:02:43.80,EDUAI,,0,0,0,,de la racine dorsale. Arrivé dans la moelle
+Dialogue: 0,0:02:43.84,0:02:45.99,EDUAI,,0,0,0,,épinière, ce neurone fait synapse
+Dialogue: 0,0:02:46.03,0:02:48.24,EDUAI,,0,0,0,,directement sur le neurone moteur
+Dialogue: 0,0:02:48.29,0:02:50.80,EDUAI,,0,0,0,,de la corne ventrale: c'est un réflexe
+Dialogue: 0,0:02:50.84,0:02:53.37,EDUAI,,0,0,0,,monosynaptique. L'influx descend alors
+Dialogue: 0,0:02:53.41,0:02:55.97,EDUAI,,0,0,0,,jusqu'à la jonction neuromusculaire, où
+Dialogue: 0,0:02:56.02,0:02:58.60,EDUAI,,0,0,0,,le muscle se contracte. Tout ce parcours
+Dialogue: 0,0:02:58.64,0:03:01.22,EDUAI,,0,0,0,,reste spinal, sans passer par le cerveau.
+Dialogue: 0,0:03:01.27,0:03:03.73,EDUAI,,0,0,0,,La rapidité de cette réponse explique
+Dialogue: 0,0:03:03.78,0:03:06.64,EDUAI,,0,0,0,,son rôle protecteur. La synapse directe rend
+Dialogue: 0,0:03:06.68,0:03:07.67,EDUAI,,0,0,0,,le réflexe rapide.
+Dialogue: 0,0:03:07.75,0:03:10.01,EDUAI,,0,0,0,,Deux structures à ne pas confondre.
+Dialogue: 0,0:03:10.05,0:03:12.69,EDUAI,,0,0,0,,Le ganglion de la racine dorsale contient
+Dialogue: 0,0:03:12.73,0:03:14.95,EDUAI,,0,0,0,,les corps cellulaires des neurones
+Dialogue: 0,0:03:14.99,0:03:16.91,EDUAI,,0,0,0,,sensitifs, et il se trouve hors
+Dialogue: 0,0:03:16.95,0:03:19.77,EDUAI,,0,0,0,,de la moelle épinière. La corne dorsale, elle,
+Dialogue: 0,0:03:19.81,0:03:21.93,EDUAI,,0,0,0,,fait partie de la substance grise
+Dialogue: 0,0:03:21.97,0:03:24.27,EDUAI,,0,0,0,,à l'intérieur de la moelle: c'est là
+Dialogue: 0,0:03:24.31,0:03:27.13,EDUAI,,0,0,0,,que le message nerveux arrive. Du côté opposé,
+Dialogue: 0,0:03:27.17,0:03:29.50,EDUAI,,0,0,0,,la corne ventrale émet les neurones
+Dialogue: 0,0:03:29.54,0:03:31.80,EDUAI,,0,0,0,,moteurs vers le muscle. Deux niveaux,
+Dialogue: 0,0:03:31.84,0:03:33.90,EDUAI,,0,0,0,,deux rôles, un seul trajet spinal.
+Dialogue: 0,0:03:33.93,0:03:35.91,EDUAI,,0,0,0,,Cette distinction est cruciale
+Dialogue: 0,0:03:35.95,0:03:38.39,EDUAI,,0,0,0,,pour identifier où se situe une lésion
+Dialogue: 0,0:03:38.43,0:03:41.00,EDUAI,,0,0,0,,sur le trajet du réflexe. Connaître cette
+Dialogue: 0,0:03:41.04,0:03:43.93,EDUAI,,0,0,0,,distinction évite toute erreur de diagnostic.
+Dialogue: 0,0:03:47.75,0:03:50.33,EDUAI,,0,0,0,,Attention à une idée reçue: le réflexe ne
+Dialogue: 0,0:03:50.37,0:03:52.91,EDUAI,,0,0,0,,remonte pas au cerveau puis ne redescend
+Dialogue: 0,0:03:52.95,0:03:54.97,EDUAI,,0,0,0,,pas. Son trajet est spinal, direct
+Dialogue: 0,0:03:55.01,0:03:56.93,EDUAI,,0,0,0,,et involontaire. Dans la moelle,
+Dialogue: 0,0:03:56.97,0:03:59.43,EDUAI,,0,0,0,,des interneurones relient les neurones
+Dialogue: 0,0:03:59.47,0:04:02.44,EDUAI,,0,0,0,,entre eux. Ils assurent l'inhibition réciproque:
+Dialogue: 0,0:04:02.49,0:04:05.05,EDUAI,,0,0,0,,quand le muscle fléchisseur se contracte,
+Dialogue: 0,0:04:05.09,0:04:07.50,EDUAI,,0,0,0,,le muscle antagoniste est inhibé et se
+Dialogue: 0,0:04:07.54,0:04:09.66,EDUAI,,0,0,0,,relâche. Le centre nerveux intègre
+Dialogue: 0,0:04:09.70,0:04:12.09,EDUAI,,0,0,0,,excitation et inhibition pour adapter
+Dialogue: 0,0:04:12.13,0:04:14.77,EDUAI,,0,0,0,,la réponse. L'intégration nerveuse se fait
+Dialogue: 0,0:04:14.81,0:04:17.08,EDUAI,,0,0,0,,donc au niveau spinal, dans la moelle
+Dialogue: 0,0:04:17.12,0:04:19.58,EDUAI,,0,0,0,,épinière. L'interneurone est le neurone
+Dialogue: 0,0:04:19.62,0:04:21.47,EDUAI,,0,0,0,,court qui relie deux neurones
+Dialogue: 0,0:04:21.51,0:04:24.30,EDUAI,,0,0,0,,dans la moelle: il est à la base des circuits
+Dialogue: 0,0:04:24.34,0:04:26.56,EDUAI,,0,0,0,,polysynaptiques et de l'inhibition
+Dialogue: 0,0:04:26.60,0:04:29.17,EDUAI,,0,0,0,,réciproque. Ainsi, le réflexe reste rapide
+Dialogue: 0,0:04:29.21,0:04:30.79,EDUAI,,0,0,0,,et adapté à la situation.
+Dialogue: 0,0:04:32.75,0:04:35.05,EDUAI,,0,0,0,,Dernier point: la vitesse de conduction
+Dialogue: 0,0:04:35.09,0:04:37.31,EDUAI,,0,0,0,,du message nerveux. On la mesure grâce
+Dialogue: 0,0:04:37.35,0:04:39.85,EDUAI,,0,0,0,,aux potentiels évoqués, exprimés en mètres
+Dialogue: 0,0:04:39.88,0:04:42.58,EDUAI,,0,0,0,,par seconde. Cette vitesse révèle l'intégrité
+Dialogue: 0,0:04:42.62,0:04:44.80,EDUAI,,0,0,0,,du trajet nerveux: une baisse signale
+Dialogue: 0,0:04:44.83,0:04:47.18,EDUAI,,0,0,0,,une lésion quelque part sur le parcours,
+Dialogue: 0,0:04:47.22,0:04:49.56,EDUAI,,0,0,0,,par exemple au niveau du nerf sciatique.
+Dialogue: 0,0:04:49.60,0:04:51.55,EDUAI,,0,0,0,,C'est un outil clinique précieux
+Dialogue: 0,0:04:51.59,0:04:54.19,EDUAI,,0,0,0,,pour vérifier que l'arc réflexe est complet,
+Dialogue: 0,0:04:54.23,0:04:56.11,EDUAI,,0,0,0,,du récepteur jusqu'au muscle, et
+Dialogue: 0,0:04:56.15,0:04:58.98,EDUAI,,0,0,0,,que le trajet est spinal. Les potentiels évoqués
+Dialogue: 0,0:04:59.02,0:05:01.48,EDUAI,,0,0,0,,permettent donc de confirmer l'intégrité
+Dialogue: 0,0:05:01.52,0:05:03.57,EDUAI,,0,0,0,,de chaque maillon de l'arc réflexe,
+Dialogue: 0,0:05:03.61,0:05:05.47,EDUAI,,0,0,0,,de la moelle épinière au muscle.
+Dialogue: 0,0:05:09.75,0:05:12.26,EDUAI,,0,0,0,,Question rapide: vrai ou faux le réflexe
+Dialogue: 0,0:05:12.30,0:05:14.94,EDUAI,,0,0,0,,myotatique remonte jusqu'au cerveau, puis
+Dialogue: 0,0:05:14.98,0:05:17.43,EDUAI,,0,0,0,,redescend vers le muscle pour le faire
+Dialogue: 0,0:05:17.47,0:05:19.80,EDUAI,,0,0,0,,contracter? Prenez quelques instants
+Dialogue: 0,0:05:19.84,0:05:22.67,EDUAI,,0,0,0,,pour réfléchir. La réponse est faux. Le trajet
+Dialogue: 0,0:05:22.71,0:05:25.12,EDUAI,,0,0,0,,est intégralement spinal: de la moelle
+Dialogue: 0,0:05:25.16,0:05:27.14,EDUAI,,0,0,0,,épinière directement au muscle,
+Dialogue: 0,0:05:27.18,0:05:29.99,EDUAI,,0,0,0,,sans passer par le cerveau. C'est ce qui rend
+Dialogue: 0,0:05:30.03,0:05:32.37,EDUAI,,0,0,0,,le réflexe si rapide et involontaire.
+Dialogue: 0,0:05:35.25,0:05:37.55,EDUAI,,0,0,0,,Récapitulons. Le réflexe myotatique
+Dialogue: 0,0:05:37.60,0:05:40.44,EDUAI,,0,0,0,,est une contraction involontaire provoquée
+Dialogue: 0,0:05:40.48,0:05:42.81,EDUAI,,0,0,0,,par l'étirement du muscle. Le fuseau
+Dialogue: 0,0:05:42.86,0:05:45.37,EDUAI,,0,0,0,,neuromusculaire détecte cet étalement
+Dialogue: 0,0:05:45.42,0:05:48.33,EDUAI,,0,0,0,,et crée un potentiel de récepteur. Le message
+Dialogue: 0,0:05:48.38,0:05:51.10,EDUAI,,0,0,0,,voyage via le neurone sensitif Ia jusqu'à
+Dialogue: 0,0:05:51.15,0:05:53.74,EDUAI,,0,0,0,,la moelle épinière, où le neurone moteur
+Dialogue: 0,0:05:53.78,0:05:56.39,EDUAI,,0,0,0,,déclenche la contraction: un arc réflexe
+Dialogue: 0,0:05:56.44,0:05:59.07,EDUAI,,0,0,0,,monosynaptique. Le centre spinal intègre
+Dialogue: 0,0:05:59.11,0:06:00.74,EDUAI,,0,0,0,,excitation et inhibition,
+Dialogue: 0,0:06:00.79,0:06:03.35,EDUAI,,0,0,0,,avec l'inhibition réciproque du muscle
+Dialogue: 0,0:06:03.40,0:06:05.28,EDUAI,,0,0,0,,antagoniste. Enfin, la vitesse
+Dialogue: 0,0:06:05.33,0:06:07.75,EDUAI,,0,0,0,,de conduction atteste de l'intégrité
+Dialogue: 0,0:06:07.80,0:06:10.55,EDUAI,,0,0,0,,du trajet. Vous maîtrisez maintenant l'arc
+Dialogue: 0,0:06:10.59,0:06:11.67,EDUAI,,0,0,0,,réflexe myotatique. Tous ces savoirs
+Dialogue: 0,0:06:11.75,0:06:12.91,EDUAI,,0,0,0,,C'est la fin de ce cours sur le réflexe
+Dialogue: 0,0:06:12.99,0:06:14.15,EDUAI,,0,0,0,,répondent aux trois objectifs du cours.
+Dialogue: 0,0:06:14.23,0:06:16.99,EDUAI,,0,0,0,,myotatique. Abonnez-vous à la chaîne EDUAI
+Dialogue: 0,0:06:17.03,0:06:19.37,EDUAI,,0,0,0,,Learning pour ne manquer aucun cours
+Dialogue: 0,0:06:19.41,0:06:20.50,EDUAI,,0,0,0,,de SVT. À bientôt!

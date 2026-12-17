@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S17",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Synthèse — arbre phylogénétique",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S17_summary3.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s17-summary3 ../../output/evolution-biologique/scenes/S17-summary3/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s17-summary3 ../../output/evolution-biologique/scenes/S17-summary3/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S17.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "ChipRow",
+    "InsetVignette",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S17 synthèse arbre phylogénétique (6,0 s, fr, LTR) : ChipRow dernière puce ; InsetVignette montre l'arbre récapitulatif A1/A2 ; fondu préparatoire à l'outro. HexLattice ≤ 10 %.",
+  "inputHash": "82cf74e2c9d5c10a",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s17-summary3"
+  }
+}

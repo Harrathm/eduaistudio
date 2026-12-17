@@ -1,0 +1,13 @@
+{
+  "$schema": "schemas/social-export.schema.json",
+  "lessonSlug": "identify-and-access-management",
+  "source": "master\\identify-and-access-management_youtube-1080p.mp4",
+  "exports": {
+    "youtube": "social\\identify-and-access-management_youtube.mp4",
+    "facebook": "social\\identify-and-access-management_facebook.mp4",
+    "reels": "social\\identify-and-access-management_reels.mp4",
+    "tiktok": "social\\identify-and-access-management_tiktok.mp4"
+  },
+  "thumbnails": "شغّل engines/social-export/thumbnails.py لتوليد المصغرات",
+  "status": "exported"
+}

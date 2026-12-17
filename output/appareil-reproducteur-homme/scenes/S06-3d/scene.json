@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "engine": "blender",
+  "title": "De l'organe au tubule séminifère (3D)",
+  "durationSeconds": 36.0,
+  "durationFrames": 1080,
+  "entryFile": "scene.py",
+  "previewCommand": "blender --background --python \"E:\\eduai-motion-studio-v3.8.1\\output\\appareil-reproducteur-homme\\scenes\\S06-3d\\scene.py\" -- --output \"E:\\eduai-motion-studio-v3.8.1\\output\\appareil-reproducteur-homme\\scenes\\S06-3d\\preview.mp4\" --frames 0-60",
+  "renderCommand": "blender --background --python \"E:\\eduai-motion-studio-v3.8.1\\output\\appareil-reproducteur-homme\\scenes\\S06-3d\\scene.py\" -- --output \"E:\\eduai-motion-studio-v3.8.1\\output\\appareil-reproducteur-homme\\render\\scenes\\S06.mp4\" --frames 1-1080",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LowerThird"
+  ],
+  "status": "previewed",
+  "notes": "Seule scène 3D du film : l'emboîtement organe → capsule → lobule → tubule se comprend en volume ; F05 donné qualitativement, sans chiffre.",
+  "inputHash": "ed1e9cefc66bef9c",
+  "engineSpecific": {
+    "scriptFile": "scene.py"
+  }
+}

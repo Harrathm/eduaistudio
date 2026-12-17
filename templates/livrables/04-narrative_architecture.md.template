@@ -1,0 +1,52 @@
+# Narrative Architecture — {slug}
+
+> Produit par : Narrative Architect (Étape 6 du workflow 14 étapes)
+> Date : {date}
+> Slug : {slug}
+> Langue : {langue}
+
+## 1. Fil conducteur
+
+{fil_conducteur}
+
+En une phrase : le récit qui lie toutes les scènes du début à la fin.
+
+## 2. Structure narrative
+
+| Acte | Rôle | Scènes | Fonction dans l'histoire |
+|------|------|--------|-------------------------|
+| Introduction / Accroche | Poser la question centrale | S01, S02 | Susciter l'intérêt, présenter le problème |
+| Développement | Apporter les preuves et connaissances | S03-Sxx | Construire la compréhension pas à pas |
+| Conclusion | Résoudre la question centrale | Sxx, Sxx | Répondre à la problématique, synthèse |
+
+## 3. Rôle de chaque scène
+
+| Scène | Rôle narratif | Pourquoi maintenant ? | Lien avec scène précédente | Prépare pour scène suivante |
+|-------|---------------|----------------------|----------------------------|----------------------------|
+| S01 | Générique | Ouvrir la vidéo | — | Présenter le thème |
+| S02 | Hook / Problématique | Poser la question centrale | S01 | Lancer l'investigation |
+| Sxx | {role} | {pourquoi_maintenant} | {lien_precedente} | {prepare_suivante} |
+| Sxx | {role} | {pourquoi_maintenant} | {lien_precedente} | {prepare_suivante} |
+
+## 4. Transitions entre scènes
+
+| De | Vers | Type de transition | Justification narrative | Élément visuel conservé |
+|----|------|-------------------|------------------------|------------------------|
+| S01 | S02 | fade | Passage de la marque au contenu | Fond navy conservé |
+| Sxx | Syy | {type} | {justification} | {element_visuel} |
+
+## 5. Question centrale et résolution
+
+- **Question posée** (dans quelle scène) : {question_posee} — Sxx
+- **Résolution apportée** (dans quelle scène) : {resolution} — Syy
+
+## 6. Décisions du Narrative Architect
+
+- Fil conducteur : {fil_conducteur_resume}
+- Nombre de scènes : {nombre_scenes}
+- Transitions justifiées : {nombre_transitions_justifiees}
+- Points nécessitant validation utilisateur : {points_validation}
+
+---
+*Généré par : Narrative Architect — EDUAI Motion Studio v3.9*
+*Statut : {statut}*

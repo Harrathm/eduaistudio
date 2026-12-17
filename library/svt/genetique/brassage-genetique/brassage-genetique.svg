@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Tajawal, 'Noto Sans Arabic', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="f-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF8C42"/></marker>
+    <marker id="f-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFB347"/></marker>
+    <marker id="f-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFCF8D"/></marker>
+    <marker id="f-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker>
+  </defs>
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+  <text x="1860" y="104" text-anchor="end" font-size="52" font-weight="700" fill="#FFFFFF">الخزم الوراثي — التصالب البيني والمقعد التزاوجي</text>
+  <text x="1860" y="148" text-anchor="end" font-size="25" fill="#C4B5A5">Brassage génétique — crossing-over et échiquier de croisement</text>
+  <text x="1860" y="220" text-anchor="end" font-size="28" font-weight="700" fill="#FFFFFF" opacity="1.0">أ) الخزم داخل الصبغي (Crossing-over)</text>
+  <path d="M 1600,260 L 1566,360 L 1600,420 L 1566,540 L 1600,540" fill="none" stroke="#FFB347" stroke-width="13" stroke-linecap="round"/>
+  <path d="M 1600,260 L 1634,360 L 1600,420 L 1634,540" fill="none" stroke="#FFB347" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="1600" cy="415" r="9" fill="#FFFFFF" opacity="1.0"/>
+  <text x="1600" y="578" text-anchor="middle" font-size="22" font-weight="600" fill="#FFB347" opacity="1.0">أبوي</text>
+  <path d="M 1450,260 L 1416,360 L 1450,420 L 1416,540 L 1450,540" fill="none" stroke="#FF6B2B" stroke-width="13" stroke-linecap="round"/>
+  <path d="M 1450,260 L 1484,360 L 1450,420 L 1484,540" fill="none" stroke="#FF6B2B" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="1450" cy="415" r="9" fill="#FFFFFF" opacity="1.0"/>
+  <text x="1450" y="578" text-anchor="middle" font-size="22" font-weight="600" fill="#FF6B2B" opacity="1.0">أمّي</text>
+  <path d="M 1594,460 L 1456,460" stroke="#FF6B2B" stroke-width="13" stroke-linecap="round"/>
+  <path d="M 1422,460 L 1628,460" stroke="#FFB347" stroke-width="13" stroke-linecap="round"/>
+  <line x1="1560" y1="505" x2="1480" y2="505" stroke="#FFFFFF" stroke-width="3" marker-end="url(#f-white)" opacity="0.85" stroke-dasharray="10 8"/>
+  <path d="M 1240,260 L 1206,360 L 1240,420 L 1206,540" fill="none" stroke="#FFB347" stroke-width="13" stroke-linecap="round"/>
+  <path d="M 1240,260 L 1274,360 L 1240,420 L 1274,540" fill="none" stroke="#FF6B2B" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="1240" cy="415" r="9" fill="#FFFFFF" opacity="1.0"/>
+  <text x="1240" y="578" text-anchor="middle" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">كروماتيد معاد تركيبه 1</text>
+  <path d="M 1090,260 L 1056,360 L 1090,420 L 1056,540" fill="none" stroke="#FF6B2B" stroke-width="13" stroke-linecap="round"/>
+  <path d="M 1090,260 L 1124,360 L 1090,420 L 1124,540" fill="none" stroke="#FFB347" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="1090" cy="415" r="9" fill="#FFFFFF" opacity="1.0"/>
+  <text x="1090" y="614" text-anchor="middle" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">كروماتيد معاد تركيبه 2</text>
+  <text x="1860" y="636" text-anchor="end" font-size="21" font-weight="600" fill="#FFFFFF" opacity="1.0">تصالب في المرحلة الأولى: تبادل قطع بين الكروماتيدات المتماثلة</text>
+  <text x="1860" y="688" text-anchor="end" font-size="21" font-weight="600" fill="#FF8C42" opacity="1.0">← توليفات مورثية جديدة لم توجد عند الأبوين</text>
+  <text x="1060" y="220" text-anchor="end" font-size="28" font-weight="700" fill="#FFFFFF" opacity="1.0">ب) المقعد التزاوجي — تهجين ذبابة الخل</text>
+  <text x="368.0" y="246" text-anchor="middle" font-size="18" font-weight="600" fill="#C4B5A5" opacity="1.0">vg+ e+</text>
+  <text x="306" y="316.0" text-anchor="end" font-size="18" font-weight="600" fill="#C4B5A5" opacity="1.0">vg+ e+</text>
+  <rect x="320" y="262" width="90" height="90" rx="10" fill="#1A2E4A" stroke="#FF6B2B" stroke-width="1.5" opacity="0.95"/>
+  <text x="365.0" y="315.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FF6B2B" opacity="1.0">•</text>
+  <rect x="320" y="358" width="90" height="90" rx="10" fill="#2C4A6E" stroke="#FF6B2B" stroke-width="1.5" opacity="0.95"/>
+  <text x="365.0" y="411.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FFCF8D" opacity="1.0">•</text>
+  <rect x="320" y="454" width="90" height="90" rx="10" fill="#1A2E4A" stroke="#FF6B2B" stroke-width="1.5" opacity="0.95"/>
+  <text x="365.0" y="507.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FF8C42" opacity="1.0">•</text>
+  <rect x="320" y="550" width="90" height="90" rx="10" fill="#2C4A6E" stroke="#FF6B2B" stroke-width="1.5" opacity="0.95"/>
+  <text x="365.0" y="603.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FFB347" opacity="1.0">•</text>
+  <text x="464.0" y="246" text-anchor="middle" font-size="18" font-weight="600" fill="#C4B5A5" opacity="1.0">vg+ e</text>
+  <text x="306" y="412.0" text-anchor="end" font-size="18" font-weight="600" fill="#C4B5A5" opacity="1.0">vg+ e</text>
+  <rect x="416" y="262" width="90" height="90" rx="10" fill="#2C4A6E" stroke="#FFCF8D" stroke-width="1.5" opacity="0.95"/>
+  <text x="461.0" y="315.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FF6B2B" opacity="1.0">•</text>
+  <rect x="416" y="358" width="90" height="90" rx="10" fill="#1A2E4A" stroke="#FFCF8D" stroke-width="1.5" opacity="0.95"/>
+  <text x="461.0" y="411.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FFCF8D" opacity="1.0">•</text>
+  <rect x="416" y="454" width="90" height="90" rx="10" fill="#2C4A6E" stroke="#FFCF8D" stroke-width="1.5" opacity="0.95"/>
+  <text x="461.0" y="507.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FF8C42" opacity="1.0">•</text>
+  <rect x="416" y="550" width="90" height="90" rx="10" fill="#1A2E4A" stroke="#FFCF8D" stroke-width="1.5" opacity="0.95"/>
+  <text x="461.0" y="603.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FFB347" opacity="1.0">•</text>
+  <text x="560.0" y="246" text-anchor="middle" font-size="18" font-weight="600" fill="#C4B5A5" opacity="1.0">vg e+</text>
+  <text x="306" y="508.0" text-anchor="end" font-size="18" font-weight="600" fill="#C4B5A5" opacity="1.0">vg e+</text>
+  <rect x="512" y="262" width="90" height="90" rx="10" fill="#1A2E4A" stroke="#FF8C42" stroke-width="1.5" opacity="0.95"/>
+  <text x="557.0" y="315.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FF6B2B" opacity="1.0">•</text>
+  <rect x="512" y="358" width="90" height="90" rx="10" fill="#2C4A6E" stroke="#FF8C42" stroke-width="1.5" opacity="0.95"/>
+  <text x="557.0" y="411.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FFCF8D" opacity="1.0">•</text>
+  <rect x="512" y="454" width="90" height="90" rx="10" fill="#1A2E4A" stroke="#FF8C42" stroke-width="1.5" opacity="0.95"/>
+  <text x="557.0" y="507.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FF8C42" opacity="1.0">•</text>
+  <rect x="512" y="550" width="90" height="90" rx="10" fill="#2C4A6E" stroke="#FF8C42" stroke-width="1.5" opacity="0.95"/>
+  <text x="557.0" y="603.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FFB347" opacity="1.0">•</text>
+  <text x="656.0" y="246" text-anchor="middle" font-size="18" font-weight="600" fill="#C4B5A5" opacity="1.0">vg e</text>
+  <text x="306" y="604.0" text-anchor="end" font-size="18" font-weight="600" fill="#C4B5A5" opacity="1.0">vg e</text>
+  <rect x="608" y="262" width="90" height="90" rx="10" fill="#2C4A6E" stroke="#FFB347" stroke-width="1.5" opacity="0.95"/>
+  <text x="653.0" y="315.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FF6B2B" opacity="1.0">•</text>
+  <rect x="608" y="358" width="90" height="90" rx="10" fill="#1A2E4A" stroke="#FFB347" stroke-width="1.5" opacity="0.95"/>
+  <text x="653.0" y="411.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FFCF8D" opacity="1.0">•</text>
+  <rect x="608" y="454" width="90" height="90" rx="10" fill="#2C4A6E" stroke="#FFB347" stroke-width="1.5" opacity="0.95"/>
+  <text x="653.0" y="507.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FF8C42" opacity="1.0">•</text>
+  <rect x="608" y="550" width="90" height="90" rx="10" fill="#1A2E4A" stroke="#FFB347" stroke-width="1.5" opacity="0.95"/>
+  <text x="653.0" y="603.0" text-anchor="middle" font-size="34" font-weight="400" fill="#FFB347" opacity="1.0">•</text>
+  <text x="320" y="698" text-anchor="start" font-size="21" font-weight="600" fill="#FFFFFF" opacity="1.0">الطرز الظاهرية 9 : 3 : 3 : 1 (جينان مستقلان)</text>
+  <text x="320" y="738" text-anchor="start" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">Phénotypes attendus 9:3:3:1 — deux gènes indépendants</text>
+  <text x="1860" y="1032" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">إذا اقترب المجموع من 16 — جينات مستقلة؛ وإلا فترابط (Linkage) وبطاقة عاملية بالسنتيمورغان</text>
+  <line x1="60" y1="1002" x2="1860" y2="1002" stroke="#C4B5A5" stroke-width="1" opacity="0.25"/>
+</svg>

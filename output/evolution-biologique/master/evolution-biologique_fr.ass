@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EDUAI,Inter,54,&H00FFFFFF,&H002B6BFF,&H004A2E1A,&H802A1B0D,0,0,0,0,100,100,0,0,1,2.4,1.2,2,90,90,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.75,0:00:02.41,EDUAI,,0,0,0,,Bienvenue évolution biologique
+Dialogue: 0,0:00:03.75,0:00:06.37,EDUAI,,0,0,0,,L'homme le chien et la poule partagent-ils
+Dialogue: 0,0:00:06.41,0:00:08.05,EDUAI,,0,0,0,,un ancêtre commun Observez
+Dialogue: 0,0:00:09.75,0:00:12.36,EDUAI,,0,0,0,,Comparez le membre antérieur de l'homme
+Dialogue: 0,0:00:12.40,0:00:13.95,EDUAI,,0,0,0,,du chat et de la baleine
+Dialogue: 0,0:00:15.75,0:00:17.79,EDUAI,,0,0,0,,Toutes les espèces dérivent d'une seule
+Dialogue: 0,0:00:17.83,0:00:19.25,EDUAI,,0,0,0,,et unique espèce ancestrale
+Dialogue: 0,0:00:21.75,0:00:23.79,EDUAI,,0,0,0,,La phylogénie représente les liens
+Dialogue: 0,0:00:23.83,0:00:26.30,EDUAI,,0,0,0,,de parenté entre espèces au cours du temps
+Dialogue: 0,0:00:27.75,0:00:30.92,EDUAI,,0,0,0,,Membre antérieur des tétrapodes même plan
+Dialogue: 0,0:00:30.96,0:00:32.15,EDUAI,,0,0,0,,os H R C M P
+Dialogue: 0,0:00:33.75,0:00:36.10,EDUAI,,0,0,0,,Cœur 2 loges poisson 4 oiseaux mammifères
+Dialogue: 0,0:00:36.13,0:00:38.01,EDUAI,,0,0,0,,cloison incomplète chez le reptile
+Dialogue: 0,0:00:39.75,0:00:41.87,EDUAI,,0,0,0,,Du poisson au mammifère les organes se
+Dialogue: 0,0:00:41.91,0:00:44.20,EDUAI,,0,0,0,,complexifient preuve d'un ancêtre commun
+Dialogue: 0,0:00:45.75,0:00:48.03,EDUAI,,0,0,0,,Stade précoce les embryons de vertébrés se
+Dialogue: 0,0:00:48.07,0:00:50.22,EDUAI,,0,0,0,,ressemblent fentes branchiales et queue
+Dialogue: 0,0:00:51.75,0:00:53.76,EDUAI,,0,0,0,,Poisson le plus primitif mammifères
+Dialogue: 0,0:00:53.80,0:00:55.91,EDUAI,,0,0,0,,le plus évolués déduisez la filiation
+Dialogue: 0,0:00:57.75,0:00:59.75,EDUAI,,0,0,0,,13 acides aminés 10 identiques
+Dialogue: 0,0:00:59.79,0:01:01.95,EDUAI,,0,0,0,,chez l'homme le chien et la poule
+Dialogue: 0,0:01:03.75,0:01:05.71,EDUAI,,0,0,0,,Homme-chien 1 différence homme-poule 3
+Dialogue: 0,0:01:05.75,0:01:07.95,EDUAI,,0,0,0,,chien-poule 2 plus d'écart ancêtre plus loin
+Dialogue: 0,0:01:09.75,0:01:11.31,EDUAI,,0,0,0,,Plus les séquences diffèrent
+Dialogue: 0,0:01:11.35,0:01:13.95,EDUAI,,0,0,0,,plus l'ancêtre commun est éloigné dans le temps
+Dialogue: 0,0:01:15.75,0:01:18.37,EDUAI,,0,0,0,,Arbre A1 ancêtre des trois A2 ancêtre
+Dialogue: 0,0:01:18.40,0:01:19.95,EDUAI,,0,0,0,,de l'homme et du chien
+Dialogue: 0,0:01:21.75,0:01:24.07,EDUAI,,0,0,0,,Retenir ancêtre commun unique organes
+Dialogue: 0,0:01:24.13,0:01:25.84,EDUAI,,0,0,0,,homologues cœur complexifié
+Dialogue: 0,0:01:27.75,0:01:29.40,EDUAI,,0,0,0,,Embryons apparentés et biologie
+Dialogue: 0,0:01:29.44,0:01:31.84,EDUAI,,0,0,0,,moléculaire confirment la parenté des espèces
+Dialogue: 0,0:01:33.75,0:01:35.18,EDUAI,,0,0,0,,Vous savez reconstituer un arbre
+Dialogue: 0,0:01:35.22,0:01:37.01,EDUAI,,0,0,0,,phylogénétique à partir des différences
+Dialogue: 0,0:01:37.05,0:01:37.65,EDUAI,,0,0,0,,moléculaires
+Dialogue: 0,0:01:39.75,0:01:41.67,EDUAI,,0,0,0,,C'est la fin du cours Rendez-vous
+Dialogue: 0,0:01:41.71,0:01:42.90,EDUAI,,0,0,0,,au prochain chapitre
+Dialogue: 0,0:01:44.75,0:01:47.20,EDUAI,,0,0,0,,Abonnez-vous à EDUAI Learning pour la suite

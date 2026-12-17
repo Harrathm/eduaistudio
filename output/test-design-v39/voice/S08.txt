@@ -1,0 +1,1 @@
+Les titres latins utilisent Cormorant Garamond, avec Cairo comme repli pour l'arabe.

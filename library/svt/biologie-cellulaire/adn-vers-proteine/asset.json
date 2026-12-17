@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/asset.manifest.schema.json",
+  "id": "svt-cellule-adn-proteine-schema",
+  "title": { "fr": "Du gène à la protéine — transcription et traduction (schéma étiqueté)", "ar": "من المورثة إلى البروتين — النسخ والترجمة (مخطط موسوم)" },
+  "domain": "svt",
+  "chapter": "genetique-moleculaire",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": ["4eme-sciences-experimentales"],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — Génétique : expression du gène",
+  "tags": ["adn", "arnm", "traduction", "schema-general", "rtl"],
+  "asset": {
+    "file": "adn-vers-proteine.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": { "build": "adn-vers-proteine.svg" },
+  "reuseFor": [
+    { "video": "structure-de-ladn", "roles": ["ouverture : situer l'ADN dans le flux de l'expression du gène"] },
+    { "video": "transcription", "roles": ["étape 1 du flux : copie de l'ADN en ARNm"] },
+    { "video": "traduction", "roles": ["étape 2 : lecture du code par le ribosome"] },
+    { "video": "mutations", "roles": ["conséquence possible : une séquence modifiée change la protéine"] }
+  ],
+  "sources": [
+    { "title": "OpenStax — Biology 2e, §14.2 DNA Structure and Sequencing", "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing", "publisher": "OpenStax" },
+    { "title": "OpenStax — Biology 2e, §15.5 Ribosomes and Protein Synthesis", "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis", "publisher": "OpenStax" }
+  ],
+  "review": { "status": "pending" },
+  "origin": { "lesson": "expression-du-gene", "harvested": "2026-12-01" },
+  "notes": "مخطط RTL: لولب ADN مضاعف (يمين) ← نسخ ← ARNm داخل ريبوسوم مع ARNt (وسط) ← ترجمة ← سلسلة أحماض أمينية مطوية (يسار). ألوان القواعد موحّدة مع أصل synthese-proteines 3D."
+}

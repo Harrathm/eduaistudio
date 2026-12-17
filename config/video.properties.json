@@ -1,0 +1,491 @@
+{
+  "$comment": "EDUAI Motion Studio — ملف خصائص الفيديو المركزي (v3.8 — charte 2026 + storyboard type + langage visuel design v2 + anti-slop + أداء تونسي افتراضي). كل المحركات تقرأ من هنا ولا تحمل أرقاماً صلبة في كودها.",
+  "project": "EDUAI Motion Studio",
+  "version": "3.8.0",
+  "audience": {
+    "country": "Tunisia",
+    "curriculum": "البرنامج الرسمي التونسي — علوم الحياة والأرض",
+    "level": "4ème année secondaire — Sciences expérimentales",
+    "channel": "EDUAI Learning (YouTube)"
+  },
+  "video": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "aspectRatio": "16:9",
+    "fps": 30,
+    "format": "mp4",
+    "codec": "h264",
+    "crf": 18,
+    "standardDuration": {
+      "min": 360,
+      "max": 480,
+      "comment": "6 إلى 8 دقائق"
+    },
+    "safeMargins": {
+      "title": 0.08,
+      "action": 0.05
+    },
+    "variants": {
+      "youtube": {
+        "width": 1920,
+        "height": 1080,
+        "crf": 18
+      },
+      "preview": {
+        "width": 1280,
+        "height": 720,
+        "crf": 28,
+        "comment": "معاينة سريعة قبل النهائي"
+      },
+      "facebook": {
+        "width": 1280,
+        "height": 720,
+        "crf": 20,
+        "comment": "يفضل مع ترجمة محروقة — راجع Unit 5"
+      },
+      "reels": {
+        "width": 1080,
+        "height": 1920,
+        "crf": 20,
+        "maxDuration": 90,
+        "comment": "من social.formats.json — أعيد هنا للتوافق"
+      },
+      "tiktok": {
+        "width": 1080,
+        "height": 1920,
+        "crf": 20,
+        "maxDuration": 180
+      }
+    }
+  },
+  "motion": {
+    "$comment": "v3.1.0 — قواعد هوية الحركة من الـstoryboard type: يقرأها كل محرك ولا تُكرّر في أي كود",
+    "easingName": "ease-out-expo",
+    "easing": "cubic-bezier(0.19, 1, 0.22, 1)",
+    "staggerFrames": 6,
+    "zoomMax": 1.1,
+    "zoomRule": "كل تكبير تدريجي (Ken Burns، إبراز مخطط) ≤ 110٪ — لا استثناءات",
+    "cutCadenceSeconds": {
+      "min": 3,
+      "max": 5
+    },
+    "cutCadenceRule": "قطع ديناميكي كل 3 إلى 5 ثوانٍ على إيقاع التعليق الصوتي",
+    "genericMaxFrames": 90,
+    "genericMaxSeconds": 3,
+    "noBounce": "لا ارتداد ولا مطاطية في أي انتقال — الوصول هادئ دائماً"
+  },
+  "storyboardFormats": {
+    "default": "brand-standard",
+    "defaultComment": "v3.1.0: الصيغة الافتراضية لكل درس جديد. تُعلن في storyboard.json.format؛ غياب الحقل = lesson-full (توافق مع الدروس القديمة)",
+    "brand-standard": {
+      "label": "Storyboard type charte 2026 — 6 plans ≈ 2:00",
+      "labelAr": "الصيغة القياسية للعلامة: 6 لوحات ≈ دقيقتان",
+      "totalDuration": {
+        "min": 100,
+        "max": 125,
+        "target": 120
+      },
+      "scene": {
+        "min": 2.5,
+        "max": 6
+      },
+      "sceneComment": "الجينيريك ضمنها (≤ 3 ث)؛ كل لوحة تُقسم مشاهد داخلية على إيقاع القطع 3-5 ث",
+      "voiceoverWords": {
+        "ar": {
+          "min": 150,
+          "max": 225
+        },
+        "fr": {
+          "min": 175,
+          "max": 260
+        },
+        "en": {
+          "min": 175,
+          "max": 260
+        }
+      },
+      "voiceoverWordsComment": "~2 دقيقة على 130 wpm عربية / 150 wpm لاتينية بعد حشو الصمت لكل مشهد",
+      "quizScenes": {
+        "enabled": false,
+        "comment": "لا تقييم في صيغة الدقيقتين — التقييم يذهب إلى التمرين المرافق"
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "name": "Générique d'ouverture",
+          "sceneType": "intro",
+          "window": {
+            "start": 0,
+            "end": 3
+          },
+          "duration": {
+            "min": 2.5,
+            "max": 3
+          },
+          "visual": "Fond Navy 100 (#0D1B2A) à plat à trame hexagonale moléculaire discrète (≤ 15 %) qui s'estompe ; le tracé circuit s'illumine, les nœuds s'activent jusqu'au nœud Orange 100 posé sur la coiffe de diplômé ; logotype EDUAI Learning posé net, sans halo ni pulsation (AI en italique orange) — design v2 : motifs circuit + hexLattice du config/storyboard.design.json (v3.8 anti-slop)",
+          "designMotifs": [
+            "circuit",
+            "hexLattice",
+            "dnaHelix?"
+          ],
+          "animation": "mouvement rapide et net ease-out-expo, aucun rebond ; ≤ 90 images",
+          "voiceover": "accroche sonore courte et nette ; la voix off entre dès la fin de la 3e seconde",
+          "engine": "blender",
+          "engineComment": "brand_intro.py (≤ 90 images) ou équivalent Remotion — jamais les deux"
+        },
+        {
+          "plan": 2,
+          "name": "Accroche & Problématique",
+          "sceneType": "hook",
+          "window": {
+            "start": 3,
+            "end": 20
+          },
+          "duration": {
+            "min": 12,
+            "max": 17
+          },
+          "visual": "Colonne centrale (design v2) : badge « Programme Officiel Tunisien » (panneau Navy 85, filet Orange 30, fanion officiel ≤ 2 %) → question de l'élève en Blanc 72 px soulignée d'un trait Orange 100 → chiffre clé en Orange 60 ; duo enseignante-élève (vecteur plat, voile orange) en cluster latéral avec bulle de réponse du tuteur IA ; rangée de puces Navy 85 annonçant le contenu, stagger 6 images",
+          "designMotifs": [
+            "badgePanel",
+            "characters",
+            "chatBubbles",
+            "chipRow"
+          ],
+          "animation": "fondu court 8 images + décalage 6 images ; zoom progressif ≤ 110 %",
+          "voiceover": "formule le problème concret de l'élève et annonce l'objectif en une phrase claire",
+          "engine": "remotion"
+        },
+        {
+          "plan": 3,
+          "name": "Chapitre 1 — Mise en contexte & Vocabulaire",
+          "sceneType": [
+            "concept",
+            "diagram"
+          ],
+          "window": {
+            "start": 20,
+            "end": 50
+          },
+          "duration": {
+            "min": 25,
+            "max": 30
+          },
+          "visual": "Balayage de chapitre rapide (12 images, Orange 60) vers titre de section 72 px + lower third Navy 85 à filet orange 3 px ; médaillon circulaire d'écosystème tunisien (oasis) pour ancrer le contexte réel — filet Orange 100 3 px, sans halo ; schéma ou carte conceptuelle en zone principale annoté d'étiquettes à filet fin (leader lines, ancre Orange 100 Ø 6 px) ; un nœud Orange 100 par nouvelle notion, puces de vocabulaire Navy 85, détails en Crème/Blanc",
+          "designMotifs": [
+            "vignetteInset",
+            "leaderLine",
+            "lowerThird",
+            "chipRow"
+          ],
+          "animation": "stagger 6 images ; transitions 8 images",
+          "voiceover": "explique le cadre général et définit les termes essentiels sans surcharge",
+          "engine": "remotion"
+        },
+        {
+          "plan": 4,
+          "name": "Chapitre 2 — Mécanisme / Démonstration pas à pas",
+          "sceneType": [
+            "process",
+            "formula",
+            "comparison",
+            "3d"
+          ],
+          "window": {
+            "start": 50,
+            "end": 90
+          },
+          "duration": {
+            "min": 35,
+            "max": 40
+          },
+          "visual": "Schéma scientifique séquentiel (flux, transformation, cause-effet) aux couleurs dédiées du schéma, fond Navy 100 conservé ; le mécanisme se déroule en 3-5 étapes reliées par flèches courbes Orange 100 tracées à la voix (400 ms), chaque étape = nœud numéroté ; selon le domaine : coupe isométrique en strates (géologie), loupe/microscope (observation), double hélice à nœuds pleins (génétique) ; repères Orange 100 sur les étapes clés",
+          "designMotifs": [
+            "flowArrow",
+            "isometricCutaway|microscope|dnaHelix"
+          ],
+          "animation": "coupes toutes les 3 à 5 s au rythme de la voix ; stagger 6 images ; transitions fluides 8 images",
+          "voiceover": "déroule le mécanisme étape par étape — le pourquoi et le comment (l'instant du déclic)",
+          "engine": "remotion/manim/blender selon matrice ; Blender ≤ 1"
+        },
+        {
+          "plan": 5,
+          "name": "Synthèse — Ce qu'il faut retenir",
+          "sceneType": "summary",
+          "window": {
+            "start": 90,
+            "end": 110
+          },
+          "duration": {
+            "min": 15,
+            "max": 20
+          },
+          "visual": "Carte récapitulative claire sur navy (gabarit carte de résultats design v2) : 2-3 points essentiels maximum, chacun précédé d'une puce/badge Orange 100 à texte foncé Navy 100 ; chiffres clés en Orange 60 ; sous-titres synchronisés ; apparition posée une puce à la fois",
+          "designMotifs": [
+            "scoreCard"
+          ],
+          "animation": "apparition ordonnée et posée, aucun effet élastique",
+          "voiceover": "résume les idées indispensables à mémoriser pour l'évaluation ou l'application",
+          "engine": "remotion"
+        },
+        {
+          "plan": 6,
+          "name": "Conclusion & Appel à l'action",
+          "sceneType": "outro",
+          "window": {
+            "start": 110,
+            "end": 120
+          },
+          "duration": {
+            "min": 8,
+            "max": 10
+          },
+          "visual": "Retour sobre Navy 100 ; logo blanc complet EDUAI Learning + rappel du chapitre/niveau ; preuve de valeur discrète (tablette de bord notée au trophée Orange 60 ou mascotte IA) ; l'unique pastille CTA Orange 100 pleine à texte Navy 100 (contraste net) ; bandeau de pied calligraphié علوم الحياة والأرض + icônes plateforme + URL eduai.learning (hauteur ≤ 12 %)",
+          "designMotifs": [
+            "ctaPill",
+            "characters|mascot",
+            "tabletDashboard",
+            "footerBand"
+          ],
+          "animation": "fondu propre et arrêt net sur l'écran de fin",
+          "voiceover": "inviter à passer à l'exercice suivant, consulter la ressource associée ou s'abonner",
+          "engine": "remotion"
+        }
+      ],
+      "exportChecklist": [
+        "اللغة والاتجاه: LTR أو RTL + الترجمة + الخطوط (Cormorant Garamond/DM Sans أو Cairo/Tajawal) تطابق لغة الدرس",
+        "لا أثر للبنفسجي (الهوية القديمة v2.7) في أي ملف — الحراسة الآلية في scripts/brand_check.py",
+        "لا نص برتقالي على فاتح — نص CTA دائماً كحلي 100 على برتقالي 100",
+        "الجينيريك ≤ 90 صورة (3 ث)",
+        "ease-out-expo في كل حركة — لا ارتداد"
+      ]
+    },
+    "lesson-full": {
+      "label": "Leçon complète 6-8 min (structure historique)",
+      "labelAr": "درس كامل 6-8 دقائق (الهيكل التاريخي)",
+      "totalDuration": {
+        "min": 360,
+        "max": 480
+      },
+      "scene": {
+        "min": 4,
+        "max": 45
+      },
+      "sceneComment": "يقرأها validate.py من structure.scene عند غيابها هنا — أبقينا الحقلين متطابقين",
+      "voiceoverWords": {
+        "ar": {
+          "min": 780,
+          "max": 1000
+        },
+        "fr": {
+          "min": 900,
+          "max": 1150
+        },
+        "en": {
+          "min": 900,
+          "max": 1150
+        }
+      },
+      "voiceoverWordsComment": "نفس ميزانية quality.voiceoverTotalWords معايرة بنسبة wpm اللغة",
+      "comment": "للدروس الطويلة الكاملة: intro hook 8-12 ث + objectives + 3-4 فصول + quiz + خريطة ملخص + outro — الهيكل في structure أدناه"
+    }
+  },
+  "language": {
+    "default": "ar",
+    "supported": [
+      "ar",
+      "fr",
+      "en"
+    ],
+    "decisionPoint": "تُحدد لغة الدرس مرة واحدة عند /analyze أو /new-lesson: العربية افتراضياً، والفرنسية أو الإنجليزية عند طلب المستخدم صراحة. تخزن في lesson.json.language ثم storyboard.json.voiceoverLanguage. ومنذ v3.4: الأداء الافتراضي للعربية تونسي (ar-TN) ما لم يحدد المستعمل نبرة أخرى صراحة",
+    "presets": {
+      "ar": {
+        "label": "العربية (أداء تونسي — الافتراضي)",
+        "voiceTag": "ar-TN",
+        "voiceTagComment": "v3.4: التطبيق موجه أساساً للتونسيين — النص فصحى والنطق والأداء تونسيان (ar-TN-Reem افتراضياً). نبرة أخرى فقط بطلب صريح (--lang ar-MSA أو --voice)",
+        "direction": "rtl",
+        "wpm": 130,
+        "onScreenKey": "ar",
+        "terminology": "fr",
+        "assStyle": "rtl-bottom-cairo",
+        "termsStyle": "المصطلح الفرنسي بين قوسين عند أول ورود: الخصية (Testicule)"
+      },
+      "fr": {
+        "label": "Français",
+        "voiceTag": "fr-FR",
+        "direction": "ltr",
+        "wpm": 150,
+        "onScreenKey": "fr",
+        "terminology": "fr",
+        "assStyle": "ltr-bottom-cairo",
+        "termsStyle": "Le terme arabe entre parenthèses à la première occurrence : la Testicule (الخصية)"
+      },
+      "en": {
+        "label": "English",
+        "voiceTag": "en-GB",
+        "direction": "ltr",
+        "wpm": 150,
+        "onScreenKey": "en",
+        "terminology": "en",
+        "assStyle": "ltr-bottom-cairo",
+        "termsStyle": "Arabic term in parentheses at first occurrence: the Testis (الخصية)"
+      }
+    },
+    "numbers": "لاتينية (2n، 35 °C، µm)",
+    "fontsNote": "Cormorant Garamond + DM Sans pour le latin (charte 2026, eduai_learning.html), Cairo + Tajawal pour l'arabe — la pile theme.ts enchaîne les deux familles et choisit par glyphe : identité unique pour ar/fr/en"
+  },
+  "typography": {
+    "heading": {
+      "family": "Cormorant Garamond",
+      "familyAr": "Cairo",
+      "weights": [
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "sizeHero": 96,
+      "sizeTitle": 72,
+      "sizeSubtitle": 44,
+      "note": "Cormorant Garamond pour le latin (charte 2026, eduai_learning.html) — repli Cairo pour l'arabe"
+    },
+    "body": {
+      "family": "DM Sans",
+      "familyAr": "Tajawal",
+      "weights": [
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "sizeLabel": 38,
+      "sizeCaption": 30,
+      "lineHeight": 1.45,
+      "note": "DM Sans pour le latin (charte 2026, eduai_learning.html) — repli Tajawal pour l'arabe"
+    },
+    "scientific": {
+      "family": "DM Sans",
+      "familyAr": "Tajawal",
+      "note": "المصطلحات والرموز داخل السطر بنفس خط المتن — pile theme.ts choisit par glyphe"
+    },
+    "signature": {
+      "family": "Cormorant Garamond",
+      "style": "italic",
+      "color": "#FF6B2B",
+      "note": "le segment «AI» se compose en Cormorant Garamond Italic Orange 100 — jamais en DM Sans"
+    }
+  },
+  "audio": {
+    "voiceover": {
+      "mode": "hybrid",
+      "modeComment": "v2: التسجيل البشري أو edge-tts أو elevenlabs — نفس المسار ونفس voice.json (Unit 3)",
+      "language": "auto",
+      "languageComment": "auto: لغة كل درس من storyboard.voiceoverLanguage — الافتراضي من language.default (v2.3)",
+      "wpm": 130,
+      "wpmComment": "قيمة عربية افتراضية — المحركات تستعمل wpm لغة الدرس من language.presets (fr/en: 150)",
+      "silencePadding": 1.5,
+      "targetLufs": -16,
+      "exportFormat": "wav 48kHz mono",
+      "tts": {
+        "defaultProvider": "edge-tts",
+        "install": "pip install edge-tts",
+        "defaultVoiceAr": "ar-TN-ReemNeural",
+        "defaultVoiceArComment": "أداء تونسي أصيل — v3.4؛ البديل الرجالي ar-TN-HediNeural، والنبر الأخرى بالطلب الصريح فقط",
+        "perSceneFiles": "voice/Sxx.mp3",
+        "manifest": "voice/voice.json",
+        "languages": [
+          "ar-TN",
+          "ar-MSA",
+          "fr-FR",
+          "en-GB"
+        ],
+        "languagesComment": "ar-TN أولاً لأنه الافتراضي منذ v3.4"
+      }
+    },
+    "music": {
+      "enabled": true,
+      "volume": 0.1,
+      "duckingDb": -8,
+      "licenseLog": "master/music-license.md"
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.25
+    }
+  },
+  "subtitles": {
+    "enabled": true,
+    "lineWords": {
+      "min": 4,
+      "max": 12,
+      "target": 6
+    },
+    "formats": [
+      "srt",
+      "ass"
+    ],
+    "assStyle": "rtl-bottom-cairo",
+    "assStyleComment": "النمط الافتراضي (عربي) — لكل لغة نمطها من language.presets.assStyle (v2.3)",
+    "languageComment": "لاحقة الملفات بلغة الدرس: <slug>_ar.srt أو <slug>_fr.srt أو <slug>_en.srt (v2.3)",
+    "comment": "التوليد من توقيتات voice.json — Unit 5"
+  },
+  "structure": {
+    "$comment": "v3.1.0: هذا الهيكل يخص صيغة lesson-full فقط — صيغة brand-standard تعرّف لوحاتها في storyboardFormats",
+    "intro": {
+      "hookMin": 8,
+      "hookMax": 12
+    },
+    "outro": {
+      "min": 8,
+      "max": 12
+    },
+    "scene": {
+      "min": 4,
+      "max": 45
+    },
+    "chaptersBar": true,
+    "progressBar": true,
+    "summaryBeforeOutro": true,
+    "quizScenes": {
+      "enabled": true,
+      "count": 1
+    }
+  },
+  "engines": {
+    "remotion": {
+      "root": "engines/remotion2d",
+      "preview": "npx remotion render src/index.ts {composition} {output} --scale=0.5 --frames=0-{previewFrames}",
+      "render": "npx remotion render src/index.ts {composition} {output} --codec=h264 --crf={crf}"
+    },
+    "manim": {
+      "root": "engines/manim",
+      "preview": "manim -ql {file} {scene}",
+      "render": "manim -qh --format=mp4 {file} {scene}"
+    },
+    "blender": {
+      "root": "engines/blender",
+      "render": "blender --background --python {file} -- --output {output} --frames {start}-{end}",
+      "notes": "مشهد واحد كحد أقصى لكل فيديو؛ إن غاب Blender يستبدل المشهد ببديل Remotion"
+    },
+    "assembly": {
+      "concat": "ffmpeg -f concat -safe 0 -i {listFile} -c copy {merged}",
+      "muxVoiceover": "ffmpeg -i {merged} -i {voiceover} -filter_complex \"[0:a][1:a]amix=inputs=2:duration=first:weights=1 1[a]\" -map 0:v -map \"[a]\" -c:v copy {final}"
+    }
+  },
+  "quality": {
+    "minContrastRatio": 4.5,
+    "maxWordsPerTextElement": 12,
+    "voiceoverTotalWords": {
+      "min": 780,
+      "max": 1000,
+      "$comment": "صيغة lesson-full فقط (معايرة عربية 130wpm) — ميزانية brand-standard في storyboardFormats؛ يُقاس تلقائياً في validate.py (fr/en ≈ 900-1150)",
+      "comment": "معايرة للعربية 130wpm — يُقاس تلقائياً بنسبة wpm اللغة في validate.py (fr/en ≈ 900–1150)"
+    },
+    "sceneDurationFormula": "round_half( words / wpm * 60 + silencePadding )",
+    "framesToSeconds": "frames / fps"
+  }
+}

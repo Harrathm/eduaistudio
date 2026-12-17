@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/asset.manifest.schema.json",
+  "id": "svt-cellule-synthese-proteines",
+  "title": {
+    "fr": "Synthèse des protéines — ribosome, ARNm, ARNt et chaîne naissante",
+    "ar": "تصنيع البروتينات — الريبوسوم والرنا الرسول والرنا الناقل والسلسلة النامية"
+  },
+  "domain": "svt",
+  "chapter": "genetique-moleculaire",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — Génétique : expression du gène",
+  "tags": [
+    "traduction",
+    "ribosome",
+    "arnm",
+    "arnt",
+    "code-genetique"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/molecular.py",
+    "function": "build_protein_synthesis",
+    "params": {
+      "codons": 6,
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "synthese-proteines.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "traduction",
+      "roles": [
+        "acteur principal : ribosome + ARNt sur l'ARNm"
+      ]
+    },
+    {
+      "video": "transcription",
+      "roles": [
+        "aval du récit : l'ARNm déjà prêt"
+      ]
+    },
+    {
+      "video": "code-genetique",
+      "roles": [
+        "codon AUG de départ et anticodon UAC visibles"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, §15.5 Ribosomes and Protein Synthesis",
+      "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "expression-du-gene",
+    "harvested": "2026-12-01"
+  },
+  "notes": "رمز البدء AUG ومضاده UAC مثبتان في المشهد + animate_translocate(t) لانزلاق الريبوسوم على الشريط. ألوان القواعد: A سماوي، U كهرماني، G أخضر، C بنفسجي."
+}

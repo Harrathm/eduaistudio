@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "blender",
+  "title": "العلامات النسيجية HLA",
+  "durationSeconds": 31.5,
+  "durationFrames": 945,
+  "entryFile": "scene.py",
+  "previewCommand": "blender --background --python output/immunite-soi-non-soi/scenes/S10-3d/scene.py -- --output output/immunite-soi-non-soi/scenes/S10-3d/preview.mp4 --frames 0-9",
+  "renderCommand": "blender --background --python output/immunite-soi-non-soi/scenes/S10-3d/scene.py -- --output output/immunite-soi-non-soi/render/scenes/S10.mp4 --frames 0-945",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [
+    "engines/blender/library/cells.py:build_somatic_cell"
+  ],
+  "componentsUsed": [
+    "ChapterCard",
+    "DiagramLabel"
+  ],
+  "status": "previewed",
+  "notes": "المشهد المجسم الوحيد؛ خلية جسمية مجسمة (build_somatic_cell من U1 cells.py، غشاء+نواة+عضيات) بأشعة بروتينات سكرية ملونة HLA classe I على الغشاء (F06+F10) مع نبض خفيف؛ كاميرا turntable هادئ ~30° + dolly-in؛ خلفية كحلية set_world_background؛ إضاءة ثلاثية النقاط؛ لا نصوص داخل 3D (التسميات ChapterCard/DiagramLabel تُدمج لاحقاً بواسطة render-engineer؛ HLA classe II على خلايا المناعة لا على هذه الخلية الجسمية); لا مشهد Blender ثانٍ. المواد حصراً من eduai_materials.py؛ random.seed ثابت؛ frame_end=945. EEVEE 1920×1080 128 عينة بلا motion blur افتراضياً؛ على هذا الجهاز (بلا GPU/Vulkan وEDUAI_ENGINE=cycles) الرندر الفعلي بـ Cycles CPU نفس العينات، وحوالي 3 د/إطار بدقة 1080p. معاينة فعلية: scenes/S10-3d/preview.mp4.",
+  "engineSpecific": {
+    "scriptFile": "scene.py"
+  }
+}

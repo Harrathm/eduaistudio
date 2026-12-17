@@ -1,0 +1,31 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Générique d'ouverture",
+  "durationSeconds": 3.0,
+  "durationFrames": 90,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S01_intro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s01-intro ../../output/evolution-biologique/scenes/S01-intro/preview.mp4 --frames=0-89 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s01-intro ../../output/evolution-biologique/scenes/S01-intro/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [
+    "assets/brand/logo-white.png",
+    "assets/icons/graduation-cap.svg"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "Circuit",
+    "Icon",
+    "KineticTitle",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Pilote S01 validé (charte 2026 anti-slop v3.8) : fond Navy 100 plat + HexLattice ≤ 15 % s'estompant ; tracé Circuit qui s'illumine nœud par nœud (ease-out-expo, dernier nœud Orange 100 sur la coiffe graduation-cap) ; logotype officiel logo-white.png posé net, sans halo ni pulsation ; KineticTitle « Évolution biologique — les preuves » en cascade, filet orange après le dernier mot ; transitions fade/fade ; 90 images (3,0 s) ≤ plafond générique.",
+  "inputHash": "a79e19f474f3d9f1",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s01-intro"
+  }
+}

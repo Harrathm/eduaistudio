@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "la-structure-du-sol",
+  "engine": "remotion",
+  "title": "اختبار الرمل",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-structure-du-sol/S04_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s04-diagram ../../output/la-structure-du-sol/scenes/S04-diagram/preview.mp4 --frames=0-1 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s04-diagram ../../output/la-structure-du-sol/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [],
+  "componentsUsed": ["SceneShell", "DiagramLabel", "MicroCamera", "TransitionStack"],
+  "inputHash": "c3f8a2b1d9e4f7a6",
+  "status": "previewed",
+  "notes": "اختبار الرمل — La structure du sol (6,0 s, ar, RTL). Deux plaques de verre, labels DiagramLabel, MicroCamera zoom 110%, transitions cut-in / cut-out. Un seul accent Orange 100. Prévisualisation frames 0-1 rendus, compilation OK.",
+  "engineSpecific": {
+    "compositionId": "la-structure-du-sol-s04-diagram"
+  }
+}

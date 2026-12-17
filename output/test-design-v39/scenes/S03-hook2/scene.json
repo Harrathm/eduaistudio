@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Accroche — question et chiffre clé",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S03_hook.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s03-hook ../../output/test-design-v39/render/scenes/S03.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s03-hook ../../output/test-design-v39/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "Teste le titre blanc souligné Orange 100 et le chiffre Orange 60 sur navy.",
+  "inputHash": "ad73517ca09f799f",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s03-hook"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "la-mitose",
+  "engine": "manim",
+  "title": "Prophase et métaphase",
+  "durationSeconds": 44.5,
+  "durationFrames": 1335,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/la-mitose/render/media output/la-mitose/scenes/S06-process/scene.py S06ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/la-mitose/render/media output/la-mitose/scenes/S06-process/scene.py S06ProcessScene",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [
+    "dna"
+  ],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py"
+  ],
+  "status": "draft",
+  "notes": "Séquence chromosomique ordonnée avec symboles précis : la rigueur du mouvement impose Manim.",
+  "engineSpecific": {
+    "sceneClass": "S06ProcessScene"
+  }
+}

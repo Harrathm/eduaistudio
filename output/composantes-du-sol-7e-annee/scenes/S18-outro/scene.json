@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S18",
+  "lessonSlug": "composantes-du-sol-7e-annee",
+  "engine": "remotion",
+  "title": "الخاتمة والدعوة للاشتراك",
+  "durationSeconds": 9.5,
+  "durationFrames": 285,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/composantes-du-sol-7e-annee/S18_outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s18-outro ../../output/composantes-du-sol-7e-annee/render/scenes/S18.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s18-outro ../../output/composantes-du-sol-7e-annee/render/scenes/S18.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S18.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LabShell",
+    "LeaderLabel",
+    "IndicatorVial",
+    "SpeedBadge"
+  ],
+  "status": "previewed",
+  "notes": "خاتمة CTA قياسية للعلامة — EndCard في Remotion كافٍ ونظيف. | Built manually (Science Lab, RTL): composantes-du-sol-s18-outro",
+  "inputHash": "311222ceec6e99b5",
+  "engineSpecific": {
+    "compositionId": "composantes-du-sol-s18-outro"
+  }
+}

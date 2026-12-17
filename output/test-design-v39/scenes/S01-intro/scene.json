@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Générique — circuit et mortier",
+  "durationSeconds": 3,
+  "durationFrames": 90,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S01_intro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s01-intro ../../output/test-design-v39/render/scenes/S01.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s01-intro ../../output/test-design-v39/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "AnimatedTitle"
+  ],
+  "status": "draft",
+  "notes": "Teste le générique, le logotype blanc sur navy et le segment AI en Cormorant Garamond italique.",
+  "inputHash": "4b4d1ffb4800298a",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s01-intro"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "engine": "remotion",
+  "title": "Les organes externes : scrotum et pénis",
+  "durationSeconds": 24.5,
+  "durationFrames": 735,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/appareil-reproducteur-homme/S05_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s05-diagram ../../output/appareil-reproducteur-homme/scenes/S05-diagram2/preview.mp4 --frames=0-90 --scale=0.5 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s05-diagram ../../output/appareil-reproducteur-homme/render/scenes/S05.mp4 --codec=h264 --crf=18 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [
+    "testis"
+  ],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SmartArrow",
+    "Icon",
+    "SceneShell",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Deux organes externes à nommer et une chronologie simple : cartes et flèche Remotion suffisent.",
+  "inputHash": "2f1aaa1a4abab0b2",
+  "engineSpecific": {
+    "compositionId": "appareil-reproducteur-homme-s05-diagram"
+  }
+}

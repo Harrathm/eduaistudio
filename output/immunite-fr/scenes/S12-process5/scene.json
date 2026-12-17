@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "immunite-fr",
+  "engine": "blender",
+  "title": "Lyse de la cellule cible (3D)",
+  "durationSeconds": 22.0,
+  "durationFrames": 660,
+  "entryFile": "scene.py",
+  "previewCommand": "blender --background --python output/immunite-fr/scenes/S12-process5/scene.py -- --output output/immunite-fr/scenes/S12-process5/preview.mp4 --frames 0-60",
+  "renderCommand": "blender --background --python output/immunite-fr/scenes/S12-process5/scene.py -- --output output/immunite-fr/render/scenes/S12.mp4 --frames 0-660",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [
+    "cell"
+  ],
+  "componentsUsed": [],
+  "status": "previewed",
+  "notes": "Le seul moment du thème qui gagne un vrai volume : la lyse en 3D est percutante et le builder de la bibliothèque existe déjà. | Remarque technique : remplacement de primitive_capsule_add par primitive_cylinder_add + _smooth dans engines/blender/library/cells.py pour compatibilité Blender 4.2.",
+  "engineSpecific": {
+    "scriptFile": "scene.py"
+  }
+}

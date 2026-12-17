@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "التلقيح والسيرُوثيرابي",
+  "durationSeconds": 28.5,
+  "durationFrames": 855,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/immunite-fr-S13-comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S13-comparison ../../output/immunite-fr/render/scenes/S13.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S13-comparison ../../output/immunite-fr/render/scenes/S13.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [
+    "syringe"
+  ],
+  "componentsUsed": [
+    "ComparisonSplit",
+    "CounterStat",
+    "SmartArrow",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "مقارنة تطبيقين طبيين بقاعدة نشط/سلبي → Remotion ComparisonSplit؛ F10 (15 يوماً لجمع السيرم من الحيوان المحصَّن)",
+  "engineSpecific": {
+    "compositionId": "immunite-fr-S13-comparison"
+  }
+}

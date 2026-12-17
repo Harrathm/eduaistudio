@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-bacterie",
+  "title": {
+    "fr": "Bactérie (bacille) — paroi, nucléoïde, plasmides et flagelles",
+    "ar": "بكتيريا عصوية — الجدار والنيوكليويد والبلازميدات والسياط"
+  },
+  "domain": "svt",
+  "chapter": "reponse-immunitaire",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La réponse immunitaire",
+  "tags": [
+    "bacterie",
+    "nucleoide",
+    "plasmide",
+    "flagelle",
+    "prokaryote"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/immunity.py",
+    "function": "build_bacterium",
+    "params": {
+      "scale": 1.0,
+      "detail": "full"
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "bacterie.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "immunite-innee",
+      "roles": [
+        "pathogène reconnu par les macrophages"
+      ]
+    },
+    {
+      "video": "phagocytose",
+      "roles": [
+        "cible de l'englobement (version lite intégrée au scénario)"
+      ]
+    },
+    {
+      "video": "antibioresistance",
+      "roles": [
+        "plasmides en surbrillance : gènes de résistance"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Microbiology, §4.3 Unique Characteristics of Prokaryotic Cells",
+      "url": "https://openstax.org/books/microbiology/pages/4-3-unique-characteristics-of-prokaryotic-cells",
+      "publisher": "OpenStax"
+    },
+    {
+      "title": "OpenStax — Microbiology, §4.1 Prokaryote Habitats, Relationships, and Microbiomes",
+      "url": "https://openstax.org/books/microbiology/pages/4-1-prokaryote-habitats-relationships-and-microbiomes",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "reponse-immunitaire",
+    "harvested": "2026-12-01"
+  },
+  "notes": "عصوية مرجانية (pathogen) بجدار زجاجي — النيوكليويد سماوي بلا غلاف نووي والبلازميدات حلقات بنفسجية. المعامل detail=«lite» يخدم مشهد البلعمة."
+}

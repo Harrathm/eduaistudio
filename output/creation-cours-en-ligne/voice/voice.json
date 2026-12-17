@@ -1,0 +1,1397 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "creation-cours-en-ligne",
+  "language": "fr-FR",
+  "languageKey": "fr",
+  "provider": "edge-tts",
+  "voiceId": "fr-FR-DeniseNeural",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "Concevoir un cours en ligne.",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "textHash": "4a83774c1ebd",
+      "durationSeconds": 2.47,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Concevoir",
+          "start": 0.75,
+          "end": 1.366
+        },
+        {
+          "w": "un",
+          "start": 1.41,
+          "end": 1.547
+        },
+        {
+          "w": "cours",
+          "start": 1.591,
+          "end": 1.933
+        },
+        {
+          "w": "en",
+          "start": 1.977,
+          "end": 2.114
+        },
+        {
+          "w": "ligne",
+          "start": 2.158,
+          "end": 2.5
+        }
+      ],
+      "wordsCount": 5
+    },
+    {
+      "sceneId": "S02",
+      "type": "hook",
+      "text": "Mettre un PDF en ligne ne suffit pas : les apprenants décrochent.",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "textHash": "0ea9bbc49d1d",
+      "durationSeconds": 4.61,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Mettre",
+          "start": 0.75,
+          "end": 1.15
+        },
+        {
+          "w": "un",
+          "start": 1.188,
+          "end": 1.322
+        },
+        {
+          "w": "PDF",
+          "start": 1.36,
+          "end": 1.56
+        },
+        {
+          "w": "en",
+          "start": 1.598,
+          "end": 1.732
+        },
+        {
+          "w": "ligne",
+          "start": 1.77,
+          "end": 2.103
+        },
+        {
+          "w": "ne",
+          "start": 2.142,
+          "end": 2.275
+        },
+        {
+          "w": "suffit",
+          "start": 2.314,
+          "end": 2.713
+        },
+        {
+          "w": "pas",
+          "start": 2.752,
+          "end": 2.952
+        },
+        {
+          "w": "les",
+          "start": 2.99,
+          "end": 3.19
+        },
+        {
+          "w": "apprenants",
+          "start": 3.229,
+          "end": 3.895
+        },
+        {
+          "w": "décrochent",
+          "start": 3.934,
+          "end": 4.6
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S03",
+      "type": "hook",
+      "text": "L'ingénierie pédagogique transforme votre support en parcours structuré pour vos apprenants.",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "textHash": "f11d3dbc6f10",
+      "durationSeconds": 5.52,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'ingénierie",
+          "start": 0.75,
+          "end": 1.286
+        },
+        {
+          "w": "pédagogique",
+          "start": 1.326,
+          "end": 1.818
+        },
+        {
+          "w": "transforme",
+          "start": 1.858,
+          "end": 2.304
+        },
+        {
+          "w": "votre",
+          "start": 2.345,
+          "end": 2.568
+        },
+        {
+          "w": "support",
+          "start": 2.608,
+          "end": 2.921
+        },
+        {
+          "w": "en",
+          "start": 2.961,
+          "end": 3.05
+        },
+        {
+          "w": "parcours",
+          "start": 3.091,
+          "end": 3.448
+        },
+        {
+          "w": "structuré",
+          "start": 3.488,
+          "end": 3.89
+        },
+        {
+          "w": "pour",
+          "start": 3.93,
+          "end": 4.109
+        },
+        {
+          "w": "vos",
+          "start": 4.149,
+          "end": 4.283
+        },
+        {
+          "w": "apprenants",
+          "start": 4.323,
+          "end": 4.77
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S04",
+      "type": "hook",
+      "text": "Découvrez les cinq piliers de votre cours en ligne.",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "textHash": "58ef7c79b853",
+      "durationSeconds": 3.5,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Découvrez",
+          "start": 0.75,
+          "end": 1.357
+        },
+        {
+          "w": "les",
+          "start": 1.397,
+          "end": 1.599
+        },
+        {
+          "w": "cinq",
+          "start": 1.639,
+          "end": 1.909
+        },
+        {
+          "w": "piliers",
+          "start": 1.948,
+          "end": 2.421
+        },
+        {
+          "w": "de",
+          "start": 2.46,
+          "end": 2.595
+        },
+        {
+          "w": "votre",
+          "start": 2.634,
+          "end": 2.972
+        },
+        {
+          "w": "cours",
+          "start": 3.011,
+          "end": 3.349
+        },
+        {
+          "w": "en",
+          "start": 3.388,
+          "end": 3.523
+        },
+        {
+          "w": "ligne",
+          "start": 3.562,
+          "end": 3.9
+        }
+      ],
+      "wordsCount": 9
+    },
+    {
+      "sceneId": "S05",
+      "type": "concept",
+      "text": "Un cours en ligne se donne totalement ou partiellement à distance.",
+      "textFile": "voice/S05.txt",
+      "audioFile": "voice/S05.mp3",
+      "textHash": "df95475bbb43",
+      "durationSeconds": 4.46,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Un",
+          "start": 0.75,
+          "end": 0.874
+        },
+        {
+          "w": "cours",
+          "start": 0.912,
+          "end": 1.222
+        },
+        {
+          "w": "en",
+          "start": 1.26,
+          "end": 1.384
+        },
+        {
+          "w": "ligne",
+          "start": 1.422,
+          "end": 1.732
+        },
+        {
+          "w": "se",
+          "start": 1.77,
+          "end": 1.894
+        },
+        {
+          "w": "donne",
+          "start": 1.932,
+          "end": 2.242
+        },
+        {
+          "w": "totalement",
+          "start": 2.28,
+          "end": 2.899
+        },
+        {
+          "w": "ou",
+          "start": 2.938,
+          "end": 3.061
+        },
+        {
+          "w": "partiellement",
+          "start": 3.1,
+          "end": 3.904
+        },
+        {
+          "w": "à",
+          "start": 3.943,
+          "end": 4.067
+        },
+        {
+          "w": "distance",
+          "start": 4.105,
+          "end": 4.6
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S06",
+      "type": "concept",
+      "text": "Synchrone : le monde ensemble en direct. Asynchrone : chacun à son rythme.",
+      "textFile": "voice/S06.txt",
+      "audioFile": "voice/S06.mp3",
+      "textHash": "9a796dca5d61",
+      "durationSeconds": 6.7,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Synchrone",
+          "start": 0.75,
+          "end": 1.463
+        },
+        {
+          "w": "le",
+          "start": 1.515,
+          "end": 1.674
+        },
+        {
+          "w": "monde",
+          "start": 1.726,
+          "end": 2.122
+        },
+        {
+          "w": "ensemble",
+          "start": 2.174,
+          "end": 2.808
+        },
+        {
+          "w": "en",
+          "start": 2.86,
+          "end": 3.019
+        },
+        {
+          "w": "direct",
+          "start": 3.071,
+          "end": 3.546
+        },
+        {
+          "w": "Asynchrone",
+          "start": 3.598,
+          "end": 4.391
+        },
+        {
+          "w": "chacun",
+          "start": 4.443,
+          "end": 4.918
+        },
+        {
+          "w": "à",
+          "start": 4.97,
+          "end": 5.129
+        },
+        {
+          "w": "son",
+          "start": 5.181,
+          "end": 5.418
+        },
+        {
+          "w": "rythme",
+          "start": 5.47,
+          "end": 5.946
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S07",
+      "type": "concept",
+      "text": "L'enseignant devient concepteur de cours en ligne : analyse, conception, puis production.",
+      "textFile": "voice/S07.txt",
+      "audioFile": "voice/S07.mp3",
+      "textHash": "10b89f399693",
+      "durationSeconds": 6.26,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'enseignant",
+          "start": 0.75,
+          "end": 1.445
+        },
+        {
+          "w": "devient",
+          "start": 1.493,
+          "end": 1.899
+        },
+        {
+          "w": "concepteur",
+          "start": 1.946,
+          "end": 2.526
+        },
+        {
+          "w": "de",
+          "start": 2.573,
+          "end": 2.689
+        },
+        {
+          "w": "cours",
+          "start": 2.737,
+          "end": 3.026
+        },
+        {
+          "w": "en",
+          "start": 3.074,
+          "end": 3.19
+        },
+        {
+          "w": "ligne",
+          "start": 3.238,
+          "end": 3.527
+        },
+        {
+          "w": "analyse",
+          "start": 3.575,
+          "end": 3.981
+        },
+        {
+          "w": "conception",
+          "start": 4.028,
+          "end": 4.608
+        },
+        {
+          "w": "puis",
+          "start": 4.655,
+          "end": 4.887
+        },
+        {
+          "w": "production",
+          "start": 4.935,
+          "end": 5.514
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S08",
+      "type": "concept",
+      "text": "L'objectif opérationnel dit ce que l'apprenant réalisera à l'issue du cours.",
+      "textFile": "voice/S08.txt",
+      "audioFile": "voice/S08.mp3",
+      "textHash": "3adde6fe5d39",
+      "durationSeconds": 4.99,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'objectif",
+          "start": 0.75,
+          "end": 1.275
+        },
+        {
+          "w": "opérationnel",
+          "start": 1.313,
+          "end": 1.943
+        },
+        {
+          "w": "dit",
+          "start": 1.982,
+          "end": 2.139
+        },
+        {
+          "w": "ce",
+          "start": 2.178,
+          "end": 2.283
+        },
+        {
+          "w": "que",
+          "start": 2.321,
+          "end": 2.479
+        },
+        {
+          "w": "l'apprenant",
+          "start": 2.518,
+          "end": 3.095
+        },
+        {
+          "w": "réalisera",
+          "start": 3.133,
+          "end": 3.606
+        },
+        {
+          "w": "à",
+          "start": 3.644,
+          "end": 3.749
+        },
+        {
+          "w": "l'issue",
+          "start": 3.788,
+          "end": 4.155
+        },
+        {
+          "w": "du",
+          "start": 4.194,
+          "end": 4.299
+        },
+        {
+          "w": "cours",
+          "start": 4.338,
+          "end": 4.6
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S09",
+      "type": "concept",
+      "text": "Analyse, conception, développement, mise en œuvre et évaluation : le modèle ADDIE.",
+      "textFile": "voice/S09.txt",
+      "audioFile": "voice/S09.mp3",
+      "textHash": "f0fc6e8f80b0",
+      "durationSeconds": 6.58,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Analyse",
+          "start": 0.75,
+          "end": 1.235
+        },
+        {
+          "w": "conception",
+          "start": 1.285,
+          "end": 1.977
+        },
+        {
+          "w": "développement",
+          "start": 2.028,
+          "end": 2.928
+        },
+        {
+          "w": "mise",
+          "start": 2.979,
+          "end": 3.256
+        },
+        {
+          "w": "en",
+          "start": 3.306,
+          "end": 3.445
+        },
+        {
+          "w": "œuvre",
+          "start": 3.496,
+          "end": 3.842
+        },
+        {
+          "w": "et",
+          "start": 3.893,
+          "end": 4.031
+        },
+        {
+          "w": "évaluation",
+          "start": 4.082,
+          "end": 4.774
+        },
+        {
+          "w": "le",
+          "start": 4.825,
+          "end": 4.963
+        },
+        {
+          "w": "modèle",
+          "start": 5.014,
+          "end": 5.429
+        },
+        {
+          "w": "ADDIE",
+          "start": 5.48,
+          "end": 5.826
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S10",
+      "type": "process",
+      "text": "Le storyboard pédagogique ordonne écrans, textes et médias avant la production.",
+      "textFile": "voice/S10.txt",
+      "audioFile": "voice/S10.mp3",
+      "textHash": "691f5d8607c1",
+      "durationSeconds": 5.42,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Le",
+          "start": 0.75,
+          "end": 0.855
+        },
+        {
+          "w": "storyboard",
+          "start": 0.895,
+          "end": 1.422
+        },
+        {
+          "w": "pédagogique",
+          "start": 1.461,
+          "end": 2.041
+        },
+        {
+          "w": "ordonne",
+          "start": 2.08,
+          "end": 2.449
+        },
+        {
+          "w": "écrans",
+          "start": 2.488,
+          "end": 2.805
+        },
+        {
+          "w": "textes",
+          "start": 2.844,
+          "end": 3.16
+        },
+        {
+          "w": "et",
+          "start": 3.199,
+          "end": 3.305
+        },
+        {
+          "w": "médias",
+          "start": 3.344,
+          "end": 3.66
+        },
+        {
+          "w": "avant",
+          "start": 3.699,
+          "end": 3.963
+        },
+        {
+          "w": "la",
+          "start": 4.002,
+          "end": 4.108
+        },
+        {
+          "w": "production",
+          "start": 4.147,
+          "end": 4.674
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S11",
+      "type": "process",
+      "text": "Scénario, puis supports : texte, image, vidéo — chaque élément a un rôle.",
+      "textFile": "voice/S11.txt",
+      "audioFile": "voice/S11.mp3",
+      "textHash": "1103ff6cfa4a",
+      "durationSeconds": 6.55,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Scénario",
+          "start": 0.75,
+          "end": 1.4
+        },
+        {
+          "w": "puis",
+          "start": 1.45,
+          "end": 1.775
+        },
+        {
+          "w": "supports",
+          "start": 1.825,
+          "end": 2.475
+        },
+        {
+          "w": "texte",
+          "start": 2.525,
+          "end": 2.931
+        },
+        {
+          "w": "image",
+          "start": 2.982,
+          "end": 3.388
+        },
+        {
+          "w": "vidéo",
+          "start": 3.438,
+          "end": 3.844
+        },
+        {
+          "w": "chaque",
+          "start": 3.895,
+          "end": 4.382
+        },
+        {
+          "w": "élément",
+          "start": 4.433,
+          "end": 5.001
+        },
+        {
+          "w": "a",
+          "start": 5.051,
+          "end": 5.214
+        },
+        {
+          "w": "un",
+          "start": 5.264,
+          "end": 5.427
+        },
+        {
+          "w": "rôle",
+          "start": 5.477,
+          "end": 5.802
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S12",
+      "type": "process",
+      "text": "Les WCAG 2.1 exigent un contenu numérique percevable, utilisable, compréhensible, robuste.",
+      "textFile": "voice/S12.txt",
+      "audioFile": "voice/S12.mp3",
+      "textHash": "109fedfb3227",
+      "durationSeconds": 7.82,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Les",
+          "start": 0.75,
+          "end": 0.972
+        },
+        {
+          "w": "WCAG",
+          "start": 1.029,
+          "end": 1.325
+        },
+        {
+          "w": "2",
+          "start": 1.382,
+          "end": 1.53
+        },
+        {
+          "w": "1",
+          "start": 1.588,
+          "end": 1.736
+        },
+        {
+          "w": "exigent",
+          "start": 1.793,
+          "end": 2.31
+        },
+        {
+          "w": "un",
+          "start": 2.368,
+          "end": 2.516
+        },
+        {
+          "w": "contenu",
+          "start": 2.573,
+          "end": 3.091
+        },
+        {
+          "w": "numérique",
+          "start": 3.148,
+          "end": 3.813
+        },
+        {
+          "w": "percevable",
+          "start": 3.871,
+          "end": 4.61
+        },
+        {
+          "w": "utilisable",
+          "start": 4.668,
+          "end": 5.407
+        },
+        {
+          "w": "compréhensible",
+          "start": 5.464,
+          "end": 6.499
+        },
+        {
+          "w": "robuste",
+          "start": 6.557,
+          "end": 7.074
+        }
+      ],
+      "wordsCount": 12
+    },
+    {
+      "sceneId": "S13",
+      "type": "process",
+      "text": "Les licences Creative Commons précisent attribution, partage et conditions de réutilisation.",
+      "textFile": "voice/S13.txt",
+      "audioFile": "voice/S13.mp3",
+      "textHash": "0ec0d5d6c16e",
+      "durationSeconds": 5.98,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Les",
+          "start": 0.75,
+          "end": 0.901
+        },
+        {
+          "w": "licences",
+          "start": 0.946,
+          "end": 1.349
+        },
+        {
+          "w": "Creative",
+          "start": 1.393,
+          "end": 1.796
+        },
+        {
+          "w": "Commons",
+          "start": 1.841,
+          "end": 2.194
+        },
+        {
+          "w": "précisent",
+          "start": 2.238,
+          "end": 2.691
+        },
+        {
+          "w": "attribution",
+          "start": 2.736,
+          "end": 3.29
+        },
+        {
+          "w": "partage",
+          "start": 3.335,
+          "end": 3.687
+        },
+        {
+          "w": "et",
+          "start": 3.732,
+          "end": 3.833
+        },
+        {
+          "w": "conditions",
+          "start": 3.878,
+          "end": 4.381
+        },
+        {
+          "w": "de",
+          "start": 4.426,
+          "end": 4.527
+        },
+        {
+          "w": "réutilisation",
+          "start": 4.571,
+          "end": 5.226
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S14",
+      "type": "process",
+      "text": "Le tuteur anime les forums, donne un retour et suit l'engagement.",
+      "textFile": "voice/S14.txt",
+      "audioFile": "voice/S14.mp3",
+      "textHash": "7bda4be29847",
+      "durationSeconds": 4.68,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Le",
+          "start": 0.75,
+          "end": 0.881
+        },
+        {
+          "w": "tuteur",
+          "start": 0.919,
+          "end": 1.312
+        },
+        {
+          "w": "anime",
+          "start": 1.35,
+          "end": 1.677
+        },
+        {
+          "w": "les",
+          "start": 1.715,
+          "end": 1.912
+        },
+        {
+          "w": "forums",
+          "start": 1.95,
+          "end": 2.342
+        },
+        {
+          "w": "donne",
+          "start": 2.381,
+          "end": 2.708
+        },
+        {
+          "w": "un",
+          "start": 2.746,
+          "end": 2.877
+        },
+        {
+          "w": "retour",
+          "start": 2.915,
+          "end": 3.308
+        },
+        {
+          "w": "et",
+          "start": 3.346,
+          "end": 3.477
+        },
+        {
+          "w": "suit",
+          "start": 3.515,
+          "end": 3.777
+        },
+        {
+          "w": "l'engagement",
+          "start": 3.815,
+          "end": 4.6
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S15",
+      "type": "process",
+      "text": "L'évaluation formative donne un retour pour faire progresser l'apprenant.",
+      "textFile": "voice/S15.txt",
+      "audioFile": "voice/S15.mp3",
+      "textHash": "78938858c56d",
+      "durationSeconds": 4.82,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'évaluation",
+          "start": 0.75,
+          "end": 1.311
+        },
+        {
+          "w": "formative",
+          "start": 1.352,
+          "end": 1.773
+        },
+        {
+          "w": "donne",
+          "start": 1.815,
+          "end": 2.048
+        },
+        {
+          "w": "un",
+          "start": 2.09,
+          "end": 2.183
+        },
+        {
+          "w": "retour",
+          "start": 2.225,
+          "end": 2.505
+        },
+        {
+          "w": "pour",
+          "start": 2.547,
+          "end": 2.734
+        },
+        {
+          "w": "faire",
+          "start": 2.776,
+          "end": 3.009
+        },
+        {
+          "w": "progresser",
+          "start": 3.051,
+          "end": 3.518
+        },
+        {
+          "w": "l'apprenant",
+          "start": 3.56,
+          "end": 4.074
+        }
+      ],
+      "wordsCount": 9
+    },
+    {
+      "sceneId": "S16",
+      "type": "process",
+      "text": "Un LMS héberge, inscrit et suit : Moodle, Teams, Classroom.",
+      "textFile": "voice/S16.txt",
+      "audioFile": "voice/S16.mp3",
+      "textHash": "bc19309cb2a6",
+      "durationSeconds": 5.81,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Un",
+          "start": 0.75,
+          "end": 0.922
+        },
+        {
+          "w": "LMS",
+          "start": 0.976,
+          "end": 1.235
+        },
+        {
+          "w": "héberge",
+          "start": 1.288,
+          "end": 1.892
+        },
+        {
+          "w": "inscrit",
+          "start": 1.945,
+          "end": 2.549
+        },
+        {
+          "w": "et",
+          "start": 2.602,
+          "end": 2.775
+        },
+        {
+          "w": "suit",
+          "start": 2.829,
+          "end": 3.173
+        },
+        {
+          "w": "Moodle",
+          "start": 3.227,
+          "end": 3.744
+        },
+        {
+          "w": "Teams",
+          "start": 3.798,
+          "end": 4.229
+        },
+        {
+          "w": "Classroom",
+          "start": 4.283,
+          "end": 5.058
+        }
+      ],
+      "wordsCount": 9
+    },
+    {
+      "sceneId": "S17",
+      "type": "summary",
+      "text": "Retenir : un cours en ligne demande ingénierie et tutorat.",
+      "textFile": "voice/S17.txt",
+      "audioFile": "voice/S17.mp3",
+      "textHash": "8d292ef824bd",
+      "durationSeconds": 4.42,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Retenir",
+          "start": 0.75,
+          "end": 1.172
+        },
+        {
+          "w": "un",
+          "start": 1.212,
+          "end": 1.332
+        },
+        {
+          "w": "cours",
+          "start": 1.372,
+          "end": 1.673
+        },
+        {
+          "w": "en",
+          "start": 1.713,
+          "end": 1.833
+        },
+        {
+          "w": "ligne",
+          "start": 1.873,
+          "end": 2.174
+        },
+        {
+          "w": "demande",
+          "start": 2.214,
+          "end": 2.636
+        },
+        {
+          "w": "ingénierie",
+          "start": 2.675,
+          "end": 3.278
+        },
+        {
+          "w": "et",
+          "start": 3.318,
+          "end": 3.438
+        },
+        {
+          "w": "tutorat",
+          "start": 3.478,
+          "end": 3.9
+        }
+      ],
+      "wordsCount": 9
+    },
+    {
+      "sceneId": "S18",
+      "type": "summary",
+      "text": "Objectifs clairs, séquençage rigoureux, accessibilité et droit d'auteur respectés.",
+      "textFile": "voice/S18.txt",
+      "audioFile": "voice/S18.mp3",
+      "textHash": "1fe71fa15e44",
+      "durationSeconds": 6.24,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Objectifs",
+          "start": 0.75,
+          "end": 1.291
+        },
+        {
+          "w": "clairs",
+          "start": 1.35,
+          "end": 1.711
+        },
+        {
+          "w": "séquençage",
+          "start": 1.77,
+          "end": 2.371
+        },
+        {
+          "w": "rigoureux",
+          "start": 2.43,
+          "end": 2.971
+        },
+        {
+          "w": "accessibilité",
+          "start": 3.03,
+          "end": 3.811
+        },
+        {
+          "w": "et",
+          "start": 3.87,
+          "end": 3.99
+        },
+        {
+          "w": "droit",
+          "start": 4.05,
+          "end": 4.35
+        },
+        {
+          "w": "d'auteur",
+          "start": 4.409,
+          "end": 4.89
+        },
+        {
+          "w": "respectés",
+          "start": 4.949,
+          "end": 5.49
+        }
+      ],
+      "wordsCount": 9
+    },
+    {
+      "sceneId": "S19",
+      "type": "summary",
+      "text": "Les métriques d'usage guident l'itération et améliorent le cours.",
+      "textFile": "voice/S19.txt",
+      "audioFile": "voice/S19.mp3",
+      "textHash": "9d502c220b8b",
+      "durationSeconds": 4.32,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Les",
+          "start": 0.75,
+          "end": 0.902
+        },
+        {
+          "w": "métriques",
+          "start": 0.941,
+          "end": 1.397
+        },
+        {
+          "w": "d'usage",
+          "start": 1.436,
+          "end": 1.791
+        },
+        {
+          "w": "guident",
+          "start": 1.83,
+          "end": 2.184
+        },
+        {
+          "w": "l'itération",
+          "start": 2.224,
+          "end": 2.781
+        },
+        {
+          "w": "et",
+          "start": 2.82,
+          "end": 2.921
+        },
+        {
+          "w": "améliorent",
+          "start": 2.961,
+          "end": 3.467
+        },
+        {
+          "w": "le",
+          "start": 3.506,
+          "end": 3.607
+        },
+        {
+          "w": "cours",
+          "start": 3.647,
+          "end": 3.9
+        }
+      ],
+      "wordsCount": 9
+    },
+    {
+      "sceneId": "S20",
+      "type": "summary",
+      "text": "Concevez, produisez, déployez : votre cours en ligne commence maintenant.",
+      "textFile": "voice/S20.txt",
+      "audioFile": "voice/S20.mp3",
+      "textHash": "dc4eaa8ea841",
+      "durationSeconds": 5.69,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Concevez",
+          "start": 0.75,
+          "end": 1.253
+        },
+        {
+          "w": "produisez",
+          "start": 1.305,
+          "end": 1.87
+        },
+        {
+          "w": "déployez",
+          "start": 1.923,
+          "end": 2.425
+        },
+        {
+          "w": "votre",
+          "start": 2.478,
+          "end": 2.792
+        },
+        {
+          "w": "cours",
+          "start": 2.844,
+          "end": 3.158
+        },
+        {
+          "w": "en",
+          "start": 3.21,
+          "end": 3.336
+        },
+        {
+          "w": "ligne",
+          "start": 3.388,
+          "end": 3.703
+        },
+        {
+          "w": "commence",
+          "start": 3.755,
+          "end": 4.257
+        },
+        {
+          "w": "maintenant",
+          "start": 4.31,
+          "end": 4.938
+        }
+      ],
+      "wordsCount": 9
+    },
+    {
+      "sceneId": "S21",
+      "type": "outro",
+      "text": "L'exercice pratique et la fiche méthode sont en description.",
+      "textFile": "voice/S21.txt",
+      "audioFile": "voice/S21.mp3",
+      "textHash": "46413e2b6c90",
+      "durationSeconds": 4.3,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'exercice",
+          "start": 0.75,
+          "end": 1.306
+        },
+        {
+          "w": "pratique",
+          "start": 1.345,
+          "end": 1.79
+        },
+        {
+          "w": "et",
+          "start": 1.829,
+          "end": 1.941
+        },
+        {
+          "w": "la",
+          "start": 1.98,
+          "end": 2.091
+        },
+        {
+          "w": "fiche",
+          "start": 2.13,
+          "end": 2.408
+        },
+        {
+          "w": "méthode",
+          "start": 2.448,
+          "end": 2.837
+        },
+        {
+          "w": "sont",
+          "start": 2.876,
+          "end": 3.099
+        },
+        {
+          "w": "en",
+          "start": 3.138,
+          "end": 3.249
+        },
+        {
+          "w": "description",
+          "start": 3.289,
+          "end": 3.9
+        }
+      ],
+      "wordsCount": 9
+    },
+    {
+      "sceneId": "S22",
+      "type": "outro",
+      "text": "Abonnez-vous à EDUAI Learning pour tous les prochains chapitres.",
+      "textFile": "voice/S22.txt",
+      "audioFile": "voice/S22.mp3",
+      "textHash": "537ff1a178ae",
+      "durationSeconds": 4.22,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Abonnez-vous",
+          "start": 0.75,
+          "end": 1.357
+        },
+        {
+          "w": "à",
+          "start": 1.397,
+          "end": 1.498
+        },
+        {
+          "w": "EDUAI",
+          "start": 1.538,
+          "end": 1.791
+        },
+        {
+          "w": "Learning",
+          "start": 1.83,
+          "end": 2.235
+        },
+        {
+          "w": "pour",
+          "start": 2.274,
+          "end": 2.477
+        },
+        {
+          "w": "tous",
+          "start": 2.516,
+          "end": 2.719
+        },
+        {
+          "w": "les",
+          "start": 2.758,
+          "end": 2.91
+        },
+        {
+          "w": "prochains",
+          "start": 2.949,
+          "end": 3.405
+        },
+        {
+          "w": "chapitres",
+          "start": 3.444,
+          "end": 3.9
+        }
+      ],
+      "wordsCount": 9
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 22,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "composantes-du-sol-7e-annee",
+  "engine": "remotion",
+  "title": "التربة مزيج من عديد العناصر",
+  "durationSeconds": 31.0,
+  "durationFrames": 930,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/composantes-du-sol-7e-annee/S03_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s03-concept ../../output/composantes-du-sol-7e-annee/render/scenes/S03.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s03-concept ../../output/composantes-du-sol-7e-annee/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LabShell",
+    "LeaderLabel",
+    "IndicatorVial",
+    "SpeedBadge"
+  ],
+  "status": "final",
+  "notes": "نظرة شاملة على المزيج قبل التفصيل تمنح التلميذ خريطة ذهنية — مخطط Remotion بتسميات قائدة هو الأنسب. | Built manually (Science Lab, RTL): composantes-du-sol-s03-concept",
+  "inputHash": "99a7b98a1aee3d3a",
+  "engineSpecific": {
+    "compositionId": "composantes-du-sol-s03-concept"
+  }
+}

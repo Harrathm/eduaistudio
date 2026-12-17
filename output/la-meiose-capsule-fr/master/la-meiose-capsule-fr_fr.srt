@@ -1,0 +1,100 @@
+1
+00:00:00,750 --> 00:00:02,789
+Saviez-vous qu'une seule cellule peut
+
+2
+00:00:02,825 --> 00:00:04,828
+produire quatre cellules différentes
+
+3
+00:00:04,864 --> 00:00:06,861
+et uniques La méiose est une division
+
+4
+00:00:06,897 --> 00:00:09,008
+cellulaire qui crée la vie la diversité
+
+5
+00:00:09,044 --> 00:00:10,890
+et l'unicité de chaque être vivant
+
+6
+00:00:13,750 --> 00:00:15,829
+La méiose est une division cellulaire
+
+7
+00:00:15,867 --> 00:00:18,202
+réductionnelle qui transforme une cellule
+
+8
+00:00:18,241 --> 00:00:20,535
+diploïde 2n en cellules haploïdes n Elle
+
+9
+00:00:20,573 --> 00:00:22,867
+réduit le nombre de chromosomes de moitié
+
+10
+00:00:22,906 --> 00:00:24,946
+pour préparer la reproduction sexuée
+
+11
+00:00:27,250 --> 00:00:28,765
+Deux divisions successives
+
+12
+00:00:28,806 --> 00:00:31,479
+sans réplication d'ADN entre elles La méiose I
+
+13
+00:00:31,520 --> 00:00:33,415
+sépare les paires homologues puis
+
+14
+00:00:33,455 --> 00:00:35,789
+la méiose II sépare les chromatides sœurs
+
+15
+00:00:35,830 --> 00:00:38,542
+aboutissant à quatre cellules filles haploïdes
+
+16
+00:00:40,250 --> 00:00:41,935
+Résultat quatre cellules haploïdes
+
+17
+00:00:41,974 --> 00:00:43,720
+génétiquement différentes produites
+
+18
+00:00:43,760 --> 00:00:45,866
+à partir d'une seule cellule mère diploïde
+
+19
+00:00:45,905 --> 00:00:47,629
+Ces cellules deviennent les gamètes
+
+20
+00:00:47,668 --> 00:00:48,898
+de la reproduction sexuée
+
+21
+00:00:50,750 --> 00:00:52,941
+La méiose assure la diversité génétique
+
+22
+00:00:52,981 --> 00:00:55,073
+par le crossing-over et l'assortiment
+
+23
+00:00:55,113 --> 00:00:56,813
+indépendant C'est le fondement
+
+24
+00:00:56,854 --> 00:00:59,260
+de la reproduction sexuée et de l'évolution
+
+25
+00:00:59,300 --> 00:01:00,434
+des espèces vivantes
+

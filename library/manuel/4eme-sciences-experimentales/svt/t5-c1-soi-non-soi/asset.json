@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "manuel-t5c1-images",
+  "title": {
+    "fr": "Images du manuel — Le soi et le non soi (T5·C1)",
+    "ar": "صور الكتاب المدرسي — الذات واللاذات"
+  },
+  "domain": "manuel",
+  "chapter": "t5-c1-soi-non-soi",
+  "type": "reference-image",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — Le soi et le non soi",
+  "tags": [
+    "manuel-scolaire",
+    "reference-visuelle",
+    "soi-non-soi",
+    "schema",
+    "photo",
+    "micrographie"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/plates.py",
+    "function": "build_reference_plate",
+    "params": {
+      "plate_width": 10.0,
+      "emission_strength": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview --engine cycles"
+  },
+  "files": {
+    "build": "build.py",
+    "manifest": "images.json"
+  },
+  "images": {
+    "manifest": "images.json",
+    "dir": "images",
+    "count": 36,
+    "types": {
+      "schema": 22,
+      "photo": 10,
+      "micrographie": 3,
+      "graphique": 1
+    },
+    "pages": [
+      266,
+      281
+    ]
+  },
+  "reuseFor": [
+    {
+      "video": "soi-non-soi",
+      "roles": [
+        "plaque document — montrer la figure du manuel à l'écran",
+        "référence de vérité pour reconstruire le schéma en 3D",
+        "comparaison avant/après : manuel ↔ animation EDUAI"
+      ]
+    },
+    {
+      "video": "revision-soi-non-soi",
+      "roles": [
+        "support de révision fidèle au manuel (Bac)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010 (images extraites, pages 266–281)",
+      "url": "https://www.cnp.tn/",
+      "publisher": "Centre National Pédagogique, Tunisie"
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "reviewer": "scientific-reviewer"
+  },
+  "origin": {
+    "lesson": "soi-non-soi",
+    "harvested": "2026-12-04",
+    "pipeline": "extraction iLovePDF → rattachement aux pages (empreinte perceptive + corrélation croisée sur pages rendues) → classification VLM (type + description FR) → traduction AR"
+  },
+  "notes": "36 images rattachées à ce chapitre, vérifiées page par page. Types : schema=22, photo=10, micrographie=3, graphique=1. Les images p.5/81/161/264 (pages d'ouverture d'axe) sont rattachées au premier chapitre de l'axe."
+}

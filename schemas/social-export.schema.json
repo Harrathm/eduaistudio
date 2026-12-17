@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "social-export.schema.json",
+  "title": "Social Export — بيان التصدير الاجتماعي (Unit 6)",
+  "description": "social/social-export.json",
+  "type": "object",
+  "required": ["$schema", "lessonSlug", "exports", "status"],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/social-export.schema.json" },
+    "lessonSlug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "source": { "type": "string" },
+    "exports": {
+      "type": "object",
+      "properties": {
+        "youtube": { "type": "string" },
+        "facebook": { "type": "string" },
+        "reels": { "type": "string" },
+        "tiktok": { "type": "string" }
+      },
+      "additionalProperties": { "type": "string" }
+    },
+    "thumbnails": { "type": "string" },
+    "status": { "type": "string", "enum": ["exported", "partial", "failed"] }
+  }
+}

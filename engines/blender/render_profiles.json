@@ -1,0 +1,21 @@
+{
+  "$comment": "EDUAI Motion Studio v3.7 — لوحات جودة رندر Blender. تُقرأ عبر eduai_materials.load_profile(name) وتُمرر إلى render_settings(profile=…) وrender_still(profile=…). الهدف: المعاينة السريعة قرارٌ واحد (draft) بدل تعديل العينات يدوياً في كل مشهد — زمن المعاينة ينخفض إلى ~20٪ مع بقاء البنية قابلة للتقييم، والنسخة النهائية وحدها تدفع كلفة العينات الكاملة.",
+  "draft": {
+    "samples": 16,
+    "still_samples": 16,
+    "resolution_scale": 25,
+    "use_for": "معاينة بنية المشهد قبل الموافقة — preview_grid وreview السريع"
+  },
+  "standard": {
+    "samples": 128,
+    "still_samples": 48,
+    "resolution_scale": 100,
+    "use_for": "الإنتاج الافتراضي — نفس إعدادات v3.6 تماماً"
+  },
+  "final": {
+    "samples": 256,
+    "still_samples": 96,
+    "resolution_scale": 100,
+    "use_for": "لقطة 3D الوحيدة في الفيديو قبل /master — أقصى نعومة"
+  }
+}

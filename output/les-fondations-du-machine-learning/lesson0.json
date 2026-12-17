@@ -1,0 +1,357 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "les-fondations-du-machine-learning",
+  "language": "fr",
+  "slug": "les-fondations-du-machine-learning",
+  "title": "Les fondations du machine learning",
+  "titleFr": "Les fondations du machine learning",
+  "subject": "biology",
+  "level": "4ème Sciences Expérimentales",
+  "country": "Tunisia",
+  "durationTarget": {
+    "min": 360,
+    "max": 480
+  },
+  "objectives": [
+    "Différencier les trois types d'apprentissage automatique : supervisé, non-supervisé et par renforcement",
+    "Expliquer le principe de la classification à l'aide de l'exemple concret Chien vs Chat (features Taille et Poids)",
+    "Expliquer le principe de la régression avec l'exemple du prix d'une maison prédit selon sa surface en m²",
+    "Identifier les composants de la boucle agent-environnement : agent, environnement, état, action, récompense",
+    "Interpréter une frontière de décision et des clusters sur une visualisation 2D (Taille vs Poids)"
+  ],
+  "prerequisites": [
+    "Notions de base en statistiques (moyenne, écart-type, distribution)",
+    "Fonctions linéaires et équation d'une droite (y = ax + b)",
+    "Repérage dans le plan cartésien (axes, coordonnées)",
+    "Concept de variable et de donnée numérique"
+  ],
+  "keyTerms": [
+    {
+      "ar": "التعلم الآلي",
+      "fr": "Machine Learning",
+      "en": "Machine Learning",
+      "definition": "Branche de l'intelligence artificielle qui donne à une machine la capacité d'apprendre à partir de données plutôt que d'être programmée explicitement pour chaque règle."
+    },
+    {
+      "ar": "التعلم تحت الإشراف",
+      "fr": "Apprentissage Supervisé",
+      "en": "Supervised Learning",
+      "definition": "Type d'apprentissage où la machine étudie des exemples de questions/réponses (jeu de données (X, y)) pour apprendre à prédire la sortie y à partir de nouvelles entrées X."
+    },
+    {
+      "ar": "التعلم بدون إشراف",
+      "fr": "Apprentissage Non-Supervisé",
+      "en": "Unsupervised Learning",
+      "definition": "Type d'apprentissage où la machine reçoit uniquement les attributs X, sans la sortie y attendue, et découvre elle-même des structures dans les données."
+    },
+    {
+      "ar": "التعلم بالتعزيز",
+      "fr": "Apprentissage par Renforcement",
+      "en": "Reinforcement Learning",
+      "definition": "Type d'apprentissage où un agent apprend par essais et erreurs en interagissant avec un environnement et en recevant des récompenses ou des pénalités."
+    },
+    {
+      "ar": "التصنيف",
+      "fr": "Classification",
+      "en": "Classification",
+      "definition": "Tâche d'apprentissage supervisé qui consiste à prédire une classe discrète (par exemple Chat ou Chien) à partir de variables d'entrée."
+    },
+    {
+      "ar": "الانحدار",
+      "fr": "Régression",
+      "en": "Regression",
+      "definition": "Tâche d'apprentissage supervisé qui consiste à prédire une quantité numérique continue (par exemple un prix, une température, un poids)."
+    },
+    {
+      "ar": "المميزات / المتغيرات",
+      "fr": "Features (Variables d'entrée)",
+      "en": "Features",
+      "definition": "Caractéristiques mesurables fournies en entrée du modèle, notées X (par exemple la Taille et le Poids pour distinguer un chat d'un chien)."
+    },
+    {
+      "ar": "العلامة / الهدف",
+      "fr": "Label (Variable cible)",
+      "en": "Label / Target",
+      "definition": "Valeur à prédire, notée y : une classe en classification (Chat/Chien) ou une valeur continue en régression (le prix)."
+    },
+    {
+      "ar": "الحدود الفاصلة",
+      "fr": "Frontière de décision",
+      "en": "Decision Boundary",
+      "definition": "Frontière dans l'espace des features qui sépare les régions de prédiction de chaque classe, par exemple la droite qui sépare les chats des chiens sur le plan Taille-Poids."
+    },
+    {
+      "ar": "الوكيل",
+      "fr": "Agent",
+      "en": "Agent",
+      "definition": "Entité qui perçoit un état de l'environnement, choisit une action et reçoit une récompense en apprentissage par renforcement."
+    },
+    {
+      "ar": "البيئة",
+      "fr": "Environnement",
+      "en": "Environment",
+      "definition": "Monde extérieur avec lequel l'agent interagit : il reçoit l'action de l'agent et renvoie un nouvel état ainsi qu'une récompense."
+    },
+    {
+      "ar": "الحالة",
+      "fr": "State (État)",
+      "en": "State",
+      "definition": "Représentation de la situation actuelle de l'environnement telle que perçue par l'agent (par exemple sa position dans un labyrinthe)."
+    },
+    {
+      "ar": "الإجراء",
+      "fr": "Action",
+      "en": "Action",
+      "definition": "Choix effectué par l'agent et qui modifie l'état de l'environnement (par exemple se déplacer dans une direction du labyrinthe)."
+    },
+    {
+      "ar": "المكافأة",
+      "fr": "Reward (Récompense)",
+      "en": "Reward",
+      "definition": "Signal numérique reçu par l'agent après une action, indiquant la qualité de cette action : positif si elle rapproche du but, négatif sinon."
+    },
+    {
+      "ar": "التجميع / العنقود",
+      "fr": "Cluster (Regroupement)",
+      "en": "Cluster",
+      "definition": "Groupe d'observations similaires découvert automatiquement en apprentissage non-supervisé, sans étiquettes de classe fournies."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Trois types d'apprentissage automatique",
+      "type": "comparison",
+      "visualMetaphor": "Trois portes distinctes menant à trois salles : salle d'exercices corrigés (supervisé), salle de tri libre (non-supervisé), salle de jeu avec score (renforcement)",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Classification supervisée",
+      "type": "process",
+      "visualMetaphor": "Plan 2D Taille-Poids avec des icônes de chats et de chiens, une droite séparatrice, puis un nouvel animal (Taille 105, Poids 140) qui tombe du côté chien",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    },
+    {
+      "name": "Régression linéaire",
+      "type": "process",
+      "visualMetaphor": "Nuage de points (surface vs prix) avec une droite de meilleure adéquation qui glisse pour minimiser l'erreur, puis maison de 105 m² projetée sur la droite",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    },
+    {
+      "name": "Apprentissage non-supervisé : regroupement",
+      "type": "structure",
+      "visualMetaphor": "Points dispersés sans étiquettes qui se regroupent naturellement en deux îlots (Cluster 1 et Cluster 2) selon leur ressemblance",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Boucle agent-environnement (RL)",
+      "type": "cycle",
+      "visualMetaphor": "Cercle fléché : Agent → Action → Environnement → État ; l'environnement renvoie une Récompense à l'agent qui ajuste ses choix",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    },
+    {
+      "name": "Données d'entraînement : features et labels",
+      "type": "structure",
+      "visualMetaphor": "Tableau type feuille de calcul : colonnes Taille, Poids, puis colonne Label Chat/Chien ; la dernière colonne est la cible à prédire",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "3",
+      "unit": "types",
+      "statementAr": "هناك ثلاثة أنواع رئيسية للتعلم الآلي: تحت الإشراف، بدون إشراف، وبالتعزيز.",
+      "statementFr": "Il existe trois grandes méthodes d'apprentissage automatique : supervisé, non-supervisé et par renforcement.",
+      "statementEn": "There are three main types of machine learning: supervised, unsupervised, and reinforcement learning.",
+      "source": "Document source p.9 — Les trois grandes méthodes d'apprentissage",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "2",
+      "unit": "classes",
+      "statementAr": "مثال التصنيف في الوثيقة يميز بين صنفين: كلب وقطة.",
+      "statementFr": "L'exemple de classification du document distingue deux classes : Chat et Chien.",
+      "statementEn": "The classification example in the document distinguishes two classes: Cat and Dog.",
+      "source": "Document source p.13-14 — Classification : exemple Chat vs Chien",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "2",
+      "unit": "features",
+      "statementAr": "يستخدم مثال التصنيف ميزتين: الحجم والوزن.",
+      "statementFr": "L'exemple de classification utilise deux features : Taille et Poids.",
+      "statementEn": "The classification example uses two features: Size and Weight.",
+      "source": "Document source p.13 — Features (Taille, Poids)",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "1",
+      "unit": "cible continue",
+      "statementAr": "مثال الانحدار يتنبأ بسعر مستمر حسب المساحة بالمتر المربع.",
+      "statementFr": "L'exemple de régression prédit un prix continu en fonction de la surface habitable en m².",
+      "statementEn": "The regression example predicts a continuous price based on living area in m².",
+      "source": "Document source p.10-12 — Régression : exemple Prix vs Surface (m²)",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "5",
+      "unit": "composants",
+      "statementAr": "تضم حلقة الوكيل والبيئة خمسة عناصر: الوكيل، البيئة، الحالة، الإجراء، والمكافأة.",
+      "statementFr": "La boucle agent-environnement comprend cinq éléments : Agent, Environnement, État, Action, Récompense.",
+      "statementEn": "The agent-environment loop comprises five elements: Agent, Environment, State, Action, Reward.",
+      "source": "Document source p.18 — Schéma de l'apprentissage par renforcement",
+      "confidence": "high"
+    },
+    {
+      "id": "F06",
+      "value": "105",
+      "unit": "unité taille",
+      "statementAr": "مثال التنبؤ يستخدم حيواناً جديداً بحجم 105.",
+      "statementFr": "L'exemple de prédiction utilise un nouvel animal de Taille 105.",
+      "statementEn": "The prediction example uses a new animal with Size 105.",
+      "source": "Document source p.14 — Prédiction : Nouvel animal, Taille 105",
+      "confidence": "high"
+    },
+    {
+      "id": "F07",
+      "value": "140",
+      "unit": "unité poids",
+      "statementAr": "الوزن في مثال التنبؤ يساوي 140 وحدة، والنتيجة المتوقعة هي كلب.",
+      "statementFr": "Le poids de l'animal dans l'exemple de prédiction vaut 140 unités ; le modèle prédit la classe Chien.",
+      "statementEn": "The animal's weight in the prediction example is 140 units; the model predicts the class Dog.",
+      "source": "Document source p.14 — Prédiction : Animal Poids 140, résultat Chien",
+      "confidence": "high"
+    },
+    {
+      "id": "F08",
+      "value": "1959",
+      "unit": "année",
+      "statementAr": "طور آرثر صامويل أول برنامج لتعلم الآلي يلعب الداما عام 1959.",
+      "statementFr": "Arthur Samuel, inventeur du machine learning, réalise en 1959 le premier programme de jeu de dames « intelligent ».",
+      "statementEn": "Arthur Samuel, inventor of machine learning, built the first 'intelligent' checkers program in 1959.",
+      "source": "Document source, 1re page — Arthur Samuel et le jeu de dames",
+      "confidence": "high"
+    },
+    {
+      "id": "F09",
+      "value": "100",
+      "unit": "m²",
+      "statementAr": "في مثال الانحدار، منزل مساحته 100 م² سعره 252 ألف يورو.",
+      "statementFr": "Dans l'exemple de régression, une maison de 100 m² a un prix de 252 000 euros.",
+      "statementEn": "In the regression example, a house of 100 m² has a price of 252,000 euros.",
+      "source": "Document source p.10-11 — Maison de 100 m² : 252 000 euros",
+      "confidence": "high"
+    },
+    {
+      "id": "F10",
+      "value": "288",
+      "unit": "milliers d'euros",
+      "statementAr": "يتوقع النموذج أن سعر منزل مساحته 105 م² يساوي 288 ألف يورو.",
+      "statementFr": "Le modèle prédit qu'une nouvelle maison de 105 m² vaut environ 288 000 euros.",
+      "statementEn": "The model predicts that a new house of 105 m² is worth about 288,000 euros.",
+      "source": "Document source p.12 — Prédiction : Surface 105 m², Prix 288 k€",
+      "confidence": "high"
+    },
+    {
+      "id": "F11",
+      "value": "5",
+      "unit": "exemples",
+      "statementAr": "يحتوي مثال التصنيف على خمسة أمثلة تدريبية بثنائيات الحجم والوزن.",
+      "statementFr": "Le jeu de données de classification contient cinq exemples d'entraînement (Taille, Poids, Classe) : (92, 133, Chat), (105, 170, Chien), (87, 135, Chat), (103, 155, Chien), (107, 150, Chien).",
+      "statementEn": "The classification dataset contains five training examples (Size, Weight, Class).",
+      "source": "Document source p.13 — Tableau X : Taille, Poids ; y : Chat/Chien",
+      "confidence": "high"
+    },
+    {
+      "id": "F12",
+      "value": "6",
+      "unit": "exemples",
+      "statementAr": "يحتوي مثال الانحدار على ستة أمثلة تدريبية: مساحات من 92 إلى 110 م² وأسعار من 234 ألف إلى 300 ألف يورو.",
+      "statementFr": "Le jeu de données de régression contient six exemples : surfaces de 92 à 110 m² et prix de 234 000 à 300 000 €.",
+      "statementEn": "The regression dataset contains six examples: areas from 92 to 110 m² and prices from 234,000 to 300,000 €.",
+      "source": "Document source p.11 — Tableau X (Surface) / y (Prix)",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Introduction : Qu'est-ce que le Machine Learning ?",
+      "summary": "Définition du machine learning comme capacité d'apprendre à partir de données plutôt que d'être programmé explicitement. Récit fondateur d'Arthur Samuel et de son programme de dames en 1959, puis applications actuelles (ChatGPT, voitures autonomes).",
+      "relatedConcepts": ["Trois types d'apprentissage automatique"]
+    },
+    {
+      "heading": "Apprentissage Supervisé : Classification",
+      "summary": "Principe de la classification avec données étiquetées. Exemple concret Chat vs Chien : features Taille et Poids, labels, droite séparatrice, prédiction d'un nouvel animal (Taille=105, Poids=140) classé Chien.",
+      "relatedConcepts": ["Classification supervisée", "Données d'entraînement : features et labels"]
+    },
+    {
+      "heading": "Apprentissage Supervisé : Régression",
+      "summary": "Principe de la régression pour prédire une valeur continue. Exemple Prix vs Surface (m²) : jeu de données (X, y), nuage de points, droite de meilleure adéquation, prédiction de 288 000 euros pour une maison de 105 m².",
+      "relatedConcepts": ["Régression linéaire"]
+    },
+    {
+      "heading": "Visualisation : Frontières de décision et clusters",
+      "summary": "Interprétation graphique : régions de classification séparées par une frontière, puis regroupements naturels (clusters) en apprentissage non-supervisé sur les mêmes axes Taille-Poids.",
+      "relatedConcepts": ["Apprentissage non-supervisé : regroupement", "Classification supervisée"]
+    },
+    {
+      "heading": "Apprentissage par Renforcement : Boucle agent-environnement",
+      "summary": "Concepts fondamentaux : Agent (celui qui choisit), Environnement (le monde), État (perception), Action (choix), Récompense (signal +/-). Différence avec supervisé/non-supervisé : apprentissage par essais et erreurs, sans données étiquetées.",
+      "relatedConcepts": ["Boucle agent-environnement (RL)"]
+    },
+    {
+      "heading": "Synthèse et perspectives",
+      "summary": "Tableau récapitulatif des trois types : données d'entrée, sortie, cas d'usage, et comparaison avec la programmation classique. Transition vers les algorithmes concrets (régression, classification, clustering, deep learning) des chapitres suivants.",
+      "relatedConcepts": ["Trois types d'apprentissage automatique"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Le machine learning et l'intelligence artificielle sont la même chose.",
+      "correct": "Le machine learning est une branche de l'IA ; l'IA inclut aussi les systèmes experts, la logique floue, la robotique, etc."
+    },
+    {
+      "wrong": "En classification, la frontière de décision est toujours une ligne droite.",
+      "correct": "La frontière peut être courbe, complexe, voire discontinue selon l'algorithme (arbre de décision, SVM à noyau, réseau de neurones)."
+    },
+    {
+      "wrong": "L'apprentissage non-supervisé ne sert à rien car il n'y a pas de « bonne réponse ».",
+      "correct": "Il découvre des structures cachées (segments clients, anomalies, compression d'images) essentielles en exploration de données et prétraitement."
+    },
+    {
+      "wrong": "En apprentissage par renforcement, la récompense est toujours positive.",
+      "correct": "La récompense peut être négative (pénalité) ; c'est la récompense cumulative que l'agent cherche à maximiser."
+    },
+    {
+      "wrong": "Plus on a de features, meilleure est la prédiction.",
+      "correct": "Trop de features non pertinentes nuisent (fléau de la dimensionnalité) ; la sélection de features est cruciale."
+    }
+  ],
+  "references": [
+    {
+      "title": "Les fondations du machine learning",
+      "source": "Document PDF - Apprentissage automatique avec Python / Module 1",
+      "url": "assets/Docs/Apprentissage automatique avec Python/01_Les fondations du machine learning.pdf"
+    },
+    {
+      "title": "Machine Learning : Classification vs Regression",
+      "source": "Scikit-learn Documentation - Supervised Learning",
+      "url": "https://scikit-learn.org/stable/supervised_learning.html"
+    },
+    {
+      "title": "Reinforcement Learning: An Introduction",
+      "source": "Sutton & Barto (2018) - MIT Press",
+      "url": "http://incompleteideas.net/book/RLbook2020.pdf"
+    }
+  ]
+}

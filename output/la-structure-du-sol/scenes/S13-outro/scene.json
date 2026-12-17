@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "la-structure-du-sol",
+  "engine": "remotion",
+  "title": "الخاتمة والدعوة",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-structure-du-sol/S13_outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s13-outro ../../output/la-structure-du-sol/scenes/S13-outro/preview.mp4 --frames=0-1 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s13-outro ../../output/la-structure-du-sol/render/scenes/S13.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [],
+  "componentsUsed": ["SceneShell", "TransitionStack"],
+  "inputHash": "a5b6c7d8e9f0a1b2",
+  "status": "previewed",
+  "notes": "الخاتمة والدعوة — La structure du sol (6,0 s, ar, RTL). CTA pill Orange 100, footerBand, transitions fade-in / none. Prévisualisation frames 0-1 rendus, compilation OK.",
+  "engineSpecific": {
+    "compositionId": "la-structure-du-sol-s13-outro"
+  }
+}

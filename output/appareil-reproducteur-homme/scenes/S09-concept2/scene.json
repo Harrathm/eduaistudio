@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "engine": "remotion",
+  "title": "Position scrotale et température",
+  "durationSeconds": 22.5,
+  "durationFrames": 675,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/appareil-reproducteur-homme/S09_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s09-concept ../../output/appareil-reproducteur-homme/scenes/S09-concept2/preview.mp4 --frames=0-90 --scale=0.5 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s09-concept ../../output/appareil-reproducteur-homme/render/scenes/S09.mp4 --codec=h264 --crf=18 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [
+    "thermometer"
+  ],
+  "componentsUsed": [
+    "SmartArrow",
+    "Icon",
+    "SceneShell",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Comparaison de deux températures et pastilles d'état : typographie et compteurs Remotion, pas de mécanique spatiale.",
+  "inputHash": "cedd6b77565570a9",
+  "engineSpecific": {
+    "compositionId": "appareil-reproducteur-homme-s09-concept"
+  }
+}

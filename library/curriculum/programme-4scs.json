@@ -1,0 +1,379 @@
+{
+  "$comment": "INDEX du programme — généré par scripts/eduai_v26_curriculum.py · التحقق: python scripts/curriculum.py validate",
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie)",
+  "book": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+  "generated": "2026-12-02",
+  "language": {
+    "teaching": "ar",
+    "source": "fr"
+  },
+  "counts": {
+    "themes": 5,
+    "chapters": 15,
+    "keyTerms": 107,
+    "facts": 62,
+    "scenes": 111,
+    "quizItems": 45
+  },
+  "themes": [
+    {
+      "id": "t1",
+      "title": {
+        "fr": "Reproduction humaine et santé",
+        "ar": "التكاثر البشري والصحة"
+      },
+      "chapters": [
+        {
+          "id": "t1-c1-fonction-reproductrice-homme",
+          "slug": "fonction-reproductrice-homme",
+          "title": {
+            "fr": "La fonction reproductrice chez l'homme",
+            "ar": "الوظيفة التناسلية عند الرجل"
+          },
+          "chapter": 1,
+          "pages": {
+            "start": 6,
+            "end": 25
+          },
+          "durationTargetSec": 420,
+          "assetsRecommended": [
+            "svt-humain-vue-appareil-masculin",
+            "svt-humain-testicule",
+            "svt-humain-epididyme",
+            "svt-humain-glandes-annexes",
+            "svt-humain-voies-spermatiques",
+            "svt-cellule-meiose"
+          ],
+          "file": "chapters/t1-c1-fonction-reproductrice-homme.json"
+        },
+        {
+          "id": "t1-c2-fonction-reproductrice-femme",
+          "slug": "fonction-reproductrice-femme",
+          "title": {
+            "fr": "La fonction reproductrice chez la femme",
+            "ar": "الوظيفة التناسلية عند المرأة"
+          },
+          "chapter": 2,
+          "pages": {
+            "start": 26,
+            "end": 56
+          },
+          "durationTargetSec": 480,
+          "assetsRecommended": [
+            "svt-humain-appareil-feminin",
+            "svt-humain-ovaire-coupe",
+            "svt-humain-follicule-de-graaf",
+            "svt-humain-cycle-sexuel",
+            "svt-humain-fecondation"
+          ],
+          "file": "chapters/t1-c2-fonction-reproductrice-femme.json"
+        },
+        {
+          "id": "t1-c3-procreation",
+          "slug": "procreation",
+          "title": {
+            "fr": "La procréation",
+            "ar": "الولادة والإخصاب (التناسل)"
+          },
+          "chapter": 3,
+          "pages": {
+            "start": 57,
+            "end": 80
+          },
+          "durationTargetSec": 480,
+          "assetsRecommended": [
+            "svt-humain-fecondation",
+            "svt-humain-embryon-premiers-stades",
+            "svt-humain-contraception",
+            "svt-humain-pma",
+            "svt-humain-cycle-sexuel"
+          ],
+          "file": "chapters/t1-c3-procreation.json"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "title": {
+        "fr": "La génétique",
+        "ar": "علم الوراثة"
+      },
+      "chapters": [
+        {
+          "id": "t2-c1-brassage-information-genetique",
+          "slug": "brassage-genetique",
+          "title": {
+            "fr": "Le brassage de l'information génétique",
+            "ar": "الخزم (إعادة الخلط) للمعلومة الوراثية"
+          },
+          "chapter": 1,
+          "pages": {
+            "start": 83,
+            "end": 112
+          },
+          "durationTargetSec": 450,
+          "assetsRecommended": [
+            "svt-cellule-meiose",
+            "svt-genetique-brassage",
+            "svt-cellule-adn"
+          ],
+          "file": "chapters/t2-c1-brassage-information-genetique.json"
+        },
+        {
+          "id": "t2-c2-genetique-humaine",
+          "slug": "genetique-humaine",
+          "title": {
+            "fr": "La génétique humaine",
+            "ar": "الوراثة البشرية"
+          },
+          "chapter": 2,
+          "pages": {
+            "start": 113,
+            "end": 140
+          },
+          "durationTargetSec": 450,
+          "assetsRecommended": [
+            "svt-genetique-arbre-genealogique",
+            "svt-genetique-caryotype",
+            "svt-cellule-meiose"
+          ],
+          "file": "chapters/t2-c2-genetique-humaine.json"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "title": {
+        "fr": "L'évolution biologique",
+        "ar": "التطور الحيوي"
+      },
+      "chapters": [
+        {
+          "id": "t3-evolution-biologique",
+          "slug": "evolution-biologique",
+          "title": {
+            "fr": "L'évolution biologique — phylogénie et spéciation",
+            "ar": "التطور الحيوي — التطور النوعي والتنوع النوعي"
+          },
+          "chapter": 1,
+          "pages": {
+            "start": 141,
+            "end": 160
+          },
+          "durationTargetSec": 420,
+          "assetsRecommended": [
+            "svt-evolution-phylogenie",
+            "svt-cellule-meiose"
+          ],
+          "file": "chapters/t3-evolution-biologique.json"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "title": {
+        "fr": "Neurophysiologie",
+        "ar": "الفيزيولوجيا العصبية"
+      },
+      "chapters": [
+        {
+          "id": "t4-c1-tissu-nerveux",
+          "slug": "tissu-nerveux",
+          "title": {
+            "fr": "Le tissu nerveux",
+            "ar": "النسيج العصبي"
+          },
+          "chapter": 1,
+          "pages": {
+            "start": 162,
+            "end": 173
+          },
+          "durationTargetSec": 390,
+          "assetsRecommended": [
+            "svt-nerveux-neurone",
+            "svt-nerveux-synapse",
+            "svt-nerveux-potentiel-action"
+          ],
+          "file": "chapters/t4-c1-tissu-nerveux.json"
+        },
+        {
+          "id": "t4-c2-reflexe-myotatique",
+          "slug": "reflexe-myotatique",
+          "title": {
+            "fr": "Étude d'une réaction motrice : le réflexe myotatique",
+            "ar": "دراسة فعل حركي: المنعكس العضلي (المَيطاني)"
+          },
+          "chapter": 2,
+          "pages": {
+            "start": 174,
+            "end": 207
+          },
+          "durationTargetSec": 420,
+          "assetsRecommended": [
+            "svt-nerveux-arc-reflexe",
+            "svt-nerveux-synapse",
+            "svt-nerveux-neurone",
+            "svt-nerveux-potentiel-action"
+          ],
+          "file": "chapters/t4-c2-reflexe-myotatique.json"
+        },
+        {
+          "id": "t4-c3-muscle-squelettique",
+          "slug": "muscle-squelettique",
+          "title": {
+            "fr": "Le fonctionnement du muscle squelettique",
+            "ar": "عمل العضلة الهيكلية"
+          },
+          "chapter": 3,
+          "pages": {
+            "start": 208,
+            "end": 226
+          },
+          "durationTargetSec": 420,
+          "assetsRecommended": [
+            "svt-nerveux-sarcomere",
+            "svt-nerveux-jonction-neuromusculaire",
+            "svt-nerveux-synapse"
+          ],
+          "file": "chapters/t4-c3-muscle-squelettique.json"
+        },
+        {
+          "id": "t4-c4-regulation-pression-arterielle",
+          "slug": "regulation-pression-arterielle",
+          "title": {
+            "fr": "La régulation de la pression artérielle",
+            "ar": "تنظيم الضغط الدموي (الشرياني)"
+          },
+          "chapter": 4,
+          "pages": {
+            "start": 227,
+            "end": 248
+          },
+          "durationTargetSec": 420,
+          "assetsRecommended": [
+            "svt-cardio-regulation-pression"
+          ],
+          "file": "chapters/t4-c4-regulation-pression-arterielle.json"
+        },
+        {
+          "id": "t4-c5-hygiene-systeme-nerveux",
+          "slug": "hygiene-systeme-nerveux",
+          "title": {
+            "fr": "L'hygiène du système nerveux",
+            "ar": "نظافة الجهاز العصبي"
+          },
+          "chapter": 5,
+          "pages": {
+            "start": 249,
+            "end": 263
+          },
+          "durationTargetSec": 360,
+          "assetsRecommended": [
+            "svt-nerveux-synapse",
+            "svt-nerveux-neurone"
+          ],
+          "file": "chapters/t4-c5-hygiene-systeme-nerveux.json"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "title": {
+        "fr": "L'immunité",
+        "ar": "المناعة"
+      },
+      "chapters": [
+        {
+          "id": "t5-c1-soi-non-soi",
+          "slug": "soi-non-soi",
+          "title": {
+            "fr": "Le soi et le non soi",
+            "ar": "الذات واللاذات"
+          },
+          "chapter": 1,
+          "pages": {
+            "start": 266,
+            "end": 281
+          },
+          "durationTargetSec": 390,
+          "assetsRecommended": [
+            "svt-immunite-marqueurs-soi",
+            "svt-immunite-vue-generale",
+            "svt-immunite-macrophage",
+            "svt-immunite-bacterie"
+          ],
+          "file": "chapters/t5-c1-soi-non-soi.json"
+        },
+        {
+          "id": "t5-c2-acteurs-immunite-specifique",
+          "slug": "acteurs-immunite-specifique",
+          "title": {
+            "fr": "Les acteurs de l'immunité spécifique",
+            "ar": "فعلة المناعة النوعية"
+          },
+          "chapter": 2,
+          "pages": {
+            "start": 282,
+            "end": 305
+          },
+          "durationTargetSec": 420,
+          "assetsRecommended": [
+            "svt-immunite-lymphocyte-b",
+            "svt-immunite-lymphocyte-t",
+            "svt-immunite-anticorps",
+            "svt-immunite-macrophage",
+            "svt-immunite-ganglion",
+            "svt-immunite-vue-generale"
+          ],
+          "file": "chapters/t5-c2-acteurs-immunite-specifique.json"
+        },
+        {
+          "id": "t5-c3-deroulement-reponse-immunitaire",
+          "slug": "deroulement-reponse-immunitaire",
+          "title": {
+            "fr": "Le déroulement de la réponse immunitaire spécifique",
+            "ar": "سير الاستجابة المناعية النوعية"
+          },
+          "chapter": 3,
+          "pages": {
+            "start": 306,
+            "end": 326
+          },
+          "durationTargetSec": 450,
+          "assetsRecommended": [
+            "svt-immunite-reponse-deux-voies",
+            "svt-immunite-phagocytose",
+            "svt-immunite-lymphocyte-t",
+            "svt-immunite-lymphocyte-b",
+            "svt-immunite-anticorps",
+            "svt-immunite-marqueurs-soi"
+          ],
+          "file": "chapters/t5-c3-deroulement-reponse-immunitaire.json"
+        },
+        {
+          "id": "t5-c4-dysfonctionnement-immunitaire",
+          "slug": "dysfonctionnement-immunitaire",
+          "title": {
+            "fr": "Le dysfonctionnement du système immunitaire",
+            "ar": "اختلال جهاز المناعة"
+          },
+          "chapter": 4,
+          "pages": {
+            "start": 327,
+            "end": 339
+          },
+          "durationTargetSec": 420,
+          "assetsRecommended": [
+            "svt-immunite-cycle-vih",
+            "svt-immunite-virus",
+            "svt-immunite-anticorps",
+            "svt-immunite-reponse-deux-voies",
+            "svt-immunite-vue-generale",
+            "svt-cellule-synthese-proteines"
+          ],
+          "file": "chapters/t5-c4-dysfonctionnement-immunitaire.json"
+        }
+      ]
+    }
+  ]
+}

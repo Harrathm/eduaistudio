@@ -1,0 +1,32 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "الذات واللاذات",
+  "durationSeconds": 32.5,
+  "durationFrames": 975,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S03_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S03-concept ../../output/immunite-soi-non-soi/scenes/S03-concept/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S03-concept ../../output/immunite-soi-non-soi/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [
+    "cell",
+    "check-circle",
+    "alert-triangle"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "ChapterCard",
+    "SmartArrow",
+    "CalloutBadge",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "تخطيط تشريحي/مفاهيمي بتسميات وأسهم → Remotion؛ الرؤية المجازية المستخرجة من lesson.json تُثبّت التمييز. معرّف التركيبة = immunite-S03-concept.",
+  "engineSpecific": {
+    "compositionId": "immunite-S03-concept"
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "SVT4SE-REPRO-HOMME-STRUCT",
+  "slug": "appareil-reproducteur-homme",
+  "language": "fr",
+  "title": "Structure de l'appareil reproducteur de l'homme",
+  "titleFr": "Structure de l'appareil reproducteur de l'homme",
+  "subject": "biology",
+  "level": "4ème année secondaire — Sciences expérimentales",
+  "country": "Tunisia",
+  "durationTarget": { "min": 360, "max": 480 },
+  "objectives": [
+    "Identifier les organes génitaux internes et externes de l'appareil reproducteur masculin et les localiser dans la cavité pelvienne.",
+    "Décrire l'organisation macroscopique du testicule : albuginée, lobules, tubules séminifères et tissu interstitiel.",
+    "Distinguer, sur une coupe histologique, les cellules de Sertoli des cellules de Leydig et associer chacune d'elles à sa fonction.",
+    "Relier la position scrotale des testicules à la température nécessaire à la spermatogenèse (environ 35 °C).",
+    "Décrire le trajet des spermatozoïdes des tubules séminifères jusqu'à l'urètre en nommant chaque segment des voies spermatiques.",
+    "Distinguer les trois glandes annexes — vésicules séminales, prostate, glandes de Cowper — et préciser la contribution de chacune au sperme."
+  ],
+  "prerequisites": [
+    "Notion de cellule eucaryote et de différenciation cellulaire",
+    "La méiose : passage de 2n à n (unité de la reproduction)",
+    "Notion d'hormone et de glande endocrine (unité de la communication hormonale)",
+    "Lecture d'un schéma anatomique en coupe et d'une coupe histologique"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الخصية",
+      "fr": "Testicule",
+      "en": "Testis",
+      "definition": "Gonade mâle paire, logée dans le scrotum, à double fonction : production des spermatozoïdes par les tubules séminifères et sécrétion de testostérone par les cellules de Leydig."
+    },
+    {
+      "ar": "كيس الصفن",
+      "fr": "Scrotum",
+      "en": "Scrotum",
+      "definition": "Enveloppe cutanée et musculaire (muscle dartos, muscle crémaster) qui contient les testicules et les maintient à une température inférieure d'environ 3 °C à celle du corps."
+    },
+    {
+      "ar": "الغلالة البيضاء",
+      "fr": "Albuginée",
+      "en": "Tunica albuginea",
+      "definition": "Capsule fibreuse blanche et résistante qui enveloppe le testicule et envoie vers l'intérieur des cloisons délimitant les lobules."
+    },
+    {
+      "ar": "الفصيص الخصوي",
+      "fr": "Lobule testiculaire",
+      "en": "Testicular lobule",
+      "definition": "Compartiment du testicule limité par les cloisons de l'albuginée, contenant plusieurs tubules séminifères pelotonnés."
+    },
+    {
+      "ar": "الأنبوب المنوي",
+      "fr": "Tubule séminifère",
+      "en": "Seminiferous tubule",
+      "definition": "Tube très contourné où se déroule la spermatogenèse ; sa paroi associe les cellules germinales aux cellules de Sertoli, et il débouche dans les voies spermatiques."
+    },
+    {
+      "ar": "الأنبوب المستقيم",
+      "fr": "Tube droit",
+      "en": "Tubulus rectus",
+      "definition": "Court segment qui prolonge un tubule séminifère à la sortie du lobule et débouche dans le rete testis ; sa paroi ne comporte plus que des cellules cubiques."
+    },
+    {
+      "ar": "شبكة الخصية",
+      "fr": "Rete testis",
+      "en": "Rete testis",
+      "definition": "Réseau de canaux anastomosés formé par les tubes droits dans le corps de Highmore, ou médiastin du testicule ; il recueille les spermatozoïdes et les dirige vers les canaux efférents."
+    },
+    {
+      "ar": "القنوات الصادرة",
+      "fr": "Canaux efférents",
+      "en": "Efferent ducts",
+      "definition": "Minces tubules qui relient le rete testis à la tête de l'épididyme, où ils débouchent en cônes efférents ; ils assurent la première étape du transport des spermatozoïdes."
+    },
+    {
+      "ar": "النسيج البيني",
+      "fr": "Tissu interstitiel",
+      "en": "Interstitial tissue",
+      "definition": "Tissu conjonctif lâche situé entre les tubules séminifères ; il renferme les capillaires sanguins et les cellules de Leydig, donc la fonction endocrine du testicule."
+    },
+    {
+      "ar": "خلية سيرتولي",
+      "fr": "Cellule de Sertoli",
+      "en": "Sertoli cell",
+      "definition": "Cellule de soutien volumineuse de la paroi du tubule séminifère : elle nourrit, protège et accompagne les cellules germinales en cours de maturation."
+    },
+    {
+      "ar": "خلية لايديغ",
+      "fr": "Cellule de Leydig",
+      "en": "Leydig cell",
+      "definition": "Cellule interstitielle située entre les tubules séminifères, qui synthétise la testostérone sous le contrôle de l'hormone lutéinisante (LH)."
+    },
+    {
+      "ar": "البربخ",
+      "fr": "Épididyme",
+      "en": "Epididymis",
+      "definition": "Long conduit pelotonné appliqué contre la face postéro-supérieure du testicule ; les spermatozoïdes y achèvent leur maturation et y sont stockés."
+    },
+    {
+      "ar": "الأسهر",
+      "fr": "Canal déférent",
+      "en": "Ductus deferens",
+      "definition": "Canal musculaire d'environ 40 cm qui prolonge l'épididyme, monte dans le cordon spermatique et conduit les spermatozoïdes vers le bassin."
+    },
+    {
+      "ar": "القناة الدافقة",
+      "fr": "Canal éjaculateur",
+      "en": "Ejaculatory duct",
+      "definition": "Court canal formé par le confluent du canal déférent et du conduit de la vésicule séminale ; il débouche dans la portion prostatique de l'urètre."
+    },
+    {
+      "ar": "الإحليل",
+      "fr": "Urètre",
+      "en": "Urethra",
+      "definition": "Conduit commun aux voies urinaires et génitales chez l'homme : il traverse la prostate puis le pénis et s'ouvre au méat urétral."
+    },
+    {
+      "ar": "الحويصلة المنوية",
+      "fr": "Vésicule séminale",
+      "en": "Seminal vesicle",
+      "definition": "Glande annexe paire située en arrière de la vessie ; elle sécrète un liquide visqueux riche en fructose qui fournit l'énergie aux spermatozoïdes."
+    },
+    {
+      "ar": "الموثة",
+      "fr": "Prostate",
+      "en": "Prostate",
+      "definition": "Glande unique placée sous la vessie, autour de la naissance de l'urètre ; son liquide alcalin participe à la neutralisation de l'acidité du milieu vaginal."
+    },
+    {
+      "ar": "غدة كاوبر",
+      "fr": "Glande de Cowper (glande bulbo-urétrale)",
+      "en": "Bulbourethral gland",
+      "definition": "Petite glande paire située sous la prostate ; elle sécrète un mucus clair qui lubrifie l'urètre avant l'éjaculation."
+    },
+    {
+      "ar": "القضيب",
+      "fr": "Pénis",
+      "en": "Penis",
+      "definition": "Organe externe de copulation, constitué de deux corps caverneux et d'un corps spongieux qui entoure l'urètre, et recouvert par le prépuce."
+    },
+    {
+      "ar": "الجسم الكهفي",
+      "fr": "Corps caverneux",
+      "en": "Corpus cavernosum",
+      "definition": "Chacun des deux cylindres érectiles dorsaux du pénis, qui se gorgent de sang lors de l'érection."
+    },
+    {
+      "ar": "الجسم الإسفنجي",
+      "fr": "Corps spongieux",
+      "en": "Corpus spongiosum",
+      "definition": "Cylindre érectile ventral du pénis, traversé par l'urètre et élargi à son extrémité pour former le gland."
+    },
+    {
+      "ar": "النطفة",
+      "fr": "Spermatozoïde",
+      "en": "Spermatozoon",
+      "definition": "Gamète mâle haploïde (n = 23) formé d'une tête coiffée d'un acrosome, d'une pièce intermédiaire riche en mitochondries et d'un flagelle locomoteur."
+    },
+    {
+      "ar": "التستوستيرون",
+      "fr": "Testostérone",
+      "en": "Testosterone",
+      "definition": "Hormone stéroïde mâle sécrétée par les cellules de Leydig ; elle contrôle la spermatogenèse, les caractères sexuels et l'activité des glandes annexes."
+    },
+    {
+      "ar": "تكوّن النطاف",
+      "fr": "Spermatogenèse",
+      "en": "Spermatogenesis",
+      "definition": "Ensemble des divisions et des différenciations qui transforment les cellules germinales diploïdes en spermatozoïdes haploïdes dans les tubules séminifères."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Vue d'ensemble : organes internes et externes",
+      "type": "structure",
+      "visualMetaphor": "Planche anatomique en coupe sagittale où les légendes s'allument une à une, internes d'un côté et externes de l'autre, séparées par un filet vertical numéroté",
+      "engineSuggestion": "remotion",
+      "domain": "anatomy"
+    },
+    {
+      "name": "Organisation du testicule, de l'organe au tubule",
+      "type": "structure",
+      "visualMetaphor": "Poupée gigogne anatomique : on entre dans le scrotum, l'albuginée s'ouvre comme une coquille, un lobule apparaît, puis le tubule séminifère se déroule en spirale",
+      "engineSuggestion": "blender",
+      "domain": "anatomy"
+    },
+    {
+      "name": "Double fonction du testicule (Sertoli / Leydig)",
+      "type": "function",
+      "visualMetaphor": "Deux circuits voisins dans un même organe : le couloir lumineux des tubules d'où sortent les spermatozoïdes, et le couloir interstitiel où des gouttes d'hormone s'échappent vers le sang",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Position scrotale et contrainte thermique",
+      "type": "regulation",
+      "visualMetaphor": "Thermomètre à deux colonnes : 37 °C dans l'abdomen en rouge, 35 °C dans le scrotum en orange, avec une flèche « spermatogenèse bloquée » au-dessus de 35 °C",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Voies spermatiques",
+      "type": "process",
+      "visualMetaphor": "Ligne de transport à quatre stations : épididyme en boucle compacte, canal déférent en long couloir de 40 cm, canal éjaculateur court, urètre terminal",
+      "engineSuggestion": "manim",
+      "domain": "anatomy"
+    },
+    {
+      "name": "Glandes annexes et composition du sperme",
+      "type": "comparison",
+      "visualMetaphor": "Trois robinets de teintes différentes qui versent dans un même récipient : vésicules séminales, prostate, glandes de Cowper, avec une part de chaque sécrétion",
+      "engineSuggestion": "remotion",
+      "domain": "anatomy"
+    },
+    {
+      "name": "Pénis et scrotum : organes externes",
+      "type": "structure",
+      "visualMetaphor": "Coupe transversale de la verge : deux cylindres pleins en haut, un cylindre central traversé par un tube clair, et une enveloppe qui les réunit",
+      "engineSuggestion": "remotion",
+      "domain": "anatomy"
+    },
+    {
+      "name": "Trajet d'ensemble, du tubule séminifère à l'urètre",
+      "type": "process",
+      "visualMetaphor": "Fil orange continu qui part d'un tubule, traverse l'épididyme, remonte le canal déférent, croise les deux glandes et sort par l'urètre, chaque étape surlignée à son tour",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "≈35",
+      "unit": "°C",
+      "statementFr": "La température scrotale est d'environ 35 °C, soit 2 à 3 °C au-dessous de la température centrale du corps, condition nécessaire à la spermatogenèse.",
+      "statementAr": "تبلغ حرارة كيس الصفن نحو 35 درجة مئوية، أي أدنى من حرارة الجسم المركزية بدرجتين إلى ثلاث درجات، وهي شرط ضروري لتكوّن النطاف.",
+      "source": "Manuel scolaire SVT 4e année secondaire — Sciences expérimentales (CNP Tunisie, 2010) ; données de physiologie de la reproduction",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "≈40",
+      "unit": "cm",
+      "statementFr": "Le canal déférent mesure environ 40 cm de long, depuis l'épididyme jusqu'à sa jonction avec le conduit de la vésicule séminale.",
+      "statementAr": "يبلغ طول الأسهر نحو 40 سنتيمتراً، من البربخ إلى ملتقاه بقناة الحويصلة المنوية.",
+      "source": "Gray's Anatomy for Students (Drake, Vogl, Mitchell — Elsevier) : description du canal déférent",
+      "confidence": "medium"
+    },
+    {
+      "id": "F03",
+      "value": "15–25",
+      "unit": "mL par testicule",
+      "statementFr": "Chez l'homme adulte, le volume d'un testicule est habituellement compris entre 15 et 25 mL.",
+      "statementAr": "عند الرجل البالغ يتراوح حجم الخصية عادة بين 15 و25 مليلتراً.",
+      "source": "Référentiels d'andrologie — orchidométrie de Prader (valeurs adultes usuelles)",
+      "confidence": "medium"
+    },
+    {
+      "id": "F04",
+      "value": "≈250",
+      "unit": "lobules par testicule (200–300)",
+      "statementFr": "Les cloisons de l'albuginée subdivisent chaque testicule en 200 à 300 lobules, soit environ 250.",
+      "statementAr": "تقسم حواجز الغلالة البيضاء كل خصية إلى 200 إلى 300 فصيص، أي نحو 250 فصيصاً.",
+      "source": "Gray's Anatomy for Students ; traités d'anatomie descriptive du testicule",
+      "confidence": "medium"
+    },
+    {
+      "id": "F05",
+      "value": "≈250",
+      "unit": "m de tubules par testicule",
+      "statementFr": "La longueur totale des tubules séminifères déroulés atteindrait environ 250 mètres par testicule.",
+      "statementAr": "يبلغ الطول الإجمالي للأنابيب المنوية إذا فُردت نحو 250 متراً في كل خصية.",
+      "source": "Gray's Anatomy for Students (estimation anatomique)",
+      "confidence": "low",
+      "notes": "Ordre de grandeur très variable selon les auteurs (150 à 300 m). Ne pas afficher à l'écran sans arbitrage du directeur de production ; à confirmer sur une source d'histologie de référence."
+    },
+    {
+      "id": "F06",
+      "value": "50–60",
+      "unit": "µm",
+      "statementFr": "Le spermatozoïde mesure 50 à 60 µm de long, dont l'essentiel correspond au flagelle, la tête ne faisant que quelques micromètres.",
+      "statementAr": "يبلغ طول النطفة 50 إلى 60 ميكرومتراً، معظمه سوط، بينما لا يتجاوز الرأس بضعة ميكرومترات.",
+      "source": "Manuel scolaire SVT 4e année secondaire — Sciences expérimentales (CNP Tunisie, 2010)",
+      "confidence": "high"
+    },
+    {
+      "id": "F07",
+      "value": "≈20",
+      "unit": "g",
+      "statementFr": "La prostate de l'adulte jeune pèse environ 20 g et a la taille d'une châtaigne.",
+      "statementAr": "تزن موثة الرجل الشاب نحو 20 غراماً، وحجمها بحجم حبة كستناء.",
+      "source": "Gray's Anatomy for Students (Drake, Vogl, Mitchell — Elsevier)",
+      "confidence": "medium"
+    },
+    {
+      "id": "F08",
+      "value": "≈6",
+      "unit": "m (conduit déroulé)",
+      "statementFr": "Le conduit de l'épididyme, très pelotonné, atteindrait environ 6 mètres une fois déroulé.",
+      "statementAr": "يبلغ طول قناة البربخ، شديدة الالتفاف، نحو 6 أمتار إذا فُردت.",
+      "source": "Gray's Anatomy for Students (Drake, Vogl, Mitchell — Elsevier)",
+      "confidence": "low",
+      "notes": "Valeurs publiées entre 4 et 7 m selon les ouvrages ; chiffre non repris tel quel par le manuel scolaire tunisien. À valider avec l'utilisateur avant tout affichage chiffré."
+    },
+    {
+      "id": "F09",
+      "value": "7,2–8,0",
+      "unit": "pH",
+      "statementFr": "Le sperme est légèrement alcalin, avec un pH compris entre 7,2 et 8,0, ce qui neutralise partiellement l'acidité du milieu vaginal.",
+      "statementAr": "للمني تفاعل قاعدي خفيف، إذ يتراوح pH بين 7,2 و8,0، ما يعادل جزئياً حموضة الوسط المهبلي.",
+      "source": "WHO Laboratory Manual for the Examination and Processing of Human Semen, 6e éd. (2021)",
+      "confidence": "medium"
+    },
+    {
+      "id": "F10",
+      "value": "2–5",
+      "unit": "mL",
+      "statementFr": "Le volume d'un éjaculat est habituellement de 2 à 5 mL.",
+      "statementAr": "يتراوح حجم القذفة عادة بين 2 و5 مليلترات.",
+      "source": "WHO Laboratory Manual for the Examination and Processing of Human Semen, 6e éd. (2021) ; manuel scolaire SVT 4e (CNP Tunisie, 2010)",
+      "confidence": "high"
+    },
+    {
+      "id": "F11",
+      "value": "7e–8e",
+      "unit": "mois de vie intra-utérine",
+      "statementFr": "Les testicules, d'abord abdominaux, descendent dans le scrotum au cours des deux derniers mois de la vie intra-utérine.",
+      "statementAr": "تنزل الخصيتان، وهما في الأصل داخل البطن، إلى كيس الصفن خلال الشهرين الأخيرين من الحياة الجنينية.",
+      "source": "Embryologie médicale (Langman) ; Gray's Anatomy for Students",
+      "confidence": "medium"
+    },
+    {
+      "id": "F12",
+      "value": "16–20",
+      "unit": "cm",
+      "statementFr": "L'urètre masculin mesure 16 à 20 cm et comporte trois segments : prostatique, membraneux et pénien.",
+      "statementAr": "يبلغ طول الإحليل عند الرجل 16 إلى 20 سنتيمتراً، ويتكون من ثلاثة أجزاء: موثي وغشائي وقضيبي.",
+      "source": "Gray's Anatomy for Students — Anatomie de l'urètre masculin (Drake, Vogl, Mitchell)",
+      "confidence": "medium"
+    },
+    {
+      "id": "F13",
+      "value": "≈700",
+      "unit": "ng/100 mL de plasma",
+      "statementFr": "Chez l'homme adulte, la testostéronémie moyenne est d'environ 700 ng pour 100 mL de plasma.",
+      "statementAr": "عند الرجل البالغ يبلغ معدل التستوستيرون في البلازما نحو 700 نانوغرام لكل 100 مليلتر.",
+      "source": "Manuel scolaire SVT 4e année secondaire — Sciences expérimentales (CNP Tunisie, 2010)",
+      "confidence": "medium",
+      "notes": "Valeur reprise du chapitre pédagogique U8 t1-c1 (même manuel) ; à confirmer sur l'édition papier avant affichage."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Vue d'ensemble de l'appareil reproducteur masculin",
+      "summary": "L'appareil associe des organes internes — deux testicules, les voies spermatiques et trois glandes annexes — et des organes externes, le scrotum et le pénis, disposés sous la vessie et en avant du rectum.",
+      "relatedConcepts": [
+        "Vue d'ensemble : organes internes et externes",
+        "Trajet d'ensemble, du tubule séminifère à l'urètre"
+      ]
+    },
+    {
+      "heading": "Le testicule : de l'organe au tubule séminifère",
+      "summary": "L'albuginée enveloppe le testicule et envoie des cloisons qui délimitent des lobules ; chaque lobule contient des tubules séminifères pelotonnés, séparés par un tissu interstitiel riche en capillaires et en cellules de Leydig.",
+      "relatedConcepts": [
+        "Organisation du testicule, de l'organe au tubule",
+        "Double fonction du testicule (Sertoli / Leydig)"
+      ]
+    },
+    {
+      "heading": "Position scrotale et température",
+      "summary": "Les testicules descendent dans le scrotum avant la naissance ; cette position externe les maintient à environ 35 °C, température indispensable à la spermatogenèse, tandis que le muscle dartos et le crémaster ajustent la distance au corps.",
+      "relatedConcepts": [
+        "Position scrotale et contrainte thermique"
+      ]
+    },
+    {
+      "heading": "Les voies spermatiques",
+      "summary": "Les spermatozoïdes quittent les tubules séminifères, transitent et mûrissent dans l'épididyme, empruntent le canal déférent puis le canal éjaculateur et rejoignent l'urètre : quatre segments successifs à distinguer.",
+      "relatedConcepts": [
+        "Voies spermatiques",
+        "Trajet d'ensemble, du tubule séminifère à l'urètre"
+      ]
+    },
+    {
+      "heading": "Les glandes annexes et la formation du sperme",
+      "summary": "Les vésicules séminales apportent un liquide riche en fructose, la prostate un liquide alcalin qui entoure l'urètre, les glandes de Cowper un mucus lubrifiant ; leurs sécrétions se mêlent aux spermatozoïdes pour former le sperme.",
+      "relatedConcepts": [
+        "Glandes annexes et composition du sperme"
+      ]
+    },
+    {
+      "heading": "Le pénis et le scrotum",
+      "summary": "Le pénis réunit deux corps caverneux dorsaux et un corps spongieux ventral traversé par l'urètre ; le scrotum est une enveloppe musculo-cutanée qui contient les testicules et l'épididyme.",
+      "relatedConcepts": [
+        "Pénis et scrotum : organes externes"
+      ]
+    },
+    {
+      "heading": "Cohérence d'ensemble : un trajet unique",
+      "summary": "Production dans le tubule séminifère, maturation et stockage dans l'épididyme, transport par le canal déférent, addition des sécrétions des glandes annexes au niveau du canal éjaculateur, émission par l'urètre : la structure explique la fonction.",
+      "relatedConcepts": [
+        "Trajet d'ensemble, du tubule séminifère à l'urètre",
+        "Voies spermatiques",
+        "Glandes annexes et composition du sperme"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Les testicules sont des organes internes, logés dans l'abdomen comme les ovaires.",
+      "correct": "Ils sont placés dans le scrotum, hors de la cavité abdominale depuis la vie intra-utérine : cette position maintient une température d'environ 35 °C, nécessaire à la spermatogenèse."
+    },
+    {
+      "wrong": "La prostate et les vésicules séminales forment une seule glande, et la prostate produit les spermatozoïdes.",
+      "correct": "Ce sont deux glandes annexes distinctes : les vésicules séminales, en arrière de la vessie, sécrètent un liquide riche en fructose ; la prostate, sous la vessie, entoure l'urètre et sécrète un liquide alcalin. Aucune des deux ne produit de spermatozoïdes."
+    },
+    {
+      "wrong": "L'urine et le sperme empruntent deux conduits différents jusqu'à l'extérieur.",
+      "correct": "Les deux empruntent l'urètre pénien, conduit commun aux voies urinaires et génitales ; en revanche les spermatozoïdes ne passent ni par les uretères ni par la vessie."
+    },
+    {
+      "wrong": "Les spermatozoïdes sont stockés dans le testicule jusqu'à l'éjaculation.",
+      "correct": "Ils sont produits dans les tubules séminifères puis gagnent l'épididyme, où ils achèvent leur maturation et restent stockés avant l'émission."
+    },
+    {
+      "wrong": "Le sperme est essentiellement constitué de spermatozoïdes.",
+      "correct": "Les spermatozoïdes n'en représentent qu'une faible fraction du volume ; l'essentiel provient des sécrétions des vésicules séminales, de la prostate et des glandes de Cowper."
+    }
+  ],
+  "references": [
+    {
+      "title": "Manuel scolaire de Sciences de la vie et de la Terre — 4e année secondaire, sciences expérimentales (chapitre 1 : La fonction reproductrice chez l'homme)",
+      "source": "Ministère de l'Éducation — Centre National Pédagogique (CNP), Tunis, 2010"
+    },
+    {
+      "title": "Programme officiel et document d'accompagnement de SVT — 4e année secondaire, sciences expérimentales",
+      "source": "Direction générale des programmes et de la formation continue — Ministère de l'Éducation tunisien"
+    },
+    {
+      "title": "Gray's Anatomy for Students (4e édition) — appareil génital masculin",
+      "source": "R. L. Drake, A. W. Vogl, A. W. M. Mitchell — Elsevier"
+    },
+    {
+      "title": "Anatomie et physiologie humaines (11e édition)",
+      "source": "E. N. Marieb, K. Hoehn — Pearson"
+    },
+    {
+      "title": "Histologie fonctionnelle (édition française) — tissu testiculaire, cellules de Sertoli et de Leydig",
+      "source": "L. C. Junqueira, J. Carneiro — De Boeck"
+    },
+    {
+      "title": "WHO Laboratory Manual for the Examination and Processing of Human Semen (6e édition, 2021)",
+      "source": "Organisation mondiale de la Santé (OMS)"
+    },
+    {
+      "title": "Chapitre III : Anatomie et fonctions de l'appareil génital mâle — cours d'anatomie comparée des mammifères domestiques (taureau, étalon, bélier, porc, chien, chat, lapin)",
+      "source": "Dr Sana Hireche, Maître de conférences A — support de cours vétérinaire (PDF). Source consultée uniquement pour corroborer des points de structure communs aux mammifères (tube droit, rete testis, canaux efférents) ; elle ne prime jamais sur le manuel CNP tunisien ni sur Gray's pour l'espèce humaine, et toutes ses données propres à l'espèce (poids testiculaires, proportions des sécrétions annexes, durées de transit) sont exclues de la leçon."
+    }
+  ]
+}

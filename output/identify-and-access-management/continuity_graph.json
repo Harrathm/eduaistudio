@@ -1,0 +1,251 @@
+{
+  "S01": {
+    "prerequisites": [],
+    "dependents": [
+      "S02"
+    ],
+    "incoming_context": "",
+    "outgoing_context": "The 'who / what' framing that S02 turns into lesson objectives and S03 answers with definitions.",
+    "learning_objective": "Create immediate stakes: show that stolen credentials drive most breaches, and pose the two core IAM questions (who are you, and what may you do).",
+    "scientific_concepts": [
+      "Authentication vs. Authorization"
+    ],
+    "source_facts": [
+      "F04"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 12.0,
+    "engine": "remotion"
+  },
+  "S02": {
+    "prerequisites": [
+      "S01"
+    ],
+    "dependents": [
+      "S03"
+    ],
+    "incoming_context": "Why now: the hook posed the stake, so we convert it into a contract. Link to S01: takes the 'who are you / what may you do' questions and lists them as objectives. Prepares next: announces C1-C4, starting with definitions in S03.",
+    "outgoing_context": "Four objectives mapped to chapters C1-C4; the learner expects definitions first, then factors, then models, then SSO.",
+    "learning_objective": "State the four lesson objectives so the learner knows exactly what mastery looks like.",
+    "scientific_concepts": [
+      "Authentication vs. Authorization",
+      "Authentication factors and MFA",
+      "RBAC and least privilege",
+      "Identity provider and SSO flow"
+    ],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 20.5,
+    "engine": "remotion"
+  },
+  "S03": {
+    "prerequisites": [
+      "S02"
+    ],
+    "dependents": [
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S09",
+      "S10"
+    ],
+    "incoming_context": "Why now: after the contract, terms must be defined before they are compared. Link to S02: answers objective 1 (define IAM, distinguish authentication vs authorization). Prepares next: S04 deepens the distinction.",
+    "outgoing_context": "Working definitions of identification/authentication/authorization/digital identity plus the rule: separate, sequential steps.",
+    "learning_objective": "Define identification, authentication, authorization and digital identity, and show they are separate sequential steps.",
+    "scientific_concepts": [
+      "Authentication vs. Authorization"
+    ],
+    "source_facts": [
+      "F01"
+    ],
+    "transition_in": "slide",
+    "transition_out": "fade",
+    "duration": 44.5,
+    "engine": "remotion"
+  },
+  "S04": {
+    "prerequisites": [
+      "S03"
+    ],
+    "dependents": [
+      "S07",
+      "S08",
+      "S09",
+      "S10"
+    ],
+    "incoming_context": "Why now: terms are defined, so they can be contrasted. Link to S03: applies the definitions to a gate vs doors metaphor. Prepares next: the student/teacher example foreshadows roles in S07.",
+    "outgoing_context": "Authentication = verify identity; authorization = decide permissions; example: student reads, teacher edits.",
+    "learning_objective": "Distinguish authentication from authorization with concrete examples and reject the 'same step' misconception.",
+    "scientific_concepts": [
+      "Authentication vs. Authorization"
+    ],
+    "source_facts": [
+      "F01"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 45.0,
+    "engine": "remotion"
+  },
+  "S05": {
+    "prerequisites": [
+      "S03"
+    ],
+    "dependents": [
+      "S06",
+      "S10"
+    ],
+    "incoming_context": "Why now: after proving authentication is not authorization, we strengthen authentication itself. Link to S03: authentication was 'proving who you are'; now we show how. Prepares next: S06 walks through a concrete MFA login.",
+    "outgoing_context": "Three factors (knowledge, possession, inherence) plus the MFA rule: two or more independent factors.",
+    "learning_objective": "Name the three authentication factors and define MFA as two or more independent factors.",
+    "scientific_concepts": [
+      "Authentication factors and MFA"
+    ],
+    "source_facts": [
+      "F02"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 44.5,
+    "engine": "remotion"
+  },
+  "S06": {
+    "prerequisites": [
+      "S05"
+    ],
+    "dependents": [
+      "S10"
+    ],
+    "incoming_context": "Why now: the factors are named, so they can be used. Link to S05: takes the three badges and runs them through a login. Prepares next: the 'stolen password blocked' idea sets up S07's privilege risks.",
+    "outgoing_context": "MFA flow: password plus time-limited OTP on independent channels; access granted only when both succeed.",
+    "learning_objective": "Walk through one complete MFA login and show why stolen passwords alone no longer suffice.",
+    "scientific_concepts": [
+      "Authentication factors and MFA"
+    ],
+    "source_facts": [
+      "F02"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 44.5,
+    "engine": "remotion"
+  },
+  "S07": {
+    "prerequisites": [
+      "S03",
+      "S04"
+    ],
+    "dependents": [
+      "S08",
+      "S09",
+      "S10"
+    ],
+    "incoming_context": "Why now: after authentication (including MFA), we finish authorization. Link to S04: applies the student/teacher example to roles. Prepares next: roles prepare S09's services accepting IdP tokens.",
+    "outgoing_context": "Permissions travel with roles; least privilege means minimum access; review rights when roles change.",
+    "learning_objective": "Explain RBAC and least privilege, and show why excessive privileges amplify damage.",
+    "scientific_concepts": [
+      "RBAC and least privilege"
+    ],
+    "source_facts": [
+      "F03"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 44.5,
+    "engine": "remotion"
+  },
+  "S08": {
+    "prerequisites": [
+      "S03",
+      "S04",
+      "S07"
+    ],
+    "dependents": [],
+    "incoming_context": "Why now: three chapters taught, so retrieval practice consolidates. Link to S04/S07: the question draws on both. Prepares next: the answer 'authorization' bridges to S09's token-based access.",
+    "outgoing_context": "Confirmed distinction: authentication = who, authorization = what, with justification.",
+    "learning_objective": "Retrieve the authentication vs authorization distinction and give immediate feedback.",
+    "scientific_concepts": [
+      "Authentication vs. Authorization"
+    ],
+    "source_facts": [
+      "F01"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 26.5,
+    "engine": "remotion"
+  },
+  "S09": {
+    "prerequisites": [
+      "S03",
+      "S04",
+      "S07"
+    ],
+    "dependents": [
+      "S10"
+    ],
+    "incoming_context": "Why now: after authentication and authorization models, we show how identity scales across services. Link to S04/S07: authorization decisions now happen per service via tokens. Prepares next: S10 summarizes all five essentials.",
+    "outgoing_context": "SSO = one login at the IdP, token accepted by multiple services; reduces password reuse; stronger with MFA.",
+    "learning_objective": "Explain how an IdP authenticates once and issues tokens enabling single sign-on across services.",
+    "scientific_concepts": [
+      "Identity provider and SSO flow"
+    ],
+    "source_facts": [
+      "F05"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 44.5,
+    "engine": "remotion"
+  },
+  "S10": {
+    "prerequisites": [
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S09"
+    ],
+    "dependents": [
+      "S11"
+    ],
+    "incoming_context": "Why now: all chapters taught, so we consolidate before closing. Link to S03-S09: every node traces to a taught fact. Prepares next: the outro converts the recap into a subscription call to action.",
+    "outgoing_context": "Five essentials plus mitigations: weak or stolen credentials and excessive privileges are the risks; MFA, reviews and least privilege are the fixes.",
+    "learning_objective": "Recap all five IAM essentials and the main mitigations (MFA, access reviews, least privilege).",
+    "scientific_concepts": [
+      "Authentication vs. Authorization",
+      "Authentication factors and MFA",
+      "RBAC and least privilege",
+      "Identity provider and SSO flow"
+    ],
+    "source_facts": [
+      "F01",
+      "F02",
+      "F03",
+      "F05"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 39.5,
+    "engine": "remotion"
+  },
+  "S11": {
+    "prerequisites": [
+      "S10"
+    ],
+    "dependents": [],
+    "incoming_context": "Why now: the recap is complete, so the video closes. Link to S10: the takeaway repeats its core line. Prepares next: none — final scene.",
+    "outgoing_context": "One-line IAM takeaway plus next-lesson teaser.",
+    "learning_objective": "Close with a memorable one-line takeaway and a subscription call to action.",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 12.0,
+    "engine": "remotion"
+  }
+}

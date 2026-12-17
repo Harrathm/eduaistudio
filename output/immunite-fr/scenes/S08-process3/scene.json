@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "immunite-fr",
+  "engine": "manim",
+  "title": "التعاون الخلوي والتضخيم والتمايز",
+  "durationSeconds": 35.0,
+  "durationFrames": 1050,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S08-process3/scene.py S08ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S08-process3/scene.py S08ProcessScene",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "تعاون خلوي وتضاعف وتمايز تسلسلي بدقة → Manim حصراً؛ F08 (Claman 1966) التوثيق التجريبي للتعاون",
+  "engineSpecific": {
+    "sceneClass": "S08ProcessScene"
+  }
+}

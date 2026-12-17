@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Chiffre clé — membre antérieur",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S03_hook.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s03-hook2 ../../output/evolution-biologique/scenes/S03-hook2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s03-hook2 ../../output/evolution-biologique/scenes/S03-hook2/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "KineticTitle",
+    "DiagramLabel",
+    "MicroCamera",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S03 chiffre clé membre antérieur (6,0 s, fr, LTR) : 3 membres (homme/chat/baleine = voix), os H-R-C-M-P s'allument en Orange 100 (stagger 6), MicroCamera zoom ≤ 110 % sur le membre humain, DiagramLabel « Os homologue », pastille chiffre clé 4 membres. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "08f05d9d10c5b42f",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s03-hook2"
+  }
+}

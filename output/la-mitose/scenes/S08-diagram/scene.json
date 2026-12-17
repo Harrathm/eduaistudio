@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "la-mitose",
+  "engine": "remotion",
+  "title": "Fuseau mitotique et plaque équatoriale",
+  "durationSeconds": 37.5,
+  "durationFrames": 1125,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-mitose/S08_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S08_diagram ../../output/la-mitose/render/scenes/S08.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S08_diagram ../../output/la-mitose/render/scenes/S08.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SmartArrow",
+    "LowerThird"
+  ],
+  "status": "draft",
+  "notes": "Plan anatomique avec étiquettes et flèches : Remotion suffit, plus rapide et moins coûteux que la 3D.",
+  "engineSpecific": {
+    "compositionId": "S08_diagram"
+  }
+}

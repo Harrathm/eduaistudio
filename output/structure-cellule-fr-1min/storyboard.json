@@ -1,0 +1,237 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "lsn-structure-cellule-fr-1min-v1",
+  "slug": "structure-cellule-fr-1min",
+  "title": "Structure de la cellule — unité du vivant",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 60,
+  "durationMode": "capsule",
+  "voiceoverLanguage": "fr",
+  "voiceoverWordsTotal": 130,
+  "chapters": [],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0,
+      "duration": 12,
+      "chapter": null,
+      "title": "Une cellule invisible",
+      "visualDescription": "Une cellule stylisée apparaît dans un champ sombre navy. Un microscope s’ouvre sur elle, puis le titre surgit avec un accent orange discret; les libellés restent en français et en lecture LTR.",
+      "animationNotes": "Zoom doux vers la cellule, puis apparition du titre sans rebond. Garder le fond calme et laisser une courte respiration après la question.",
+      "onScreenText": {
+        "fr": "La plupart des cellules échappent à l’œil nu",
+        "terms": [
+          "Cellule"
+        ]
+      },
+      "voiceover": {
+        "fr": "La plupart des cellules échappent à l’œil nu. Au microscope, elles révèlent une organisation étonnante et précise. Quelles structures allons-nous découvrir ? Découvrons les trois éléments principaux.",
+        "words": 26
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        },
+        {
+          "type": "icon",
+          "ref": "cell"
+        },
+        {
+          "type": "icon",
+          "ref": "microscope"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Un hook visuel installe le sujet avec des composants et icônes déjà disponibles dans Remotion."
+    },
+    {
+      "id": "S02",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 12,
+      "duration": 14.5,
+      "chapter": null,
+      "title": "Les trois éléments communs",
+      "visualDescription": "Une cellule animale simplifiée occupe le centre. La membrane plasmique, le cytoplasme et le noyau sont révélés successivement par trois repères lisibles, sans détail d’organites non abordés.",
+      "animationNotes": "Faire apparaître la cellule, puis les trois repères l’un après l’autre. Utiliser des flèches fines et des couleurs de la charte, sans faire clignoter les éléments.",
+      "onScreenText": {
+        "fr": "Membrane · cytoplasme · noyau",
+        "terms": [
+          "Membrane plasmique",
+          "Cytoplasme",
+          "Noyau"
+        ]
+      },
+      "voiceover": {
+        "fr": "Les cellules animales et végétales sont délimitées par une membrane plasmique. Leur cytoplasme contient des organites, et leur noyau porte l’information génétique. Ces trois éléments sont communs aux deux types de cellule.",
+        "words": 32
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SceneShell"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "icon",
+          "ref": "membrane"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Le schéma anatomique utilise les composants Remotion de diagramme et trois labels successifs."
+    },
+    {
+      "id": "S03",
+      "type": "comparison",
+      "engine": "remotion",
+      "start": 26.5,
+      "duration": 9,
+      "chapter": null,
+      "title": "Cellule végétale ou animale ?",
+      "visualDescription": "Écran partagé en deux cellules schématiques. Les éléments communs restent visibles des deux côtés; la paroi et la grande vacuole sont mises en évidence sur la cellule végétale, avec des chloroplastes pour les cellules chlorophylliennes.",
+      "animationNotes": "Révéler d’abord les éléments communs, puis distinguer les structures végétales. Maintenir les deux cellules à l’écran pour faciliter la comparaison.",
+      "onScreenText": {
+        "fr": "Végétale : paroi, vacuole, chloroplastes",
+        "terms": [
+          "Paroi cellulaire",
+          "Vacuole",
+          "Chloroplastes"
+        ]
+      },
+      "voiceover": {
+        "fr": "Cellule végétale : paroi, grande vacuole; les cellules chlorophylliennes ont des chloroplastes. Les cellules animales n’ont ni paroi ni chloroplastes.",
+        "words": 19
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "icon",
+          "ref": "leaf"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Une comparaison Remotion côte à côte est le format recommandé pour distinguer deux structures."
+    },
+    {
+      "id": "S04",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 35.5,
+      "duration": 12.5,
+      "chapter": null,
+      "title": "Observer l’échelle cellulaire",
+      "visualDescription": "Une cellule est placée à côté d’une icône de microscope et d’une échelle indiquant la plage de 10 à 100 µm. Un second visuel montre qu’un organisme peut être formé d’une seule cellule.",
+      "animationNotes": "Faire apparaître la plage de taille avec un repère fixe, puis passer à l’exemple de l’organisme unicellulaire. Ne pas animer de valeur supplémentaire.",
+      "onScreenText": {
+        "fr": "La plupart : 10–100 µm",
+        "terms": [
+          "Microscope optique",
+          "Organisme unicellulaire"
+        ]
+      },
+      "voiceover": {
+        "fr": "La plupart des cellules mesurent entre 10 et 100 micromètres. Elles restent invisibles sans microscope optique. Certains êtres vivants sont unicellulaires: leur organisme ne comprend qu’une cellule.",
+        "words": 27
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "icon",
+          "ref": "microscope"
+        },
+        {
+          "type": "icon",
+          "ref": "cell"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "La seule valeur numérique affichée provient du fait F01; l’icône du microscope rappelle le mode d’observation."
+    },
+    {
+      "id": "S05",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 48,
+      "duration": 12,
+      "chapter": null,
+      "title": "La cellule, unité du vivant",
+      "visualDescription": "Des badges récapitulatifs rappellent les notions principales, puis l’EndCard EDUAI Learning conclut la capsule.",
+      "animationNotes": "Récapituler les mots-clés sans nouveau fait, puis afficher la marque officielle et l’appel à suivre la chaîne. Terminer sans rebond.",
+      "onScreenText": {
+        "fr": "La cellule, unité du vivant",
+        "terms": [
+          "Membrane plasmique",
+          "Noyau",
+          "Cellule"
+        ]
+      },
+      "voiceover": {
+        "fr": "Retenons l’essentiel : membrane plasmique, cytoplasme et noyau composent les deux types de cellule. La paroi, la vacuole et les chloroplastes distinguent certaines cellules végétales. À bientôt !",
+        "words": 26
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "EndCard"
+        },
+        {
+          "type": "icon",
+          "ref": "cell"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "none"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Une synthèse très courte et l’EndCard concluent la capsule sans ajouter de notion nouvelle."
+    }
+  ]
+}

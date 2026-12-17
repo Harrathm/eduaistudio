@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "المركب الرئيسي CMH والطعم",
+  "durationSeconds": 45.0,
+  "durationFrames": 1350,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S11_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S11-diagram ../../output/immunite-soi-non-soi/scenes/S11-diagram3/preview.mp4 --frames=0-45 --scale=0.5 --timeout=60000",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S11-diagram ../../output/immunite-soi-non-soi/render/scenes/S11.mp4 --codec=h264 --crf=18 --timeout=60000",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [
+    "chromosome",
+    "dna"
+  ],
+  "componentsUsed": [
+    "ComparisonSplit",
+    "DiagramLabel",
+    "CalloutBadge"
+  ],
+  "status": "previewed",
+  "notes": "تخطيط تشريحي جيني + مقارنة قبول/رفض → Remotion؛ F07 الجينات الأربعة وF08 الكروموسوم 6 وF09 سلسلتان؛ تصحيح التصور الشائع",
+  "engineSpecific": {
+    "compositionId": "immunite-S11-diagram"
+  }
+}

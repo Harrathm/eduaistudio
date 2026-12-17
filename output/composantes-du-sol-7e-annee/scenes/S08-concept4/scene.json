@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "composantes-du-sol-7e-annee",
+  "engine": "remotion",
+  "title": "الماء والأملاح المعدنية الذائبة",
+  "durationSeconds": 24.5,
+  "durationFrames": 735,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/composantes-du-sol-7e-annee/S08_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s08-concept ../../output/composantes-du-sol-7e-annee/render/scenes/S08.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s08-concept ../../output/composantes-du-sol-7e-annee/render/scenes/S08.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LabShell",
+    "LeaderLabel",
+    "IndicatorVial",
+    "SpeedBadge"
+  ],
+  "status": "previewed",
+  "notes": "مخطط مصدر مزدوج واضح بالأسماء والأسهم — Remotion/SmartArrow يكفي تمامًا. | Built manually (Science Lab, RTL): composantes-du-sol-s08-concept",
+  "inputHash": "fc16c1027ae7e76f",
+  "engineSpecific": {
+    "compositionId": "composantes-du-sol-s08-concept"
+  }
+}

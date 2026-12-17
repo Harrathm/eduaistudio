@@ -1,0 +1,300 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "eduai-ped-01",
+  "language": "fr",
+  "slug": "creation-cours-en-ligne",
+  "title": "إنشاء وتصميم الدروس عبر الإنترنت للمعلمين",
+  "titleFr": "Création de cours en ligne — ingénierie pédagogique pour enseignants",
+  "subject": "computer_science",
+  "level": "4ème Sciences Expérimentales (Tunisie)",
+  "country": "Tunisia",
+  "durationTarget": { "min": 60, "max": 120 },
+  "objectives": [
+    "Concevoir les objectifs opérationnels d'un cours en ligne à partir d'une analyse des besoins des apprenants.",
+    "Structurer un cours en ligne en séquences pédagogiques cohérentes, en mode asynchrone et/ou synchrone.",
+    "Produire les supports, intégrer les médias et respecter l'accessibilité ainsi que le droit d'auteur.",
+    "Animer et tutorer une communauté d'apprenants en ligne (forums, feedback, évaluation formative).",
+    "Déployer le cours sur une plateforme LMS et exploiter les métriques d'usage pour l'itération."
+  ],
+  "prerequisites": ["Maîtrise de base d'un ordinateur et de la navigation sur Internet", "Expérience d'enseignement en présentiel (toute discipline)"],
+  "keyTerms": [
+    {
+      "ar": "التعلم الإلكتروني",
+      "fr": "Formation en ligne (e-learning)",
+      "en": "E-learning / online learning",
+      "definition": "Un enseignement dispensé totalement ou partiellement à distance via Internet et les outils numériques, en mode asynchrone et/ou synchrone, sans présence physique obligatoire."
+    },
+    {
+      "ar": "منصة إدارة التعلم",
+      "fr": "LMS (Learning Management System)",
+      "en": "LMS",
+      "definition": "Plateforme logicielle qui héberge les cours, gère les inscriptions des apprenants, suit leur progression et diffuse les évaluations (ex. Moodle, Google Classroom)."
+    },
+    {
+      "ar": "الهندسة التعليمية",
+      "fr": "Ingénierie pédagogique",
+      "en": "Instructional design",
+      "definition": "Démarche qui analyse les besoins des apprenants, définit les objectifs, conçoit les séquences et choisit les évaluations avant toute production de supports."
+    },
+    {
+      "ar": "هدف تشغيلي (تعليمي)",
+      "fr": "Objectif opérationnel",
+      "en": "Learning objective",
+      "definition": "Énoncé précis et observable de ce que l'apprenant sera capable de faire à l'issue d'une activité, afin de pouvoir l'évaluer."
+    },
+    {
+      "ar": "متزامن / غير متزامن",
+      "fr": "Synchrone et asynchrone",
+      "en": "Synchronous / asynchronous",
+      "definition": "Le synchrone rassemble enseignant et apprenants en même temps (visioconférence, chat en direct) ; l'asynchrone laisse chacun avancer à son rythme (différé)."
+    },
+    {
+      "ar": "سيناريو تعليمي",
+      "fr": "Storyboard pédagogique",
+      "en": "Pedagogical storyboard",
+      "definition": "Plan détaillé qui ordonne écrans, textes, médias, interactions et temps de chaque séquence avant la production du cours."
+    },
+    {
+      "ar": "إمكانية الوصول الرقمي",
+      "fr": "Accessibilité numérique",
+      "en": "Digital accessibility",
+      "definition": "Conception de supports utilisables par tous, y compris les personnes en situation de handicap (contrastes, sous-titres, navigation au clavier)."
+    },
+    {
+      "ar": "حق المؤلف / رخصة حرة",
+      "fr": "Droit d'auteur et licence libre (Creative Commons)",
+      "en": "Copyright / open license",
+      "definition": "Cadre légal protégeant les œuvres originales ; les licences Creative Commons précisent les conditions de partage et de réutilisation."
+    },
+    {
+      "ar": "الإرشاد الإلكتروني",
+      "fr": "Tutorat en ligne",
+      "en": "Online tutoring",
+      "definition": "Accompagnement des apprenants à distance : animation des forums, feedback personnalisé, réponses aux questions et suivi de l'engagement."
+    },
+    {
+      "ar": "تقييم تكويني",
+      "fr": "Évaluation formative",
+      "en": "Formative assessment",
+      "definition": "Évaluation menée pendant l'apprentissage pour donner un feedback et faire progresser l'apprenant, distincte de l'évaluation sommative finale."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Analyse des besoins des apprenants et des enseignants",
+      "type": "process",
+      "visualMetaphor": "Une loupe qui scanne un auditoire d'enseignants et fait apparaître leurs besoins sous forme d'étiquettes flottantes",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "Formulation des objectifs opérationnels",
+      "type": "function",
+      "visualMetaphor": "Une boussole qui fixe le cap de chaque séquence pédagogique",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "Séquençage et scénario du cours",
+      "type": "process",
+      "visualMetaphor": "Des briques d'assemblage empilées qui forment un parcours d'apprentissage",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "Storyboard pédagogique",
+      "type": "structure",
+      "visualMetaphor": "Une bande dessinée dont chaque case représente un écran du cours",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "Production multimédia et accessibilité",
+      "type": "process",
+      "visualMetaphor": "Un atelier où caméra, micro et sous-titres fabriquent ensemble le cours",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "Animation et tutorat de la communauté",
+      "type": "regulation",
+      "visualMetaphor": "Un chef d'orchestre qui donne le rythme des échanges sur le forum et des feedbacks",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "Évaluation, métriques et itération du cours",
+      "type": "cycle",
+      "visualMetaphor": "Une boucle de rétroaction où les données d'usage déclenchent l'amélioration du cours",
+      "engineSuggestion": "manim",
+      "domain": "computer_science"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "Enseignement totalement ou partiellement à distance via les TIC",
+      "unit": "",
+      "statementAr": "التعلم الإلكتروني هو التعليم المقدم كلياً أو جزئياً عن بعد، عبر الإنترنت والأدوات الرقمية، بنظام غير متزامن و/أو متزامن.",
+      "statementFr": "L'e-learning (formation en ligne) est un enseignement dispensé totalement ou partiellement à distance, par Internet et les outils numériques, en mode asynchrone et/ou synchrone.",
+      "statementEn": "E-learning is teaching delivered fully or partially at a distance via the Internet and digital tools, in asynchronous and/or synchronous mode.",
+      "source": "UNESCO — ICT in Education ; Commonwealth of Learning",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "Objectif observable, mesurable et évaluable",
+      "unit": "",
+      "statementAr": "الهدف التشغيلي يحدد بدقة ما سيكون المتعلم قادراً على إنجازه في نهاية الجلسة، ويجب أن يكون مرئياً وقابلاً للتقييم (منهج Mager، 1962).",
+      "statementFr": "Un objectif opérationnel précise ce que l'apprenant sera capable de réaliser à l'issue d'une séance ; il doit être observable et évaluable (approche de Mager, 1962).",
+      "statementEn": "An instructional objective specifies what the learner will be able to perform at the end of a session; it must be observable and assessable (Mager's approach, 1962).",
+      "source": "Mager, R. F. — Preparing Instructional Objectives (1962 ; 3e éd. 1984)",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "5 phases (ADDIE)",
+      "unit": "",
+      "statementAr": "تتبع الهندسة التعليمية تقليدياً خمس مراحل: تحليل الاحتياجات، التصميم، تطوير الوسائل، التنفيذ، والتقييم (نموذج ADDIE).",
+      "statementFr": "L'ingénierie pédagogique suit classiquement cinq phases : analyse des besoins, conception, développement des supports, mise en œuvre et évaluation (modèle ADDIE).",
+      "statementEn": "Instructional design classically follows five phases: needs analysis, design, development of materials, implementation and evaluation (ADDIE model).",
+      "source": "Dick, W., Carey, L. & Carey, J. O. — The Systematic Design of Instruction",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "3 domaines : cognitif, affectif, psychomoteur",
+      "unit": "",
+      "statementAr": "تصنف تصنيف بلوم الأهداف التعليمية إلى ثلاثة مجالات: المعرفي، والوجداني، والحركي (تصنيف Anderson و Krathwohl، 2001).",
+      "statementFr": "La taxonomie de Bloom classe les objectifs d'apprentissage en trois domaines : cognitif, affectif et psychomoteur (révision Anderson & Krathwohl, 2001).",
+      "statementEn": "Bloom's taxonomy classifies learning objectives into three domains: cognitive, affective and psychomotor (Anderson & Krathwohl revision, 2001).",
+      "source": "Bloom, B. S. (éd.) — Taxonomy of Educational Objectives (1956) ; Anderson, L. W. & Krathwohl, D. R. — révision 2001",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "WCAG 2.1 (W3C)",
+      "unit": "",
+      "statementAr": "تعتمد إمكانية الوصول الرقمي على إرشادات WCAG 2.1 الصادرة عن مؤسسة W3C: محتوى قابل للإدراك، واستخدام، وفهم، ومتانة.",
+      "statementFr": "L'accessibilité numérique repose sur les WCAG 2.1 du W3C : contenu percevable, utilisable, compréhensible et robuste.",
+      "statementEn": "Digital accessibility relies on W3C WCAG 2.1: content perceivable, operable, understandable and robust.",
+      "source": "W3C — Web Content Accessibility Guidelines (WCAG) 2.1",
+      "confidence": "high"
+    },
+    {
+      "id": "F06",
+      "value": "Licences Creative Commons",
+      "unit": "",
+      "statementAr": "تسمح التراخيص الإبداعية المشتركة (Creative Commons) بالمشاركة وإعادة استخدام الأعمال مع تحديد الشروط: النسب، والمشاركة بالمثل، وعدم الاستخدام التجاري، وعدم التعديل.",
+      "statementFr": "Les licences Creative Commons autorisent le partage et la réutilisation d'œuvres tout en précisant les conditions : attribution, partage à l'identique, pas d'usage commercial, pas de modification.",
+      "statementEn": "Creative Commons licenses allow sharing and reuse of works while specifying conditions: attribution, share-alike, non-commercial, no derivatives.",
+      "source": "Creative Commons — organisation à but non lucratif (licences CC)",
+      "confidence": "high"
+    },
+    {
+      "id": "F07",
+      "value": "Moodle, Google Classroom, Microsoft Teams",
+      "unit": "",
+      "statementAr": "منصة LMS تستضيف الدروس، وتسجل المتعلمين، وتتبع تقدمهم، وتوزع التقييمات؛ أمثلة شائعة: Moodle، Google Classroom، Microsoft Teams.",
+      "statementFr": "Une plateforme LMS héberge les cours, inscrit les apprenants, suit leur progression et diffuse les évaluations ; exemples courants : Moodle, Google Classroom, Microsoft Teams.",
+      "statementEn": "An LMS platform hosts courses, registers learners, tracks progress and delivers assessments; common examples: Moodle, Google Classroom, Microsoft Teams.",
+      "source": "Référentiels universitaires et guides institutionnels sur les plateformes LMS",
+      "confidence": "medium"
+    },
+    {
+      "id": "F08",
+      "value": "Feedback pendant l'apprentissage",
+      "unit": "",
+      "statementAr": "التقييم التكويني يحدث أثناء الدورة لتغذية الراجعة ومساعدة المتعلم على التقدم؛ ويتميز عن التقييم التراكمي الذي يحكم في نهاية التدريب.",
+      "statementFr": "L'évaluation formative intervient pendant le cours pour alimenter un feedback et faire progresser l'apprenant ; elle se distingue de l'évaluation sommative qui sanctionne en fin de formation.",
+      "statementEn": "Formative assessment occurs during the course to provide feedback and help the learner progress; it differs from summative assessment which sanctions at the end of training.",
+      "source": "Bloom, B. S., Hastings, J. T. & Madaus, G. F. — Evaluation of Student Learning / Handbook of Formative and Summative Evaluation (1971)",
+      "confidence": "high"
+    },
+    {
+      "id": "F09",
+      "value": "1 heure de cours ≈ 10 à 50 heures de production",
+      "unit": "heures",
+      "statementAr": "تقدير شائع في قطاع التعلم الإلكتروني يشير إلى أن ساعة واحدة من المحتوى تتطلب بين 10 و50 ساعة إنتاج (التصميم، التصوير، المونتاج، الدمج).",
+      "statementFr": "Un ordre de grandeur du secteur estime qu'une heure de contenu e-learning nécessite entre 10 et 50 heures de production (conception, tournage, montage, intégration).",
+      "statementEn": "A common sector estimate: one hour of e-learning content requires between 10 and 50 hours of production (design, filming, editing, integration).",
+      "source": "Règle du secteur e-learning (ordre de grandeur professionnel, non normé — à vérifier)",
+      "confidence": "low"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qu'est-ce qu'un cours en ligne ?",
+      "summary": "Définition de l'e-learning, modalités asynchrones et synchrones, publics visés (enseignants de toutes disciplines) et place de l'enseignant-concepteur.",
+      "relatedConcepts": ["Analyse des besoins des apprenants et des enseignants", "Synchrone et asynchrone"]
+    },
+    {
+      "heading": "Ingénierie pédagogique : analyser, objectifs, séquencer",
+      "summary": "Analyse des besoins, formulation d'objectifs opérationnels, séquençage du cours et rédaction du storyboard pédagogique avant production.",
+      "relatedConcepts": ["Formulation des objectifs opérationnels", "Séquençage et scénario du cours", "Storyboard pédagogique"]
+    },
+    {
+      "heading": "Production : scénario, supports, médias, accessibilité, droits",
+      "summary": "Scénario du cours, choix des supports, intégration des médias, respect de l'accessibilité (WCAG) et du droit d'auteur (licences Creative Commons).",
+      "relatedConcepts": ["Production multimédia et accessibilité"]
+    },
+    {
+      "heading": "Animation et tutorat : engager, accompagner, évaluer",
+      "summary": "Animation des forums, feedback personnalisé, évaluation formative et sommative, suivi de l'engagement des apprenants à distance.",
+      "relatedConcepts": ["Animation et tutorat de la communauté"]
+    },
+    {
+      "heading": "Mise en ligne : LMS, déploiement, métriques, itération",
+      "summary": "Déploiement sur une plateforme LMS, hébergement, suivi des métriques d'usage et amélioration itérative du cours.",
+      "relatedConcepts": ["Évaluation, métriques et itération du cours"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Mettre son cours en PDF en ligne équivaut à faire un cours en ligne.",
+      "correct": "Un cours en ligne requiert une ingénierie pédagogique (objectifs, séquençage, interactions, évaluation) ; le PDF n'est qu'un support parmi d'autres."
+    },
+    {
+      "wrong": "La technologie suffit : une belle plateforme garantit l'apprentissage des élèves.",
+      "correct": "La technologie est un moyen, pas une fin ; sans conception pédagogique et tutorat actif, les apprenants décrochent."
+    },
+    {
+      "wrong": "Le tutorat en ligne se résume à répondre aux questions par e-mail.",
+      "correct": "Le tutorat inclut l'animation des forums, les feedbacks réguliers, le suivi des métriques et la relance des apprenants."
+    },
+    {
+      "wrong": "L'évaluation en ligne n'est que des QCM automatisés.",
+      "correct": "L'évaluation varie (formative/sommative, autoévaluation, évaluation par les pairs, projets) et doit être alignée sur les objectifs opérationnels."
+    },
+    {
+      "wrong": "L'accessibilité et le droit d'auteur sont optionnels dans un cours d'enseignant.",
+      "correct": "L'accessibilité (WCAG) et le respect du droit d'auteur/licences sont des obligations éthiques et légales."
+    }
+  ],
+  "references": [
+    {
+      "title": "Mager, R. F. — Preparing Instructional Objectives (1962 ; 3e éd. 1984)",
+      "source": "Ouvrage de référence sur la formulation d'objectifs pédagogiques opérationnels"
+    },
+    {
+      "title": "Dick, W., Carey, L. & Carey, J. O. — The Systematic Design of Instruction",
+      "source": "Référentiel universitaire sur le modèle systématique (ADDIE) de conception pédagogique"
+    },
+    {
+      "title": "Bloom, B. S. (éd.) — Taxonomy of Educational Objectives (1956) ; Anderson, L. W. & Krathwohl, D. R. — révision 2001",
+      "source": "Classification des objectifs d'apprentissage en domaines cognitif, affectif et psychomoteur"
+    },
+    {
+      "title": "W3C — Web Content Accessibility Guidelines (WCAG) 2.1",
+      "source": "Standard international d'accessibilité du contenu web (World Wide Web Consortium)"
+    },
+    {
+      "title": "UNESCO — ICT in Education ; Commonwealth of Learning",
+      "source": "Références institutionnelles sur l'apprentissage en ligne et les technologies éducatives"
+    },
+    {
+      "title": "Creative Commons — licences CC",
+      "source": "Organisation à but non lucratif définissant les licences de partage et de réutilisation d'œuvres"
+    }
+  ]
+}

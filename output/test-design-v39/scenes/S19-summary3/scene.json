@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S19",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Synthèse — polices charte",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S19_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s19-summary ../../output/test-design-v39/render/scenes/S19.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s19-summary ../../output/test-design-v39/render/scenes/S19.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S19.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [],
+  "status": "draft",
+  "notes": "Valide la pile typographique complète du nouveau design.",
+  "inputHash": "916dde216e39bf45",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s19-summary"
+  }
+}

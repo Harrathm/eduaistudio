@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "engine": "remotion",
+  "title": "Quiz récapitulatif",
+  "durationSeconds": 14.5,
+  "durationFrames": 435,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/machine-learning-en-une-semaine/S13_quiz.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S13-quiz ../../output/machine-learning-en-une-semaine/render/scenes/S13.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S13-quiz ../../output/machine-learning-en-une-semaine/render/scenes/S13.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [
+    "check-circle"
+  ],
+  "componentsUsed": [
+    "QuizCard"
+  ],
+  "status": "draft",
+  "notes": "Question à révéler différé pour activer la mémorisation avant le résumé.",
+  "engineSpecific": {
+    "compositionId": "S13-quiz"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Définition du cours en ligne (e-learning)",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S05_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s05-concept ../../output/creation-cours-en-ligne/scenes/S05-concept/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s05-concept ../../output/creation-cours-en-ligne/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [
+    "assets/icons/book-open.svg"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "Icon",
+    "SmartArrow",
+    "ChipRow",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Concept définition : icône livre ouvert (users absente, écart), titre Playfair 72 blanc centré, flèche SmartArrow droite, pastilles Synchrone/Asynchrone ChipRow stagger 6, fondu croisé 8 frames ease-out-expo, sortie fondu.",
+  "inputHash": "cd57a21204787368",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s05-concept"
+  }
+}

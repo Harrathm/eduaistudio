@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S15",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "خريطة الملخص",
+  "durationSeconds": 35.5,
+  "durationFrames": 1065,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/immunite-fr-S15-summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S15-summary ../../output/immunite-fr/render/scenes/S15.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S15-summary ../../output/immunite-fr/render/scenes/S15.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S15.mp4",
+  "assetsUsed": [
+    "cell",
+    "atom",
+    "dna",
+    "bacteria",
+    "check-circle",
+    "target"
+  ],
+  "componentsUsed": [
+    "SummaryMap"
+  ],
+  "status": "draft",
+  "notes": "خريطة ذهنية بستة فروع تغلق الأهداف التسعة وتربط الفصول الأربعة؛ summaryBeforeOutro → Remotion SummaryMap",
+  "engineSpecific": {
+    "compositionId": "immunite-fr-S15-summary"
+  }
+}

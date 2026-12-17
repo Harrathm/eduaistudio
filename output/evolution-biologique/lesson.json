@@ -1,0 +1,370 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "SVT-4SE-EVOL-01",
+  "language": "fr",
+  "slug": "evolution-biologique",
+  "title": "L'évolution biologique — preuves et phylogénie",
+  "titleFr": "L'évolution biologique — preuves et phylogénie",
+  "subject": "biology",
+  "level": "4ème Sciences Expérimentales",
+  "country": "Tunisia",
+  "durationTarget": { "min": 360, "max": 480 },
+  "objectives": [
+    "Définir la théorie de l'évolution biologique comme l'idée que toutes les espèces dérivent d'une seule espèce ancestrale.",
+    "Définir la phylogénie comme une représentation des liens de parenté entre les espèces au cours du temps.",
+    "Comparer les squelettes du membre antérieur des vertébrés tétrapodes et déduire l'existence d'organes homologues issus d'un ancêtre commun.",
+    "Comparer les cœurs des vertébrés (2 loges chez le poisson à 4 chez l'oiseau/mammifère) et déduire une complexification croissante.",
+    "Comparer les embryons de vertébrés aux stades précoce et avancé et déduire la filiation à partir d'un ancêtre commun aquatique.",
+    "Reconstituer l'arbre phylogénétique de l'homme, du chien et de la poule à partir des différences de séquences d'acides aminés.",
+    "Expliquer le principe de la biologie moléculaire : plus le nombre de différences est élevé, plus l'ancêtre commun est éloigné dans le temps."
+  ],
+  "prerequisites": [
+    "Notion d'espèce et de vertébré (3ème SE)",
+    "Base de l'hérédité et de l'ADN comme support de l'information génétique"
+  ],
+  "keyTerms": [
+    {
+      "ar": "نظرية التطور البيولوجي",
+      "fr": "théorie de l'évolution biologique",
+      "en": "theory of biological evolution",
+      "definition": "Théorie selon laquelle toutes les espèces actuelles dérivent d'une seule et unique espèce ancestrale par descendance avec modification."
+    },
+    {
+      "ar": "علم الأنساب",
+      "fr": "phylogénie",
+      "en": "phylogeny",
+      "definition": "Représentation (souvent arborescente) des liens de parenté entre les différents groupes et espèces vivants et de leur évolution au cours du temps."
+    },
+    {
+      "ar": "السلف المشترك",
+      "fr": "ancêtre commun",
+      "en": "common ancestor",
+      "definition": "Espèce unique dont dérivent plusieurs groupes ou espèces actuelles, expliquant leurs ressemblances structurales ou moléculaires."
+    },
+    {
+      "ar": "العضو المتوازي",
+      "fr": "organe homologue",
+      "en": "homologous organ",
+      "definition": "Organe présentant le même plan d'organisation chez différents animaux, avec des formes et fonctions variables selon le mode de vie, hérité d'un ancêtre commun."
+    },
+    {
+      "ar": "التشريح المقارن",
+      "fr": "anatomie comparée",
+      "en": "comparative anatomy",
+      "definition": "Étude des ressemblances et différences de structure entre les organes de plusieurs espèces pour en déduire des relations de parenté."
+    },
+    {
+      "ar": "علم الأجنة المقارن",
+      "fr": "embryologie comparée",
+      "en": "comparative embryology",
+      "definition": "Comparaison des stades de développement embryonnaire des vertébrés pour mettre en évidence leur parenté et leur origine commune."
+    },
+    {
+      "ar": "الفجوات خياشيمية",
+      "fr": "fentes branchiales",
+      "en": "gill slits",
+      "definition": "Ouvertures présentes chez les embryons de vertébrés au stade précoce, persistantes chez les poissons et régressant chez les vertébrés terrestres."
+    },
+    {
+      "ar": "البيولوجيا الجزيئية",
+      "fr": "biologie moléculaire",
+      "en": "molecular biology",
+      "definition": "Comparaison des séquences d'acides aminés de protéines entre espèces pour estimer leur proximité évolutive et reconstituer la phylogénie."
+    },
+    {
+      "ar": "الجزيء المتوازي",
+      "fr": "molécule homologue",
+      "en": "homologous molecule",
+      "definition": "Molécule (protéine) de même nature et de même longueur chez plusieurs espèces, présentant une forte proportion d'acides aminés identiques, issue d'un gène ancestral."
+    },
+    {
+      "ar": "الجين الأجداد",
+      "fr": "gène ancestral",
+      "en": "ancestral gene",
+      "definition": "Gène unique à l'origine duquel dérivent, par mutations successives, les gènes codant une même protéine chez plusieurs espèces apparentées."
+    },
+    {
+      "ar": "استبدال (حمض أميني)",
+      "fr": "substitution",
+      "en": "substitution",
+      "definition": "Remplacement d'un acide aminé par un autre à une position donnée dans une séquence protéique, comptabilisé comme différence moléculaire entre deux espèces."
+    },
+    {
+      "ar": "الشجرة الأصولية",
+      "fr": "arbre phylogénétique",
+      "en": "phylogenetic tree",
+      "definition": "Arbre représentant les liens de parenté entre espèces à partir d'ancêtres communs successifs (nœuds A1, A2, etc.)."
+    },
+    {
+      "ar": "التعقيد التصاعدي",
+      "fr": "complexification",
+      "en": "complexification",
+      "definition": "Augmentation progressive de la complexité des organes (ex. cœur de 2 à 4 loges) des poissons aux mammifères."
+    },
+    {
+      "ar": "النسب",
+      "fr": "filiation",
+      "en": "filial relationship",
+      "definition": "Lien de descendance entre plusieurs groupes ou espèces à partir d'un ancêtre commun."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Théorie de l'évolution biologique",
+      "type": "process",
+      "visualMetaphor": "Un tronc d'arbre unique se divisant en nombreuses branches représentant les espèces actuelles.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Organes homologues du membre antérieur",
+      "type": "structure",
+      "visualMetaphor": "Cinq squelettes de membre antérieur superposés, mêmes os (H, R, C, M, P) mais proportions et fonctions différentes.",
+      "engineSuggestion": "remotion",
+      "domain": "anatomy"
+    },
+    {
+      "name": "Complexification du cœur des vertébrés",
+      "type": "structure",
+      "visualMetaphor": "Progression d'un cœur tubulaire à 2 loges (poisson) vers un cœur à 4 loges compartimenté (oiseau/mammifère).",
+      "engineSuggestion": "remotion",
+      "domain": "anatomy"
+    },
+    {
+      "name": "Embryologie comparée et stade précoce",
+      "type": "process",
+      "visualMetaphor": "Quatre embryons de vertébrés quasi identiques au stade 1 (fentes branchiales + queue), divergeant ensuite.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Biologie moléculaire et séquences d'acides aminés",
+      "type": "process",
+      "visualMetaphor": "Trois chaînes de 13 perles colorées (acides aminés) alignées, la plupart identiques, quelques-unes différentes.",
+      "engineSuggestion": "remotion",
+      "domain": "genetics"
+    },
+    {
+      "name": "Arbre phylogénétique de trois espèces",
+      "type": "structure",
+      "visualMetaphor": "Arbre à deux nœuds : A1 ancêtre des trois espèces, A2 ancêtre de l'homme et du chien uniquement.",
+      "engineSuggestion": "remotion",
+      "domain": "genetics"
+    },
+    {
+      "name": "Filiation et complexification des poissons aux mammifères",
+      "type": "process",
+      "visualMetaphor": "Flèche ascendante du poisson vers le mammifère montrant l'augmentation de la complexité des organes homologues.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "Toutes les espèces dérivent d'une seule espèce ancestrale",
+      "unit": "",
+      "statementAr": "جميع الأنواع تنحدر من نوع سلف واحد مشترك.",
+      "statementFr": "Toutes les espèces actuelles dérivent d'une seule et unique espèce ancestrale.",
+      "statementEn": "All current species derive from a single common ancestral species.",
+      "source": "PDF de référence fourni par l'utilisateur, page 1 (Introduction)",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "La phylogénie est une représentation des liens de parenté entre les espèces au cours du temps",
+      "unit": "",
+      "statementAr": "علم الأنساب هو تمثيل يแสดง روابط القرابة بين الأنواع على مر الزمن.",
+      "statementFr": "La phylogénie (arbre phylogénétique) est une représentation qui montre les liens de parenté entre les différents groupes et espèces vivants et leur évolution au cours du temps.",
+      "statementEn": "Phylogeny is a representation showing kinship links between living groups and species and their evolution over time.",
+      "source": "PDF de référence fourni par l'utilisateur, page 1 (Introduction)",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "10 acides aminés identiques sur 13",
+      "unit": "AA",
+      "statementAr": "10 حمض أميني متطابق من أصل 13 عند الإنسان والكلب والدجاجة.",
+      "statementFr": "Il y a dix acides aminés identiques chez les trois espèces (homme, chien, poule) sur une protéine de 13 AA, soit un pourcentage de ressemblance de 10/13.",
+      "statementEn": "Ten amino acids are identical among the three species (man, dog, hen) out of 13, a similarity percentage of 10/13.",
+      "source": "PDF de référence fourni par l'utilisateur, page 4 (Biologie moléculaire, tableau des séquences)",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "1 substitution Valine → Isoleucine en 13ème position",
+      "unit": "AA",
+      "statementAr": "استبدال واحد فالين إلى آيزوليوسين في الموضع 13 بين الإنسان والكلب.",
+      "statementFr": "Homme–Chien : 1 différence, substitution de Valine par Isoleucine en 13ième AA.",
+      "statementEn": "Man–Dog : 1 difference, substitution of Valine by Isoleucine at the 13th AA.",
+      "source": "PDF de référence fourni par l'utilisateur, page 4 (tableau des différences moléculaires)",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "3 différences entre l'homme et la poule",
+      "unit": "AA",
+      "statementAr": "3 اختلافات بين الإنسان والدجاجة.",
+      "statementFr": "Homme–Poule : 3 différences (Leu→Gln en 9ième AA, Asn→Thr en 12ième AA, Val→Ile en 13ième AA).",
+      "statementEn": "Man–Hen : 3 differences (Leu→Gln at 9th AA, Asn→Thr at 12th AA, Val→Ile at 13th AA).",
+      "source": "PDF de référence fourni par l'utilisateur, page 4 (tableau des différences moléculaires)",
+      "confidence": "high"
+    },
+    {
+      "id": "F06",
+      "value": "2 différences entre le chien et la poule",
+      "unit": "AA",
+      "statementAr": "2 اختلافات بين الكلب والدجاجة.",
+      "statementFr": "Chien–Poule : 2 différences (Leu→Gln en 9ième AA, Asn→Thr en 12ième AA).",
+      "statementEn": "Dog–Hen : 2 differences (Leu→Gln at 9th AA, Asn→Thr at 12th AA).",
+      "source": "PDF de référence fourni par l'utilisateur, page 4 (tableau des différences moléculaires)",
+      "confidence": "high"
+    },
+    {
+      "id": "F07",
+      "value": "2 loges : 1 oreillette + 1 ventricule",
+      "unit": "loges",
+      "statementAr": "قلب السمك يحتوي على قطعتين: أذين واحد وبطين واحد.",
+      "statementFr": "Le cœur des poissons comprend deux loges : une oreillette et un ventricule (précédé d'un sinus veineux, suivi d'un bulbe artériel).",
+      "statementEn": "The fish heart comprises two chambers: one atrium and one ventricle (preceded by a sinus venosus, followed by a bulbus arteriosus).",
+      "source": "PDF de référence fourni par l'utilisateur, page 2 (Appareil circulatoire, cœur de poisson)",
+      "confidence": "high"
+    },
+    {
+      "id": "F08",
+      "value": "4 loges : 2 oreillettes + 2 ventricules",
+      "unit": "loges",
+      "statementAr": "قلب الطيور والثدييات يحتوي على أربع قطع: أثنيان وبطنان.",
+      "statementFr": "Le cœur des oiseaux et des mammifères possède deux oreillettes et deux ventricules.",
+      "statementEn": "The heart of birds and mammals possesses two atria and two ventricles.",
+      "source": "PDF de référence fourni par l'utilisateur, page 2 (Appareil circulatoire, oiseaux & mammifères)",
+      "confidence": "high"
+    },
+    {
+      "id": "F09",
+      "value": "2 oreillettes + 1 ventricule à cloison incomplète",
+      "unit": "loges",
+      "statementAr": "قلب الزواحف يحتوي على أثنيان وبطين واحد بفاصل غير كامل.",
+      "statementFr": "Le cœur des reptiles comporte deux oreillettes et un ventricule présentant une cloison musculaire incomplète.",
+      "statementEn": "The reptile heart comprises two atria and one ventricle with an incomplete muscular septum.",
+      "source": "PDF de référence fourni par l'utilisateur, page 2 (Appareil circulatoire, reptiles)",
+      "confidence": "high"
+    },
+    {
+      "id": "F10",
+      "value": "Fentes branchiales présentes au stade embryonnaire précoce",
+      "unit": "",
+      "statementAr": "الفجوات الخياشيمية موجودة في الأجنة المبكرة للفقاريات.",
+      "statementFr": "La comparaison des embryons de vertébrés au stade 1 (précoce) montre la présence des fentes branchiales et d'une queue, avec une ressemblance morphologique.",
+      "statementEn": "Comparison of vertebrate embryos at stage 1 (early) shows the presence of gill slits and a tail, with morphological resemblance.",
+      "source": "PDF de référence fourni par l'utilisateur, page 3 (Embryologie comparée)",
+      "confidence": "high"
+    },
+    {
+      "id": "F11",
+      "value": "Le poisson est le groupe le plus primitif, ancêtre commun des vertébrés",
+      "unit": "",
+      "statementAr": "السمك هو المجموعة الأكثر بدائية والسلف المشترك لجميع الفقاريات.",
+      "statementFr": "Le groupe des poissons dont l'embryon présente le moins de transformations par rapport à l'adulte est le groupe le plus primitif, confirmant que les poissons représentent l'ancêtre commun à tous les groupes de vertébrés.",
+      "statementEn": "The fish group, whose embryo shows the least transformation compared to the adult, is the most primitive group, confirming that fish represent the common ancestor of all vertebrate groups.",
+      "source": "PDF de référence fourni par l'utilisateur, page 4 (Embryologie comparée, déductions)",
+      "confidence": "high"
+    },
+    {
+      "id": "F12",
+      "value": "Les mammifères sont le groupe le plus évolué",
+      "unit": "",
+      "statementAr": "الثدييات هي المجموعة الأكثر تطورًا.",
+      "statementFr": "Le groupe des mammifères est le plus évolué (l'adulte présente plus de transformations par rapport à l'embryon).",
+      "statementEn": "The mammal group is the most evolved (the adult presents more transformations compared to the embryo).",
+      "source": "PDF de référence fourni par l'utilisateur, page 3-4 (Embryologie comparée, déductions)",
+      "confidence": "high"
+    },
+    {
+      "id": "F13",
+      "value": "Plus de différences moléculaires = ancêtre commun plus éloigné dans le temps",
+      "unit": "",
+      "statementAr": "كلما زاد عدد الاختلافات الجزيئية، كان السلف المشترك أبعد في الزمن.",
+      "statementFr": "Principe de la biologie moléculaire : plus le nombre de différences est élevé, plus l'ancêtre commun des deux espèces est éloigné dans le temps (et inversement).",
+      "statementEn": "Molecular biology principle: the higher the number of differences, the more remote in time the common ancestor of the two species (and vice versa).",
+      "source": "PDF de référence fourni par l'utilisateur, page 5 (Phylogénie des trois vertébrés)",
+      "confidence": "high"
+    },
+    {
+      "id": "F14",
+      "value": "A1 ancêtre des trois espèces, A2 ancêtre Homme+Chien",
+      "unit": "",
+      "statementAr": "A1 سلف الأنواع الثلاث، A2 سلف الإنسان والكلب فقط.",
+      "statementFr": "A1 : ancêtre commun des trois vertébrés ; A2 : ancêtre commun de l'homme et du chien.",
+      "statementEn": "A1: common ancestor of the three vertebrates; A2: common ancestor of man and dog.",
+      "source": "PDF de référence fourni par l'utilisateur, page 5 (Arbre phylogénétique des trois vertébrés)",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Définition de la théorie de l'évolution et de la phylogénie",
+      "summary": "La théorie de l'évolution biologique suggère que toutes les espèces dérivent d'une seule espèce ancestrale. La phylogénie (arbre phylogénétique) est une représentation qui montre les liens de parenté entre les différents groupes et espèces vivants et leur évolution au cours du temps.",
+      "relatedConcepts": ["Théorie de l'évolution biologique", "Filiation et complexification des poissons aux mammifères"]
+    },
+    {
+      "heading": "Anatomie comparée : membres antérieurs et appareil circulatoire",
+      "summary": "Comparaison des squelettes du membre antérieur des vertébrés tétrapodes (os homologues H, R, C, M, P, même plan d'organisation, formes et fonctions différentes) et des cœurs (2 loges chez le poisson, 4 chez l'oiseau et le mammifère, cloison incomplète chez le reptile). Déduction : filiation à partir d'un ancêtre commun et complexification des poissons aux mammifères.",
+      "relatedConcepts": ["Organes homologues du membre antérieur", "Complexification du cœur des vertébrés"]
+    },
+    {
+      "heading": "Embryologie comparée : stades précoce et avancé",
+      "summary": "Les embryons de vertébrés au stade précoce présentent une ressemblance morphologique avec des fentes branchiales et une queue. Aux stades avancés, les fentes persistent chez les poissons et régressent chez les vertébrés à respiration pulmonaire ; le poisson est le groupe le plus primitif et les mammifères le plus évolués.",
+      "relatedConcepts": ["Embryologie comparée et stade précoce", "Filiation et complexification des poissons aux mammifères"]
+    },
+    {
+      "heading": "Biologie moléculaire et arbre phylogénétique",
+      "summary": "Comparaison des séquences de 13 acides aminés chez l'homme, le chien et la poule (10 identiques, molécules homologues, gène ancestral). Nombre et position des différences (1/3/2). Principe : plus de différences = ancêtre commun plus éloigné. Reconstitution de l'arbre phylogénétique avec A1 et A2.",
+      "relatedConcepts": ["Biologie moléculaire et séquences d'acides aminés", "Arbre phylogénétique de trois espèces"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Deux organes qui se ressemblent ont nécessairement la même fonction.",
+      "correct": "Des organes homologues ont le même plan d'organisation (issus d'un ancêtre commun) mais des formes et fonctions différentes selon le mode de vie (ex. membre antérieur des vertébrés)."
+    },
+    {
+      "wrong": "L'évolution est un progrès linéaire qui aboutit forcément à l'homme.",
+      "correct": "L'évolution n'est pas une marche vers un but ; chaque groupe est adapté à son propre milieu. Le poisson n'est pas « inférieur », c'est le groupe le plus primitif au sens de moins transformé par rapport à l'ancêtre."
+    },
+    {
+      "wrong": "L'embryon humain possède des branchies fonctionnelles.",
+      "correct": "L'embryon humain présente des fentes branchiales au stade précoce, mais ce ne sont pas des branchies fonctionnelles ; elles régressent chez les vertébrés à respiration pulmonaire."
+    },
+    {
+      "wrong": "Plus deux espèces diffèrent au niveau moléculaire, plus elles sont apparentées (proches).",
+      "correct": "C'est l'inverse : plus le nombre de différences moléculaires est élevé, plus l'ancêtre commun des deux espèces est éloigné dans le temps."
+    },
+    {
+      "wrong": "La théorie de l'évolution explique l'apparition de la vie à partir de rien.",
+      "correct": "La théorie de l'évolution explique la diversification des espèces à partir d'une espèce ancestrale unique, non l'origine de la vie elle-même."
+    }
+  ],
+  "references": [
+    {
+      "title": "Document de référence fourni par l'utilisateur — « Les preuves et les mécanismes de l'évolution » (PDF, 13 pages)",
+      "source": "C:\\Users\\fuji\\Downloads\\evolution.pdf, pages 1 à 5 (Introduction, anatomie comparée, embryologie comparée, biologie moléculaire)"
+    },
+    {
+      "title": "Manuel scolaire tunisien SVT — 4ème année Sciences Expérimentales",
+      "source": "Programme officiel SVT, 4ème SE, Tunisie (partie évolution biologique, preuves de l'évolution)"
+    },
+    {
+      "title": "Programme officiel SVT — 4ème Sciences Expérimentales (Tunisie)",
+      "source": "Ministère de l'Éducation, Tunisie (document bideugologique officiel, récent)"
+    },
+    {
+      "title": "Biologie — Campbell & Reece",
+      "source": "Ouvrage de référence universitaire sur l'évolution et la phylogénie (consulté pour corroboration générale)"
+    }
+  ]
+}
+
+
+
+

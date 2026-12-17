@@ -1,0 +1,283 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t5-c1-soi-non-soi",
+  "lessonId": "SVT4SE-SOI-NON-SOI",
+  "slug": "soi-non-soi",
+  "theme": {
+    "id": "t5",
+    "title": {
+      "fr": "L'immunité",
+      "ar": "المناعة"
+    }
+  },
+  "chapter": {
+    "number": 1,
+    "pages": {
+      "start": 266,
+      "end": 281
+    }
+  },
+  "title": {
+    "fr": "Le soi et le non soi",
+    "ar": "الذات واللاذات"
+  },
+  "durationTargetSec": 390,
+  "objectives": [
+    "Identifier les marqueurs moléculaires du soi au niveau des groupes sanguins",
+    "Identifier les marqueurs du soi au niveau des tissus (CMH)",
+    "Expliquer la compatibilité et l'incompatibilité lors des transfusions et des greffes"
+  ],
+  "questions": [
+    "في ماذا تكمن التوافق بين الزمر الدموية؟",
+    "ما الذي يمكّن جهاز المناعة من تمييز الذات من اللاذات؟"
+  ],
+  "prerequisites": [
+    "مفهوم المستضد (من السنة السابقة)",
+    "بنية الغشاء الهيولي وبروتيناته"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الذات واللاذات",
+      "fr": "Soi / non-soi",
+      "definition": "كل جزيء يحمله الفرد ويتميز به عن غيره (ذات)، وكل جزيء غريب يثير استجابة مناعية (لاذات)"
+    },
+    {
+      "ar": "الزمرة الدموية",
+      "fr": "Groupe sanguin (ABO)",
+      "definition": "مستضدات غشائية على الكريات الحمراء (A و/أو B) مع أجسام مضادة مضادة في المصل — أساس التوافق في النقل"
+    },
+    {
+      "ar": "الراصّة",
+      "fr": "Agglutinine",
+      "definition": "جسم مضاد مصلي يرتبط بمستضد سطحي فيُحدث تلاصق الكريات (تراص): خطر النقل غير المتوافق"
+    },
+    {
+      "ar": "مستضد التوافق النسيجي",
+      "fr": "CMH (HLA)",
+      "definition": "مجموعة جينات على الزوج 6 ترمّز غليكوبروتينات غشائية: CMH-I على كل الخلايا وCMH-II على الخلايا العارضة — بطاقة هوية الجسم"
+    },
+    {
+      "ar": "الخلايا العارضة",
+      "fr": "Cellules présentatrices",
+      "definition": "بلعميات وغيرها تعرض ببتيدات غريبة على CMH-II لتنبه اللمفاويات T"
+    },
+    {
+      "ar": "الواسم الذاتي",
+      "fr": "Marqueur du soi",
+      "definition": "كل جزيء غشائي يميز فرداً: زمر الدم وCMH — أساس رفض الطعوم"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "زمر الدم ABO",
+      "type": "reasoning",
+      "visualMetaphor": "شبكة توافق: كريات بمستضداتها ومصل بأجسامه المضادة — خلايا ملونة تلتصق عند عدم التوافق",
+      "engineSuggestion": "remotion",
+      "domain": "immunite",
+      "assets": []
+    },
+    {
+      "name": "واسم الذات CMH",
+      "type": "structure",
+      "visualMetaphor": "خلية جسمية تحمل CMH-I بببتيد ذاتي مقابل خلية عارضة تحمل CMH-II بببتيد غريب — وجهان للهوية",
+      "engineSuggestion": "blender",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-marqueurs-soi"
+      ]
+    },
+    {
+      "name": "رفض الطعم",
+      "type": "reasoning",
+      "visualMetaphor": "طعم غريب الواسم يُعرف 'لاذاتاً' فتُهاجم خلاياه — بطاقة توافق المتبرع/المتلقي",
+      "engineSuggestion": "remotion",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-marqueurs-soi",
+        "svt-immunite-bacterie"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": null,
+      "unit": null,
+      "statementAr": "زمرة الدم تُحدد بمستضدات A/B على الكريات الحمراء وأجسام مضادة مضادة في المصل",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "زمرة O معطية عامة (بلا مستضد A أو B) وAB متلقية عامة (بلا راصّات مضادة)",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "جينات CMH (نظام HLA) على الزوج الصبغي 6: CMH-I على جميع الخلايا وCMH-II على الخلايا المناعية العارضة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "التوافق النسيجي شرط نجاح الطعم: تشابه الواسمات يخفف الرفض",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "الزمر الدموية",
+      "summary": "مستضدات سطحي وراصّات مصلية: قواعد التوافق ومخاطر التراص",
+      "relatedConcepts": [
+        "زمر الدم ABO"
+      ]
+    },
+    {
+      "heading": "واسم الذات النسيجي",
+      "summary": "CMH من فئتين: أين يوجد كل منهما وماذا يعرض",
+      "relatedConcepts": [
+        "واسم الذات CMH"
+      ]
+    },
+    {
+      "heading": "الذات المعدّلة والطعوم",
+      "summary": "خلية ذاتية مصابة تعرض ببتيداً غريباً على CMH-I؛ طعم غريب واسماته تثير الرفض",
+      "relatedConcepts": [
+        "رفض الطعم"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: بطاقة هوية لكل خلية",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "خلايا تمر عبر بوابة تفتيش تقرأ 'وثائقها' — مفهوم الذات بصرياً",
+      "animationNotes": "جسيمات واصفة؛ لقطة تفتيش",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "زمر الدم: مستضدات وراصّات",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 60,
+      "visualDescription": "شبكة ABO: كل زمرة بمستضدات كرياتها وأجسامها المضادة؛ خلط غير متوافق ← تراص مرئي",
+      "animationNotes": "جدول تفاعلي؛ محاكاة تراص كريات ملونة",
+      "assets": []
+    },
+    {
+      "id": "S03",
+      "title": "واسم النسيج: CMH-I",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 55,
+      "visualDescription": "خلية جسمية بجدارها تحمل جزيئات CMH-I مع ببتيد ذاتي أخضر — 'أنا منكم'",
+      "animationNotes": "--kind self؛ دوران حول الخلية وتوهج الببتيد الذاتي",
+      "assets": [
+        "svt-immunite-marqueurs-soi"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "الخلايا العارضة: CMH-II",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 55,
+      "visualDescription": "بلعم بأقدام كاذبة يعرض ببتيداً ميكروبياً مرجانياً على CMH-II — 'انظروا ما وجدت'",
+      "animationNotes": "--kind apc؛ قطع ميكروبة داخلية تُعرض",
+      "assets": [
+        "svt-immunite-marqueurs-soi"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "تطبيق: رفض الطعم",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "طعم مختلف الواسمات يُهاجَم؛ لوحة توافق متبرع-متلقٍ تشبه توافق الزمر",
+      "animationNotes": "ComparisonSplit قبل/بعد الطعم؛ بطاقة تشابه HLA",
+      "assets": [
+        "svt-immunite-marqueurs-soi"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "خلاصة الفصل",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "ذاتان للهوية: واسم دموي (كريات) وواسم نسيجي (كل الخلايا) — بهما تُقرأ اللاذات",
+      "animationNotes": "KineticText؛ شاشة ختام",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "فرد الزمرة A يحمل في مصله:",
+      "options": [
+        "أجساماً مضادة anti-B",
+        "أجساماً مضادة anti-A",
+        "لا أجسام مضادة",
+        "anti-A وanti-B معاً"
+      ],
+      "answer": 0,
+      "explanation": "قاعدة ABO: الأجسام المضادة ضد ما لا يملكه الفرد: زمرة A ← مصل فيه anti-B فقط."
+    },
+    {
+      "question": "يوجد CMH-II أساساً على:",
+      "options": [
+        "كل خلايا الجسم",
+        "الخلايا المناعية العارضة (كالبلعميات)",
+        "الكريات الحمراء",
+        "الصفيحات"
+      ],
+      "answer": 1,
+      "explanation": "CMH-I عام على كل الخلايا؛ أما CMH-II فعلى الخلايا العارضة المختصة بتنبيه اللمفاويات T."
+    },
+    {
+      "question": "سبب رفض الطعم هو:",
+      "options": [
+        "سموم يفرزها الطعم",
+        "اختلاف واسمات CMH بين المتبرع والمتلقي",
+        "خلو الطعم من الأوعية",
+        "برودة الطعم"
+      ],
+      "answer": 1,
+      "explanation": "واسمات المتبرع 'لاذات' بالنسبة للمتلقي فتُهاجم خلايا الطعم — لذا يُبحث عن أكبر تشابه HLA."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-immunite-marqueurs-soi",
+      "svt-immunite-vue-generale",
+      "svt-immunite-macrophage",
+      "svt-immunite-bacterie"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن الزمرة O تتبرع للجميع 'بلا شروط'",
+      "correct": "عوامل أخرى (Rh) تُحسب"
+    },
+    {
+      "wrong": "خلط CMH-I بالزمرة الدموية",
+      "correct": "الأول واسم نسيجي على كل خلايا الجسم والثاني مستضدات خاصة بالكريات الحمراء فقط"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

@@ -1,0 +1,943 @@
+{
+  "chapter": "t4-c2-reflexe-myotatique",
+  "count": 52,
+  "images": [
+    {
+      "id": "p174-0759-schema",
+      "file": "images/p174-0759-schema.jpg",
+      "page": 174,
+      "pages": [
+        174
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "neurones dessinés en noir et blanc",
+        "ar": "عصون مرسومة بالأسود والأبيض"
+      },
+      "size": [
+        386,
+        412
+      ]
+    },
+    {
+      "id": "p174-0767-schema",
+      "file": "images/p174-0767-schema.jpg",
+      "page": 174,
+      "pages": [
+        174
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "expérience de stimulation du muscle extenseur",
+        "ar": "تجربة منبه العضلة المبعدة"
+      },
+      "size": [
+        220,
+        296
+      ]
+    },
+    {
+      "id": "p174-0768-schema",
+      "file": "images/p174-0768-schema.jpg",
+      "page": 174,
+      "pages": [
+        174
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "expérience de stimulation du tendon rotulien",
+        "ar": "تجربة منبه الرباط الظنبوبي"
+      },
+      "size": [
+        223,
+        254
+      ]
+    },
+    {
+      "id": "p174-0766-photo",
+      "file": "images/p174-0766-photo.jpg",
+      "page": 174,
+      "pages": [
+        174
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "mesure de l'activité électrique chez un sujet",
+        "ar": "قياس النشاط الكهربائي عند شخص"
+      },
+      "size": [
+        577,
+        402
+      ]
+    },
+    {
+      "id": "p176-0776-schema",
+      "file": "images/p176-0776-schema.jpg",
+      "page": 176,
+      "pages": [
+        176
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "réflexe du retrait, voie nerveuse",
+        "ar": "منعكس الانسحاب، طريق عصبي"
+      },
+      "size": [
+        371,
+        232
+      ]
+    },
+    {
+      "id": "p176-0777-schema",
+      "file": "images/p176-0777-schema.jpg",
+      "page": 176,
+      "pages": [
+        176
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "section de moelle épinière avec nerfs",
+        "ar": "مقطع النخاع الشوكي مع الأعصاب"
+      },
+      "size": [
+        217,
+        103
+      ]
+    },
+    {
+      "id": "p176-0778-schema",
+      "file": "images/p176-0778-schema.jpg",
+      "page": 176,
+      "pages": [
+        176
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "coupe de moelle épinière, substance grise",
+        "ar": "مقطع النخاع الشوكي، المادة الرمادية"
+      },
+      "size": [
+        215,
+        96
+      ]
+    },
+    {
+      "id": "p176-0779-schema",
+      "file": "images/p176-0779-schema.jpg",
+      "page": 176,
+      "pages": [
+        176
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "coupe de moelle épinière et racine nerveuse",
+        "ar": "مقطع النخاع الشوكي وجذر عصبي"
+      },
+      "size": [
+        211,
+        91
+      ]
+    },
+    {
+      "id": "p176-0788-schema",
+      "file": "images/p176-0788-schema.jpg",
+      "page": 176,
+      "pages": [
+        176
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "dispositif expérimental d'enregistrement électrique",
+        "ar": "جهاز تسجيل كهربائي تجريبي"
+      },
+      "size": [
+        464,
+        350
+      ]
+    },
+    {
+      "id": "p176-0775-micrographie",
+      "file": "images/p176-0775-micrographie.jpg",
+      "page": 176,
+      "pages": [
+        176
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "synapse neuromusculaire au microscope optique",
+        "ar": "مشبك عصبي عضلي بالمجهر الضوئي"
+      },
+      "size": [
+        355,
+        258
+      ]
+    },
+    {
+      "id": "p177-0783-schema",
+      "file": "images/p177-0783-schema.jpg",
+      "page": 177,
+      "pages": [
+        177
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "coupe de moelle épinière au niveau lombaire",
+        "ar": "مقطع النخاع الشوكي في المنطقة القطنية"
+      },
+      "size": [
+        466,
+        246
+      ]
+    },
+    {
+      "id": "p177-0784-schema",
+      "file": "images/p177-0784-schema.jpg",
+      "page": 177,
+      "pages": [
+        177
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "muscles antagonistes fléchisseur et extenseur",
+        "ar": "عضلات مضادة، منحنية ومبعدة"
+      },
+      "size": [
+        185,
+        417
+      ]
+    },
+    {
+      "id": "p178-0789-schema",
+      "file": "images/p178-0789-schema.jpg",
+      "page": 178,
+      "pages": [
+        178
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Dispositif expérimental d'enregistrement d'un potentiel d'action",
+        "ar": "جهاز تسجيل كمون عمل"
+      },
+      "size": [
+        694,
+        334
+      ]
+    },
+    {
+      "id": "p179-0793-schema",
+      "file": "images/p179-0793-schema.jpg",
+      "page": 179,
+      "pages": [
+        179
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Système d'acquisition informatisé avec exAO et électrodes",
+        "ar": "نظام استحواذ معلوماتي مع نظام إلكتروني مساعد ومحاور كهربائية"
+      },
+      "size": [
+        725,
+        515
+      ]
+    },
+    {
+      "id": "p180-0797-schema",
+      "file": "images/p180-0797-schema.jpg",
+      "page": 180,
+      "pages": [
+        180
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Transport ionique transmembranaire par canaux et pompes",
+        "ar": "نقل أيوني عبر الغشاء بقنوات ومضخات"
+      },
+      "size": [
+        314,
+        361
+      ]
+    },
+    {
+      "id": "p180-0798-schema",
+      "file": "images/p180-0798-schema.jpg",
+      "page": 180,
+      "pages": [
+        180
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Pompe sodium-potassium couplée à l'hydrolyse de l'ATP",
+        "ar": "مضخة الصوديوم-البوتاسيوم المرتبطة بهضم ATP"
+      },
+      "size": [
+        562,
+        370
+      ]
+    },
+    {
+      "id": "p181-0802-schema",
+      "file": "images/p181-0802-schema.jpg",
+      "page": 181,
+      "pages": [
+        181
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Dispositif de stimulation et enregistrement sur oscilloscope",
+        "ar": "جهاز منبه وتسجيل على جهاز الموجات الرنانة"
+      },
+      "size": [
+        769,
+        443
+      ]
+    },
+    {
+      "id": "p181-0803-graphique",
+      "file": "images/p181-0803-graphique.jpg",
+      "page": 181,
+      "pages": [
+        181
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Enregistrements des potentiels selon l'intensité de stimulation",
+        "ar": "تسجيلات كموم العمل حسب شدة المنبه"
+      },
+      "size": [
+        444,
+        937
+      ]
+    },
+    {
+      "id": "p183-0811-schema",
+      "file": "images/p183-0811-schema.jpg",
+      "page": 183,
+      "pages": [
+        183
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schémas de potentiels d'action et canaux ioniques associés",
+        "ar": "مخططات كموم العمل وقنوات الأيونات المرتبطة"
+      },
+      "size": [
+        706,
+        368
+      ]
+    },
+    {
+      "id": "p183-0812-graphique",
+      "file": "images/p183-0812-graphique.jpg",
+      "page": 183,
+      "pages": [
+        183
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbes de variations du potentiel de repos membranaire",
+        "ar": "منحنيات تغير كموم الغشاء الساكن"
+      },
+      "size": [
+        855,
+        194
+      ]
+    },
+    {
+      "id": "p184-0816-schema",
+      "file": "images/p184-0816-schema.jpg",
+      "page": 184,
+      "pages": [
+        184
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Enregistrement des courants ioniques par technique de voltage imposé",
+        "ar": "تسجيل التيارات الأيونية بتقنية الجهد المفروض"
+      },
+      "size": [
+        904,
+        433
+      ]
+    },
+    {
+      "id": "p184-0820-schema",
+      "file": "images/p184-0820-schema.jpg",
+      "page": 184,
+      "pages": [
+        184
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Dispositif de stimulation d'un axone à trois points A, B, C",
+        "ar": "جهاز منبه لمحور عصبي عند ثلاث نقاط A, B, C"
+      },
+      "size": [
+        846,
+        326
+      ]
+    },
+    {
+      "id": "p184-0807-graphique",
+      "file": "images/p184-0807-graphique.jpg",
+      "page": 184,
+      "pages": [
+        184
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Enregistrement d'un potentiel d'action unique",
+        "ar": "تسجيل كموم عمل مفرد"
+      },
+      "size": [
+        144,
+        169
+      ]
+    },
+    {
+      "id": "p184-0821-graphique",
+      "file": "images/p184-0821-graphique.jpg",
+      "page": 184,
+      "pages": [
+        184
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Potentiels d'action aux points A, B et C, vitesse de propagation",
+        "ar": "كموم العمل عند النقاط A, B, C، سرعة الانتشار"
+      },
+      "size": [
+        778,
+        406
+      ]
+    },
+    {
+      "id": "p186-0826-schema",
+      "file": "images/p186-0826-schema.jpg",
+      "page": 186,
+      "pages": [
+        186
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Conduction saltatoire du nerf dans une fibre myélinisée",
+        "ar": "انتقال قفزي للعصب في الييفة المائلة"
+      },
+      "size": [
+        501,
+        266
+      ]
+    },
+    {
+      "id": "p186-0825-tableau",
+      "file": "images/p186-0825-tableau.jpg",
+      "page": 186,
+      "pages": [
+        186
+      ],
+      "type": "tableau",
+      "typeAr": "جدول",
+      "desc": {
+        "fr": "Tableau comparatif des fibres nerveuses avec micrographies",
+        "ar": "جدول مقارن للييفات العصبية مع صور مجهرية"
+      },
+      "size": [
+        834,
+        451
+      ]
+    },
+    {
+      "id": "p187-0830-micrographie",
+      "file": "images/p187-0830-micrographie.jpg",
+      "page": 187,
+      "pages": [
+        187
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Vésicules synaptiques dans le bouton presynaptique",
+        "ar": "حويصيلات مشبكية في طرف قبل المشبكي"
+      },
+      "size": [
+        527,
+        333
+      ]
+    },
+    {
+      "id": "p187-0831-micrographie",
+      "file": "images/p187-0831-micrographie.jpg",
+      "page": 187,
+      "pages": [
+        187
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Micrographie électronique des vésicules et membrane synaptique",
+        "ar": "صورة مجهرية إلكترونية للحويصيلات وغشاء المشبك"
+      },
+      "size": [
+        382,
+        233
+      ]
+    },
+    {
+      "id": "p187-0832-micrographie",
+      "file": "images/p187-0832-micrographie.jpg",
+      "page": 187,
+      "pages": [
+        187
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Fusion des vésicules synaptiques avec la membrane présynaptique",
+        "ar": "اندماج الحويصيلات المشبكية مع الغشاء قبل المشبكي"
+      },
+      "size": [
+        382,
+        235
+      ]
+    },
+    {
+      "id": "p187-0833-graphique",
+      "file": "images/p187-0833-graphique.jpg",
+      "page": 187,
+      "pages": [
+        187
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbe concentration de Ca²⁺ selon le potentiel dépolarisant",
+        "ar": "منحني تركيز Ca²⁺ حسب كموم الاستقطاب"
+      },
+      "size": [
+        482,
+        294
+      ]
+    },
+    {
+      "id": "p188-0837-schema",
+      "file": "images/p188-0837-schema.jpg",
+      "page": 188,
+      "pages": [
+        188
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Synapse avec microélectrodes d'enregistrement et stimulation",
+        "ar": "مشبك مع محاور كهربائية للتسجيل والمنبه"
+      },
+      "size": [
+        551,
+        291
+      ]
+    },
+    {
+      "id": "p188-0838-graphique",
+      "file": "images/p188-0838-graphique.jpg",
+      "page": 188,
+      "pages": [
+        188
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Sommation spatiale des potentiels postsynaptiques excitateurs et inhibiteurs",
+        "ar": "جمع مكاني لكموم ما بعد المشبك المثير والمثبط"
+      },
+      "size": [
+        677,
+        348
+      ]
+    },
+    {
+      "id": "p189-0842-schema",
+      "file": "images/p189-0842-schema.jpg",
+      "page": 189,
+      "pages": [
+        189
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Montage expérimental d'enregistrement de l'activité d'un motoneurone",
+        "ar": "تجربة تسجيل نشاط عصبون حركي"
+      },
+      "size": [
+        586,
+        549
+      ]
+    },
+    {
+      "id": "p190-0846-graphique",
+      "file": "images/p190-0846-graphique.jpg",
+      "page": 190,
+      "pages": [
+        190
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Enregistrements des potentiels d'un neurone sur grille",
+        "ar": "تسجيلات كموم عصبون على شبكة"
+      },
+      "size": [
+        891,
+        1295
+      ]
+    },
+    {
+      "id": "p191-0850-graphique",
+      "file": "images/p191-0850-graphique.jpg",
+      "page": 191,
+      "pages": [
+        191
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Enregistrements multiples de l'activité nerveuse",
+        "ar": "تسجيلات متعددة للنشاط العصبي"
+      },
+      "size": [
+        866,
+        1302
+      ]
+    },
+    {
+      "id": "p192-0854-schema",
+      "file": "images/p192-0854-schema.jpg",
+      "page": 192,
+      "pages": [
+        192
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Innervation d'un muscle par les motoneurones",
+        "ar": "عصبية عضلة بالعصون الحركية"
+      },
+      "size": [
+        818,
+        437
+      ]
+    },
+    {
+      "id": "p194-0113-schema",
+      "file": "images/p194-0113-schema.jpg",
+      "page": 194,
+      "pages": [
+        194
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Libération de vésicules synaptiques au niveau du bouton synaptique",
+        "ar": "إطلاق الحويصلات المشبكية عند طرف المشبك"
+      },
+      "size": [
+        489,
+        481
+      ]
+    },
+    {
+      "id": "p194-0861-schema",
+      "file": "images/p194-0861-schema.jpg",
+      "page": 194,
+      "pages": [
+        194
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Voies nerveuses de la posture chez l'Homme",
+        "ar": "مسارات الإعصاب للوقوف عند الإنسان"
+      },
+      "size": [
+        400,
+        528
+      ]
+    },
+    {
+      "id": "p195-0865-schema",
+      "file": "images/p195-0865-schema.jpg",
+      "page": 195,
+      "pages": [
+        195
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Transport axonal et synapse, ions Na+ et K+",
+        "ar": "النقل المحوري للمحور العصبي والمشبك العصبي، أيونات الصوديوم والبوتاسيوم"
+      },
+      "size": [
+        480,
+        359
+      ]
+    },
+    {
+      "id": "p195-0867-graphique",
+      "file": "images/p195-0867-graphique.jpg",
+      "page": 195,
+      "pages": [
+        195
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Potentiel d'action avec légendes à compléter",
+        "ar": "كموم العمل مع عناوين مكتوب عليها لتتميمها"
+      },
+      "size": [
+        481,
+        375
+      ]
+    },
+    {
+      "id": "p195-0866-tableau",
+      "file": "images/p195-0866-tableau.jpg",
+      "page": 195,
+      "pages": [
+        195
+      ],
+      "type": "tableau",
+      "typeAr": "جدول",
+      "desc": {
+        "fr": "Tableau de courbes comparant des enregistrements nerveux",
+        "ar": "جدول منحنيات مقارنة لتسجيلات عصبية"
+      },
+      "size": [
+        460,
+        322
+      ]
+    },
+    {
+      "id": "p196-0871-schema",
+      "file": "images/p196-0871-schema.jpg",
+      "page": 196,
+      "pages": [
+        196
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Phases du potentiel d'action le long de l'axone",
+        "ar": "مراحل كموم العمل على طول المحور العصبي"
+      },
+      "size": [
+        943,
+        281
+      ]
+    },
+    {
+      "id": "p197-0876-schema",
+      "file": "images/p197-0876-schema.jpg",
+      "page": 197,
+      "pages": [
+        197
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Potentiels le long d'un axone avec synapse",
+        "ar": "كمومات العمل على طول محور عصبي مع مشبك عصبي"
+      },
+      "size": [
+        944,
+        348
+      ]
+    },
+    {
+      "id": "p198-1604-schema",
+      "file": "images/p198-1604-schema.jpg",
+      "page": 198,
+      "pages": [
+        186,
+        198
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Propagation non salutatoire du potentiel dans un axone",
+        "ar": "انتشار غير قفزي للكمون في المحور العصبي"
+      },
+      "size": [
+        496,
+        237
+      ]
+    },
+    {
+      "id": "p198-0880-schema",
+      "file": "images/p198-0880-schema.jpg",
+      "page": 198,
+      "pages": [
+        198
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Propagation salutatoire dans un axone myélinisé",
+        "ar": "الانتشار القفزي في محور عصبي مُميلَّن"
+      },
+      "size": [
+        466,
+        250
+      ]
+    },
+    {
+      "id": "p199-0884-schema",
+      "file": "images/p199-0884-schema.jpg",
+      "page": 199,
+      "pages": [
+        199
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Synapse et étapes de la transmission synaptique",
+        "ar": "المشبك العصبي ومراحل النقل المشبكي"
+      },
+      "size": [
+        545,
+        504
+      ]
+    },
+    {
+      "id": "p200-0888-graphique",
+      "file": "images/p200-0888-graphique.jpg",
+      "page": 200,
+      "pages": [
+        200
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbe du potentiel d'action (dépolarisation)",
+        "ar": "منحنى كموم العمل (استقطاب)"
+      },
+      "size": [
+        286,
+        222
+      ]
+    },
+    {
+      "id": "p200-0889-graphique",
+      "file": "images/p200-0889-graphique.jpg",
+      "page": 200,
+      "pages": [
+        200
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbe de l'hyperpolarisation post-synaptique",
+        "ar": "منحنى ما بعد الاستقطاب المشبكي"
+      },
+      "size": [
+        291,
+        226
+      ]
+    },
+    {
+      "id": "p201-0893-schema",
+      "file": "images/p201-0893-schema.jpg",
+      "page": 201,
+      "pages": [
+        201
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Réflexe myotatique et circuit nerveux",
+        "ar": "المنعكس العضلي والدارة العصبية"
+      },
+      "size": [
+        862,
+        595
+      ]
+    },
+    {
+      "id": "p206-0912-schema",
+      "file": "images/p206-0912-schema.jpg",
+      "page": 206,
+      "pages": [
+        206
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Circuit de neurones et interneurones",
+        "ar": "دارة من عصبونات وعصبونات وسيطة"
+      },
+      "size": [
+        454,
+        262
+      ]
+    },
+    {
+      "id": "p207-0917-schema",
+      "file": "images/p207-0917-schema.jpg",
+      "page": 207,
+      "pages": [
+        207
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Codage de l'intensité par la fréquence, corpuscule de Pacini",
+        "ar": "ترميز الشدة بالتردد، حبيبات باسيني"
+      },
+      "size": [
+        944,
+        386
+      ]
+    },
+    {
+      "id": "p207-0904-graphique",
+      "file": "images/p207-0904-graphique.jpg",
+      "page": 207,
+      "pages": [
+        207
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbe sommet-substance, seuil d'excitation",
+        "ar": "منحنى قمة-مادة، عتبة الإثارة"
+      },
+      "size": [
+        254,
+        276
+      ]
+    }
+  ]
+}

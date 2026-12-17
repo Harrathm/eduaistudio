@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- EDUAI Motion — خلفية المختبر (charte 2026 · v3.8 anti-slop): كحلي إلى تماماً + شبكة بيضاء خافتة + مسار دائرة — لا توهجات ولا vignette ولا تدرج -->
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <!-- motif circuit — زوايا 90°، عقدة واحدة = فكرة واحدة (≤ 15٪ من السطح) -->
+  <path d="M1920,236 L1724,236 L1724,148 L1496,148" stroke="#FF6B2B" stroke-width="1.6" opacity="0.35" fill="none"/>
+  <circle cx="1496" cy="148" r="6" fill="#FF6B2B" opacity="0.55"/>
+  <path d="M1920,330 L1820,330 L1820,262 L1690,262" stroke="#C4B5A5" stroke-width="1" opacity="0.22" fill="none"/>
+  <circle cx="1690" cy="262" r="4" fill="#C4B5A5" opacity="0.35"/>
+</svg>

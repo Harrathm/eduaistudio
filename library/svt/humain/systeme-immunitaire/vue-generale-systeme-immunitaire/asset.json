@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-vue-generale",
+  "title": { "fr": "Vue d'ensemble du système immunitaire (schéma étiqueté)", "ar": "الجهاز المناعي — مخطط عام موسوم" },
+  "domain": "svt",
+  "chapter": "reponse-immunitaire",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": ["4eme-sciences-experimentales"],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La réponse immunitaire",
+  "tags": ["systeme-immunitaire", "immunite-innee", "immunite-adaptative", "schema-general", "rtl"],
+  "asset": {
+    "file": "systeme-immunitaire.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": { "build": "systeme-immunitaire.svg" },
+  "reuseFor": [
+    { "video": "reponse-immunitaire-specifique", "roles": ["ouverture : carte des deux lignes de défense", "repère réaffiché avant chaque zoom 3D"] },
+    { "video": "immunite-innee", "roles": ["contexte : où se situe la phagocytose dans l'ensemble"] },
+    { "video": "vihsida", "roles": ["localisation de l'attaque du VIH sur les LT4"] },
+    { "video": "vaccination", "roles": ["rappel de la chaîne menant aux anticorps et à la mémoire"] }
+  ],
+  "sources": [
+    { "title": "OpenStax — Anatomy and Physiology 2e, §21.1 Anatomy of the Lymphatic and Immune Systems", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems", "publisher": "OpenStax" },
+    { "title": "OpenStax — Biology 2e, §42.2 Adaptive Immune Response", "url": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response", "publisher": "OpenStax" }
+  ],
+  "review": { "status": "pending" },
+  "origin": { "lesson": "reponse-immunitaire", "harvested": "2026-12-01" },
+  "notes": "مخطط RTL بالعربية مع عناوين فرنسية: الحواجز → المناعة الطبيعية (بلعمة) → عرض المستضد → المناعة النوعية (عقدة لمفية + LT/LB + أجسام مضادة). ألوان المخطط مطابقة لأصول 3D المرافقة (نفس البنية اللونية للتمييز البصري)."
+}

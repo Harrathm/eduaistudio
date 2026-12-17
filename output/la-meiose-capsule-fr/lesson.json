@@ -1,0 +1,123 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "SVT4SE-CAPSULE-MEIOSE-FR",
+  "slug": "la-meiose-capsule-fr",
+  "language": "fr",
+  "durationMode": "capsule",
+  "durationTarget": { "min": 60, "max": 90 },
+  "title": "La méiose : division réductionnelle",
+  "titleFr": "La méiose : division réductionnelle",
+  "subject": "biology",
+  "level": "4ème Sciences Expérimentales",
+  "country": "Tunisia",
+  "objectives": [
+    "Définir la méiose comme une division cellulaire réductionnelle qui transforme une cellule diploïde (2n) en cellules haploïdes (n)",
+    "Expliquer les deux divisions successives (méiose I et méiose II) et leur rôle dans la production des gamètes",
+    "Identifier la méiose comme source de diversité génétique par le crossing-over et l'assortiment indépendant"
+  ],
+  "prerequisites": [
+    "Connaissance de la structure de la cellule et du rôle du noyau",
+    "Notion de chromosome et de formule chromosomique 2n / n",
+    "Rappel de la mitose comme division cellulaire conservant le nombre de chromosomes"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الانقسام الإختزالي",
+      "fr": "Méiose",
+      "en": "Meiosis",
+      "definition": "Division cellulaire qui réduit de moitié le nombre de chromosomes, passant de 2n à n, pour produire les gamètes."
+    },
+    {
+      "ar": "صيغة صبغية",
+      "fr": "Formule chromosomique",
+      "en": "Chromosome formula",
+      "definition": "Représentation du nombre et du type de chromosomes dans une cellule (ex: 2n chez la cellule somatique, n chez le gamète)."
+    },
+    {
+      "ar": "خلية sexuelle",
+      "fr": "Gamète",
+      "en": "Gamete",
+      "definition": "Cellule sexuelle haploïde (n) issue de la méiose, participant à la fécondation."
+    },
+    {
+      "ar": "التزاوب الجيني",
+      "fr": "Crossing-over",
+      "en": "Crossing-over",
+      "definition": "Échange de segments entre chromatides non-sœurs lors de la prophase I de la méiose, source de recombinaison génétique."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "La méiose I : séparation des paires homologues",
+      "type": "process",
+      "visualMetaphor": "Deux divisions schématiques successives avec symboles 2n → n et numérotation des stades",
+      "engineSuggestion": "manim",
+      "domain": "genetics"
+    },
+    {
+      "name": "Production des gamètes et fécondation",
+      "type": "function",
+      "visualMetaphor": "Quatre cellules haploïdes (n) issues de la méiose, puis rencontre d'un ovule et d'un spermatozoïde",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "2n → n",
+      "unit": "chromosomes",
+      "statementFr": "La méiose réduit le nombre de chromosomes de moitié : une cellule diploïde 2n donne quatre cellules haploïdes n.",
+      "source": "Manuel scolaire SVT 4ème Sciences Expérimentales — Tunisie (unité division cellulaire)",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "2 divisions",
+      "unit": "successives",
+      "statementFr": "La méiose comporte deux divisions successives (méiose I et méiose II) sans réplication d'ADN entre les deux.",
+      "source": "Manuel scolaire SVT 4ème Sciences Expérimentales — Tunisie",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "4 cellules",
+      "unit": "filles haploïdes",
+      "statementFr": "Une seule cellule mère produit quatre gamètes (n) génétiquement différents après méiose complète.",
+      "source": "Document pédagogique programme officiel SVT 4ème SE — Tunisie",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qu'est-ce que la méiose ?",
+      "summary": "Définition de la méiose comme division réductionnelle passant de 2n à n, différence avec la mitose, lieu de réalisation (organes reproducteurs).",
+      "relatedConcepts": ["La méiose I : séparation des paires homologues"]
+    },
+    {
+      "heading": "Rôle et diversité génétique",
+      "summary": "Production des gamètes, diversité par crossing-over et assortiment indépendant, importance pour la reproduction sexuée.",
+      "relatedConcepts": ["Production des gamètes et fécondation"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "La méiose produit deux cellules identiques à la cellule mère.",
+      "correct": "La méiose produit quatre cellules haploïdes (n) génétiquement différentes, pas deux copies identiques comme la mitose."
+    },
+    {
+      "wrong": "La méiose et la mitose sont la même division cellulaire.",
+      "correct": "La mitose conserve 2n et produit deux cellules identiques ; la méiose réduit à n et produit quatre cellules différentes."
+    }
+  ],
+  "references": [
+    {
+      "title": "Manuel scolaire officiel : Sciences de la Vie et de la Terre — 4ème Sciences Expérimentales",
+      "source": "Ministère de l'Éducation — République Tunisienne (unité division cellulaire et méiose)"
+    },
+    {
+      "title": "Document pédagogique du programme officiel SVT 4ème Sciences Expérimentales",
+      "source": "Direction Générale des Programmes et des Formations — Ministère de l'Éducation Tunisie"
+    }
+  ]
+}

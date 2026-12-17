@@ -1,0 +1,1080 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "lsn-utilisation-microscope",
+  "slug": "utilisation-microscope",
+  "title": "استعمال المجهر الضوئي — من الإعداد إلى حساب التكبير",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 424.5,
+  "voiceoverLanguage": "ar",
+  "voiceoverWordsTotal": 789,
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "أجزاء المجهر وأنظمته",
+      "domain": "biology"
+    },
+    {
+      "id": "C2",
+      "title": "التحضير والإعداد",
+      "domain": "biology"
+    },
+    {
+      "id": "C3",
+      "title": "خطوات المشاهدة",
+      "domain": "biology"
+    },
+    {
+      "id": "C4",
+      "title": "قوة التكبير والتوثيق",
+      "domain": "biology"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0.0,
+      "duration": 12.0,
+      "chapter": null,
+      "title": "افتتاحية — عالم ينتظر من يفتحه",
+      "visualDescription": "خلفية مختبرية بنفسجي EDUAI؛ أيقونة قطرة كبيرة يميناً تُكشف عنها خلايا صغيرة، سهم يُرسم نحو الخلية يساراً، ثم عنوان متحرك «استعمال المجهر الضوئي» بتوهج أخضر نطاق biology.",
+      "animationNotes": "دخول القطرة بتكبير هابط ثم سهم يُرسم إلى الخلية عند قول «الجهاز»؛ العنوان ينبض خفيفاً؛ نهاية المشهد slide نظيف.",
+      "onScreenText": {
+        "ar": "عالم خفي ينتظر من يفتحه",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "قطرة ماء واحدة قد تخفي عالماً كاملاً من الكائنات الدقيقة، لكن عينك لا تكفي وحدها، والجهاز الذي يفتح هذا العالم هو المجهر الضوئي.",
+        "words": 23
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Hook تشويقي يقارن قدرة العين البشرية بقوة الجهاز — AnimatedTitle الرسمي للافتتاحيات."
+    },
+    {
+      "id": "S02",
+      "type": "objectives",
+      "engine": "remotion",
+      "start": 12.0,
+      "duration": 14.0,
+      "chapter": null,
+      "title": "بطاقة الأهداف",
+      "visualDescription": "ثلاث بطاقات أهداف زجاجية تظهر تباعاً بأيقونات: تسمية (layers)، ترتيب (timeline نقاط)، حساب (calculator أيقونة book-open)، بألوان نطاق biology موحدة.",
+      "animationNotes": "كل بطاقة pop بعد 1.2 ثانية من سابقتها مع خط سفلي ينكسح؛ بقاء ثابت في النهاية للقراءة.",
+      "onScreenText": {
+        "ar": "ثلاثة أهداف: تسمية، ترتيب، حساب",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "في هذا الدرس ستتمكن من تسمية أجزاء المجهر الضوئي مع وظيفة كل جزء، ومن ترتيب خطوات استعماله من الإعداد إلى المشاهدة، ومن حساب قوة تكبيره بالمعادلة الصحيحة.",
+        "words": 27
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "بطاقة الأهداف إلزامية في البنية القياسية 6-8 دقائق — قائمة مرئية أرخص تحميلياً من فقرة نصية."
+    },
+    {
+      "id": "S03",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 26.0,
+      "duration": 6.5,
+      "chapter": "C1",
+      "title": "فاصل الفصل الأول",
+      "visualDescription": "بطاقة فصل ChapterCard برقم 01 وعنوان «أجزاء المجهر وأنظمته» وأيقونة microscope، بلون نطاق biology الأخضر.",
+      "animationNotes": "ChapterCard تدخل pop مع نبضة توهج واحدة ثم تخرج fade — مشهد فاصل قصير.",
+      "onScreenText": {
+        "ar": "الفصل الأول: الجهاز من الداخل",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "لنبدأ رحلتنا بالتعرف على أجزاء هذا الجهاز الدقيق ووظيفة كل جزء.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "الفصل يبدأ دائماً بـ ChapterCard وفق قاعدة BEST-PRACTICES §8."
+    },
+    {
+      "id": "S04",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 32.5,
+      "duration": 19.5,
+      "chapter": "C1",
+      "title": "النظام البصري: عدستان وقرص",
+      "visualDescription": "رسم تخطيطي عمودي للأنبوب البصري وسط الشاشة: عدسة عينية أعلى (دائرة مقعرة)، أنبوب مستقيم، رأس دوّار يحمل ثلاث عدسات شيئية بأطوال مختلفة؛ ثلاث تسميات DiagramLabel من اليمين: العدسة العينية (Oculaire)، العدسة الشيئية (Objectif)، قرص العدسات (Barillet)؛ سهم ضوء يصعد من الأسفل.",
+      "animationNotes": "تسمية تدخل مع كل نطق مصطلحها، والعدسة المذكورة تتوهج؛ مسار الضوء يُرسم تدريجياً صاعداً بين العدستين.",
+      "onScreenText": {
+        "ar": "عدستان وقرص: النظام البصري",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "قلب المجهر الضوئي نظام بصري من عدستين متتاليتين: العدسة العينية فوق الأنبوب وننظر من خلالها، والعدسة الشيئية قرب العينة وهي التي تقربها فتصنع التكبير الأول، والأنبوب البصري يحفظ المسافة الصحيحة بينهما فينقلك الصورة من واحدة إلى الأخرى.",
+        "words": 37
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مخطط تشريحي بتسميات وأسهم — مصفوفة المحركات توجّه Remotion مع DiagramLabel."
+    },
+    {
+      "id": "S05",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 52.0,
+      "duration": 19.0,
+      "chapter": "C1",
+      "title": "أدوات القيادة والسند",
+      "visualDescription": "رسم الجهاز من الجانب: قاعدة بارزة وذراع منحني، دائرة الضابط الكبير الكبيرة تلف بجانب دائرة الضابط الصغير الأصغر، والمنصة بحاجزين مسمكات؛ تسميات DiagramLabel من اليمين: الضابط الكبير (Vis macrométrique)، الضابط الصغير (Vis micrométrique)، المنصة (Platine).",
+      "animationNotes": "كل ضابط يدور فعلياً عند ذكره (الكبير دورة سريعة، الصغير قوس قصير) — تجسيد بصري مباشر للفرق الوظيفي.",
+      "onScreenText": {
+        "ar": "قاعدة، ذراع، ضابطان، منصة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "يقوم الجهاز على قاعدة ثقيلة ويحمله ذراع منحني، وفي الجانب أداتا القيادة: الضابط الكبير يحرك الأنبوب حركة واسعة سريعة، والضابط الصغير يضبط التوضيح بحركة دقيقة، وعلى المنصة يثبت المحضر بالمسمكات، فكلها بيدك في أثناء المراقبة.",
+        "words": 35
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مخطط تشريحي بتسميات — التمييز بين الضابطين هنا يخدم مقارنة لاحقة في S21."
+    },
+    {
+      "id": "S06",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 71.0,
+      "duration": 17.0,
+      "chapter": "C1",
+      "title": "المرآة بوجهيها",
+      "visualDescription": "رسم مرآة قابلة للدوران تحت المنصة؛ وجهها الأمامي مستوٍ خط مصقول وظهرها مقعر قوس؛ شعاع شمس أيقونة sun ينعكس عن كل وجه في مسارين مختلفين؛ تسمية DiagramLabel: المرآة (Miroir).",
+      "animationNotes": "المرآة تدور من الوجه المستوي إلى المقعّر عند ذكره، والشعاع ينحني ويتركز بنقطة توهج على العينة.",
+      "onScreenText": {
+        "ar": "مرآة بوجهين: مستوٍ ومقعر",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "وتحت المنصة تقف المرآة، ولها وجهان متكاملان: سطح مستوٍ يكفي حين يكون الضوء قوياً، وسطح مقعر يجمع الضوء الضعيف، فاختيار الوجه يضبط إضاءة المجال بدقة، وهي خطوتك الأولى نحو مجال مضيء متساوٍ.",
+        "words": 32
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [
+        "F05"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "حقيقة F05 مدرسية عامة — توضيح بصري للوجهين يمنع الخلط أثناء الممارسة."
+    },
+    {
+      "id": "S07",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 88.0,
+      "duration": 18.0,
+      "chapter": "C1",
+      "title": "الأنظمة الثلاثة المتكاملة",
+      "visualDescription": "ثلاث بطاقات زجاجية عمودية جنباً إلى جنب بأيقونات: eye للنظام البصري، sun للإضاءة، layers للتحريك؛ كل بطاقة تضيء عند ذكر نظامها، وأسهم صغيرة تربطها في النهاية.",
+      "animationNotes": "البطاقات الثلاث تظهر تباعاً بتتابع 1.5 ثانية مع توهج حسب النطق ثم تتلاقى بأسهم ربط نحو شارة «جهاز واحد».",
+      "onScreenText": {
+        "ar": "ثلاثة أنظمة تعمل كجهاز واحد",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "ينظم العلماء أجزاء المجهر في ثلاثة أنظمة متكاملة تعمل معاً: النظام البصري بالعدستين والأنبوب، ونظام الإضاءة بالمرآة والمنصة، ونظام التحريك بالضابطين وقرص العدسات، وفهم هذا التقسيم يثبت كل اسم ووظيفته في الذاكرة.",
+        "words": 32
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "Icon"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "تركيب المعرفة في تقسيم ثلاثي — مثبت معرفياً ومشهد متنوع الإيقاع بعد مخططين."
+    },
+    {
+      "id": "S08",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 106.0,
+      "duration": 16.5,
+      "chapter": "C1",
+      "title": "قاعدة الحمل الآمن",
+      "visualDescription": "رسم ذراعين رمزيتين تحت أيقونة المجهر: يد أعلى على الذراع ويد أسفل تحت القاعدة، وشارة CalloutBadge warning بنص القاعدة؛ خط أحمر خفيف يتقطع عند محاولة حمل خاطئ من العدسة.",
+      "animationNotes": "المجهر يهتز ويميل بخفة في حالة الحمل الخاطئ ثم يستقر في الصحيح — تفاصيل أمان قبل المراقبة.",
+      "onScreenText": {
+        "ar": "حمل آمن: الذراع فوق والقاعدة تحت",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "وقبل كل شيء قاعدة حمل آمنة: أمسك المجهر بذراعه من فوق وقاعدته من تحت عند نقله، فهذه الوضعية تحمي الأجزاء البصرية الثمينة من السقوط والاهتزاز، فالاحترام الجيد للجهاز جزء من العمل العلمي.",
+        "words": 32
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "سلوك سلامة مدرسي قياسي — يخدم الهدف الخامس ويمنع خسارة الأجهزة."
+    },
+    {
+      "id": "S09",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 122.5,
+      "duration": 6.5,
+      "chapter": "C2",
+      "title": "فاصل الفصل الثاني",
+      "visualDescription": "بطاقة فصل برقم 02 وعنوان «التحضير والإعداد» وأيقونة flask-conical بلون النطاق.",
+      "animationNotes": "ChapterCard pop ثم fade — نفس قالب S03 للاتساق.",
+      "onScreenText": {
+        "ar": "الفصل الثاني: قبل أول مراقبة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "الجهاز عرفنا أجزاءه، فلنحضّر الآن العينة والجهاز معاً قبل أول مراقبة.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "فاصل فصل قياسي."
+    },
+    {
+      "id": "S10",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 129.0,
+      "duration": 18.0,
+      "chapter": "C2",
+      "title": "لماذا عينة رفيعة؟",
+      "visualDescription": "مقارنة مرئية: يسار عينة رفيعة يمر خلالها شعاع أصفر كامل إلى عين رمزية، ويمين عينة سميكة يحجب الشعاع ويبقى المجال أسود؛ شارة CalloutBadge info بنص «الضوء منقول عبر العينة».",
+      "animationNotes": "الشعاع يتوقف حرفياً عند العينة السميكة وتُضاء كلمة «مظلماً» بالسواد — تبين قاعدة الضوء المنقول بصرياً.",
+      "onScreenText": {
+        "ar": "الضوء يخترق عينة رفيعة شفافة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "لماذا تشترط المراقبة عينة رفيعة؟ لأن المجهر المدرسي يعمل بالضوء المنقول، فالشعاع يجب أن يخترق العينة إلى عدستك، والعينة السميكة تحجب الضوء ويبقى المجال مظلماً، ولذلك تحضير العينة الرفيعة خطوة لا يقبل التهاون.",
+        "words": 33
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "Icon"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [
+        "F04"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "حقيقة F04 (ثقة medium بمصدر عام) — أساس مادي لاشتراط العينات الرفيعة في عنوان الوثيقة."
+    },
+    {
+      "id": "S11",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 147.0,
+      "duration": 15.5,
+      "chapter": "C2",
+      "title": "ما هو المحضر المجهري؟",
+      "visualDescription": "رسم مشهد مقوس: شريحة زجاجية مستطيلة، فوقها عينة رقيقة بنية، وفوقها غطاء مربع شفاف بحدود فاتحة؛ تسمية DiagramLabel: المحضر المجهري (Préparation microscopique) من اليمين.",
+      "animationNotes": "الطبقات الثلاث تظهر تزايداً تباعاً: شريحة ثم عينة ثم غطاء بنبضة واحدة تجمعها.",
+      "onScreenText": {
+        "ar": "شريحة + عينة + غطاء شفاف",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "المحضر المجهري شريحة زجاجية تحمل العينة الرقيقة مغطاة بغطاء شفاف صغير، فهو الوحدة التي تثبت على المنصة ويعبرها الضوء إلى عدسك، وهو ما تصنعه بنفسك أو تجده جاهزاً في المختبر.",
+        "words": 30
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مصطلح المحضر يتكرر في كل خطوات الوثيقة — تعريفه المبكر يمنع غموض لاحق."
+    },
+    {
+      "id": "S12",
+      "type": "process",
+      "engine": "remotion",
+      "start": 162.5,
+      "duration": 11.0,
+      "chapter": "C2",
+      "title": "الإعداد 1: الاقتران",
+      "visualDescription": "قرص العدسات يدور فعلياً من عدسة كبيرة إلى الصغرى التي تستقر عمودياً تحت العينية؛ خط انقسام منقط يصل العدستين ويكتب «محاذاة» فوقه؛ شارة خضراء نجاح صغيرة عند الاكتمال.",
+      "animationNotes": "دوران القرص 90 درجة بنابض مع صوت بصري نبضة عند التوقف؛ الخط المنقط يُرسم بعد الاستقرار.",
+      "onScreenText": {
+        "ar": "أدور القرص: الصغرى تقابل العينية",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "الخطوة الأولى في الإعداد: أدير قرص العدسات بأمان حتى تقابل العدسة الشيئية الصغرى العدسة العينية، فهذا الاقتران شرط لكل مراقبة مريحة.",
+        "words": 21
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "الخطوة الأولى من الوثيقة حرفياً — فعل الدوران المرئي أقوى من وصفه."
+    },
+    {
+      "id": "S13",
+      "type": "process",
+      "engine": "remotion",
+      "start": 173.5,
+      "duration": 11.5,
+      "chapter": "C2",
+      "title": "الإعداد 2: الإضاءة",
+      "visualDescription": "دائرة مجال الرؤية تتدرج من ظلام شبه كامل إلى إضاءة ذهبية متساوية أثناء دوران المرآة نحو أيقونة sun؛ مقارنة صغيرة قبل/بعد أسفل الشاشة.",
+      "animationNotes": "شريط تدرج الإضاءة يمتلئ مع دوران المرآة، والدائرة الكبيرة تضاء كاملة عند كلمة «كاملاً» ثم نبضة رضا.",
+      "onScreenText": {
+        "ar": "أنظر وأحرك المرآة حتى الإضاءة الكاملة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "الخطوة الثانية: أنظر من العدسة العينية وأحرك المرآة نحو مصدر الضوء تدريجياً، إلى أن يضاء المجال المجهري كاملاً بإضاءة متساوية بلا ظلال.",
+        "words": 22
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "Icon"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "الخطوة الثانية من الوثيقة — التدرج المرئي يجعل الهدف «إضاءة كاملة» ملموساً."
+    },
+    {
+      "id": "S14",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 185.0,
+      "duration": 6.5,
+      "chapter": "C3",
+      "title": "فاصل الفصل الثالث",
+      "visualDescription": "بطاقة فصل برقم 03 وعنوان «خطوات المشاهدة» وأيقونة target، وخمسة نقاط مرقمة صغيرة تنبض تحتها كعد تنازلي.",
+      "animationNotes": "ChapterCard pop مع نبض النقاط الخمس تتابعاً — تمهيد إيقاعي لسلسلة الخطوات.",
+      "onScreenText": {
+        "ar": "الفصل الثالث: خمس خطوات بالترتيب",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "حان وقت المراقبة الحقيقية: خمس خطوات مرتبة لا يجوز قلب ترتيبها.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "فاصل فصل قياسي يعلن بنية الخطوات الخمس."
+    },
+    {
+      "id": "S15",
+      "type": "process",
+      "engine": "remotion",
+      "start": 191.5,
+      "duration": 12.5,
+      "chapter": "C3",
+      "title": "الخطوة 1: تثبيت المحضر",
+      "visualDescription": "المحضر ينزلق على المنصة من اليمين حتى المركز، والمسمكان يقفزان لتثبيته بنبضة معدنية؛ دائرة المجال المضيء تحتها والعينة تدخل حافة المركز.",
+      "animationNotes": "انزلاق أفقي ناعم ثم قفزة المسمكين مع اهتزاز خفيف للشريحة تهدأ — حس لمس بصري.",
+      "onScreenText": {
+        "ar": "ثبت المحضر على المنصة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "أضع المحضر على المنصة وأثبته بالمسمكات، وأحرك العينة لتقرب من مركز المجال المضيء استعداداً للمراقبة، فالتثبيت الجيد يمنع انزلاقها أثناء المراقبة.",
+        "words": 21
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "الخطوة 1 من الوثيقة مع تحسين مركزية العينة المربوط بمشهد مركز المجال لاحق (S20)."
+    },
+    {
+      "id": "S16",
+      "type": "process",
+      "engine": "remotion",
+      "start": 204.0,
+      "duration": 13.0,
+      "chapter": "C3",
+      "title": "الخطوة 2: النزول بحذر",
+      "visualDescription": "الأنبوب ينزل بجانب الشريحة في مقطع جانبي كبير، وعين رمزية صغيرة تنظر من الجانب لا من العينية؛ شارة CalloutBadge warning «لا تنظر من العينية أثناء النزول»؛ فجوة دقيقة تبقى بين العدسة والشريحة تتوهج.",
+      "animationNotes": "النزول سريع بانتقال العدسة كبير ثم يتباطأ قرب الشريحة؛ الفجوة تلمع عند التوقف — لحظة الأمان المفصلية.",
+      "onScreenText": {
+        "ar": "انزل بنظر جانبي حتى الاقتراب",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "الخطوة الثانية: أدور الضابط الكبير بنظر جانبي لأنزل الأنبوب بحذر حتى تقارب العدسة الشيئية الشريحة الزجاجية من دون أن تلمسها، فالنزول العنيف خطر على الشريحة.",
+        "words": 25
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خطأ شائع ثالث في lesson.json يُعالج بصرياً هنا قبل أن يعود في Quiz."
+    },
+    {
+      "id": "S17",
+      "type": "process",
+      "engine": "remotion",
+      "start": 217.0,
+      "duration": 12.0,
+      "chapter": "C3",
+      "title": "الخطوة 3: الرفع حتى الظهور",
+      "visualDescription": "منظور العين: دائرة مجال داكنة تدخلها صورة العينة باهتة ثم تتضح مع صعود الأنبوب؛ سهم صاعد بطيء بجانب الضابط الكبير يدور عكس اتجاهه السابق.",
+      "animationNotes": "صورة العينة تظهر على ثلاث دفعات وضوح (ضباب ← شبه واضح ← واضح جزئياً) موزعة على المشهد.",
+      "onScreenText": {
+        "ar": "ارفع ببطء حتى ظهور العينة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "الخطوة الثالثة: أنظر الآن من العدسة العينية وأدير الضابط الكبير في الاتجاه المعاكس لرفع الأنبوب ببطء، إلى أن يظهر المحضر في مجال الرؤية.",
+        "words": 23
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "الخطوة 3 من الوثيقة — منظور العين يغيّر الإيقاع البصري بعد مقطعين جانبيين."
+    },
+    {
+      "id": "S18",
+      "type": "process",
+      "engine": "remotion",
+      "start": 229.0,
+      "duration": 11.5,
+      "chapter": "C3",
+      "title": "الخطوة 4: التوضيح الدقيق",
+      "visualDescription": "الصورة الضبابية تتحول إلى حادة على ثلاث ضربات متتابعة كل ضربة مع قوس دوران صغير للضابط الصغير؛ شارة success «ضبط مثالي» في النهاية.",
+      "animationNotes": "ثلاث نبضات توضيح متتابعة بإيقاع ثابت ثم شارة نجاح pop — التكرار المرئي يعلم الإيقاع الحركي الصحيح.",
+      "onScreenText": {
+        "ar": "التوضيح: الضابط الصغير حركة قصيرة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "الخطوة الرابعة: أوضح الصورة الضبابية بتحريك الضابط الصغير حركة قصيرة متتابعة، فهو وحده صاحب التوضيح الدقيق، فالتوضيح فن التكرار الهادئ.",
+        "words": 20
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "Icon"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "الخطوة 4 من الوثيقة — وظيفة الضابط الصغير في سياقها الصحيح."
+    },
+    {
+      "id": "S19",
+      "type": "process",
+      "engine": "remotion",
+      "start": 240.5,
+      "duration": 11.5,
+      "chapter": "C3",
+      "title": "الخطوة 5: الانتقال بين العدسات",
+      "visualDescription": "قرص العدسات يدور ثلاث مرات متتالية: من الصغرى إلى المتوسطة إلى الكبيرة، وفي كل توقف تُوضح الصورة المصغرة أعلى الشاشة بنبضة؛ شارة حمراء صغيرة على الضابط الكبير (بلا استخدام).",
+      "animationNotes": "دورات القرص ثلاث بإيقاع واحد، وبين كل دورة نبضة توضيح للضابط الصغير — التسلسل F03 المرئي.",
+      "onScreenText": {
+        "ar": "صغرى ← متوسطة ← كبيرة بالقرص فقط",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "الخطوة الخامسة: للانتقال إلى عدسة أكبر أدور القرص فقط، وأعيد التوضيح بالضابط الصغير في كل مرة، فمسار العدسات صغرى ثم متوسطة فكبيرة.",
+        "words": 22
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "Icon"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [
+        "F03"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "الحقيقة F03 من الوثيقة (ثقة high) — قلب الدرس الإجرائي."
+    },
+    {
+      "id": "S20",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 252.0,
+      "duration": 16.0,
+      "chapter": "C3",
+      "title": "مركز مجال الرؤية",
+      "visualDescription": "دائرة مجال كبيرة فيها عينة على الحافة؛ عند الانتقال إلى عدسة أكبر تُقص الحافة وتختفي العينة من الإطار (فلاش فقدان)، ثم العينتان: العينة مركزية تبقى كاملة بعد التكبير.",
+      "animationNotes": "مقارنة مفاجئة: عينة حافة تختفي مع التكبير ثم نسخة مركزية تبقى — درس موقف لا مجرد قاعدة.",
+      "onScreenText": {
+        "ar": "ضع عينتك في مركز مجال الرؤية",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "ما تراه في الدائرة المضيئة هو مجال الرؤية، فضع ما تريد مراقبته في مركزها قبل الانتقال إلى عدسة أكبر، لأن التكبير الأقوى يقص أطراف المشهد، فالتخطيط للانتقال يوفر عليك بحثاً طويلاً.",
+        "words": 31
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "Icon"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "ممارسة ميكروسكوبية قياسية تخدم منطق الخطوة 5."
+    },
+    {
+      "id": "S21",
+      "type": "comparison",
+      "engine": "remotion",
+      "start": 268.0,
+      "duration": 14.5,
+      "chapter": "C3",
+      "title": "الضابطان جنباً إلى جنب",
+      "visualDescription": "ComparisonSplit: يمين «الضابط الكبير (Vis macrométrique)» بأيقونة دائرة كبيرة ونقاطه (حركة واسعة، نزول ورفع، قبل الظهور)، يسار «الضابط الصغير (Vis micrométrique)» بدائرة صغيرة ونقاطه (حركة دقيقة، توضيح، بعد كل تغيير).",
+      "animationNotes": "الجانبان يدخلان قياسياً ثم كل نقطة تضيء مع نبضة على الضابط المناظر في مخطط صغير أعلى الوسط.",
+      "onScreenText": {
+        "ar": "الكبير للتحريك، الصغير للتوضيح",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "قارن الآن بين الضابطين: الكبير قفزة واسعة تنزل الأنبوب أو ترفعه مسافة كبيرة، والصغير خطوة دقيقة تصلح آخر بقايا الضبابية، وربط كل ضابط بوظيفته يجنبك كسر الشرائح.",
+        "words": 27
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مقارنة بنيتين وظيفياً — ComparisonSplit الجاهز وفق مصفوفة المحركات."
+    },
+    {
+      "id": "S22",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 282.5,
+      "duration": 7.5,
+      "chapter": "C4",
+      "title": "فاصل الفصل الرابع",
+      "visualDescription": "بطاقة فصل برقم 04 وعنوان «قوة التكبير والتوثيق» وأيقونة zap، وسؤال كم مرة ينبض بخط سفلي.",
+      "animationNotes": "ChapterCard pop مع نبض السؤال — فاصل قصير يفتح موضوع الحساب.",
+      "onScreenText": {
+        "ar": "الفصل الرابع: كم مرة يكبر؟",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "يبقى رقم أخيراً يحدد قيمة كل مراقبة: كم مرة يكبر المجهر ما تراه؟",
+        "words": 13
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "فاصل فصل قياسي."
+    },
+    {
+      "id": "S23",
+      "type": "formula",
+      "engine": "remotion",
+      "start": 290.0,
+      "duration": 12.5,
+      "chapter": "C4",
+      "title": "معادلة التكبير",
+      "visualDescription": "FormulaCard بخلفية زجاجية تُكشف بها المعادلة عمودياً كلمة كلمة: «قوة التكبير الكلية = تكبير العينية × تكبير الشيئية» مع تسميتي DiagramLabel صغيرتين تشيران إلى موضع كل عدسة في رسم مصغر.",
+      "animationNotes": "كشف عمودي للمعادلة على ثلاث دفعات متزامنة مع النطق ثم ثابت للقراءة.",
+      "onScreenText": {
+        "ar": "معادلة التكبير: ضرب بسيط ودقيق",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "المعادلة بسيطة ودقيقة: قوة تكبير المجهر تساوي قوة تكبير العدسة العينية مضروبة في قوة تكبير العدسة الشيئية المستعملة في اللحظة، دائماً وبلا استثناء.",
+        "words": 23
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "FormulaCard"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "الحقيقة F01 من الوثيقة (ثقة high) — المعادلة نصاً كما وردت."
+    },
+    {
+      "id": "S24",
+      "type": "formula",
+      "engine": "remotion",
+      "start": 302.5,
+      "duration": 16.0,
+      "chapter": "C4",
+      "title": "مثال عملي محسوب",
+      "visualDescription": "ثلاثة عدادات CounterStat تتصاعد تباعاً: 40 ثم 100 ثم 400 مع لافتة العدسة المقابلة (×4، ×10، ×40) وشارة العينية الثابتة «×10» على اليمين.",
+      "animationNotes": "كل عداد يبدأ عند نطق حالته ويكتمل في ثانيتين؛ لا تظهر القيم الثلاث دفعة واحدة.",
+      "onScreenText": {
+        "ar": "10×4=40، 10×10=100، 10×40=400",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "مثال عملي: عدسة عينية بعشرة أمثال مع عدسة شيئية صغرى بأربعة أمثال تعني تكبيراً بأربعين مرة، ومع العدسة المتوسطة بعشرة أمثال يصبح التكبير مائة مرة، ومع الكبيرة أربعمائة مرة.",
+        "words": 29
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        },
+        {
+          "type": "component",
+          "ref": "FormulaCard"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [
+        "F02"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "الحقيقة F02 (ثقة medium، قيم مدرسية شائعة) — تطبيق حسابي متدرج يربط الحساب بالخطوة 5."
+    },
+    {
+      "id": "S25",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 318.5,
+      "duration": 15.5,
+      "chapter": "C4",
+      "title": "سجل التكبير",
+      "visualDescription": "دفتر ملاحظات مفتوح بجانب رسم خلية صغير، ورقم التكبير «×40» يُكتب بقلم متحرك بجانب الرسم؛ عدسة مكبرة ظاهرة يبرز عليها الرقم المحفور ×10.",
+      "animationNotes": "كتابة الرقم بخط متسلسل على الورق ثم توهج الرقم المحفور على العدسة — ربط بين المصدر والسجل.",
+      "onScreenText": {
+        "ar": "سجل التكبير بجانب كل رسم",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "في كل حالة مراقبة أسجل قوة التكبير المستعملة طبقاً للمعادلة، فالرسم العلمي بلا رقم تكبير ناقصة القيمة، وقراءة الرقم المحفور على العدسة تسهّل الحساب، وهي عادة الباحثين في كل مختبر.",
+        "words": 30
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "Icon"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "من الوثيقة: «أسجل قوة تكبير الجهر في كل حالة» — قاعدة توثيق علمي."
+    },
+    {
+      "id": "S26",
+      "type": "process",
+      "engine": "remotion",
+      "start": 334.0,
+      "duration": 16.0,
+      "chapter": "C4",
+      "title": "ما بعد المراقبة",
+      "visualDescription": "ثلاثة أيقونات إعادة تظهر بالتتابع: القرص يعود للصغرى، سهم هابط للأنبوب، المحضر يُرفع بحذر؛ ثم صورة الجهاز الكامل مرتباً بإطار أخضر خفيف.",
+      "animationNotes": "الخطوات الثلاث قصيرة متتابعة ثم الجهاز «يستريح» بنبضة اطمئنان — إغلاق دائرة الاستعمال.",
+      "onScreenText": {
+        "ar": "أعد كل شيء إلى وضعه الابتدائي",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "بعد انتهاء المراقبة أعيد كل شيء إلى وضعه: أدور القرص نحو العدسة الصغرى، وأنزل الأنبوب إلى أسفل، وأزيل المحضر بحذر، فالجهاز المرتب استعداد لاستعمال جديد، فالجهاز شريكك في كل درس قادم.",
+        "words": 31
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "Icon"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "عرف مختبري قياسي يكمل دورة الاستعمال ويعزز السلوك المنظم."
+    },
+    {
+      "id": "S27",
+      "type": "quiz",
+      "engine": "remotion",
+      "start": 350.0,
+      "duration": 25.0,
+      "chapter": null,
+      "title": "اختبار الفهم",
+      "visualDescription": "QuizCard بسؤال «الصورة ضبابية بعد الانتقال إلى العدسة الكبيرة: أي ضابط يوضحها؟» وأربعة خيارات (الضابط الكبير، الضابط الصغير، المرآة، قرص العدسات)؛ كشف الجواب بعد نطق «الضابط الصغير» مع توهج خيار الصواب وتحطيم الخيار الخطأ بشارة تحذير.",
+      "animationNotes": "الخيارات الأربعة تظهر قبل النطق، الجواب يكشف عند الإطار 260 تقريباً، ثم مبرر السلامة بشارة warning.",
+      "onScreenText": {
+        "ar": "اختبر نفسك: أي ضابط للتوضيح؟",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "حان وقت الاختبار. بعد الانتقال إلى العدسة الكبيرة بقرص العدسات وجدت الصورة ضبابية: أي ضابط تستعمل لتوضيحها؟ تذكر القاعدة: التوضيح الدقيق دائماً بالضابط الصغير، لأن الضابط الكبير يحرك الأنبوب بعنف وقد يلامس الشريحة فينكسر. والقاعدة الثانية: عند العدسات الأكبر لا تلمس الضابط الكبير أبداً.",
+        "words": 44
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "QuizCard"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مشهد Quiz واحد إلزامي قبل الملخص — يعالج التصورين الخاطئين الثاني والثالث."
+    },
+    {
+      "id": "S28",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 375.0,
+      "duration": 38.5,
+      "chapter": null,
+      "title": "خريطة الملخص",
+      "visualDescription": "SummaryMap مركزها «استعمال المجهر الضوئي» بأيقونة microscope وأربعة فروع بأيقوناتها: eye (أجزاء وأنظمة)، sun (إعداد وإضاءة)، target (خمس خطوات)، zap (معادلة التكبير).",
+      "animationNotes": "الفروع تتفتح تباعاً كل 2.5 ثانية بأيديها الرسومية الصغيرة، والمركز ينبض في الختام.",
+      "onScreenText": {
+        "ar": "خريطة الدرس: أجزاء، إعداد، خطوات، تكبير",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "فلنلخص رحلتنا في خريطة واحدة: المجهر الضوئي جهاز من عدستين وقرص عدة عدسات وضابطين ومنصة ومرآة. استعماله يبدأ بإقتران العدسة الصغرى بالعينية وتحريك المرآة حتى الإضاءة الكاملة، ثم تثبيت المحضر ونزول الأنبوب بالضابط الكبير ورفعه حتى الظهور والتوضيح بالضابط الصغير، والانتقال بين العدسات بالقرص فقط، وقوة التكبير تساوي حاصل ضرب تكبير العينية في تكبير الشيئية. احفظ هذا الترتيب، فهو مفتاح كل مراقبة مجهرية ناجحة، من الاقتران إلى التكبير خريطتك جاهزة للتجربة الحقيقية.",
+        "words": 72
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SummaryMap"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "slide"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خريطة الملخص إلزامية قبل الخاتمة — أربعة فروع تغطي الفصول الأربعة."
+    },
+    {
+      "id": "S29",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 413.5,
+      "duration": 11.0,
+      "chapter": null,
+      "title": "الخاتمة ودعوة الاشتراك",
+      "visualDescription": "EndCard بشعار EDUAI الحقيقي وعنوان الدرس ودعوة الاشتراك، وشريط LowerThird سفلي «استعمال المجهر الضوئي — السابع أساسي»، أيقونة microscope تتوهج فوق الشعار.",
+      "animationNotes": "EndCard تدخل slide عند نطق «اشترك» وتثبت آخر ثلاث ثوانٍ بلا حركة.",
+      "onScreenText": {
+        "ar": "المجهر الضوئي — بوابة العالم الخفي",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "بالمجهر الضوئي صار العالم الخفي بين يديك، فتعلم استعماله خطوة أولى في رحلة الباحث. اشترك في EDUAI Learning لتصلك كل الدروس.",
+        "words": 21
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "EndCard"
+        },
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        },
+        {
+          "type": "component",
+          "ref": "Icon"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خاتمة قياسية بمكونات الهوية الرسمية."
+    }
+  ]
+}

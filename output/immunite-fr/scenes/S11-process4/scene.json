@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "immunite-fr",
+  "engine": "manim",
+  "title": "Effectrice humorale : neutraliser puis digérer",
+  "durationSeconds": 24.5,
+  "durationFrames": 735,
+  "entryFile": "scene.py",
+  "previewCommand": "engines/manim/.venv/Scripts/manim.exe -ql --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S11-process4/scene.py S11ProcessScene",
+  "renderCommand": "engines/manim/.venv/Scripts/manim.exe -qh --format=mp4 --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S11-process4/scene.py S11ProcessScene",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [
+    "bacteria",
+    "microscope"
+  ],
+  "componentsUsed": [],
+  "status": "previewed",
+  "notes": "Chaîne de trois mécanismes successifs avec une donnée chiffrée documentée : la précision de Manim s'impose.",
+  "engineSpecific": {
+    "sceneClass": "S11ProcessScene"
+  }
+}

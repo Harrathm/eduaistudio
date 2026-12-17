@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-appareil-feminin",
+  "title": {
+    "fr": "Appareil génital féminin — vue d'ensemble (utérus, trompes, pavillons, ovaires)",
+    "ar": "الجهاز التناسلي الأنثوي — نظرة عامة (رحم، بوقان، مهدبان، مبيضان)"
+  },
+  "domain": "svt",
+  "chapter": "fonction-reproductrice-femme",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — fonction reproductrice femme",
+  "tags": [
+    "uterus",
+    "trompes",
+    "ovaires",
+    "pavillon",
+    "vagin",
+    "anatomie-feminine"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/reproduction.py",
+    "function": "build_female_tract",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "appareil-feminin.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "fonction-reproductrice-femme",
+      "roles": [
+        "vue d'ouverture du chapitre 2 — repérage des organes (20 s)"
+      ]
+    },
+    {
+      "video": "cycle-sexuel",
+      "roles": [
+        "support anatomique des follicules et du corps jaune"
+      ]
+    },
+    {
+      "video": "procreation",
+      "roles": [
+        "lieu de la nidation et du développement embryonnaire"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, ch.27 The Reproductive System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "fonction-reproductrice-femme",
+    "harvested": "2026-12-02"
+  },
+  "notes": "التسميات (رحم/بوق/مبيض...) طبقة Remotion فوق الـ3D — لا نصوص داخل المشهد. المبيضان متوهجان بأخضر biology لأنهما محور الدرس. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 2 : La fonction reproductrice chez la femme، ص 26-56"
+}

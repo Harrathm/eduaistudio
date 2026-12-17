@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S15",
+  "lessonSlug": "immunite-fr",
+  "engine": "manim",
+  "title": "VIH : le pirate des LT4",
+  "durationSeconds": 26.5,
+  "durationFrames": 795,
+  "entryFile": "scene.py",
+  "previewCommand": "engines/manim/.venv/Scripts/manim.exe -ql --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S15-process7/scene.py S15ProcessScene",
+  "renderCommand": "engines/manim/.venv/Scripts/manim.exe -qh --format=mp4 --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S15-process7/scene.py S15ProcessScene",
+  "output": "render/scenes/S15.mp4",
+  "assetsUsed": [
+    "virus",
+    "activity"
+  ],
+  "componentsUsed": [],
+  "status": "previewed",
+  "notes": "Les neuf étapes du mode d'action du VIH sont une séquence précise : Manim, fidèle au document 5 du manuel.",
+  "engineSpecific": {
+    "sceneClass": "S15ProcessScene"
+  }
+}

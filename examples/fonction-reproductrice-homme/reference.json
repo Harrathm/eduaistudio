@@ -1,0 +1,103 @@
+{
+  "$schema": "schemas/reference.schema.json",
+  "slug": "fonction-reproductrice-homme",
+  "lessonId": "SVT4SE-REPRO-HOMME",
+  "language": "ar",
+  "title": {
+    "fr": "La fonction reproductrice chez l'homme",
+    "ar": "الوظيفة التناسلية عند الرجل"
+  },
+  "level": "4ème année secondaire — Sciences expérimentales (Tunisie)",
+  "subject": "biology",
+  "summary": {
+    "fr": "Leçon synthétique sur la fonction reproductrice masculine : architecture de l'appareil reproducteur, spermatogenèse dans les tubes séminifères (2n vers n), structure du spermatozoïde en relation avec sa fonction, et régulation hormonale testiculaire par l'axe hypothalamo-hypophysaire avec rétroaction négative.",
+    "ar": "درس موجز في الوظيفة التناسلية عند الرجل: بنية الجهاز التناسلي الذكري، تكوّن النطائف داخل الأنابيب المنوية (2ن نحو ن)، بنية النطفة وعلاقتها بوظيفتها، والتنظيم الهرموني الخصوي عبر المحور الوطائي-النخامي بالرجع السلبي."
+  },
+  "keyTerms": [
+    {
+      "fr": "Testicule",
+      "ar": "الخصية",
+      "definition": "غدة تناسلية ذكرية مزدوجة تقع في كيس الصفن، تنتج النطائف (وظيفة إفرازية خارجية) والتستوستيرون (وظيفة إفرازية داخلية)."
+    },
+    {
+      "fr": "Spermatogenèse",
+      "ar": "تكوّن النطائف",
+      "definition": "عملية متواصلة داخل الأنابيب المنوية تحول المشيجات النطفية (2n) إلى نطائف (n) عبر انقسامات خيطية ثم اختزالية فتمييز."
+    },
+    {
+      "fr": "Cellules de Sertoli",
+      "ar": "خلايا سيرتولي",
+      "definition": "خلايا مغذية داخل الأنابيب المنوية، تحيط بالمشيجات النطفية وتؤمن تغذيتها وحمايتها تحت تأثير FSH."
+    },
+    {
+      "fr": "Cellules de Leydig",
+      "ar": "خلايا لايديغ",
+      "definition": "خلايا بينية موزعة بين الأنابيب المنوية، تفرز التستوستيرون تحت تأثير LH."
+    },
+    {
+      "fr": "Spermatozoïde",
+      "ar": "النطفة",
+      "definition": "خلية جنسية ذكرية متخصصة: رأس يحوي النواة والأكروزوم، قطعة وسطية غنية بالمتقدرات، وسوط يؤمن الحركة."
+    },
+    {
+      "fr": "Rétroaction négative",
+      "ar": "الرجع السلبي",
+      "definition": "آلية تحكم ذاتي: ارتفاع التستوستيرون يثبط إفراز GnRH من الوطاء وFSH وLH من النخامية فيحفظ الجسم توازنه."
+    }
+  ],
+  "keyFacts": [
+    {
+      "id": "F1",
+      "statement": "عدد النطائف في المني الطبيعي يفوق 100 مليون نطفة لكل مليلتر.",
+      "value": "أكثر من 100 مليون/مل",
+      "source": "الكتاب المدرسي SVT 4ème Sciences Expérimentales (CNP 2010) — معطيات فسيولوجيا التناسل"
+    },
+    {
+      "id": "F2",
+      "statement": "حرارة الخصيتين أدنى من حرارة الجسم بحوالي درجتين مئويتين، وهو شرط لتكوّن النطائف.",
+      "value": "≈35 °C",
+      "source": "الكتاب المدرسي SVT 4ème Sciences Expérimentales (CNP 2010)"
+    },
+    {
+      "id": "F3",
+      "statement": "مدة تكوّن النطائف داخل الأنابيب المنوية تتراوح بين 64 و74 يوماً.",
+      "value": "64-74 يوماً",
+      "source": "الكتاب المدرسي SVT 4ème Sciences Expérimentales (CNP 2010) — معطيات البيولوجيا"
+    },
+    {
+      "id": "F5",
+      "statement": "حجم القذف الطبيعي يتراوح بين 2 و5 مليلتر.",
+      "value": "2-5 مل",
+      "source": "WHO Laboratory Manual for the Examination and Processing of Human Semen (6th ed.)"
+    },
+    {
+      "id": "F7",
+      "statement": "الصيغة الصبغية للمشيج النطفي 2n=46 بينما النطفة النهائية أحادية n=23.",
+      "value": "2n=46 ثم n=23",
+      "source": "الكتاب المدرسي SVT 4ème Sciences Expérimentales (CNP 2010) — وحدة الوراثة"
+    }
+  ],
+  "curriculum": {
+    "anchor": "Manuel SVT 4ème Sciences expérimentales, CNP Tunisie 2010 — Tome 1, Chapitre 1 (p.6-25) : La fonction reproductrice chez l'homme",
+    "chapterId": "t1-c1-fonction-reproductrice-homme"
+  },
+  "references": [
+    {
+      "title": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010 (T1·C1, p.6-25)",
+      "url": "https://www.cnp.tn/",
+      "publisher": "Centre National Pédagogique, Tunisie"
+    },
+    {
+      "title": "Anatomy and Physiology 2e — §27.1 Anatomy and Physiology of the Male Reproductive System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+      "publisher": "OpenStax, Rice University"
+    },
+    {
+      "title": "Biology 2e — §43.3 Human Reproductive Anatomy and Gametogenesis",
+      "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis",
+      "publisher": "OpenStax, Rice University"
+    }
+  ],
+  "producedFor": "EDUAI Learning — Facebook",
+  "status": "draft"
+}

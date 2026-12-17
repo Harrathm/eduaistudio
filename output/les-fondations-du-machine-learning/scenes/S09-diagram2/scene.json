@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "remotion",
+  "title": "Visualisation : frontière de décision et clusters",
+  "durationSeconds": 41.5,
+  "durationFrames": 1245,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/les-fondations-du-machine-learning/S09_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S09-diagram ../../output/les-fondations-du-machine-learning/render/scenes/S09.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S09-diagram ../../output/les-fondations-du-machine-learning/render/scenes/S09.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "ComparisonSplit",
+    "SmartArrow",
+    "LowerThird"
+  ],
+  "status": "previewed",
+  "notes": "Lecture comparée frontière explicite vs clusters implicites sur les mêmes axes — Remotion ComparisonSplit",
+  "inputHash": "62d0da2bca28465c",
+  "engineSpecific": {
+    "compositionId": "S09-diagram"
+  }
+}

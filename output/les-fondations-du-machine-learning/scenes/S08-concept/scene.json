@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "remotion",
+  "title": "Apprentissage non-supervisé : regroupement (clustering)",
+  "durationSeconds": 39.5,
+  "durationFrames": 1185,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/les-fondations-du-machine-learning/S08_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S08-concept ../../output/les-fondations-du-machine-learning/render/scenes/S08.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S08-concept ../../output/les-fondations-du-machine-learning/render/scenes/S08.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "ComparisonSplit",
+    "LowerThird"
+  ],
+  "status": "previewed",
+  "notes": "Clusters émergents sans étiquettes — Remotion pour la simulation de particules et les chips d'algorithmes",
+  "inputHash": "64253988be1befbd",
+  "engineSpecific": {
+    "compositionId": "S08-concept"
+  }
+}

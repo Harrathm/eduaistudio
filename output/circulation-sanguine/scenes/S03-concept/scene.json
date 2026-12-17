@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "circulation-sanguine",
+  "engine": "remotion",
+  "title": "بنية الجهاز الدوري",
+  "durationSeconds": 45.0,
+  "durationFrames": 1350,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/circulation-sanguine/S03_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03_concept ../../output/circulation-sanguine/render/scenes/S03.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03_concept ../../output/circulation-sanguine/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [
+    "heart",
+    "artery",
+    "vein",
+    "capillary"
+  ],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SmartArrow",
+    "LowerThird"
+  ],
+  "status": "draft",
+  "notes": "المخطط التشريحي الشامل يعطي الصورة الكاملة للجهاز في البداية",
+  "engineSpecific": {
+    "compositionId": "S03_concept"
+  }
+}

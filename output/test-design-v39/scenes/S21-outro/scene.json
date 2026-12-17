@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S21",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Conclusion — écran de fin stable",
+  "durationSeconds": 3,
+  "durationFrames": 90,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S21_outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s21-outro ../../output/test-design-v39/render/scenes/S21.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s21-outro ../../output/test-design-v39/render/scenes/S21.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S21.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "EndCard",
+    "CTAPill"
+  ],
+  "status": "draft",
+  "notes": "Valide l'écran de fin stable, le logo blanc, la pastille CTA et le bandeau de pied.",
+  "inputHash": "8984404564479f8b",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s21-outro"
+  }
+}

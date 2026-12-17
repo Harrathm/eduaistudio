@@ -1,0 +1,47 @@
+﻿node.exe : Ôû▓ [WARNING] Duplicate key "@types/react" in object literal [duplicate-object-key]
+Au caractère Ligne:1 : 1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Ôû▓ [WARNING] D...ate-object-key]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+    package.json:25:4:
+      25 Ôöé     "@types/react": "^18.3.1",
+         ÔòÁ     ~~~~~~~~~~~~~~
+
+  The original key "@types/react" is here:
+
+    package.json:24:4:
+      24 Ôöé     "@types/react": "^18.3.12",
+         ÔòÁ     ~~~~~~~~~~~~~~
+
+­ƒº╣ Webpack config change detected. Clearing cache... 
+Bundling 6%
+Bundling 21%
+Bundling 32%
+Bundling 43%
+Bundling 54%
+Bundling 65%
+Bundling 70%
+Bundling 75%
+Bundling 80%
+Bundling 85%
+Bundling 91%
+Bundling 98%
+Bundling 100%
+Copying public dir 15.1 MB
+Copying public dir 15.4 MB
+Copying public dir 16.8 MB
+Copying public dir 17.2 MB
+Copying public dir 18.4 MB
+Getting composition
+ÔÜí´©Å Cached bundle. Subsequent renders will be faster.
+
+[31mError: Timed out after 30000ms while setting up the headless browser.[39m
+[31mThis could be because the you specified takes a long time to load (or network resources that it includes like 
+fonts) or because the browser is not responding.[39m
+[31m    at Timeout.<anonymous> (E:\projects\eduai-motion-studio-v2.7\engines\remotion2d\node_modules\@remotion\rendere
+r\dist\set-props-and-env.js:216:28)[39m
+[31m    at listOnTimeout (node:internal/timers:685:17)[39m
+[31m    at process.processTimers (node:internal/timers:618:7)[39m

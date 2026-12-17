@@ -1,0 +1,85 @@
+{
+  "$comment": "EDUAI Motion Studio v2 — Unit 6: صيغ منصات النشر الاجتماعي. الفيديو نفسه يخرج بأربع صيغ + مصغرات — كل الأرقام هنا ملزمة للأدوات ولا تتكرر في الكود.",
+  "version": "2.0.0",
+  "defaults": {
+    "crf": 20,
+    "videoCodec": "libx264",
+    "audioCodec": "aac",
+    "audioBitrate": "128k",
+    "faststart": true
+  },
+  "platforms": {
+    "youtube": {
+      "label": "YouTube (المنصة الأم)",
+      "resolution": { "width": 1920, "height": 1080 },
+      "aspect": "16:9",
+      "maxDurationSeconds": 900,
+      "source": "master",
+      "comment": "تؤخذ نسخة standard_1080p من الوحدة 5 كما هي — لا إعادة ترميز",
+      "thumbnail": { "width": 1280, "height": 720, "format": "png" },
+      "metadataLang": ["ar", "fr"]
+    },
+    "facebook": {
+      "label": "Facebook (صفحة القناة)",
+      "resolution": { "width": 1280, "height": 720 },
+      "aspect": "16:9",
+      "maxDurationSeconds": 600,
+      "source": "master",
+      "recommendation": "استعمل نسخة burned-ar (ترجمة محروقة) — أغلب المشاهدة صامتة",
+      "thumbnail": { "width": 1200, "height": 675, "format": "png" },
+      "metadataLang": ["ar"]
+    },
+    "reels": {
+      "label": "Instagram/Facebook Reels",
+      "resolution": { "width": 1080, "height": 1920 },
+      "aspect": "9:16",
+      "maxDurationSeconds": 90,
+      "minDurationSeconds": 15,
+      "reframe": "blur-pad",
+      "safeAreas": { "top": 220, "bottom": 420, "right": 60, "left": 60, "comment": "تجنب واجهة التطبيق أعلى وأسفل" },
+      "highlight": {
+        "enabled": true,
+        "targetSeconds": 60,
+        "sceneTypesPriority": ["intro", "concept", "process", "3d", "summary"],
+        "alwaysInclude": ["intro", "outro"],
+        "comment": "الفيديو الكامل لا يدخل Reels — قطع مختصر بمنطق الوحدة 6"
+      },
+      "thumbnail": { "width": 1080, "height": 1920, "format": "png" },
+      "metadataLang": ["ar"]
+    },
+    "tiktok": {
+      "label": "TikTok",
+      "resolution": { "width": 1080, "height": 1920 },
+      "aspect": "9:16",
+      "maxDurationSeconds": 180,
+      "minDurationSeconds": 21,
+      "reframe": "blur-pad",
+      "safeAreas": { "top": 200, "bottom": 500, "right": 60, "left": 60 },
+      "highlight": {
+        "enabled": true,
+        "targetSeconds": 75,
+        "sceneTypesPriority": ["intro", "quiz", "concept", "process", "summary"],
+        "alwaysInclude": ["intro", "outro"]
+      },
+      "thumbnail": { "width": 1080, "height": 1920, "format": "png" },
+      "metadataLang": ["ar", "fr"]
+    }
+  },
+  "reframeModes": {
+    "blur-pad": {
+      "description": "الفيديو الأصلي في المنتصف بخلفية مشوشة منه — يحفظ كل المحتوى",
+      "filter": "scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=32:2[bg];scale={W}:-2[fg]"
+    },
+    "center-crop": {
+      "description": "قص مركزي يملأ الإطار — يفقد الأطراف، للتكبير على عضو مركزي",
+      "filter": "crop=ih*{AR}:ih,scale={W}:{H}"
+    }
+  },
+  "watermark": {
+    "enabled": true,
+    "text": "EDUAI Learning",
+    "position": "top-left-rtl",
+    "opacity": 0.75,
+    "comment": "شعار نصي خفيف فوق إعادة التأطير — هوية القناة في إعادة النشر"
+  }
+}

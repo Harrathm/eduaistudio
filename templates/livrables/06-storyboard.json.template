@@ -1,0 +1,130 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "{lesson_id}",
+  "slug": "{slug}",
+  "title": "{titre}",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": {total_duration},
+  "format": "{format}",
+  "voiceoverLanguage": "{langue}",
+  "voiceoverWordsTotal": {voiceover_words_total},
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "{chapitre_1_titre}",
+      "domain": "{chapitre_1_domaine}"
+    },
+    {
+      "id": "C2",
+      "title": "{chapitre_2_titre}",
+      "domain": "{chapitre_2_domaine}"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "{engine}",
+      "start": 0.0,
+      "duration": {duree_s01},
+      "chapter": null,
+      "plan": 1,
+      "title": "{titre_s01}",
+      "visualDescription": "{description_visuelle_s01}",
+      "animationNotes": "{notes_animation_s01}",
+      "onScreenText": {
+        "{langue}": "{texte_ecran_s01}",
+        "terms": ["{terme_1}", "{terme_2}"]
+      },
+      "voiceover": {
+        "{langue}": "{narration_s01}",
+        "words": {mots_s01}
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "{composant_1}"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "{justification_entree_s01}",
+        "out_justification": "{justification_sortie_s01}",
+        "prepares_next_scene": "{prepare_suivante_s01}",
+        "visual_continuity_in": "",
+        "visual_continuity_out": "{element_conserve_vers_s02}"
+      },
+      "factsUsed": ["F01"],
+      "reviewStatus": "pending",
+      "learning_objective": "{objectif_apprentissage_s01}",
+      "scientific_concepts": ["{concept_1}", "{concept_2}"],
+      "prerequisites": [],
+      "incoming_context": "",
+      "outgoing_context": "{contenu_transmis_vers_s02}",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "{contrainte_scientifique_s01}",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "narrative",
+          "description": "{contrainte_narrative_s01}",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "rationale": "{justification_moteur_s01}"
+    },
+    {
+      "id": "S02",
+      "type": "hook",
+      "engine": "{engine}",
+      "start": {duree_s01},
+      "duration": {duree_s02},
+      "chapter": null,
+      "plan": 2,
+      "title": "{titre_s02}",
+      "visualDescription": "{description_visuelle_s02}",
+      "animationNotes": "{notes_animation_s02}",
+      "onScreenText": {
+        "{langue}": "{texte_ecran_s02}",
+        "terms": ["{terme_3}"]
+      },
+      "voiceover": {
+        "{langue}": "{narration_s02}",
+        "words": {mots_s02}
+      },
+      "assets": [],
+      "transitions": {
+        "in": "fade",
+        "out": "slide",
+        "in_justification": "{justification_entree_s02}",
+        "out_justification": "{justification_sortie_s02}",
+        "prepares_next_scene": "{prepare_suivante_s02}",
+        "visual_continuity_in": "{element_conserve_depuis_s01}",
+        "visual_continuity_out": "{element_conserve_vers_s03}"
+      },
+      "factsUsed": ["F01", "F02"],
+      "reviewStatus": "pending",
+      "learning_objective": "{objectif_apprentissage_s02}",
+      "scientific_concepts": ["{concept_3}"],
+      "prerequisites": ["S01"],
+      "incoming_context": "{contenu_recupere_depuis_s01}",
+      "outgoing_context": "{contenu_transmis_vers_s03}",
+      "continuity_constraints": [
+        {
+          "type": "pedagogical",
+          "description": "{contrainte_pedagogique_s02}",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "rationale": "{justification_moteur_s02}"
+    },
+    "..."
+  ]
+}

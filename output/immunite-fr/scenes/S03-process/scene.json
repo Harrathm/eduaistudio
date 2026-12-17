@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "immunite-fr",
+  "engine": "manim",
+  "title": "تكوين ونضج خلايا المناعة",
+  "durationSeconds": 33.0,
+  "durationFrames": 990,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S03-process/scene.py S03ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S03-process/scene.py S03ProcessScene",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "آلية تكوين ونضج متسلسلة (انقسام، هجرة، اكتساب المستقبلات) تتطلب دقة حركية → Manim حصراً؛ اقتراح lesson.json: manim؛ F09 للبرهان",
+  "engineSpecific": {
+    "sceneClass": "S03ProcessScene"
+  }
+}

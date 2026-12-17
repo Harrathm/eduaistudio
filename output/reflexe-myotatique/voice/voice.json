@@ -1,0 +1,4640 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "reflexe-myotatique",
+  "language": "fr-FR",
+  "languageKey": "fr",
+  "provider": "edge-tts",
+  "voiceId": "fr-FR-DeniseNeural",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "Le marteau frappe le tendon rotulien. La jambe se lève seule. Vous n'avez rien décidé. Ce réflexe ne va pas au cerveau. Il reste spinal.",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "durationSeconds": 12.55,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Le",
+          "start": 0.75,
+          "end": 0.936
+        },
+        {
+          "w": "marteau",
+          "start": 0.982,
+          "end": 1.633
+        },
+        {
+          "w": "frappe",
+          "start": 1.679,
+          "end": 2.237
+        },
+        {
+          "w": "le",
+          "start": 2.283,
+          "end": 2.468
+        },
+        {
+          "w": "tendon",
+          "start": 2.515,
+          "end": 3.072
+        },
+        {
+          "w": "rotulien",
+          "start": 3.118,
+          "end": 3.862
+        },
+        {
+          "w": "La",
+          "start": 3.908,
+          "end": 4.094
+        },
+        {
+          "w": "jambe",
+          "start": 4.14,
+          "end": 4.605
+        },
+        {
+          "w": "se",
+          "start": 4.651,
+          "end": 4.837
+        },
+        {
+          "w": "lève",
+          "start": 4.883,
+          "end": 5.255
+        },
+        {
+          "w": "seule",
+          "start": 5.301,
+          "end": 5.766
+        },
+        {
+          "w": "Vous",
+          "start": 5.812,
+          "end": 6.183
+        },
+        {
+          "w": "n'avez",
+          "start": 6.23,
+          "end": 6.787
+        },
+        {
+          "w": "rien",
+          "start": 6.833,
+          "end": 7.205
+        },
+        {
+          "w": "décidé",
+          "start": 7.251,
+          "end": 7.809
+        },
+        {
+          "w": "Ce",
+          "start": 7.855,
+          "end": 8.041
+        },
+        {
+          "w": "réflexe",
+          "start": 8.087,
+          "end": 8.738
+        },
+        {
+          "w": "ne",
+          "start": 8.784,
+          "end": 8.97
+        },
+        {
+          "w": "va",
+          "start": 9.016,
+          "end": 9.202
+        },
+        {
+          "w": "pas",
+          "start": 9.248,
+          "end": 9.527
+        },
+        {
+          "w": "au",
+          "start": 9.573,
+          "end": 9.759
+        },
+        {
+          "w": "cerveau",
+          "start": 9.805,
+          "end": 10.455
+        },
+        {
+          "w": "Il",
+          "start": 10.501,
+          "end": 10.687
+        },
+        {
+          "w": "reste",
+          "start": 10.733,
+          "end": 11.198
+        },
+        {
+          "w": "spinal",
+          "start": 11.244,
+          "end": 11.802
+        }
+      ],
+      "wordsCount": 25
+    },
+    {
+      "sceneId": "S02",
+      "type": "objectives",
+      "text": "Vous saurez identifier les supports anatomiques du réflexe myotatique, expliquer la naissance, la propagation et la transmission du message nerveux, et comprendre le rôle intégrateur des centres de la moelle épinière.",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "durationSeconds": 12.6,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Vous",
+          "start": 0.75,
+          "end": 0.968
+        },
+        {
+          "w": "saurez",
+          "start": 1.005,
+          "end": 1.333
+        },
+        {
+          "w": "identifier",
+          "start": 1.37,
+          "end": 1.916
+        },
+        {
+          "w": "les",
+          "start": 1.953,
+          "end": 2.117
+        },
+        {
+          "w": "supports",
+          "start": 2.154,
+          "end": 2.59
+        },
+        {
+          "w": "anatomiques",
+          "start": 2.627,
+          "end": 3.228
+        },
+        {
+          "w": "du",
+          "start": 3.265,
+          "end": 3.374
+        },
+        {
+          "w": "réflexe",
+          "start": 3.411,
+          "end": 3.793
+        },
+        {
+          "w": "myotatique",
+          "start": 3.83,
+          "end": 4.376
+        },
+        {
+          "w": "expliquer",
+          "start": 4.413,
+          "end": 4.904
+        },
+        {
+          "w": "la",
+          "start": 4.941,
+          "end": 5.05
+        },
+        {
+          "w": "naissance",
+          "start": 5.087,
+          "end": 5.579
+        },
+        {
+          "w": "la",
+          "start": 5.616,
+          "end": 5.725
+        },
+        {
+          "w": "propagation",
+          "start": 5.762,
+          "end": 6.362
+        },
+        {
+          "w": "et",
+          "start": 6.399,
+          "end": 6.509
+        },
+        {
+          "w": "la",
+          "start": 6.546,
+          "end": 6.655
+        },
+        {
+          "w": "transmission",
+          "start": 6.692,
+          "end": 7.347
+        },
+        {
+          "w": "du",
+          "start": 7.384,
+          "end": 7.493
+        },
+        {
+          "w": "message",
+          "start": 7.53,
+          "end": 7.912
+        },
+        {
+          "w": "nerveux",
+          "start": 7.949,
+          "end": 8.331
+        },
+        {
+          "w": "et",
+          "start": 8.368,
+          "end": 8.478
+        },
+        {
+          "w": "comprendre",
+          "start": 8.515,
+          "end": 9.06
+        },
+        {
+          "w": "le",
+          "start": 9.097,
+          "end": 9.207
+        },
+        {
+          "w": "rôle",
+          "start": 9.244,
+          "end": 9.462
+        },
+        {
+          "w": "intégrateur",
+          "start": 9.499,
+          "end": 10.099
+        },
+        {
+          "w": "des",
+          "start": 10.136,
+          "end": 10.3
+        },
+        {
+          "w": "centres",
+          "start": 10.337,
+          "end": 10.719
+        },
+        {
+          "w": "de",
+          "start": 10.756,
+          "end": 10.866
+        },
+        {
+          "w": "la",
+          "start": 10.903,
+          "end": 11.012
+        },
+        {
+          "w": "moelle",
+          "start": 11.049,
+          "end": 11.376
+        },
+        {
+          "w": "épinière",
+          "start": 11.413,
+          "end": 11.85
+        }
+      ],
+      "wordsCount": 31
+    },
+    {
+      "sceneId": "S03",
+      "type": "concept",
+      "text": "Comment se manifeste le réflexe myotatique ? Un coup sec sur le tendon rotulien étire brusquement le muscle quadriceps. En réponse, le muscle se contracte immédiatement, sans aucune volonté de votre part. C'est le test clinique du rotulien, le réflexe rotulien classique. Même phénomène au tendon d'Achille : un tapotement étire le muscle, puis il se contracte. Une réaction rapide, automatique, involontaire et protectrice, propre au réflexe myotatique. Le centre de ce réflexe se trouve dans la moelle épinière, pas dans le cerveau. Chaque composante du parcours a un rôle précis dans cette réaction motrice. La moelle épinière coordonne tout cela en un éclair.",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "durationSeconds": 46.22,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Comment",
+          "start": 0.75,
+          "end": 1.269
+        },
+        {
+          "w": "se",
+          "start": 1.313,
+          "end": 1.461
+        },
+        {
+          "w": "manifeste",
+          "start": 1.506,
+          "end": 2.173
+        },
+        {
+          "w": "le",
+          "start": 2.217,
+          "end": 2.365
+        },
+        {
+          "w": "réflexe",
+          "start": 2.41,
+          "end": 2.929
+        },
+        {
+          "w": "myotatique",
+          "start": 2.973,
+          "end": 3.714
+        },
+        {
+          "w": "Un",
+          "start": 3.758,
+          "end": 3.907
+        },
+        {
+          "w": "coup",
+          "start": 3.951,
+          "end": 4.247
+        },
+        {
+          "w": "sec",
+          "start": 4.292,
+          "end": 4.514
+        },
+        {
+          "w": "sur",
+          "start": 4.558,
+          "end": 4.781
+        },
+        {
+          "w": "le",
+          "start": 4.825,
+          "end": 4.973
+        },
+        {
+          "w": "tendon",
+          "start": 5.018,
+          "end": 5.462
+        },
+        {
+          "w": "rotulien",
+          "start": 5.507,
+          "end": 6.1
+        },
+        {
+          "w": "étire",
+          "start": 6.144,
+          "end": 6.515
+        },
+        {
+          "w": "brusquement",
+          "start": 6.559,
+          "end": 7.374
+        },
+        {
+          "w": "le",
+          "start": 7.419,
+          "end": 7.567
+        },
+        {
+          "w": "muscle",
+          "start": 7.611,
+          "end": 8.056
+        },
+        {
+          "w": "quadriceps",
+          "start": 8.1,
+          "end": 8.841
+        },
+        {
+          "w": "En",
+          "start": 8.886,
+          "end": 9.034
+        },
+        {
+          "w": "réponse",
+          "start": 9.078,
+          "end": 9.597
+        },
+        {
+          "w": "le",
+          "start": 9.641,
+          "end": 9.79
+        },
+        {
+          "w": "muscle",
+          "start": 9.834,
+          "end": 10.279
+        },
+        {
+          "w": "se",
+          "start": 10.323,
+          "end": 10.471
+        },
+        {
+          "w": "contracte",
+          "start": 10.516,
+          "end": 11.183
+        },
+        {
+          "w": "immédiatement",
+          "start": 11.227,
+          "end": 12.191
+        },
+        {
+          "w": "sans",
+          "start": 12.235,
+          "end": 12.531
+        },
+        {
+          "w": "aucune",
+          "start": 12.576,
+          "end": 13.021
+        },
+        {
+          "w": "volonté",
+          "start": 13.065,
+          "end": 13.584
+        },
+        {
+          "w": "de",
+          "start": 13.628,
+          "end": 13.776
+        },
+        {
+          "w": "votre",
+          "start": 13.821,
+          "end": 14.191
+        },
+        {
+          "w": "part",
+          "start": 14.235,
+          "end": 14.532
+        },
+        {
+          "w": "C'est",
+          "start": 14.576,
+          "end": 14.947
+        },
+        {
+          "w": "le",
+          "start": 14.991,
+          "end": 15.139
+        },
+        {
+          "w": "test",
+          "start": 15.184,
+          "end": 15.48
+        },
+        {
+          "w": "clinique",
+          "start": 15.525,
+          "end": 16.118
+        },
+        {
+          "w": "du",
+          "start": 16.162,
+          "end": 16.31
+        },
+        {
+          "w": "rotulien",
+          "start": 16.354,
+          "end": 16.947
+        },
+        {
+          "w": "le",
+          "start": 16.992,
+          "end": 17.14
+        },
+        {
+          "w": "réflexe",
+          "start": 17.184,
+          "end": 17.703
+        },
+        {
+          "w": "rotulien",
+          "start": 17.747,
+          "end": 18.34
+        },
+        {
+          "w": "classique",
+          "start": 18.385,
+          "end": 19.052
+        },
+        {
+          "w": "Même",
+          "start": 19.096,
+          "end": 19.393
+        },
+        {
+          "w": "phénomène",
+          "start": 19.437,
+          "end": 20.104
+        },
+        {
+          "w": "au",
+          "start": 20.148,
+          "end": 20.297
+        },
+        {
+          "w": "tendon",
+          "start": 20.341,
+          "end": 20.786
+        },
+        {
+          "w": "d'Achille",
+          "start": 20.83,
+          "end": 21.497
+        },
+        {
+          "w": "un",
+          "start": 21.541,
+          "end": 21.69
+        },
+        {
+          "w": "tapotement",
+          "start": 21.734,
+          "end": 22.475
+        },
+        {
+          "w": "étire",
+          "start": 22.519,
+          "end": 22.89
+        },
+        {
+          "w": "le",
+          "start": 22.934,
+          "end": 23.083
+        },
+        {
+          "w": "muscle",
+          "start": 23.127,
+          "end": 23.572
+        },
+        {
+          "w": "puis",
+          "start": 23.616,
+          "end": 23.912
+        },
+        {
+          "w": "il",
+          "start": 23.957,
+          "end": 24.105
+        },
+        {
+          "w": "se",
+          "start": 24.149,
+          "end": 24.298
+        },
+        {
+          "w": "contracte",
+          "start": 24.342,
+          "end": 25.009
+        },
+        {
+          "w": "Une",
+          "start": 25.053,
+          "end": 25.276
+        },
+        {
+          "w": "réaction",
+          "start": 25.32,
+          "end": 25.913
+        },
+        {
+          "w": "rapide",
+          "start": 25.957,
+          "end": 26.402
+        },
+        {
+          "w": "automatique",
+          "start": 26.446,
+          "end": 27.262
+        },
+        {
+          "w": "involontaire",
+          "start": 27.306,
+          "end": 28.196
+        },
+        {
+          "w": "et",
+          "start": 28.24,
+          "end": 28.388
+        },
+        {
+          "w": "protectrice",
+          "start": 28.432,
+          "end": 29.248
+        },
+        {
+          "w": "propre",
+          "start": 29.292,
+          "end": 29.737
+        },
+        {
+          "w": "au",
+          "start": 29.781,
+          "end": 29.929
+        },
+        {
+          "w": "réflexe",
+          "start": 29.974,
+          "end": 30.493
+        },
+        {
+          "w": "myotatique",
+          "start": 30.537,
+          "end": 31.278
+        },
+        {
+          "w": "Le",
+          "start": 31.322,
+          "end": 31.471
+        },
+        {
+          "w": "centre",
+          "start": 31.515,
+          "end": 31.96
+        },
+        {
+          "w": "de",
+          "start": 32.004,
+          "end": 32.152
+        },
+        {
+          "w": "ce",
+          "start": 32.196,
+          "end": 32.345
+        },
+        {
+          "w": "réflexe",
+          "start": 32.389,
+          "end": 32.908
+        },
+        {
+          "w": "se",
+          "start": 32.952,
+          "end": 33.1
+        },
+        {
+          "w": "trouve",
+          "start": 33.145,
+          "end": 33.59
+        },
+        {
+          "w": "dans",
+          "start": 33.634,
+          "end": 33.93
+        },
+        {
+          "w": "la",
+          "start": 33.975,
+          "end": 34.123
+        },
+        {
+          "w": "moelle",
+          "start": 34.167,
+          "end": 34.612
+        },
+        {
+          "w": "épinière",
+          "start": 34.656,
+          "end": 35.249
+        },
+        {
+          "w": "pas",
+          "start": 35.293,
+          "end": 35.516
+        },
+        {
+          "w": "dans",
+          "start": 35.56,
+          "end": 35.857
+        },
+        {
+          "w": "le",
+          "start": 35.901,
+          "end": 36.049
+        },
+        {
+          "w": "cerveau",
+          "start": 36.093,
+          "end": 36.612
+        },
+        {
+          "w": "Chaque",
+          "start": 36.657,
+          "end": 37.101
+        },
+        {
+          "w": "composante",
+          "start": 37.146,
+          "end": 37.887
+        },
+        {
+          "w": "du",
+          "start": 37.931,
+          "end": 38.08
+        },
+        {
+          "w": "parcours",
+          "start": 38.124,
+          "end": 38.717
+        },
+        {
+          "w": "a",
+          "start": 38.761,
+          "end": 38.909
+        },
+        {
+          "w": "un",
+          "start": 38.954,
+          "end": 39.102
+        },
+        {
+          "w": "rôle",
+          "start": 39.146,
+          "end": 39.443
+        },
+        {
+          "w": "précis",
+          "start": 39.487,
+          "end": 39.932
+        },
+        {
+          "w": "dans",
+          "start": 39.976,
+          "end": 40.273
+        },
+        {
+          "w": "cette",
+          "start": 40.317,
+          "end": 40.687
+        },
+        {
+          "w": "réaction",
+          "start": 40.732,
+          "end": 41.325
+        },
+        {
+          "w": "motrice",
+          "start": 41.369,
+          "end": 41.888
+        },
+        {
+          "w": "La",
+          "start": 41.932,
+          "end": 42.08
+        },
+        {
+          "w": "moelle",
+          "start": 42.125,
+          "end": 42.57
+        },
+        {
+          "w": "épinière",
+          "start": 42.614,
+          "end": 43.207
+        },
+        {
+          "w": "coordonne",
+          "start": 43.251,
+          "end": 43.918
+        },
+        {
+          "w": "tout",
+          "start": 43.963,
+          "end": 44.259
+        },
+        {
+          "w": "cela",
+          "start": 44.303,
+          "end": 44.6
+        },
+        {
+          "w": "en",
+          "start": 44.644,
+          "end": 44.792
+        },
+        {
+          "w": "un",
+          "start": 44.837,
+          "end": 44.985
+        },
+        {
+          "w": "éclair",
+          "start": 45.029,
+          "end": 45.474
+        }
+      ],
+      "wordsCount": 102
+    },
+    {
+      "sceneId": "S04",
+      "type": "process",
+      "text": "Le récepteur qui déclenche tout s'appelle le fuseau neuromusculaire. Il est niché à l'intérieur du muscle et détecte son étalement. Quand le tendon est tapé, le muscle s'étire : le fuseau transforme cette énergie mécanique en un signal électrique, le potentiel de récepteur. Plus l'étirement est fort, plus le potentiel de récepteur est intense. C'est la transduction : l'énergie mécanique devient un message nerveux utilisable par la moelle épinière. Ce signal voyage ensuite le long du nerf vers la moelle épinière. La force de l'étalement détermine directement l'amplitude du potentiel de récepteur. Le nerf sensitif Ia transporte ce signal vers la moelle.",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "durationSeconds": 43.85,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Le",
+          "start": 0.75,
+          "end": 0.89
+        },
+        {
+          "w": "récepteur",
+          "start": 0.932,
+          "end": 1.561
+        },
+        {
+          "w": "qui",
+          "start": 1.603,
+          "end": 1.813
+        },
+        {
+          "w": "déclenche",
+          "start": 1.856,
+          "end": 2.484
+        },
+        {
+          "w": "tout",
+          "start": 2.527,
+          "end": 2.806
+        },
+        {
+          "w": "s'appelle",
+          "start": 2.849,
+          "end": 3.477
+        },
+        {
+          "w": "le",
+          "start": 3.52,
+          "end": 3.659
+        },
+        {
+          "w": "fuseau",
+          "start": 3.702,
+          "end": 4.121
+        },
+        {
+          "w": "neuromusculaire",
+          "start": 4.164,
+          "end": 5.211
+        },
+        {
+          "w": "Il",
+          "start": 5.253,
+          "end": 5.393
+        },
+        {
+          "w": "est",
+          "start": 5.436,
+          "end": 5.645
+        },
+        {
+          "w": "niché",
+          "start": 5.688,
+          "end": 6.037
+        },
+        {
+          "w": "à",
+          "start": 6.08,
+          "end": 6.219
+        },
+        {
+          "w": "l'intérieur",
+          "start": 6.262,
+          "end": 7.03
+        },
+        {
+          "w": "du",
+          "start": 7.073,
+          "end": 7.212
+        },
+        {
+          "w": "muscle",
+          "start": 7.255,
+          "end": 7.674
+        },
+        {
+          "w": "et",
+          "start": 7.717,
+          "end": 7.856
+        },
+        {
+          "w": "détecte",
+          "start": 7.899,
+          "end": 8.388
+        },
+        {
+          "w": "son",
+          "start": 8.431,
+          "end": 8.64
+        },
+        {
+          "w": "étalement",
+          "start": 8.683,
+          "end": 9.311
+        },
+        {
+          "w": "Quand",
+          "start": 9.354,
+          "end": 9.703
+        },
+        {
+          "w": "le",
+          "start": 9.746,
+          "end": 9.885
+        },
+        {
+          "w": "tendon",
+          "start": 9.928,
+          "end": 10.347
+        },
+        {
+          "w": "est",
+          "start": 10.39,
+          "end": 10.599
+        },
+        {
+          "w": "tapé",
+          "start": 10.642,
+          "end": 10.921
+        },
+        {
+          "w": "le",
+          "start": 10.964,
+          "end": 11.103
+        },
+        {
+          "w": "muscle",
+          "start": 11.146,
+          "end": 11.565
+        },
+        {
+          "w": "s'étire",
+          "start": 11.608,
+          "end": 12.096
+        },
+        {
+          "w": "le",
+          "start": 12.139,
+          "end": 12.279
+        },
+        {
+          "w": "fuseau",
+          "start": 12.322,
+          "end": 12.74
+        },
+        {
+          "w": "transforme",
+          "start": 12.783,
+          "end": 13.481
+        },
+        {
+          "w": "cette",
+          "start": 13.524,
+          "end": 13.873
+        },
+        {
+          "w": "énergie",
+          "start": 13.916,
+          "end": 14.404
+        },
+        {
+          "w": "mécanique",
+          "start": 14.447,
+          "end": 15.075
+        },
+        {
+          "w": "en",
+          "start": 15.118,
+          "end": 15.258
+        },
+        {
+          "w": "un",
+          "start": 15.301,
+          "end": 15.44
+        },
+        {
+          "w": "signal",
+          "start": 15.483,
+          "end": 15.902
+        },
+        {
+          "w": "électrique",
+          "start": 15.945,
+          "end": 16.643
+        },
+        {
+          "w": "le",
+          "start": 16.685,
+          "end": 16.825
+        },
+        {
+          "w": "potentiel",
+          "start": 16.868,
+          "end": 17.496
+        },
+        {
+          "w": "de",
+          "start": 17.539,
+          "end": 17.678
+        },
+        {
+          "w": "récepteur",
+          "start": 17.721,
+          "end": 18.349
+        },
+        {
+          "w": "Plus",
+          "start": 18.392,
+          "end": 18.671
+        },
+        {
+          "w": "l'étirement",
+          "start": 18.714,
+          "end": 19.482
+        },
+        {
+          "w": "est",
+          "start": 19.525,
+          "end": 19.734
+        },
+        {
+          "w": "fort",
+          "start": 19.777,
+          "end": 20.056
+        },
+        {
+          "w": "plus",
+          "start": 20.099,
+          "end": 20.378
+        },
+        {
+          "w": "le",
+          "start": 20.421,
+          "end": 20.561
+        },
+        {
+          "w": "potentiel",
+          "start": 20.603,
+          "end": 21.232
+        },
+        {
+          "w": "de",
+          "start": 21.274,
+          "end": 21.414
+        },
+        {
+          "w": "récepteur",
+          "start": 21.457,
+          "end": 22.085
+        },
+        {
+          "w": "est",
+          "start": 22.128,
+          "end": 22.337
+        },
+        {
+          "w": "intense",
+          "start": 22.38,
+          "end": 22.869
+        },
+        {
+          "w": "C'est",
+          "start": 22.911,
+          "end": 23.26
+        },
+        {
+          "w": "la",
+          "start": 23.303,
+          "end": 23.443
+        },
+        {
+          "w": "transduction",
+          "start": 23.486,
+          "end": 24.323
+        },
+        {
+          "w": "l'énergie",
+          "start": 24.366,
+          "end": 24.994
+        },
+        {
+          "w": "mécanique",
+          "start": 25.037,
+          "end": 25.665
+        },
+        {
+          "w": "devient",
+          "start": 25.708,
+          "end": 26.197
+        },
+        {
+          "w": "un",
+          "start": 26.239,
+          "end": 26.379
+        },
+        {
+          "w": "message",
+          "start": 26.422,
+          "end": 26.91
+        },
+        {
+          "w": "nerveux",
+          "start": 26.953,
+          "end": 27.442
+        },
+        {
+          "w": "utilisable",
+          "start": 27.485,
+          "end": 28.183
+        },
+        {
+          "w": "par",
+          "start": 28.225,
+          "end": 28.435
+        },
+        {
+          "w": "la",
+          "start": 28.478,
+          "end": 28.617
+        },
+        {
+          "w": "moelle",
+          "start": 28.66,
+          "end": 29.079
+        },
+        {
+          "w": "épinière",
+          "start": 29.122,
+          "end": 29.68
+        },
+        {
+          "w": "Ce",
+          "start": 29.723,
+          "end": 29.862
+        },
+        {
+          "w": "signal",
+          "start": 29.905,
+          "end": 30.324
+        },
+        {
+          "w": "voyage",
+          "start": 30.367,
+          "end": 30.786
+        },
+        {
+          "w": "ensuite",
+          "start": 30.828,
+          "end": 31.317
+        },
+        {
+          "w": "le",
+          "start": 31.36,
+          "end": 31.499
+        },
+        {
+          "w": "long",
+          "start": 31.542,
+          "end": 31.821
+        },
+        {
+          "w": "du",
+          "start": 31.864,
+          "end": 32.004
+        },
+        {
+          "w": "nerf",
+          "start": 32.047,
+          "end": 32.326
+        },
+        {
+          "w": "vers",
+          "start": 32.369,
+          "end": 32.648
+        },
+        {
+          "w": "la",
+          "start": 32.691,
+          "end": 32.83
+        },
+        {
+          "w": "moelle",
+          "start": 32.873,
+          "end": 33.292
+        },
+        {
+          "w": "épinière",
+          "start": 33.335,
+          "end": 33.893
+        },
+        {
+          "w": "La",
+          "start": 33.936,
+          "end": 34.075
+        },
+        {
+          "w": "force",
+          "start": 34.118,
+          "end": 34.467
+        },
+        {
+          "w": "de",
+          "start": 34.51,
+          "end": 34.65
+        },
+        {
+          "w": "l'étalement",
+          "start": 34.692,
+          "end": 35.46
+        },
+        {
+          "w": "détermine",
+          "start": 35.503,
+          "end": 36.131
+        },
+        {
+          "w": "directement",
+          "start": 36.174,
+          "end": 36.942
+        },
+        {
+          "w": "l'amplitude",
+          "start": 36.985,
+          "end": 37.752
+        },
+        {
+          "w": "du",
+          "start": 37.795,
+          "end": 37.935
+        },
+        {
+          "w": "potentiel",
+          "start": 37.978,
+          "end": 38.606
+        },
+        {
+          "w": "de",
+          "start": 38.649,
+          "end": 38.788
+        },
+        {
+          "w": "récepteur",
+          "start": 38.831,
+          "end": 39.459
+        },
+        {
+          "w": "Le",
+          "start": 39.502,
+          "end": 39.642
+        },
+        {
+          "w": "nerf",
+          "start": 39.684,
+          "end": 39.964
+        },
+        {
+          "w": "sensitif",
+          "start": 40.006,
+          "end": 40.565
+        },
+        {
+          "w": "Ia",
+          "start": 40.608,
+          "end": 40.747
+        },
+        {
+          "w": "transporte",
+          "start": 40.79,
+          "end": 41.488
+        },
+        {
+          "w": "ce",
+          "start": 41.531,
+          "end": 41.67
+        },
+        {
+          "w": "signal",
+          "start": 41.713,
+          "end": 42.132
+        },
+        {
+          "w": "vers",
+          "start": 42.175,
+          "end": 42.454
+        },
+        {
+          "w": "la",
+          "start": 42.497,
+          "end": 42.636
+        },
+        {
+          "w": "moelle",
+          "start": 42.679,
+          "end": 43.098
+        }
+      ],
+      "wordsCount": 100
+    },
+    {
+      "sceneId": "S05",
+      "type": "3d",
+      "text": "Passons à l'anatomie avec une coupe de la moelle épinière. Au centre, la substance grise en forme de papillon. La cornée dorsale reçoit les messages sensitifs, et la cornée ventrale émet les commandes motrices vers le muscle. Tout autour s'étend la substance blanche. C'est ce centre spinal, dans la moelle épinière, qui pilote le réflexe myotatique sans faire appel au cerveau. Cette organisation en cornes dorsale et ventrale est caractéristique de la substance grise rachidienne.",
+      "textFile": "voice/S05.txt",
+      "audioFile": "voice/S05.mp3",
+      "durationSeconds": 31.44,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Passons",
+          "start": 0.75,
+          "end": 1.223
+        },
+        {
+          "w": "à",
+          "start": 1.263,
+          "end": 1.398
+        },
+        {
+          "w": "l'anatomie",
+          "start": 1.439,
+          "end": 2.114
+        },
+        {
+          "w": "avec",
+          "start": 2.155,
+          "end": 2.425
+        },
+        {
+          "w": "une",
+          "start": 2.465,
+          "end": 2.668
+        },
+        {
+          "w": "coupe",
+          "start": 2.708,
+          "end": 3.046
+        },
+        {
+          "w": "de",
+          "start": 3.086,
+          "end": 3.221
+        },
+        {
+          "w": "la",
+          "start": 3.262,
+          "end": 3.397
+        },
+        {
+          "w": "moelle",
+          "start": 3.437,
+          "end": 3.843
+        },
+        {
+          "w": "épinière",
+          "start": 3.883,
+          "end": 4.423
+        },
+        {
+          "w": "Au",
+          "start": 4.464,
+          "end": 4.599
+        },
+        {
+          "w": "centre",
+          "start": 4.639,
+          "end": 5.044
+        },
+        {
+          "w": "la",
+          "start": 5.085,
+          "end": 5.22
+        },
+        {
+          "w": "substance",
+          "start": 5.26,
+          "end": 5.868
+        },
+        {
+          "w": "grise",
+          "start": 5.909,
+          "end": 6.246
+        },
+        {
+          "w": "en",
+          "start": 6.287,
+          "end": 6.422
+        },
+        {
+          "w": "forme",
+          "start": 6.462,
+          "end": 6.8
+        },
+        {
+          "w": "de",
+          "start": 6.841,
+          "end": 6.976
+        },
+        {
+          "w": "papillon",
+          "start": 7.016,
+          "end": 7.556
+        },
+        {
+          "w": "La",
+          "start": 7.597,
+          "end": 7.732
+        },
+        {
+          "w": "cornée",
+          "start": 7.772,
+          "end": 8.178
+        },
+        {
+          "w": "dorsale",
+          "start": 8.218,
+          "end": 8.691
+        },
+        {
+          "w": "reçoit",
+          "start": 8.731,
+          "end": 9.136
+        },
+        {
+          "w": "les",
+          "start": 9.177,
+          "end": 9.379
+        },
+        {
+          "w": "messages",
+          "start": 9.42,
+          "end": 9.96
+        },
+        {
+          "w": "sensitifs",
+          "start": 10.001,
+          "end": 10.608
+        },
+        {
+          "w": "et",
+          "start": 10.649,
+          "end": 10.784
+        },
+        {
+          "w": "la",
+          "start": 10.824,
+          "end": 10.959
+        },
+        {
+          "w": "cornée",
+          "start": 11.0,
+          "end": 11.405
+        },
+        {
+          "w": "ventrale",
+          "start": 11.446,
+          "end": 11.986
+        },
+        {
+          "w": "émet",
+          "start": 12.026,
+          "end": 12.296
+        },
+        {
+          "w": "les",
+          "start": 12.337,
+          "end": 12.54
+        },
+        {
+          "w": "commandes",
+          "start": 12.58,
+          "end": 13.188
+        },
+        {
+          "w": "motrices",
+          "start": 13.228,
+          "end": 13.769
+        },
+        {
+          "w": "vers",
+          "start": 13.809,
+          "end": 14.079
+        },
+        {
+          "w": "le",
+          "start": 14.12,
+          "end": 14.255
+        },
+        {
+          "w": "muscle",
+          "start": 14.295,
+          "end": 14.7
+        },
+        {
+          "w": "Tout",
+          "start": 14.741,
+          "end": 15.011
+        },
+        {
+          "w": "autour",
+          "start": 15.051,
+          "end": 15.457
+        },
+        {
+          "w": "s'étend",
+          "start": 15.497,
+          "end": 15.97
+        },
+        {
+          "w": "la",
+          "start": 16.01,
+          "end": 16.145
+        },
+        {
+          "w": "substance",
+          "start": 16.186,
+          "end": 16.794
+        },
+        {
+          "w": "blanche",
+          "start": 16.834,
+          "end": 17.307
+        },
+        {
+          "w": "C'est",
+          "start": 17.347,
+          "end": 17.685
+        },
+        {
+          "w": "ce",
+          "start": 17.725,
+          "end": 17.86
+        },
+        {
+          "w": "centre",
+          "start": 17.901,
+          "end": 18.306
+        },
+        {
+          "w": "spinal",
+          "start": 18.347,
+          "end": 18.752
+        },
+        {
+          "w": "dans",
+          "start": 18.792,
+          "end": 19.062
+        },
+        {
+          "w": "la",
+          "start": 19.103,
+          "end": 19.238
+        },
+        {
+          "w": "moelle",
+          "start": 19.278,
+          "end": 19.684
+        },
+        {
+          "w": "épinière",
+          "start": 19.724,
+          "end": 20.264
+        },
+        {
+          "w": "qui",
+          "start": 20.305,
+          "end": 20.507
+        },
+        {
+          "w": "pilote",
+          "start": 20.548,
+          "end": 20.953
+        },
+        {
+          "w": "le",
+          "start": 20.993,
+          "end": 21.128
+        },
+        {
+          "w": "réflexe",
+          "start": 21.169,
+          "end": 21.642
+        },
+        {
+          "w": "myotatique",
+          "start": 21.682,
+          "end": 22.357
+        },
+        {
+          "w": "sans",
+          "start": 22.398,
+          "end": 22.668
+        },
+        {
+          "w": "faire",
+          "start": 22.709,
+          "end": 23.046
+        },
+        {
+          "w": "appel",
+          "start": 23.087,
+          "end": 23.424
+        },
+        {
+          "w": "au",
+          "start": 23.465,
+          "end": 23.6
+        },
+        {
+          "w": "cerveau",
+          "start": 23.64,
+          "end": 24.113
+        },
+        {
+          "w": "Cette",
+          "start": 24.154,
+          "end": 24.491
+        },
+        {
+          "w": "organisation",
+          "start": 24.532,
+          "end": 25.342
+        },
+        {
+          "w": "en",
+          "start": 25.383,
+          "end": 25.518
+        },
+        {
+          "w": "cornes",
+          "start": 25.558,
+          "end": 25.963
+        },
+        {
+          "w": "dorsale",
+          "start": 26.004,
+          "end": 26.476
+        },
+        {
+          "w": "et",
+          "start": 26.517,
+          "end": 26.652
+        },
+        {
+          "w": "ventrale",
+          "start": 26.692,
+          "end": 27.233
+        },
+        {
+          "w": "est",
+          "start": 27.273,
+          "end": 27.476
+        },
+        {
+          "w": "caractéristique",
+          "start": 27.516,
+          "end": 28.529
+        },
+        {
+          "w": "de",
+          "start": 28.57,
+          "end": 28.705
+        },
+        {
+          "w": "la",
+          "start": 28.745,
+          "end": 28.88
+        },
+        {
+          "w": "substance",
+          "start": 28.921,
+          "end": 29.529
+        },
+        {
+          "w": "grise",
+          "start": 29.569,
+          "end": 29.907
+        },
+        {
+          "w": "rachidienne",
+          "start": 29.947,
+          "end": 30.69
+        }
+      ],
+      "wordsCount": 75
+    },
+    {
+      "sceneId": "S06",
+      "type": "process",
+      "text": "Suivons le message nerveux pas à pas. Le muscle s'étire sous le coup du marteau. Le fuseau neuromusculaire détecte cet étalement et émet un potentiel de récepteur, proportionnel à l'intensité de l'étirement. Ce signal voyage dans le neurone sensitif Ia jusqu'au ganglion de la racine dorsale. Arrivé dans la moelle épinière, ce neurone fait synapse directement sur le neurone moteur de la cornée ventrale : c'est un réflexe monosynaptique. L'influx descend alors jusqu'à la jonction neuromusculaire, où le muscle se contracte. Tout ce parcours reste spinal, sans passer par le cerveau. La rapidité de cette réponse explique son rôle protecteur. La synapse directe rend le réflexe rapide.",
+      "textFile": "voice/S06.txt",
+      "audioFile": "voice/S06.mp3",
+      "durationSeconds": 46.08,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Suivons",
+          "start": 0.75,
+          "end": 1.244
+        },
+        {
+          "w": "le",
+          "start": 1.286,
+          "end": 1.427
+        },
+        {
+          "w": "message",
+          "start": 1.47,
+          "end": 1.963
+        },
+        {
+          "w": "nerveux",
+          "start": 2.006,
+          "end": 2.499
+        },
+        {
+          "w": "pas",
+          "start": 2.542,
+          "end": 2.753
+        },
+        {
+          "w": "à",
+          "start": 2.796,
+          "end": 2.937
+        },
+        {
+          "w": "pas",
+          "start": 2.979,
+          "end": 3.191
+        },
+        {
+          "w": "Le",
+          "start": 3.233,
+          "end": 3.374
+        },
+        {
+          "w": "muscle",
+          "start": 3.417,
+          "end": 3.84
+        },
+        {
+          "w": "s'étire",
+          "start": 3.882,
+          "end": 4.376
+        },
+        {
+          "w": "sous",
+          "start": 4.418,
+          "end": 4.7
+        },
+        {
+          "w": "le",
+          "start": 4.743,
+          "end": 4.884
+        },
+        {
+          "w": "coup",
+          "start": 4.926,
+          "end": 5.208
+        },
+        {
+          "w": "du",
+          "start": 5.251,
+          "end": 5.392
+        },
+        {
+          "w": "marteau",
+          "start": 5.434,
+          "end": 5.928
+        },
+        {
+          "w": "Le",
+          "start": 5.97,
+          "end": 6.111
+        },
+        {
+          "w": "fuseau",
+          "start": 6.154,
+          "end": 6.577
+        },
+        {
+          "w": "neuromusculaire",
+          "start": 6.619,
+          "end": 7.677
+        },
+        {
+          "w": "détecte",
+          "start": 7.719,
+          "end": 8.213
+        },
+        {
+          "w": "cet",
+          "start": 8.255,
+          "end": 8.467
+        },
+        {
+          "w": "étalement",
+          "start": 8.509,
+          "end": 9.144
+        },
+        {
+          "w": "et",
+          "start": 9.187,
+          "end": 9.328
+        },
+        {
+          "w": "émet",
+          "start": 9.37,
+          "end": 9.652
+        },
+        {
+          "w": "un",
+          "start": 9.695,
+          "end": 9.836
+        },
+        {
+          "w": "potentiel",
+          "start": 9.878,
+          "end": 10.513
+        },
+        {
+          "w": "de",
+          "start": 10.555,
+          "end": 10.696
+        },
+        {
+          "w": "récepteur",
+          "start": 10.739,
+          "end": 11.373
+        },
+        {
+          "w": "proportionnel",
+          "start": 11.416,
+          "end": 12.332
+        },
+        {
+          "w": "à",
+          "start": 12.375,
+          "end": 12.516
+        },
+        {
+          "w": "l'intensité",
+          "start": 12.558,
+          "end": 13.334
+        },
+        {
+          "w": "de",
+          "start": 13.376,
+          "end": 13.517
+        },
+        {
+          "w": "l'étirement",
+          "start": 13.56,
+          "end": 14.335
+        },
+        {
+          "w": "Ce",
+          "start": 14.378,
+          "end": 14.519
+        },
+        {
+          "w": "signal",
+          "start": 14.561,
+          "end": 14.984
+        },
+        {
+          "w": "voyage",
+          "start": 15.027,
+          "end": 15.45
+        },
+        {
+          "w": "dans",
+          "start": 15.492,
+          "end": 15.775
+        },
+        {
+          "w": "le",
+          "start": 15.817,
+          "end": 15.958
+        },
+        {
+          "w": "neurone",
+          "start": 16.0,
+          "end": 16.494
+        },
+        {
+          "w": "sensitif",
+          "start": 16.537,
+          "end": 17.101
+        },
+        {
+          "w": "Ia",
+          "start": 17.143,
+          "end": 17.284
+        },
+        {
+          "w": "jusqu'au",
+          "start": 17.327,
+          "end": 17.891
+        },
+        {
+          "w": "ganglion",
+          "start": 17.933,
+          "end": 18.497
+        },
+        {
+          "w": "de",
+          "start": 18.54,
+          "end": 18.681
+        },
+        {
+          "w": "la",
+          "start": 18.723,
+          "end": 18.864
+        },
+        {
+          "w": "racine",
+          "start": 18.907,
+          "end": 19.33
+        },
+        {
+          "w": "dorsale",
+          "start": 19.372,
+          "end": 19.866
+        },
+        {
+          "w": "Arrivé",
+          "start": 19.908,
+          "end": 20.331
+        },
+        {
+          "w": "dans",
+          "start": 20.374,
+          "end": 20.656
+        },
+        {
+          "w": "la",
+          "start": 20.698,
+          "end": 20.839
+        },
+        {
+          "w": "moelle",
+          "start": 20.882,
+          "end": 21.305
+        },
+        {
+          "w": "épinière",
+          "start": 21.347,
+          "end": 21.911
+        },
+        {
+          "w": "ce",
+          "start": 21.954,
+          "end": 22.095
+        },
+        {
+          "w": "neurone",
+          "start": 22.137,
+          "end": 22.631
+        },
+        {
+          "w": "fait",
+          "start": 22.673,
+          "end": 22.955
+        },
+        {
+          "w": "synapse",
+          "start": 22.998,
+          "end": 23.492
+        },
+        {
+          "w": "directement",
+          "start": 23.534,
+          "end": 24.31
+        },
+        {
+          "w": "sur",
+          "start": 24.352,
+          "end": 24.564
+        },
+        {
+          "w": "le",
+          "start": 24.606,
+          "end": 24.747
+        },
+        {
+          "w": "neurone",
+          "start": 24.79,
+          "end": 25.283
+        },
+        {
+          "w": "moteur",
+          "start": 25.326,
+          "end": 25.749
+        },
+        {
+          "w": "de",
+          "start": 25.791,
+          "end": 25.932
+        },
+        {
+          "w": "la",
+          "start": 25.975,
+          "end": 26.116
+        },
+        {
+          "w": "cornée",
+          "start": 26.158,
+          "end": 26.581
+        },
+        {
+          "w": "ventrale",
+          "start": 26.624,
+          "end": 27.188
+        },
+        {
+          "w": "c'est",
+          "start": 27.23,
+          "end": 27.583
+        },
+        {
+          "w": "un",
+          "start": 27.625,
+          "end": 27.766
+        },
+        {
+          "w": "réflexe",
+          "start": 27.809,
+          "end": 28.302
+        },
+        {
+          "w": "monosynaptique",
+          "start": 28.345,
+          "end": 29.332
+        },
+        {
+          "w": "L'influx",
+          "start": 29.374,
+          "end": 29.939
+        },
+        {
+          "w": "descend",
+          "start": 29.981,
+          "end": 30.475
+        },
+        {
+          "w": "alors",
+          "start": 30.517,
+          "end": 30.87
+        },
+        {
+          "w": "jusqu'à",
+          "start": 30.912,
+          "end": 31.406
+        },
+        {
+          "w": "la",
+          "start": 31.448,
+          "end": 31.589
+        },
+        {
+          "w": "jonction",
+          "start": 31.632,
+          "end": 32.196
+        },
+        {
+          "w": "neuromusculaire",
+          "start": 32.238,
+          "end": 33.296
+        },
+        {
+          "w": "où",
+          "start": 33.338,
+          "end": 33.479
+        },
+        {
+          "w": "le",
+          "start": 33.522,
+          "end": 33.663
+        },
+        {
+          "w": "muscle",
+          "start": 33.705,
+          "end": 34.128
+        },
+        {
+          "w": "se",
+          "start": 34.171,
+          "end": 34.312
+        },
+        {
+          "w": "contracte",
+          "start": 34.354,
+          "end": 34.989
+        },
+        {
+          "w": "Tout",
+          "start": 35.031,
+          "end": 35.313
+        },
+        {
+          "w": "ce",
+          "start": 35.356,
+          "end": 35.497
+        },
+        {
+          "w": "parcours",
+          "start": 35.539,
+          "end": 36.103
+        },
+        {
+          "w": "reste",
+          "start": 36.146,
+          "end": 36.498
+        },
+        {
+          "w": "spinal",
+          "start": 36.541,
+          "end": 36.964
+        },
+        {
+          "w": "sans",
+          "start": 37.006,
+          "end": 37.289
+        },
+        {
+          "w": "passer",
+          "start": 37.331,
+          "end": 37.754
+        },
+        {
+          "w": "par",
+          "start": 37.797,
+          "end": 38.008
+        },
+        {
+          "w": "le",
+          "start": 38.051,
+          "end": 38.192
+        },
+        {
+          "w": "cerveau",
+          "start": 38.234,
+          "end": 38.728
+        },
+        {
+          "w": "La",
+          "start": 38.77,
+          "end": 38.911
+        },
+        {
+          "w": "rapidité",
+          "start": 38.954,
+          "end": 39.518
+        },
+        {
+          "w": "de",
+          "start": 39.56,
+          "end": 39.701
+        },
+        {
+          "w": "cette",
+          "start": 39.744,
+          "end": 40.096
+        },
+        {
+          "w": "réponse",
+          "start": 40.139,
+          "end": 40.632
+        },
+        {
+          "w": "explique",
+          "start": 40.675,
+          "end": 41.239
+        },
+        {
+          "w": "son",
+          "start": 41.281,
+          "end": 41.493
+        },
+        {
+          "w": "rôle",
+          "start": 41.535,
+          "end": 41.817
+        },
+        {
+          "w": "protecteur",
+          "start": 41.86,
+          "end": 42.565
+        },
+        {
+          "w": "La",
+          "start": 42.607,
+          "end": 42.748
+        },
+        {
+          "w": "synapse",
+          "start": 42.791,
+          "end": 43.284
+        },
+        {
+          "w": "directe",
+          "start": 43.327,
+          "end": 43.82
+        },
+        {
+          "w": "rend",
+          "start": 43.863,
+          "end": 44.145
+        },
+        {
+          "w": "le",
+          "start": 44.187,
+          "end": 44.328
+        },
+        {
+          "w": "réflexe",
+          "start": 44.371,
+          "end": 44.864
+        },
+        {
+          "w": "rapide",
+          "start": 44.907,
+          "end": 45.33
+        }
+      ],
+      "wordsCount": 106
+    },
+    {
+      "sceneId": "S07",
+      "type": "concept",
+      "text": "Deux structures à ne pas confondre. Le ganglion de la racine dorsale contient les corps cellulaires des neurones sensitifs, et il se trouve hors de la moelle épinière. La cornée dorsale, elle, fait partie de la substance grise à l'intérieur de la moelle : c'est là que le message nerveux arrive. Du côté opposé, la cornée ventrale émet les neurones moteurs vers le muscle. Deux niveaux, deux rôles, un seul trajet spinal. Cette distinction est cruciale pour identifier où se situe une lésion sur le trajet du réflexe. Connaître cette distinction évite toute erreur de diagnostic.",
+      "textFile": "voice/S07.txt",
+      "audioFile": "voice/S07.mp3",
+      "durationSeconds": 37.68,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Deux",
+          "start": 0.75,
+          "end": 1.026
+        },
+        {
+          "w": "structures",
+          "start": 1.064,
+          "end": 1.754
+        },
+        {
+          "w": "à",
+          "start": 1.793,
+          "end": 1.931
+        },
+        {
+          "w": "ne",
+          "start": 1.969,
+          "end": 2.107
+        },
+        {
+          "w": "pas",
+          "start": 2.146,
+          "end": 2.353
+        },
+        {
+          "w": "confondre",
+          "start": 2.391,
+          "end": 3.012
+        },
+        {
+          "w": "Le",
+          "start": 3.051,
+          "end": 3.189
+        },
+        {
+          "w": "ganglion",
+          "start": 3.227,
+          "end": 3.779
+        },
+        {
+          "w": "de",
+          "start": 3.817,
+          "end": 3.955
+        },
+        {
+          "w": "la",
+          "start": 3.994,
+          "end": 4.132
+        },
+        {
+          "w": "racine",
+          "start": 4.17,
+          "end": 4.584
+        },
+        {
+          "w": "dorsale",
+          "start": 4.623,
+          "end": 5.106
+        },
+        {
+          "w": "contient",
+          "start": 5.144,
+          "end": 5.696
+        },
+        {
+          "w": "les",
+          "start": 5.735,
+          "end": 5.941
+        },
+        {
+          "w": "corps",
+          "start": 5.98,
+          "end": 6.325
+        },
+        {
+          "w": "cellulaires",
+          "start": 6.363,
+          "end": 7.122
+        },
+        {
+          "w": "des",
+          "start": 7.161,
+          "end": 7.368
+        },
+        {
+          "w": "neurones",
+          "start": 7.406,
+          "end": 7.958
+        },
+        {
+          "w": "sensitifs",
+          "start": 7.997,
+          "end": 8.617
+        },
+        {
+          "w": "et",
+          "start": 8.656,
+          "end": 8.794
+        },
+        {
+          "w": "il",
+          "start": 8.832,
+          "end": 8.97
+        },
+        {
+          "w": "se",
+          "start": 9.009,
+          "end": 9.147
+        },
+        {
+          "w": "trouve",
+          "start": 9.185,
+          "end": 9.599
+        },
+        {
+          "w": "hors",
+          "start": 9.638,
+          "end": 9.914
+        },
+        {
+          "w": "de",
+          "start": 9.952,
+          "end": 10.09
+        },
+        {
+          "w": "la",
+          "start": 10.129,
+          "end": 10.267
+        },
+        {
+          "w": "moelle",
+          "start": 10.305,
+          "end": 10.719
+        },
+        {
+          "w": "épinière",
+          "start": 10.758,
+          "end": 11.309
+        },
+        {
+          "w": "La",
+          "start": 11.348,
+          "end": 11.486
+        },
+        {
+          "w": "cornée",
+          "start": 11.524,
+          "end": 11.938
+        },
+        {
+          "w": "dorsale",
+          "start": 11.977,
+          "end": 12.46
+        },
+        {
+          "w": "elle",
+          "start": 12.498,
+          "end": 12.774
+        },
+        {
+          "w": "fait",
+          "start": 12.813,
+          "end": 13.089
+        },
+        {
+          "w": "partie",
+          "start": 13.127,
+          "end": 13.541
+        },
+        {
+          "w": "de",
+          "start": 13.58,
+          "end": 13.717
+        },
+        {
+          "w": "la",
+          "start": 13.756,
+          "end": 13.894
+        },
+        {
+          "w": "substance",
+          "start": 13.932,
+          "end": 14.553
+        },
+        {
+          "w": "grise",
+          "start": 14.592,
+          "end": 14.937
+        },
+        {
+          "w": "à",
+          "start": 14.975,
+          "end": 15.113
+        },
+        {
+          "w": "l'intérieur",
+          "start": 15.152,
+          "end": 15.911
+        },
+        {
+          "w": "de",
+          "start": 15.949,
+          "end": 16.087
+        },
+        {
+          "w": "la",
+          "start": 16.126,
+          "end": 16.263
+        },
+        {
+          "w": "moelle",
+          "start": 16.302,
+          "end": 16.716
+        },
+        {
+          "w": "c'est",
+          "start": 16.754,
+          "end": 17.099
+        },
+        {
+          "w": "là",
+          "start": 17.138,
+          "end": 17.276
+        },
+        {
+          "w": "que",
+          "start": 17.314,
+          "end": 17.521
+        },
+        {
+          "w": "le",
+          "start": 17.56,
+          "end": 17.698
+        },
+        {
+          "w": "message",
+          "start": 17.736,
+          "end": 18.219
+        },
+        {
+          "w": "nerveux",
+          "start": 18.258,
+          "end": 18.741
+        },
+        {
+          "w": "arrive",
+          "start": 18.779,
+          "end": 19.193
+        },
+        {
+          "w": "Du",
+          "start": 19.231,
+          "end": 19.369
+        },
+        {
+          "w": "côté",
+          "start": 19.408,
+          "end": 19.684
+        },
+        {
+          "w": "opposé",
+          "start": 19.722,
+          "end": 20.136
+        },
+        {
+          "w": "la",
+          "start": 20.175,
+          "end": 20.313
+        },
+        {
+          "w": "cornée",
+          "start": 20.351,
+          "end": 20.765
+        },
+        {
+          "w": "ventrale",
+          "start": 20.804,
+          "end": 21.356
+        },
+        {
+          "w": "émet",
+          "start": 21.394,
+          "end": 21.67
+        },
+        {
+          "w": "les",
+          "start": 21.708,
+          "end": 21.915
+        },
+        {
+          "w": "neurones",
+          "start": 21.954,
+          "end": 22.506
+        },
+        {
+          "w": "moteurs",
+          "start": 22.544,
+          "end": 23.027
+        },
+        {
+          "w": "vers",
+          "start": 23.066,
+          "end": 23.342
+        },
+        {
+          "w": "le",
+          "start": 23.38,
+          "end": 23.518
+        },
+        {
+          "w": "muscle",
+          "start": 23.557,
+          "end": 23.971
+        },
+        {
+          "w": "Deux",
+          "start": 24.009,
+          "end": 24.285
+        },
+        {
+          "w": "niveaux",
+          "start": 24.323,
+          "end": 24.806
+        },
+        {
+          "w": "deux",
+          "start": 24.845,
+          "end": 25.121
+        },
+        {
+          "w": "rôles",
+          "start": 25.159,
+          "end": 25.504
+        },
+        {
+          "w": "un",
+          "start": 25.543,
+          "end": 25.681
+        },
+        {
+          "w": "seul",
+          "start": 25.719,
+          "end": 25.995
+        },
+        {
+          "w": "trajet",
+          "start": 26.034,
+          "end": 26.448
+        },
+        {
+          "w": "spinal",
+          "start": 26.486,
+          "end": 26.9
+        },
+        {
+          "w": "Cette",
+          "start": 26.938,
+          "end": 27.283
+        },
+        {
+          "w": "distinction",
+          "start": 27.322,
+          "end": 28.081
+        },
+        {
+          "w": "est",
+          "start": 28.119,
+          "end": 28.326
+        },
+        {
+          "w": "cruciale",
+          "start": 28.365,
+          "end": 28.917
+        },
+        {
+          "w": "pour",
+          "start": 28.955,
+          "end": 29.231
+        },
+        {
+          "w": "identifier",
+          "start": 29.269,
+          "end": 29.959
+        },
+        {
+          "w": "où",
+          "start": 29.998,
+          "end": 30.136
+        },
+        {
+          "w": "se",
+          "start": 30.174,
+          "end": 30.312
+        },
+        {
+          "w": "situe",
+          "start": 30.351,
+          "end": 30.696
+        },
+        {
+          "w": "une",
+          "start": 30.734,
+          "end": 30.941
+        },
+        {
+          "w": "lésion",
+          "start": 30.98,
+          "end": 31.394
+        },
+        {
+          "w": "sur",
+          "start": 31.432,
+          "end": 31.639
+        },
+        {
+          "w": "le",
+          "start": 31.678,
+          "end": 31.815
+        },
+        {
+          "w": "trajet",
+          "start": 31.854,
+          "end": 32.268
+        },
+        {
+          "w": "du",
+          "start": 32.306,
+          "end": 32.444
+        },
+        {
+          "w": "réflexe",
+          "start": 32.483,
+          "end": 32.966
+        },
+        {
+          "w": "Connaître",
+          "start": 33.004,
+          "end": 33.625
+        },
+        {
+          "w": "cette",
+          "start": 33.664,
+          "end": 34.009
+        },
+        {
+          "w": "distinction",
+          "start": 34.047,
+          "end": 34.806
+        },
+        {
+          "w": "évite",
+          "start": 34.844,
+          "end": 35.189
+        },
+        {
+          "w": "toute",
+          "start": 35.228,
+          "end": 35.573
+        },
+        {
+          "w": "erreur",
+          "start": 35.611,
+          "end": 36.025
+        },
+        {
+          "w": "de",
+          "start": 36.064,
+          "end": 36.202
+        },
+        {
+          "w": "diagnostic",
+          "start": 36.24,
+          "end": 36.93
+        }
+      ],
+      "wordsCount": 95
+    },
+    {
+      "sceneId": "S08",
+      "type": "process",
+      "text": "Attention à une idée reçue : le réflexe ne remonte pas au cerveau puis ne redescend pas. Son trajet est spinal, direct et involontaire. Dans la moelle, des interneurones relient les neurones entre eux. Ils assurent l'inhibition réciproque : quand le muscle fléchisseur se contracte, le muscle antagoniste est inhibé et se relâche. Le centre nerveux intègre excitation et inhibition pour adapter la réponse. L'intégration nerveuse se fait donc au niveau spinal, dans la moelle épinière. L'interneurone est le neurone court qui relie deux neurones dans la moelle : il est à la base des circuits polysynaptiques et de l'inhibition réciproque. Ainsi, le réflexe reste rapide et adapté à la situation.",
+      "textFile": "voice/S08.txt",
+      "audioFile": "voice/S08.mp3",
+      "durationSeconds": 44.54,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Attention",
+          "start": 0.75,
+          "end": 1.358
+        },
+        {
+          "w": "à",
+          "start": 1.399,
+          "end": 1.534
+        },
+        {
+          "w": "une",
+          "start": 1.574,
+          "end": 1.777
+        },
+        {
+          "w": "idée",
+          "start": 1.817,
+          "end": 2.088
+        },
+        {
+          "w": "reçue",
+          "start": 2.128,
+          "end": 2.466
+        },
+        {
+          "w": "le",
+          "start": 2.506,
+          "end": 2.641
+        },
+        {
+          "w": "réflexe",
+          "start": 2.682,
+          "end": 3.155
+        },
+        {
+          "w": "ne",
+          "start": 3.195,
+          "end": 3.33
+        },
+        {
+          "w": "remonte",
+          "start": 3.371,
+          "end": 3.844
+        },
+        {
+          "w": "pas",
+          "start": 3.884,
+          "end": 4.087
+        },
+        {
+          "w": "au",
+          "start": 4.127,
+          "end": 4.262
+        },
+        {
+          "w": "cerveau",
+          "start": 4.302,
+          "end": 4.776
+        },
+        {
+          "w": "puis",
+          "start": 4.816,
+          "end": 5.086
+        },
+        {
+          "w": "ne",
+          "start": 5.127,
+          "end": 5.262
+        },
+        {
+          "w": "redescend",
+          "start": 5.302,
+          "end": 5.911
+        },
+        {
+          "w": "pas",
+          "start": 5.951,
+          "end": 6.154
+        },
+        {
+          "w": "Son",
+          "start": 6.194,
+          "end": 6.397
+        },
+        {
+          "w": "trajet",
+          "start": 6.437,
+          "end": 6.843
+        },
+        {
+          "w": "est",
+          "start": 6.883,
+          "end": 7.086
+        },
+        {
+          "w": "spinal",
+          "start": 7.126,
+          "end": 7.531
+        },
+        {
+          "w": "direct",
+          "start": 7.572,
+          "end": 7.977
+        },
+        {
+          "w": "et",
+          "start": 8.018,
+          "end": 8.153
+        },
+        {
+          "w": "involontaire",
+          "start": 8.193,
+          "end": 9.004
+        },
+        {
+          "w": "Dans",
+          "start": 9.045,
+          "end": 9.315
+        },
+        {
+          "w": "la",
+          "start": 9.355,
+          "end": 9.49
+        },
+        {
+          "w": "moelle",
+          "start": 9.531,
+          "end": 9.936
+        },
+        {
+          "w": "des",
+          "start": 9.977,
+          "end": 10.179
+        },
+        {
+          "w": "interneurones",
+          "start": 10.22,
+          "end": 11.099
+        },
+        {
+          "w": "relient",
+          "start": 11.139,
+          "end": 11.612
+        },
+        {
+          "w": "les",
+          "start": 11.652,
+          "end": 11.855
+        },
+        {
+          "w": "neurones",
+          "start": 11.895,
+          "end": 12.436
+        },
+        {
+          "w": "entre",
+          "start": 12.476,
+          "end": 12.814
+        },
+        {
+          "w": "eux",
+          "start": 12.855,
+          "end": 13.057
+        },
+        {
+          "w": "Ils",
+          "start": 13.098,
+          "end": 13.301
+        },
+        {
+          "w": "assurent",
+          "start": 13.341,
+          "end": 13.882
+        },
+        {
+          "w": "l'inhibition",
+          "start": 13.922,
+          "end": 14.733
+        },
+        {
+          "w": "réciproque",
+          "start": 14.773,
+          "end": 15.449
+        },
+        {
+          "w": "quand",
+          "start": 15.49,
+          "end": 15.828
+        },
+        {
+          "w": "le",
+          "start": 15.868,
+          "end": 16.003
+        },
+        {
+          "w": "muscle",
+          "start": 16.043,
+          "end": 16.449
+        },
+        {
+          "w": "fléchisseur",
+          "start": 16.489,
+          "end": 17.233
+        },
+        {
+          "w": "se",
+          "start": 17.273,
+          "end": 17.408
+        },
+        {
+          "w": "contracte",
+          "start": 17.449,
+          "end": 18.057
+        },
+        {
+          "w": "le",
+          "start": 18.097,
+          "end": 18.233
+        },
+        {
+          "w": "muscle",
+          "start": 18.273,
+          "end": 18.678
+        },
+        {
+          "w": "antagoniste",
+          "start": 18.719,
+          "end": 19.462
+        },
+        {
+          "w": "est",
+          "start": 19.503,
+          "end": 19.705
+        },
+        {
+          "w": "inhibé",
+          "start": 19.746,
+          "end": 20.151
+        },
+        {
+          "w": "et",
+          "start": 20.192,
+          "end": 20.327
+        },
+        {
+          "w": "se",
+          "start": 20.367,
+          "end": 20.502
+        },
+        {
+          "w": "relâche",
+          "start": 20.542,
+          "end": 21.016
+        },
+        {
+          "w": "Le",
+          "start": 21.056,
+          "end": 21.191
+        },
+        {
+          "w": "centre",
+          "start": 21.231,
+          "end": 21.637
+        },
+        {
+          "w": "nerveux",
+          "start": 21.677,
+          "end": 22.15
+        },
+        {
+          "w": "intègre",
+          "start": 22.191,
+          "end": 22.664
+        },
+        {
+          "w": "excitation",
+          "start": 22.704,
+          "end": 23.38
+        },
+        {
+          "w": "et",
+          "start": 23.42,
+          "end": 23.556
+        },
+        {
+          "w": "inhibition",
+          "start": 23.596,
+          "end": 24.272
+        },
+        {
+          "w": "pour",
+          "start": 24.312,
+          "end": 24.583
+        },
+        {
+          "w": "adapter",
+          "start": 24.623,
+          "end": 25.096
+        },
+        {
+          "w": "la",
+          "start": 25.136,
+          "end": 25.272
+        },
+        {
+          "w": "réponse",
+          "start": 25.312,
+          "end": 25.785
+        },
+        {
+          "w": "L'intégration",
+          "start": 25.825,
+          "end": 26.704
+        },
+        {
+          "w": "nerveuse",
+          "start": 26.744,
+          "end": 27.285
+        },
+        {
+          "w": "se",
+          "start": 27.326,
+          "end": 27.461
+        },
+        {
+          "w": "fait",
+          "start": 27.501,
+          "end": 27.771
+        },
+        {
+          "w": "donc",
+          "start": 27.812,
+          "end": 28.082
+        },
+        {
+          "w": "au",
+          "start": 28.122,
+          "end": 28.258
+        },
+        {
+          "w": "niveau",
+          "start": 28.298,
+          "end": 28.703
+        },
+        {
+          "w": "spinal",
+          "start": 28.744,
+          "end": 29.149
+        },
+        {
+          "w": "dans",
+          "start": 29.19,
+          "end": 29.46
+        },
+        {
+          "w": "la",
+          "start": 29.5,
+          "end": 29.635
+        },
+        {
+          "w": "moelle",
+          "start": 29.676,
+          "end": 30.081
+        },
+        {
+          "w": "épinière",
+          "start": 30.122,
+          "end": 30.662
+        },
+        {
+          "w": "L'interneurone",
+          "start": 30.703,
+          "end": 31.649
+        },
+        {
+          "w": "est",
+          "start": 31.689,
+          "end": 31.892
+        },
+        {
+          "w": "le",
+          "start": 31.932,
+          "end": 32.068
+        },
+        {
+          "w": "neurone",
+          "start": 32.108,
+          "end": 32.581
+        },
+        {
+          "w": "court",
+          "start": 32.621,
+          "end": 32.959
+        },
+        {
+          "w": "qui",
+          "start": 33.0,
+          "end": 33.202
+        },
+        {
+          "w": "relie",
+          "start": 33.243,
+          "end": 33.581
+        },
+        {
+          "w": "deux",
+          "start": 33.621,
+          "end": 33.891
+        },
+        {
+          "w": "neurones",
+          "start": 33.932,
+          "end": 34.472
+        },
+        {
+          "w": "dans",
+          "start": 34.513,
+          "end": 34.783
+        },
+        {
+          "w": "la",
+          "start": 34.823,
+          "end": 34.959
+        },
+        {
+          "w": "moelle",
+          "start": 34.999,
+          "end": 35.404
+        },
+        {
+          "w": "il",
+          "start": 35.445,
+          "end": 35.58
+        },
+        {
+          "w": "est",
+          "start": 35.62,
+          "end": 35.823
+        },
+        {
+          "w": "à",
+          "start": 35.863,
+          "end": 35.998
+        },
+        {
+          "w": "la",
+          "start": 36.039,
+          "end": 36.174
+        },
+        {
+          "w": "base",
+          "start": 36.214,
+          "end": 36.485
+        },
+        {
+          "w": "des",
+          "start": 36.525,
+          "end": 36.728
+        },
+        {
+          "w": "circuits",
+          "start": 36.768,
+          "end": 37.309
+        },
+        {
+          "w": "polysynaptiques",
+          "start": 37.349,
+          "end": 38.363
+        },
+        {
+          "w": "et",
+          "start": 38.403,
+          "end": 38.538
+        },
+        {
+          "w": "de",
+          "start": 38.579,
+          "end": 38.714
+        },
+        {
+          "w": "l'inhibition",
+          "start": 38.754,
+          "end": 39.565
+        },
+        {
+          "w": "réciproque",
+          "start": 39.606,
+          "end": 40.282
+        },
+        {
+          "w": "Ainsi",
+          "start": 40.322,
+          "end": 40.66
+        },
+        {
+          "w": "le",
+          "start": 40.7,
+          "end": 40.835
+        },
+        {
+          "w": "réflexe",
+          "start": 40.876,
+          "end": 41.349
+        },
+        {
+          "w": "reste",
+          "start": 41.389,
+          "end": 41.727
+        },
+        {
+          "w": "rapide",
+          "start": 41.767,
+          "end": 42.173
+        },
+        {
+          "w": "et",
+          "start": 42.213,
+          "end": 42.349
+        },
+        {
+          "w": "adapté",
+          "start": 42.389,
+          "end": 42.794
+        },
+        {
+          "w": "à",
+          "start": 42.835,
+          "end": 42.97
+        },
+        {
+          "w": "la",
+          "start": 43.01,
+          "end": 43.145
+        },
+        {
+          "w": "situation",
+          "start": 43.186,
+          "end": 43.794
+        }
+      ],
+      "wordsCount": 108
+    },
+    {
+      "sceneId": "S09",
+      "type": "process",
+      "text": "Dernier point : la vitesse de conduction du message nerveux. On la mesure grâce aux potentiels évoqués, exprimés en mètres par seconde. Cette vitesse révèle l'intégrité du trajet nerveux : une baisse signale une lésion quelque part sur le parcours, par exemple au niveau du nerf sciatique. C'est un outil clinique précieux pour vérifier que l'arc réflexe est complet, du récepteur jusqu'au muscle, et que le trajet est spinal. Les potentiels évoqués permettent donc de confirmer l'intégrité de chaque maillon de l'arc réflexe, de la moelle épinière au muscle.",
+      "textFile": "voice/S09.txt",
+      "audioFile": "voice/S09.mp3",
+      "durationSeconds": 34.22,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Dernier",
+          "start": 0.75,
+          "end": 1.199
+        },
+        {
+          "w": "point",
+          "start": 1.237,
+          "end": 1.558
+        },
+        {
+          "w": "la",
+          "start": 1.596,
+          "end": 1.724
+        },
+        {
+          "w": "vitesse",
+          "start": 1.762,
+          "end": 2.212
+        },
+        {
+          "w": "de",
+          "start": 2.25,
+          "end": 2.378
+        },
+        {
+          "w": "conduction",
+          "start": 2.416,
+          "end": 3.058
+        },
+        {
+          "w": "du",
+          "start": 3.096,
+          "end": 3.224
+        },
+        {
+          "w": "message",
+          "start": 3.262,
+          "end": 3.711
+        },
+        {
+          "w": "nerveux",
+          "start": 3.749,
+          "end": 4.198
+        },
+        {
+          "w": "On",
+          "start": 4.237,
+          "end": 4.365
+        },
+        {
+          "w": "la",
+          "start": 4.403,
+          "end": 4.531
+        },
+        {
+          "w": "mesure",
+          "start": 4.569,
+          "end": 4.954
+        },
+        {
+          "w": "grâce",
+          "start": 4.992,
+          "end": 5.313
+        },
+        {
+          "w": "aux",
+          "start": 5.351,
+          "end": 5.544
+        },
+        {
+          "w": "potentiels",
+          "start": 5.582,
+          "end": 6.223
+        },
+        {
+          "w": "évoqués",
+          "start": 6.261,
+          "end": 6.711
+        },
+        {
+          "w": "exprimés",
+          "start": 6.749,
+          "end": 7.262
+        },
+        {
+          "w": "en",
+          "start": 7.3,
+          "end": 7.428
+        },
+        {
+          "w": "mètres",
+          "start": 7.466,
+          "end": 7.851
+        },
+        {
+          "w": "par",
+          "start": 7.889,
+          "end": 8.082
+        },
+        {
+          "w": "seconde",
+          "start": 8.12,
+          "end": 8.569
+        },
+        {
+          "w": "Cette",
+          "start": 8.607,
+          "end": 8.928
+        },
+        {
+          "w": "vitesse",
+          "start": 8.966,
+          "end": 9.415
+        },
+        {
+          "w": "révèle",
+          "start": 9.453,
+          "end": 9.838
+        },
+        {
+          "w": "l'intégrité",
+          "start": 9.876,
+          "end": 10.582
+        },
+        {
+          "w": "du",
+          "start": 10.62,
+          "end": 10.749
+        },
+        {
+          "w": "trajet",
+          "start": 10.787,
+          "end": 11.172
+        },
+        {
+          "w": "nerveux",
+          "start": 11.21,
+          "end": 11.659
+        },
+        {
+          "w": "une",
+          "start": 11.697,
+          "end": 11.889
+        },
+        {
+          "w": "baisse",
+          "start": 11.927,
+          "end": 12.312
+        },
+        {
+          "w": "signale",
+          "start": 12.35,
+          "end": 12.8
+        },
+        {
+          "w": "une",
+          "start": 12.838,
+          "end": 13.03
+        },
+        {
+          "w": "lésion",
+          "start": 13.068,
+          "end": 13.453
+        },
+        {
+          "w": "quelque",
+          "start": 13.491,
+          "end": 13.94
+        },
+        {
+          "w": "part",
+          "start": 13.978,
+          "end": 14.235
+        },
+        {
+          "w": "sur",
+          "start": 14.273,
+          "end": 14.466
+        },
+        {
+          "w": "le",
+          "start": 14.504,
+          "end": 14.632
+        },
+        {
+          "w": "parcours",
+          "start": 14.67,
+          "end": 15.183
+        },
+        {
+          "w": "par",
+          "start": 15.221,
+          "end": 15.414
+        },
+        {
+          "w": "exemple",
+          "start": 15.452,
+          "end": 15.901
+        },
+        {
+          "w": "au",
+          "start": 15.939,
+          "end": 16.067
+        },
+        {
+          "w": "niveau",
+          "start": 16.106,
+          "end": 16.49
+        },
+        {
+          "w": "du",
+          "start": 16.529,
+          "end": 16.657
+        },
+        {
+          "w": "nerf",
+          "start": 16.695,
+          "end": 16.952
+        },
+        {
+          "w": "sciatique",
+          "start": 16.99,
+          "end": 17.567
+        },
+        {
+          "w": "C'est",
+          "start": 17.605,
+          "end": 17.926
+        },
+        {
+          "w": "un",
+          "start": 17.964,
+          "end": 18.092
+        },
+        {
+          "w": "outil",
+          "start": 18.13,
+          "end": 18.451
+        },
+        {
+          "w": "clinique",
+          "start": 18.489,
+          "end": 19.003
+        },
+        {
+          "w": "précieux",
+          "start": 19.041,
+          "end": 19.554
+        },
+        {
+          "w": "pour",
+          "start": 19.592,
+          "end": 19.849
+        },
+        {
+          "w": "vérifier",
+          "start": 19.887,
+          "end": 20.4
+        },
+        {
+          "w": "que",
+          "start": 20.438,
+          "end": 20.631
+        },
+        {
+          "w": "l'arc",
+          "start": 20.669,
+          "end": 20.989
+        },
+        {
+          "w": "réflexe",
+          "start": 21.028,
+          "end": 21.477
+        },
+        {
+          "w": "est",
+          "start": 21.515,
+          "end": 21.707
+        },
+        {
+          "w": "complet",
+          "start": 21.745,
+          "end": 22.194
+        },
+        {
+          "w": "du",
+          "start": 22.232,
+          "end": 22.361
+        },
+        {
+          "w": "récepteur",
+          "start": 22.399,
+          "end": 22.976
+        },
+        {
+          "w": "jusqu'au",
+          "start": 23.014,
+          "end": 23.528
+        },
+        {
+          "w": "muscle",
+          "start": 23.566,
+          "end": 23.951
+        },
+        {
+          "w": "et",
+          "start": 23.989,
+          "end": 24.117
+        },
+        {
+          "w": "que",
+          "start": 24.155,
+          "end": 24.348
+        },
+        {
+          "w": "le",
+          "start": 24.386,
+          "end": 24.514
+        },
+        {
+          "w": "trajet",
+          "start": 24.552,
+          "end": 24.937
+        },
+        {
+          "w": "est",
+          "start": 24.975,
+          "end": 25.168
+        },
+        {
+          "w": "spinal",
+          "start": 25.206,
+          "end": 25.591
+        },
+        {
+          "w": "Les",
+          "start": 25.629,
+          "end": 25.821
+        },
+        {
+          "w": "potentiels",
+          "start": 25.859,
+          "end": 26.501
+        },
+        {
+          "w": "évoqués",
+          "start": 26.539,
+          "end": 26.988
+        },
+        {
+          "w": "permettent",
+          "start": 27.026,
+          "end": 27.668
+        },
+        {
+          "w": "donc",
+          "start": 27.706,
+          "end": 27.963
+        },
+        {
+          "w": "de",
+          "start": 28.001,
+          "end": 28.129
+        },
+        {
+          "w": "confirmer",
+          "start": 28.167,
+          "end": 28.744
+        },
+        {
+          "w": "l'intégrité",
+          "start": 28.783,
+          "end": 29.488
+        },
+        {
+          "w": "de",
+          "start": 29.526,
+          "end": 29.655
+        },
+        {
+          "w": "chaque",
+          "start": 29.693,
+          "end": 30.078
+        },
+        {
+          "w": "maillon",
+          "start": 30.116,
+          "end": 30.565
+        },
+        {
+          "w": "de",
+          "start": 30.603,
+          "end": 30.731
+        },
+        {
+          "w": "l'arc",
+          "start": 30.769,
+          "end": 31.09
+        },
+        {
+          "w": "réflexe",
+          "start": 31.128,
+          "end": 31.577
+        },
+        {
+          "w": "de",
+          "start": 31.615,
+          "end": 31.744
+        },
+        {
+          "w": "la",
+          "start": 31.782,
+          "end": 31.91
+        },
+        {
+          "w": "moelle",
+          "start": 31.948,
+          "end": 32.333
+        },
+        {
+          "w": "épinière",
+          "start": 32.371,
+          "end": 32.885
+        },
+        {
+          "w": "au",
+          "start": 32.923,
+          "end": 33.051
+        },
+        {
+          "w": "muscle",
+          "start": 33.089,
+          "end": 33.474
+        }
+      ],
+      "wordsCount": 87
+    },
+    {
+      "sceneId": "S10",
+      "type": "quiz",
+      "text": "Question rapide : vrai ou faux — le réflexe myotatique remonte jusqu'au cerveau, puis redescend vers le muscle pour le faire contracter ? Prenez quelques instants pour réfléchir. La réponse est faux. Le trajet est intégralement spinal : de la moelle épinière directement au muscle, sans passer par le cerveau. C'est ce qui rend le réflexe si rapide et involontaire.",
+      "textFile": "voice/S10.txt",
+      "audioFile": "voice/S10.mp3",
+      "durationSeconds": 24.12,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Question",
+          "start": 0.75,
+          "end": 1.3
+        },
+        {
+          "w": "rapide",
+          "start": 1.341,
+          "end": 1.754
+        },
+        {
+          "w": "vrai",
+          "start": 1.795,
+          "end": 2.07
+        },
+        {
+          "w": "ou",
+          "start": 2.111,
+          "end": 2.249
+        },
+        {
+          "w": "faux",
+          "start": 2.29,
+          "end": 2.565
+        },
+        {
+          "w": "le",
+          "start": 2.606,
+          "end": 2.744
+        },
+        {
+          "w": "réflexe",
+          "start": 2.785,
+          "end": 3.266
+        },
+        {
+          "w": "myotatique",
+          "start": 3.308,
+          "end": 3.995
+        },
+        {
+          "w": "remonte",
+          "start": 4.036,
+          "end": 4.518
+        },
+        {
+          "w": "jusqu'au",
+          "start": 4.559,
+          "end": 5.109
+        },
+        {
+          "w": "cerveau",
+          "start": 5.15,
+          "end": 5.632
+        },
+        {
+          "w": "puis",
+          "start": 5.673,
+          "end": 5.948
+        },
+        {
+          "w": "redescend",
+          "start": 5.989,
+          "end": 6.608
+        },
+        {
+          "w": "vers",
+          "start": 6.649,
+          "end": 6.924
+        },
+        {
+          "w": "le",
+          "start": 6.965,
+          "end": 7.103
+        },
+        {
+          "w": "muscle",
+          "start": 7.144,
+          "end": 7.557
+        },
+        {
+          "w": "pour",
+          "start": 7.598,
+          "end": 7.873
+        },
+        {
+          "w": "le",
+          "start": 7.914,
+          "end": 8.052
+        },
+        {
+          "w": "faire",
+          "start": 8.093,
+          "end": 8.437
+        },
+        {
+          "w": "contracter",
+          "start": 8.478,
+          "end": 9.166
+        },
+        {
+          "w": "Prenez",
+          "start": 9.207,
+          "end": 9.619
+        },
+        {
+          "w": "quelques",
+          "start": 9.661,
+          "end": 10.211
+        },
+        {
+          "w": "instants",
+          "start": 10.252,
+          "end": 10.802
+        },
+        {
+          "w": "pour",
+          "start": 10.843,
+          "end": 11.118
+        },
+        {
+          "w": "réfléchir",
+          "start": 11.16,
+          "end": 11.779
+        },
+        {
+          "w": "La",
+          "start": 11.82,
+          "end": 11.957
+        },
+        {
+          "w": "réponse",
+          "start": 11.998,
+          "end": 12.48
+        },
+        {
+          "w": "est",
+          "start": 12.521,
+          "end": 12.727
+        },
+        {
+          "w": "faux",
+          "start": 12.768,
+          "end": 13.043
+        },
+        {
+          "w": "Le",
+          "start": 13.085,
+          "end": 13.222
+        },
+        {
+          "w": "trajet",
+          "start": 13.263,
+          "end": 13.676
+        },
+        {
+          "w": "est",
+          "start": 13.717,
+          "end": 13.923
+        },
+        {
+          "w": "intégralement",
+          "start": 13.964,
+          "end": 14.859
+        },
+        {
+          "w": "spinal",
+          "start": 14.9,
+          "end": 15.312
+        },
+        {
+          "w": "de",
+          "start": 15.354,
+          "end": 15.491
+        },
+        {
+          "w": "la",
+          "start": 15.532,
+          "end": 15.67
+        },
+        {
+          "w": "moelle",
+          "start": 15.711,
+          "end": 16.124
+        },
+        {
+          "w": "épinière",
+          "start": 16.165,
+          "end": 16.715
+        },
+        {
+          "w": "directement",
+          "start": 16.756,
+          "end": 17.513
+        },
+        {
+          "w": "au",
+          "start": 17.554,
+          "end": 17.691
+        },
+        {
+          "w": "muscle",
+          "start": 17.732,
+          "end": 18.145
+        },
+        {
+          "w": "sans",
+          "start": 18.186,
+          "end": 18.461
+        },
+        {
+          "w": "passer",
+          "start": 18.502,
+          "end": 18.915
+        },
+        {
+          "w": "par",
+          "start": 18.956,
+          "end": 19.163
+        },
+        {
+          "w": "le",
+          "start": 19.204,
+          "end": 19.341
+        },
+        {
+          "w": "cerveau",
+          "start": 19.382,
+          "end": 19.864
+        },
+        {
+          "w": "C'est",
+          "start": 19.905,
+          "end": 20.249
+        },
+        {
+          "w": "ce",
+          "start": 20.29,
+          "end": 20.427
+        },
+        {
+          "w": "qui",
+          "start": 20.469,
+          "end": 20.675
+        },
+        {
+          "w": "rend",
+          "start": 20.716,
+          "end": 20.991
+        },
+        {
+          "w": "le",
+          "start": 21.032,
+          "end": 21.17
+        },
+        {
+          "w": "réflexe",
+          "start": 21.211,
+          "end": 21.692
+        },
+        {
+          "w": "si",
+          "start": 21.734,
+          "end": 21.871
+        },
+        {
+          "w": "rapide",
+          "start": 21.912,
+          "end": 22.325
+        },
+        {
+          "w": "et",
+          "start": 22.366,
+          "end": 22.504
+        },
+        {
+          "w": "involontaire",
+          "start": 22.545,
+          "end": 23.37
+        }
+      ],
+      "wordsCount": 56
+    },
+    {
+      "sceneId": "S11",
+      "type": "summary",
+      "text": "Récapitulons. Le réflexe myotatique est une contraction involontaire provoquée par l'étirement du muscle. Le fuseau neuromusculaire détecte cet étalement et crée un potentiel de récepteur. Le message voyage via le neurone sensitif Ia jusqu'à la moelle épinière, où le neurone moteur déclenche la contraction : un arc réflexe monosynaptique. Le centre spinal intègre excitation et inhibition, avec l'inhibition réciproque du muscle antagoniste. Enfin, la vitesse de conduction atteste de l'intégrité du trajet. Vous maîtrisez maintenant l'arc réflexe myotatique. Tous ces savoirs répondent aux trois objectifs du cours.",
+      "textFile": "voice/S11.txt",
+      "audioFile": "voice/S11.mp3",
+      "durationSeconds": 41.78,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Récapitulons",
+          "start": 0.75,
+          "end": 1.587
+        },
+        {
+          "w": "Le",
+          "start": 1.634,
+          "end": 1.774
+        },
+        {
+          "w": "réflexe",
+          "start": 1.821,
+          "end": 2.309
+        },
+        {
+          "w": "myotatique",
+          "start": 2.356,
+          "end": 3.054
+        },
+        {
+          "w": "est",
+          "start": 3.101,
+          "end": 3.31
+        },
+        {
+          "w": "une",
+          "start": 3.358,
+          "end": 3.567
+        },
+        {
+          "w": "contraction",
+          "start": 3.614,
+          "end": 4.381
+        },
+        {
+          "w": "involontaire",
+          "start": 4.428,
+          "end": 5.265
+        },
+        {
+          "w": "provoquée",
+          "start": 5.312,
+          "end": 5.94
+        },
+        {
+          "w": "par",
+          "start": 5.987,
+          "end": 6.197
+        },
+        {
+          "w": "l'étirement",
+          "start": 6.244,
+          "end": 7.011
+        },
+        {
+          "w": "du",
+          "start": 7.058,
+          "end": 7.198
+        },
+        {
+          "w": "muscle",
+          "start": 7.245,
+          "end": 7.663
+        },
+        {
+          "w": "Le",
+          "start": 7.711,
+          "end": 7.85
+        },
+        {
+          "w": "fuseau",
+          "start": 7.898,
+          "end": 8.316
+        },
+        {
+          "w": "neuromusculaire",
+          "start": 8.363,
+          "end": 9.409
+        },
+        {
+          "w": "détecte",
+          "start": 9.457,
+          "end": 9.945
+        },
+        {
+          "w": "cet",
+          "start": 9.992,
+          "end": 10.201
+        },
+        {
+          "w": "étalement",
+          "start": 10.249,
+          "end": 10.876
+        },
+        {
+          "w": "et",
+          "start": 10.924,
+          "end": 11.063
+        },
+        {
+          "w": "crée",
+          "start": 11.11,
+          "end": 11.389
+        },
+        {
+          "w": "un",
+          "start": 11.437,
+          "end": 11.576
+        },
+        {
+          "w": "potentiel",
+          "start": 11.623,
+          "end": 12.251
+        },
+        {
+          "w": "de",
+          "start": 12.298,
+          "end": 12.438
+        },
+        {
+          "w": "récepteur",
+          "start": 12.485,
+          "end": 13.113
+        },
+        {
+          "w": "Le",
+          "start": 13.16,
+          "end": 13.3
+        },
+        {
+          "w": "message",
+          "start": 13.347,
+          "end": 13.835
+        },
+        {
+          "w": "voyage",
+          "start": 13.882,
+          "end": 14.301
+        },
+        {
+          "w": "via",
+          "start": 14.348,
+          "end": 14.557
+        },
+        {
+          "w": "le",
+          "start": 14.605,
+          "end": 14.744
+        },
+        {
+          "w": "neurone",
+          "start": 14.792,
+          "end": 15.28
+        },
+        {
+          "w": "sensitif",
+          "start": 15.327,
+          "end": 15.885
+        },
+        {
+          "w": "Ia",
+          "start": 15.932,
+          "end": 16.072
+        },
+        {
+          "w": "jusqu'à",
+          "start": 16.119,
+          "end": 16.607
+        },
+        {
+          "w": "la",
+          "start": 16.654,
+          "end": 16.794
+        },
+        {
+          "w": "moelle",
+          "start": 16.841,
+          "end": 17.26
+        },
+        {
+          "w": "épinière",
+          "start": 17.307,
+          "end": 17.865
+        },
+        {
+          "w": "où",
+          "start": 17.912,
+          "end": 18.052
+        },
+        {
+          "w": "le",
+          "start": 18.099,
+          "end": 18.238
+        },
+        {
+          "w": "neurone",
+          "start": 18.286,
+          "end": 18.774
+        },
+        {
+          "w": "moteur",
+          "start": 18.821,
+          "end": 19.24
+        },
+        {
+          "w": "déclenche",
+          "start": 19.287,
+          "end": 19.915
+        },
+        {
+          "w": "la",
+          "start": 19.962,
+          "end": 20.101
+        },
+        {
+          "w": "contraction",
+          "start": 20.149,
+          "end": 20.916
+        },
+        {
+          "w": "un",
+          "start": 20.963,
+          "end": 21.103
+        },
+        {
+          "w": "arc",
+          "start": 21.15,
+          "end": 21.359
+        },
+        {
+          "w": "réflexe",
+          "start": 21.406,
+          "end": 21.895
+        },
+        {
+          "w": "monosynaptique",
+          "start": 21.942,
+          "end": 22.918
+        },
+        {
+          "w": "Le",
+          "start": 22.965,
+          "end": 23.105
+        },
+        {
+          "w": "centre",
+          "start": 23.152,
+          "end": 23.571
+        },
+        {
+          "w": "spinal",
+          "start": 23.618,
+          "end": 24.036
+        },
+        {
+          "w": "intègre",
+          "start": 24.084,
+          "end": 24.572
+        },
+        {
+          "w": "excitation",
+          "start": 24.619,
+          "end": 25.316
+        },
+        {
+          "w": "et",
+          "start": 25.364,
+          "end": 25.503
+        },
+        {
+          "w": "inhibition",
+          "start": 25.551,
+          "end": 26.248
+        },
+        {
+          "w": "avec",
+          "start": 26.295,
+          "end": 26.574
+        },
+        {
+          "w": "l'inhibition",
+          "start": 26.622,
+          "end": 27.458
+        },
+        {
+          "w": "réciproque",
+          "start": 27.506,
+          "end": 28.203
+        },
+        {
+          "w": "du",
+          "start": 28.25,
+          "end": 28.39
+        },
+        {
+          "w": "muscle",
+          "start": 28.437,
+          "end": 28.855
+        },
+        {
+          "w": "antagoniste",
+          "start": 28.903,
+          "end": 29.67
+        },
+        {
+          "w": "Enfin",
+          "start": 29.717,
+          "end": 30.066
+        },
+        {
+          "w": "la",
+          "start": 30.113,
+          "end": 30.253
+        },
+        {
+          "w": "vitesse",
+          "start": 30.3,
+          "end": 30.788
+        },
+        {
+          "w": "de",
+          "start": 30.835,
+          "end": 30.975
+        },
+        {
+          "w": "conduction",
+          "start": 31.022,
+          "end": 31.719
+        },
+        {
+          "w": "atteste",
+          "start": 31.767,
+          "end": 32.255
+        },
+        {
+          "w": "de",
+          "start": 32.302,
+          "end": 32.442
+        },
+        {
+          "w": "l'intégrité",
+          "start": 32.489,
+          "end": 33.256
+        },
+        {
+          "w": "du",
+          "start": 33.303,
+          "end": 33.443
+        },
+        {
+          "w": "trajet",
+          "start": 33.49,
+          "end": 33.909
+        },
+        {
+          "w": "Vous",
+          "start": 33.956,
+          "end": 34.235
+        },
+        {
+          "w": "maîtrisez",
+          "start": 34.282,
+          "end": 34.91
+        },
+        {
+          "w": "maintenant",
+          "start": 34.957,
+          "end": 35.654
+        },
+        {
+          "w": "l'arc",
+          "start": 35.702,
+          "end": 36.05
+        },
+        {
+          "w": "réflexe",
+          "start": 36.098,
+          "end": 36.586
+        },
+        {
+          "w": "myotatique",
+          "start": 36.633,
+          "end": 37.331
+        },
+        {
+          "w": "Tous",
+          "start": 37.378,
+          "end": 37.657
+        },
+        {
+          "w": "ces",
+          "start": 37.704,
+          "end": 37.913
+        },
+        {
+          "w": "savoirs",
+          "start": 37.961,
+          "end": 38.449
+        },
+        {
+          "w": "répondent",
+          "start": 38.496,
+          "end": 39.124
+        },
+        {
+          "w": "aux",
+          "start": 39.171,
+          "end": 39.38
+        },
+        {
+          "w": "trois",
+          "start": 39.428,
+          "end": 39.776
+        },
+        {
+          "w": "objectifs",
+          "start": 39.824,
+          "end": 40.451
+        },
+        {
+          "w": "du",
+          "start": 40.499,
+          "end": 40.638
+        },
+        {
+          "w": "cours",
+          "start": 40.685,
+          "end": 41.034
+        }
+      ],
+      "wordsCount": 86
+    },
+    {
+      "sceneId": "S12",
+      "type": "outro",
+      "text": "C'est la fin de ce cours sur le réflexe myotatique. Abonnez-vous à la chaîne EDUAI Learning pour ne manquer aucun cours de SVT. À bientôt !",
+      "textFile": "voice/S12.txt",
+      "audioFile": "voice/S12.mp3",
+      "durationSeconds": 10.25,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "C'est",
+          "start": 0.75,
+          "end": 1.098
+        },
+        {
+          "w": "la",
+          "start": 1.135,
+          "end": 1.274
+        },
+        {
+          "w": "fin",
+          "start": 1.311,
+          "end": 1.52
+        },
+        {
+          "w": "de",
+          "start": 1.556,
+          "end": 1.696
+        },
+        {
+          "w": "ce",
+          "start": 1.732,
+          "end": 1.871
+        },
+        {
+          "w": "cours",
+          "start": 1.908,
+          "end": 2.256
+        },
+        {
+          "w": "sur",
+          "start": 2.293,
+          "end": 2.502
+        },
+        {
+          "w": "le",
+          "start": 2.538,
+          "end": 2.678
+        },
+        {
+          "w": "réflexe",
+          "start": 2.714,
+          "end": 3.202
+        },
+        {
+          "w": "myotatique",
+          "start": 3.239,
+          "end": 3.935
+        },
+        {
+          "w": "Abonnez-vous",
+          "start": 3.972,
+          "end": 4.808
+        },
+        {
+          "w": "à",
+          "start": 4.845,
+          "end": 4.984
+        },
+        {
+          "w": "la",
+          "start": 5.02,
+          "end": 5.16
+        },
+        {
+          "w": "chaîne",
+          "start": 5.196,
+          "end": 5.614
+        },
+        {
+          "w": "EDUAI",
+          "start": 5.651,
+          "end": 5.999
+        },
+        {
+          "w": "Learning",
+          "start": 6.036,
+          "end": 6.593
+        },
+        {
+          "w": "pour",
+          "start": 6.63,
+          "end": 6.909
+        },
+        {
+          "w": "ne",
+          "start": 6.945,
+          "end": 7.084
+        },
+        {
+          "w": "manquer",
+          "start": 7.121,
+          "end": 7.609
+        },
+        {
+          "w": "aucun",
+          "start": 7.645,
+          "end": 7.994
+        },
+        {
+          "w": "cours",
+          "start": 8.03,
+          "end": 8.379
+        },
+        {
+          "w": "de",
+          "start": 8.415,
+          "end": 8.554
+        },
+        {
+          "w": "SVT",
+          "start": 8.591,
+          "end": 8.8
+        },
+        {
+          "w": "À",
+          "start": 8.836,
+          "end": 8.976
+        },
+        {
+          "w": "bientôt",
+          "start": 9.012,
+          "end": 9.5
+        }
+      ],
+      "wordsCount": 25
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 12,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "test-charte-2026",
+  "slug": "test-charte-2026",
+  "title": "اختبار الهوية البصرية: الخلية النباتية",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "totalDuration": 20,
+  "voiceoverLanguage": "ar",
+  "voiceoverWordsTotal": 35,
+  "chapters": [
+    { "id": "C1", "title": "اختبار الهوية", "domain": "biology" }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0,
+      "duration": 6,
+      "chapter": "C1",
+      "title": "هوية EDUAI الجديدة",
+      "visualDescription": "خلفية Navy عميقة، عنوان بالخط Cairo فوق شارة برتقالية موضعية وشعار EDUAI شبه دوائر الدائرة، مع نمط circuit محدود في زاوية الشاشة.",
+      "animationNotes": "ظهور هادئ، لا ارتداد، انتقال fade-out منظم إلى المشهد التالي.",
+      "onScreenText": {
+        "ar": "هوية 2026 — كحلي وبرتقالي",
+        "terms": ["EDUAI", "charte 2026"]
+      },
+      "voiceover": {
+        "ar": "اختبار الخلايا النباتية عبر الهوية الجديدة؛ كحلي أساسي برتقالي مركز.",
+        "words": 12
+      },
+      "assets": [
+        { "type": "background", "ref": "assets/backgrounds/eduai-navy-circuit.svg" },
+        { "type": "component", "ref": "AnimatedTitle" }
+      ],
+      "transitions": { "in": "fade", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "يثبت اختبار العنوان والخط والخلفية واللون البرتقالي في أقل من ثانية واحدة."
+    },
+    {
+      "id": "S02",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 6,
+      "duration": 8,
+      "chapter": "C1",
+      "title": "الخلية النباتية",
+      "visualDescription": "رسم اتجاهي مبسط لخلية نباتية على خلفية Navy، مع جدار سيليلوزي، فجوة مركزية، وبلاستيدة خضراء تحمل سماكة برتقالية واحدة.",
+      "animationNotes": "تظهر البنية بالتتابع، يبرز تسميات نصية عربية RTL، وتتلاشى التفاصيل الزائدة قبل العرض التالي.",
+      "onScreenText": {
+        "ar": "جدار، فجوة، وبلاستيدة خضراء",
+        "terms": ["Paroi", "Vacuole", "Chloroplaste"]
+      },
+      "voiceover": {
+        "ar": "الخلية النباتية محتواة بجدار صلب، وفجوة مركزية، وبلاستيدات خضراء للتركيب الضوئي.",
+        "words": 13
+      },
+      "assets": [
+        { "type": "component", "ref": "DiagramLabel" },
+        { "type": "component", "ref": "SmartArrow" }
+      ],
+      "transitions": { "in": "fade", "out": "slide" },
+      "factsUsed": ["F01", "F02"],
+      "reviewStatus": "approved",
+      "rationale": "يعرض ثلاثة مفاهيم علمية ويختبر التسميات العربية واتساق اللون في الرسم."
+    },
+    {
+      "id": "S03",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 14,
+      "duration": 6,
+      "chapter": "C1",
+      "title": "الهوية جاهزة",
+      "visualDescription": "بطاقة خاتمة Navy بمؤشر برتقالي وحافة كريمية، شعار EDUAI وعبارة EDUAI Learning في أسفل الإطار.",
+      "animationNotes": "ظهور بسيط، إبقاء البرتقالي لعنصر CTA فقط، واختفاء نظيف عند الإطار الأخير.",
+      "onScreenText": {
+        "ar": "تعلم بوضوح — EDUAI Learning",
+        "terms": ["EDUAI Learning"]
+      },
+      "voiceover": {
+        "ar": "هذا عرض charte مصغر جاهز للاستخدام في دروس العلوم الحية والأرض.",
+        "words": 10
+      },
+      "assets": [
+        { "type": "component", "ref": "EndCard" }
+      ],
+      "transitions": { "in": "slide", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "يوثق الخاتمة والشعار والنسبة والتباعد والضغط البصري للعنصر البرتقالي."
+    }
+  ]
+}

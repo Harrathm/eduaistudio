@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S07",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Cœur des vertébrés — complexification",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S07_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s07-diagram2 ../../output/evolution-biologique/scenes/S07-diagram2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s07-diagram2 ../../output/evolution-biologique/scenes/S07-diagram2/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S07.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "KineticTitle",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S07 cœur des vertébrés (6,0 s, fr, LTR) : 3 cœurs (poisson 2 loges / reptile 3 loges cloison incomplète / oiseau-mammifère 4 loges), chambres s'allument Orange 100 numérotées (stagger 6), flèche courbe Orange 100 poisson→mammifère. ComparisonSplit (stub, binaire) non retenu → 3 panneaux en ligne. SmartArrow (stub, droites seulement) non retenu → flèche courbe SVG. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "6e2f3aab18acd3ca",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s07-diagram2"
+  }
+}

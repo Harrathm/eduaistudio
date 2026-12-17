@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "engine": "manim",
+  "title": "Le trajet en quatre segments",
+  "durationSeconds": 40.5,
+  "durationFrames": 1215,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/appareil-reproducteur-homme/render/media output/appareil-reproducteur-homme/scenes/S10-process/scene.py S10ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/appareil-reproducteur-homme/render/media output/appareil-reproducteur-homme/scenes/S10-process/scene.py S10ProcessScene",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py"
+  ],
+  "status": "previewed",
+  "notes": "Trajet séquentiel avec maillon amont (tube droit, rete testis, canaux efférents) puis quatre stations : tracé et synchronisation fins — Manim (process_scene.py).",
+  "inputHash": "b3410085f2840d2f",
+  "engineSpecific": {
+    "sceneClass": "S10ProcessScene"
+  }
+}

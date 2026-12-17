@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "identify-and-access-management",
+  "engine": "remotion",
+  "title": "Outro: keep your access safe",
+  "durationSeconds": 12.0,
+  "durationFrames": 360,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/identify-and-access-management/S11_outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s11-outro ../../output/identify-and-access-management/render/scenes/S11.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s11-outro ../../output/identify-and-access-management/render/scenes/S11.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [
+    "graduation-cap"
+  ],
+  "componentsUsed": [
+    "EndCard"
+  ],
+  "status": "draft",
+  "notes": "Outro with logo, subscribe CTA and next-lesson link — standard channel continuity.",
+  "inputHash": "aa4a54b7d310105b",
+  "engineSpecific": {
+    "compositionId": "identify-and-access-management-s11-outro"
+  }
+}

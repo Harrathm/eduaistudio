@@ -1,0 +1,70 @@
+# Educational Script — {slug}
+
+> Produit par : Scriptwriter (Étape 7 du workflow 14 étapes)
+> Date : {date}
+> Slug : {slug}
+> Langue : {langue}
+> wpm : {wpm} | Budget mots total : {budget_mots}
+
+## Règles de rédaction
+
+- Langue unique : {langue} (pas de mélange ar/fr/en)
+- Terme français entre parenthèses au premier ressort en arabe : « terme (French) »
+- Phrases courtes (max 15 mots par phrase)
+- Pas de « et maintenant » — chaque transition a un sens narratif
+- Durée de narration cohérente avec la durée de scène (±0.5 s)
+- ≤ 12 mots par élément texte à l'écran
+
+## Script scène par scène
+
+### S01 — {titre_s01}
+
+**Narration** : {narration_s01}
+**Notions scientifiques** : {notions_s01}
+**Message essentiel** : {message_essentiel_s01}
+**Lien avec scène précédente** : — (première scène)
+**Transition vers scène suivante** : {transition_s01_s02}
+**Indications visuelles** : {indications_visuelles_s01}
+**Durée estimée** : {duree_s01} s | **Mots** : {mots_s01}
+
+### S02 — {titre_s02}
+
+**Narration** : {narration_s02}
+**Notions scientifiques** : {notions_s02}
+**Message essentiel** : {message_essentiel_s02}
+**Lien avec scène précédente** : {lien_s02_s01}
+**Transition vers scène suivante** : {transition_s02_s03}
+**Indications visuelles** : {indications_visuelles_s02}
+**Durée estimée** : {duree_s02} s | **Mots** : {mots_s02}
+
+...
+
+### Sxx — {titre_sxx}
+
+**Narration** : {narration_sxx}
+**Notions scientifiques** : {notions_sxx}
+**Message essentiel** : {message_essentiel_sxx}
+**Lien avec scène précédente** : {lien_sxx_precedente}
+**Transition vers scène suivante** : {transition_sxx_suivante}
+**Indications visuelles** : {indications_visuelles_sxx}
+**Durée estimée** : {duree_sxx} s | **Mots** : {mots_sxx}
+
+## Budget global
+
+| Scène | Mots | Durée (s) | Cumul (s) |
+|-------|------|-----------|-----------|
+| S01 | {mots_s01} | {duree_s01} | {duree_s01} |
+| S02 | {mots_s02} | {duree_s02} | {cumul_02} |
+| ... | ... | ... | ... |
+| **Total** | {budget_mots} | {duree_totale} | {duree_totale} |
+
+## Décisions du Scriptwriter
+
+- Langue : {langue}
+- wpm : {wpm}
+- Répétitions évitées : {repetitions_evitees}
+- Points nécessitant validation utilisateur : {points_validation}
+
+---
+*Généré par : Scriptwriter — EDUAI Motion Studio v3.9*
+*Statut : {statut}*

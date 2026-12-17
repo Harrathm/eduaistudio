@@ -1,0 +1,335 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t5-c2-acteurs-immunite-specifique",
+  "lessonId": "SVT4SE-ACTEURS-IMMUNITE",
+  "slug": "acteurs-immunite-specifique",
+  "theme": {
+    "id": "t5",
+    "title": {
+      "fr": "L'immunité",
+      "ar": "المناعة"
+    }
+  },
+  "chapter": {
+    "number": 2,
+    "pages": {
+      "start": 282,
+      "end": 305
+    }
+  },
+  "title": {
+    "fr": "Les acteurs de l'immunité spécifique",
+    "ar": "فعلة المناعة النوعية"
+  },
+  "durationTargetSec": 420,
+  "objectives": [
+    "Indiquer les propriétés de l'immunité spécifique",
+    "Identifier la nature de la réaction immunitaire",
+    "Identifier les cellules, les molécules et les organes de l'immunité spécifique",
+    "Décrire la structure de l'anticorps et dégager sa fonction"
+  ],
+  "questions": [
+    "ما الذي يميز الاستجابة النوعية عن الطبيعية؟",
+    "من هم الفعلة الخلويون والجزيئيون؟",
+    "كيف يبنى الجسم المضاد وكيف يعمل؟"
+  ],
+  "prerequisites": [
+    "الذات واللاذات ومستضدات التوافق (الفصل الأول)",
+    "المناعة الطبيعية والبلعمة (سنة سابقة)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "اللمفاوية B",
+      "fr": "Lymphocyte B",
+      "definition": "خلية مناعية تحمل مستقبلات BCR على هيئة جسم مضاد مُثبَّت؛ تنشط فتتحول إلى بلازموسيت مفرز للأجسام المضادة"
+    },
+    {
+      "ar": "اللمفاوية T",
+      "fr": "Lymphocyte T (T4/T8)",
+      "definition": "خلايا تربطها مستقبلات TCR: T4 منظمة تفرز إنترلوكينات، وT8 قاتلة تُذيب الخلايا المصابة بالبرفورين"
+    },
+    {
+      "ar": "الجسم المضاد",
+      "fr": "Anticorps (immunoglobuline)",
+      "definition": "بروتين على شكل Y: ذراعان متغيران يحديدان المستضد (موقعا ارتباط) وساق Fc — تفرزه البلازموسيتات"
+    },
+    {
+      "ar": "البلازموسيت",
+      "fr": "Plasmocyte",
+      "definition": "خلية مفرزة عملاقة تنتج آلاف الأجسام المضادة النوعية ضد مستضد واحد"
+    },
+    {
+      "ar": "المحدد المستضدي",
+      "fr": "Épitope (déterminant antigénique)",
+      "definition": "الجزء من المستضد الذي يتعرف عليه الجسم المضاد/المستقبل تحديداً"
+    },
+    {
+      "ar": "الإنترلوكينات",
+      "fr": "Interleukines",
+      "definition": "رسائل كيميائية (هرمونات المناعة) تتبادلها الخلايا المناعية للتنسيق والتكاثر"
+    },
+    {
+      "ar": "العقدة اللمفية",
+      "fr": "Ganglion lymphatique",
+      "definition": "عضو لمفي تُرشَّح فيه اللمفاوية وتنشأ فيه الاستجابات: قشرة بجريبات ونخاع وأوعية واردة وصادرة"
+    },
+    {
+      "ar": "الذاكرة المناعية",
+      "fr": "Mémoire immunitaire",
+      "definition": "لمفاويات ذاكرة تبقى بعد العدوى الأولى: استجابة ثانية أسرع وأقوى — أساس التلقيح"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "خصائص النوعية",
+      "type": "reasoning",
+      "visualMetaphor": "مقارنة عمودين: طبيعية (عامة وفورية) مقابل نوعية (نوعية وبطيئة أول مرة وذاكرة)",
+      "engineSuggestion": "remotion",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-vue-generale"
+      ]
+    },
+    {
+      "name": "معرض الفعلة",
+      "type": "structure",
+      "visualMetaphor": "لوحة الفعلة: LB وLT4 وLT8 والبلازموسيت والبلعم والعقدة والإنترلوكين والأجسام المضادة",
+      "engineSuggestion": "blender",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-lymphocyte-b",
+        "svt-immunite-lymphocyte-t",
+        "svt-immunite-anticorps",
+        "svt-immunite-ganglion",
+        "svt-immunite-macrophage"
+      ]
+    },
+    {
+      "name": "بنية الجسم المضاد",
+      "type": "structure",
+      "visualMetaphor": "IgG على شكل Y: سلسلتان ثقيلتان وخفيفتان، مفصل، وموقعا ارتباط متوهجان",
+      "engineSuggestion": "blender",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-anticorps"
+      ]
+    },
+    {
+      "name": "نوعية الارتباط",
+      "type": "mechanism",
+      "visualMetaphor": "محدد مستضدي يطابق موقع الارتباط كمفتاح وقفل: تكامل جزيئي ثلاثي الأبعاد",
+      "engineSuggestion": "hybrid",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-anticorps",
+        "svt-cellule-enzyme"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": null,
+      "unit": null,
+      "statementAr": "للجسم المضاد IgG موقعا ارتباط متماثلان على الذراعين يطابقان المحدد المستضدي",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "اللمفاوية T4 تُعدّ الخلية المحورية: بلا إنترلوكيناتها لا تنشط مسارا المناعة الخلطي والخلووي",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "تقع الاستجابة النوعية في الأعضاء اللمفية المحيطية (كالعقد) حيث تلتقي الفعلة بالمستضد",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "اللمفاويات ذاكرة تمنح استجابة ثانية أسرع وأشد — مبدأ التلقيح",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "خصائص الاستجابة النوعية",
+      "summary": "النوعية والذاكرة والتمييز الذات/اللاذات — مقارنة بالطبيعية",
+      "relatedConcepts": [
+        "خصائص النوعية"
+      ]
+    },
+    {
+      "heading": "الفعلة الخلويون",
+      "summary": "LB وLT (المساعدة والقاتلة) والبلازموسيت والبلعم: أدوار متكاملة",
+      "relatedConcepts": [
+        "معرض الفعلة"
+      ]
+    },
+    {
+      "heading": "الفعلة الجزيئيون",
+      "summary": "الجسم المضاد بنية ووظيفة، والإنترلوكينات رسائل التنسيق",
+      "relatedConcepts": [
+        "بنية الجسم المضاد"
+      ]
+    },
+    {
+      "heading": "الأعضاء اللمفية",
+      "summary": "العقدة اللمفية بنية وأدوار: الترشيح والتنشيط والتكاثر",
+      "relatedConcepts": [
+        "معرض الفعلة"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: جيش بذاكرة",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "لقاح واحد في الطفولة يحمي عمراً كاملاً — من يذكر الفيروس؟",
+      "animationNotes": "حُقنة تتلألأ؛ سؤال الذاكرة",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "طبيعية مقابل نوعية",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "عمودان: حاجز وبلعمة فورية عامة، مقابل فعلة نوعية بطيئة أول مرة ثم صاروخية ثانياً",
+      "animationNotes": "ComparisonSplit بمنحنى زمني للاستجابتين",
+      "assets": [
+        "svt-immunite-vue-generale"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "معرض الفعلة",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 80,
+      "visualDescription": "جولة معرض: LB بمستقبلاته، LT4 وLT8، البلعم، ثم العقدة اللمفية مسرحاً للاستجابة",
+      "animationNotes": "تقديم ثلاثي الأبعاد لكل فاعل ببطاقة اسم ودور؛ انتقال للعقدة كمسرح",
+      "assets": [
+        "svt-immunite-lymphocyte-b",
+        "svt-immunite-lymphocyte-t",
+        "svt-immunite-macrophage",
+        "svt-immunite-ganglion"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "تشريح الجسم المضاد",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 65,
+      "visualDescription": "IgG على شكل Y: ساق وسلسلتان خفيفتان ومفصل وموقعا ارتباط متوهجان — تفكيك الأجزاء",
+      "animationNotes": "دوران وتفكيك تسمية الأجزاء؛ توهج موقعي الارتباط",
+      "assets": [
+        "svt-immunite-anticorps"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "المفتاح والقفل: النوعية",
+      "type": "mechanism",
+      "engine": "hybrid",
+      "durationSec": 45,
+      "visualDescription": "محدد مستضدي ثلاثي الأبعاد يستقر في موقع ارتباط متمم: تكامل هندسي",
+      "animationNotes": "استعارة مفتاح/قفل ثم نموذج جزيئي حقيقي",
+      "assets": [
+        "svt-immunite-anticorps"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "تطبيق: اختبار تفاعل المستضد-الجسم المضاد",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 40,
+      "visualDescription": "ترسب حلقي أو وميض مناعي: كيف تُستعمل النوعية مخبرياً للكشف",
+      "animationNotes": "مخطط اختبار مخبري بمراحل",
+      "assets": []
+    },
+    {
+      "id": "S07",
+      "title": "خلاصة الفصل",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "بطاقات الفعلة مصنفة: خلايا/جزيئات/أعضاء + خاصيتا النوعية والذاكرة",
+      "animationNotes": "KineticText؛ شاشة ختام",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "تتحول اللمفاوية B المنشطة إلى:",
+      "options": [
+        "لمفاوية T",
+        "بلازموسيت مفرز للأجسام المضادة",
+        "بلعم كبير",
+        "خلايا ذاكرة فقط"
+      ],
+      "answer": 1,
+      "explanation": "التنشيط يبسط LB إلى بلازموسيت مصنع أجسام مضادة (مع حفظ فرع ذاكرة)."
+    },
+    {
+      "question": "يمثل ذراعا الجسم المضاد المتغيران:",
+      "options": [
+        "ساق Fc",
+        "موقعي ارتباط المستضد",
+        "مستقبلات CMH",
+        "قنوات أيونية"
+      ],
+      "answer": 1,
+      "explanation": "طرفا الذراعين يحملان المنطقة المتغيرة V التي تطابق المحدد المستضدي."
+    },
+    {
+      "question": "الإنترلوكينات هي:",
+      "options": [
+        "أجسام مضادة صغيرة",
+        "رسائل بروتينية بين خلايا المناعة",
+        "سموم بكتيرية",
+        "خلايا لمفية"
+      ],
+      "answer": 1,
+      "explanation": "تفرزها خصوصاً LT4 لتنشيط وتكثير بقية الفعلة — 'هرمونات المناعة'."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-immunite-lymphocyte-b",
+      "svt-immunite-lymphocyte-t",
+      "svt-immunite-anticorps",
+      "svt-immunite-macrophage",
+      "svt-immunite-ganglion",
+      "svt-immunite-vue-generale"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن الأجسام المضادة 'تقتل' المستضد مباشرة",
+      "correct": "إنها تحيّده وتُعلّمه للبلعمة (opsonisation)"
+    },
+    {
+      "wrong": "خلط اللمفاوية T4 باللمفاوية T8",
+      "correct": "T4 منظمة تفرز إنترلوكينات وT8 قاتلة تُذيب بالبرفورين — ومستقبلهما CD4 وCD8 على الترتيب"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

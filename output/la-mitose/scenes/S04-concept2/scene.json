@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "la-mitose",
+  "engine": "remotion",
+  "title": "Conservation du 2n et rôles biologiques",
+  "durationSeconds": 43.5,
+  "durationFrames": 1305,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-mitose/S04_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04_concept ../../output/la-mitose/render/scenes/S04.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04_concept ../../output/la-mitose/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [
+    "chromosome"
+  ],
+  "componentsUsed": [
+    "CounterStat",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "Le compteur fixe 2n = 46 ancre visuellement la conservation de la formule chromosomique, cœur du lesson.",
+  "engineSpecific": {
+    "compositionId": "S04_concept"
+  }
+}

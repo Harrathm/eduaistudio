@@ -1,0 +1,402 @@
+{
+  "S01": {
+    "prerequisites": [],
+    "dependents": [
+      "S02"
+    ],
+    "incoming_context": "",
+    "outgoing_context": "سؤال مفتوح: التربة ليست صخرًا واحدًا — ما عناصر المزيج؟",
+    "learning_objective": "يستدعي فهمَ التربة بوصفها مزيجًا لا مادة واحدة، ويطرح سؤال الدرس المركزي.",
+    "scientific_concepts": [
+      "حقيقة F01"
+    ],
+    "source_facts": [
+      "F01"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 11.0,
+    "engine": "remotion"
+  },
+  "S02": {
+    "prerequisites": [
+      "S01"
+    ],
+    "dependents": [
+      "S03"
+    ],
+    "incoming_context": "سؤال الافتتاحية عن عناصر المزيج ينتظر جوابًا منهجيًا منظمًا.",
+    "outgoing_context": "أهداف الدرس الأربعة: المكونات الخمسة، المصادر، الكاشفات، سلوك الماء.",
+    "learning_objective": "يعرض أهداف التعلم الأربعة قبل الشرح ليوجّه انتباه التلميذ.",
+    "scientific_concepts": [
+      "حقيقة F01",
+      "حقيقة F16"
+    ],
+    "source_facts": [
+      "F01",
+      "F16"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 16.5,
+    "engine": "remotion"
+  },
+  "S03": {
+    "prerequisites": [
+      "S02"
+    ],
+    "dependents": [
+      "S04",
+      "S06",
+      "S08",
+      "S10"
+    ],
+    "incoming_context": "أهداف الدرس الأربعة المعلنة في S02 بانتظار التنفيذ.",
+    "outgoing_context": "خريطة المكونات الأربعة بوصفها إطارًا عامًا قبل التفصيل.",
+    "learning_objective": "يقدّم التربة مزيجًا رباعي المكونات بمصادرها العامة.",
+    "scientific_concepts": [
+      "حقيقة F01"
+    ],
+    "source_facts": [
+      "F01"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 31.0,
+    "engine": "remotion"
+  },
+  "S04": {
+    "prerequisites": [
+      "S03"
+    ],
+    "dependents": [
+      "S05"
+    ],
+    "incoming_context": "الإطار الرباعي العام للمكونات من S03؛ المطلوب الآن مصدر كل مكوّن.",
+    "outgoing_context": "الرمل والطين معدنيان صلبان مختلفا الحجم من الصخرة الأم.",
+    "learning_objective": "يميّز المواد المعدنية الصلبة (رمل/طين) ويصلها بتفتيت الصخرة الأم.",
+    "scientific_concepts": [
+      "حقيقة F02"
+    ],
+    "source_facts": [
+      "F02"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 23.5,
+    "engine": "remotion"
+  },
+  "S05": {
+    "prerequisites": [
+      "S04"
+    ],
+    "dependents": [
+      "S06",
+      "S08",
+      "S12"
+    ],
+    "incoming_context": "ادّعاء S04 أن الرمل والطين من تفتيت الصخرة الأم بانتظار التحقق.",
+    "outgoing_context": "كاشفان أولان مثبتان: الخدوش للرمل والعجينة للطين.",
+    "learning_objective": "يكشف الرمل بخدوش الصفيحتين والطين بالعجينة اللدنة.",
+    "scientific_concepts": [
+      "حقيقة F03",
+      "حقيقة F04"
+    ],
+    "source_facts": [
+      "F03",
+      "F04"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 27.0,
+    "engine": "remotion"
+  },
+  "S06": {
+    "prerequisites": [
+      "S05",
+      "S03"
+    ],
+    "dependents": [
+      "S07"
+    ],
+    "incoming_context": "المكون المعدني تحقق منه مخبريًا؛ يبقى المكون العضوي في الخريطة.",
+    "outgoing_context": "الدبال ناتج عضوي من بقايا حية ميتة، مختلف المصدر عن المعادن.",
+    "learning_objective": "يعرّف الدبال ويصله بتساقط الأوراق وبقايا الكائنات الميتة.",
+    "scientific_concepts": [
+      "حقيقة F05"
+    ],
+    "source_facts": [
+      "F05"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 26.0,
+    "engine": "remotion"
+  },
+  "S07": {
+    "prerequisites": [
+      "S06"
+    ],
+    "dependents": [
+      "S12"
+    ],
+    "incoming_context": "فرضية S06 أن الدبال مادة عضوية قابلة للاحتراق تنتظر دليلًا حسيًا.",
+    "outgoing_context": "دخان أسود = دليل الدبال؛ تحذير سلامة بإشراف الأستاذ.",
+    "learning_objective": "يكشف الدبال بتصاعد دخان أسود عند الحرق فوق النار.",
+    "scientific_concepts": [
+      "حقيقة F06"
+    ],
+    "source_facts": [
+      "F06"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 25.5,
+    "engine": "remotion"
+  },
+  "S08": {
+    "prerequisites": [
+      "S03",
+      "S05"
+    ],
+    "dependents": [
+      "S09"
+    ],
+    "incoming_context": "اكتمل المكونان الصلبان (معدني وعضوي)؛ بقي السائل والغاز في الخريطة.",
+    "outgoing_context": "الماء والأملاح من مصدرين: تحلل الصخرة الأم وتفكيك العضويات.",
+    "learning_objective": "يشرح نشأة الماء والأملاح المعدنية الذائبة من التحلل والتفكيك.",
+    "scientific_concepts": [
+      "حقيقة F07"
+    ],
+    "source_facts": [
+      "F07"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 24.5,
+    "engine": "remotion"
+  },
+  "S09": {
+    "prerequisites": [
+      "S08"
+    ],
+    "dependents": [
+      "S10",
+      "S12"
+    ],
+    "incoming_context": "مصدرا الماء والأملاح المعلنان في S08 بانتظار دليلين مخبريين.",
+    "outgoing_context": "بخار = ماء؛ فوران = أملاح معدنية ذائبة.",
+    "learning_objective": "يكشف الماء بالبخار عند التسخين والأملاح بالفوران مع حمض كلور الماء.",
+    "scientific_concepts": [
+      "حقيقة F08",
+      "حقيقة F09"
+    ],
+    "source_facts": [
+      "F08",
+      "F09"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 27.5,
+    "engine": "remotion"
+  },
+  "S10": {
+    "prerequisites": [
+      "S03",
+      "S09"
+    ],
+    "dependents": [
+      "S11"
+    ],
+    "incoming_context": "المكونات الصلبة والسائلة اكتملت؛ بقي الهواء الغازي في الخريطة.",
+    "outgoing_context": "الهواء يدخل من السطح عبر منافذ إلى جيوب داخلية.",
+    "learning_objective": "يشرح نفاذ الهواء إلى التربة بالحرث والثقوب وجحور الحيوانات.",
+    "scientific_concepts": [
+      "حقيقة F10"
+    ],
+    "source_facts": [
+      "F10"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 25.0,
+    "engine": "remotion"
+  },
+  "S11": {
+    "prerequisites": [
+      "S10"
+    ],
+    "dependents": [
+      "S12"
+    ],
+    "incoming_context": "ادّعاء S10 أن الهواء يتخلل المسام بانتظار مشاهدة مباشرة.",
+    "outgoing_context": "فقاعات صاعدة في زمن حقيقي = هواء محبوس في التربة.",
+    "learning_objective": "يكشف الهواء المحبوس بفقاعات صاعدة من طوبة تربة في دورق ماء.",
+    "scientific_concepts": [
+      "حقيقة F11"
+    ],
+    "source_facts": [
+      "F11"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 24.5,
+    "engine": "remotion"
+  },
+  "S12": {
+    "prerequisites": [
+      "S05",
+      "S07",
+      "S09",
+      "S11"
+    ],
+    "dependents": [
+      "S13"
+    ],
+    "incoming_context": "المكونات الأربعة وكاشفاتها الستة اكتملت؛ المطلوب الآن تصنيف المزيج.",
+    "outgoing_context": "أربعة أنواع: دبّالية وكلسية ورملية وطينية بنسب مكونات مختلفة.",
+    "learning_objective": "يصنّف أنواع التربة الأربعة ويردّ اختلافها للنسب والأحجام والتراص.",
+    "scientific_concepts": [
+      "حقيقة F12"
+    ],
+    "source_facts": [
+      "F12"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 22.0,
+    "engine": "remotion"
+  },
+  "S13": {
+    "prerequisites": [
+      "S12"
+    ],
+    "dependents": [
+      "S14"
+    ],
+    "incoming_context": "أحد الأنواع الأربعة في S12 (الطينية) يُختار مثالًا مفصّلًا.",
+    "outgoing_context": "السبب (تراص) والنتيجتان (نفاذية ضعيفة/استباقية عالية) والصعوبة العملية.",
+    "learning_objective": "يحلّل التربة الطينية: تراص الحبيبات يعطي نفاذية ضعيفة واستباقية عالية.",
+    "scientific_concepts": [
+      "حقيقة F13",
+      "حقيقة F14",
+      "حقيقة F15"
+    ],
+    "source_facts": [
+      "F13",
+      "F14",
+      "F15"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 28.5,
+    "engine": "remotion"
+  },
+  "S14": {
+    "prerequisites": [
+      "S13"
+    ],
+    "dependents": [
+      "S15"
+    ],
+    "incoming_context": "وصف النفاذية الضعيفة في S13 بانتظار تعريف إجرائي قابل للحساب.",
+    "outgoing_context": "صيغة النفاذية = مسكوب ÷ زمن النفاذ (دون أرقام مخترعة).",
+    "learning_objective": "يحسب النفاذية: حجم الماء المسكوب مقسومًا على زمن نفاذ الماء.",
+    "scientific_concepts": [
+      "حقيقة F14"
+    ],
+    "source_facts": [
+      "F14"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 25.0,
+    "engine": "remotion"
+  },
+  "S15": {
+    "prerequisites": [
+      "S14"
+    ],
+    "dependents": [
+      "S16"
+    ],
+    "incoming_context": "صيغة النفاذية مكتملة؛ بقي قياس الماء المحتبس كمًّا.",
+    "outgoing_context": "صيغة الاستباقية = مسكوب − نافذ، والفرق هو الماء المحتبس.",
+    "learning_objective": "يحسب الاستباقية: حجم المسكوب ناقص حجم النافذ = الماء المحتبس.",
+    "scientific_concepts": [
+      "حقيقة F15"
+    ],
+    "source_facts": [
+      "F15"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 24.0,
+    "engine": "remotion"
+  },
+  "S16": {
+    "prerequisites": [
+      "S15"
+    ],
+    "dependents": [
+      "S17"
+    ],
+    "incoming_context": "كل المعارف مكتملة (مكونات، كاشفات، أنواع، صيغتان) بانتظار تثبيت.",
+    "outgoing_context": "أسئلة استرجاع بلا أجوبة ظاهرة؛ تثبيت نشط قبل الملخص.",
+    "learning_objective": "يسترجع الكاشفات وصفات الطينية قبل التلخيص (استرجاع نشط).",
+    "scientific_concepts": [
+      "حقيقة F03",
+      "حقيقة F13"
+    ],
+    "source_facts": [
+      "F03",
+      "F13"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 22.5,
+    "engine": "remotion"
+  },
+  "S17": {
+    "prerequisites": [
+      "S16"
+    ],
+    "dependents": [
+      "S18"
+    ],
+    "incoming_context": "أسئلة الاسترجاع في S16 عُلّقت بانتظار تصحيح ضمني في الملخص.",
+    "outgoing_context": "خريطة المزيج الكاملة قابلة للحفظ والمراجعة.",
+    "learning_objective": "يلخّص المكونات وكاشفاتها وصيغتي الماء في خريطة واحدة.",
+    "scientific_concepts": [
+      "حقيقة F01",
+      "حقيقة F16",
+      "حقيقة F12"
+    ],
+    "source_facts": [
+      "F01",
+      "F16",
+      "F12"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 26.5,
+    "engine": "remotion"
+  },
+  "S18": {
+    "prerequisites": [
+      "S17"
+    ],
+    "dependents": [],
+    "incoming_context": "خريطة الملخص المكتملة بانتظار إغلاق رسمي قصير.",
+    "outgoing_context": "رسالة ختامية: راجع البطاقة المرافقة، واشترك في EDUAI Learning.",
+    "learning_objective": "يختم الدرس بدعوة اشتراك ومراجعة الكاشفات والصيغتين.",
+    "scientific_concepts": [
+      "مقدمة الدرس"
+    ],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 9.5,
+    "engine": "remotion"
+  }
+}

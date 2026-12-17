@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "la-meiose-capsule-fr",
+  "engine": "manim",
+  "title": "Les deux divisions de la méiose",
+  "durationSeconds": 13.0,
+  "durationFrames": 390,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/la-meiose-capsule-fr/render/media output/la-meiose-capsule-fr/scenes/S03-process/scene.py S03ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/la-meiose-capsule-fr/render/media output/la-meiose-capsule-fr/scenes/S03-process/scene.py S03ProcessScene",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py"
+  ],
+  "status": "final",
+  "notes": "Processus séquentiel précis avec deux divisions — Manim requis pour la précision scientifique du mouvement cellulaire",
+  "engineSpecific": {
+    "sceneClass": "S03ProcessScene"
+  }
+}

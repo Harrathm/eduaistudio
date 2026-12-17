@@ -1,0 +1,1068 @@
+{
+  "chapter": "t5-c2-acteurs-immunite-specifique",
+  "count": 59,
+  "images": [
+    {
+      "id": "p282-1241-photo",
+      "file": "images/p282-1241-photo.jpg",
+      "page": 282,
+      "pages": [
+        282
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Vaccination d'une enfant, injection intramusculaire",
+        "ar": "تلقيح طفلة، حقنة عضلية"
+      },
+      "size": [
+        332,
+        315
+      ]
+    },
+    {
+      "id": "p282-1242-objet",
+      "file": "images/p282-1242-objet.jpg",
+      "page": 282,
+      "pages": [
+        282
+      ],
+      "type": "objet",
+      "typeAr": "جسم/أداة",
+      "desc": {
+        "fr": "Carnet de vaccination avec tableau des injections",
+        "ar": "دفعة تلقيحات بمخطط الحقن"
+      },
+      "size": [
+        734,
+        479
+      ]
+    },
+    {
+      "id": "p283-1228-schema",
+      "file": "images/p283-1228-schema.jpg",
+      "page": 283,
+      "pages": [
+        283
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Compatibilité des groupes sanguins ABO",
+        "ar": "توافق فصائل الدم ABO"
+      },
+      "size": [
+        355,
+        248
+      ]
+    },
+    {
+      "id": "p283-1246-photo",
+      "file": "images/p283-1246-photo.jpg",
+      "page": 283,
+      "pages": [
+        283
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Préparation de vaccins dans un laboratoire",
+        "ar": "تحضير اللقاحات في مختبر"
+      },
+      "size": [
+        366,
+        308
+      ]
+    },
+    {
+      "id": "p283-1247-photo",
+      "file": "images/p283-1247-photo.jpg",
+      "page": 283,
+      "pages": [
+        283
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Malade dialysée hospitalisée, soins infirmiers",
+        "ar": "مريضة على غسيل الكلى بالمستشفى، رعاية تمريضية"
+      },
+      "size": [
+        384,
+        271
+      ]
+    },
+    {
+      "id": "p283-1248-photo",
+      "file": "images/p283-1248-photo.jpg",
+      "page": 283,
+      "pages": [
+        283
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Préparation vaccinale d'un cheval par un vétérinaire",
+        "ar": "تحضير لقاح لفرس من قبل طبيب بيطري"
+      },
+      "size": [
+        384,
+        249
+      ]
+    },
+    {
+      "id": "p283-1249-photo",
+      "file": "images/p283-1249-photo.jpg",
+      "page": 283,
+      "pages": [
+        283
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Collecte de sérum sanguin au laboratoire",
+        "ar": "جمع مصل دم في المختبر"
+      },
+      "size": [
+        333,
+        273
+      ]
+    },
+    {
+      "id": "p284-1253-photo",
+      "file": "images/p284-1253-photo.jpg",
+      "page": 284,
+      "pages": [
+        284
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Thermomètre posé sur le front d'un enfant",
+        "ar": "ميزان حرار على جبهة طفل"
+      },
+      "size": [
+        298,
+        318
+      ]
+    },
+    {
+      "id": "p284-1254-photo",
+      "file": "images/p284-1254-photo.jpg",
+      "page": 284,
+      "pages": [
+        284
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Administration d'un vaccin oral à un enfant",
+        "ar": "إعطاء لقاح شفوي لطفل"
+      },
+      "size": [
+        367,
+        297
+      ]
+    },
+    {
+      "id": "p286-1261-schema",
+      "file": "images/p286-1261-schema.jpg",
+      "page": 286,
+      "pages": [
+        286
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris témoin non injectée",
+        "ar": "فأر شاهد غير محقون"
+      },
+      "size": [
+        143,
+        66
+      ]
+    },
+    {
+      "id": "p286-1262-schema",
+      "file": "images/p286-1262-schema.jpg",
+      "page": 286,
+      "pages": [
+        286
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris témoin non injectée",
+        "ar": "فأر شاهد غير محقون"
+      },
+      "size": [
+        176,
+        82
+      ]
+    },
+    {
+      "id": "p286-1263-schema",
+      "file": "images/p286-1263-schema.jpg",
+      "page": 286,
+      "pages": [
+        286
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris injectée avec une seringue",
+        "ar": "فأر محقون بإبرة"
+      },
+      "size": [
+        151,
+        109
+      ]
+    },
+    {
+      "id": "p286-1264-schema",
+      "file": "images/p286-1264-schema.jpg",
+      "page": 286,
+      "pages": [
+        286
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris injectée avec une seringue bleue",
+        "ar": "فأر محقون بإبرة زرقاء"
+      },
+      "size": [
+        158,
+        109
+      ]
+    },
+    {
+      "id": "p286-1265-schema",
+      "file": "images/p286-1265-schema.jpg",
+      "page": 286,
+      "pages": [
+        286
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris injectée avec une seringue",
+        "ar": "فأر محقون بإبرة"
+      },
+      "size": [
+        151,
+        103
+      ]
+    },
+    {
+      "id": "p286-1266-schema",
+      "file": "images/p286-1266-schema.jpg",
+      "page": 286,
+      "pages": [
+        286
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris injectée avec une seringue bleue",
+        "ar": "فأر محقون بإبرة زرقاء"
+      },
+      "size": [
+        134,
+        91
+      ]
+    },
+    {
+      "id": "p286-1267-schema",
+      "file": "images/p286-1267-schema.jpg",
+      "page": 286,
+      "pages": [
+        286
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris injectée avec une seringue jaune",
+        "ar": "فأر محقون بإبرة صفراء"
+      },
+      "size": [
+        148,
+        109
+      ]
+    },
+    {
+      "id": "p286-1268-schema",
+      "file": "images/p286-1268-schema.jpg",
+      "page": 286,
+      "pages": [
+        286
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris injectée avec une seringue jaune",
+        "ar": "فأر محقون بإبرة صفراء"
+      },
+      "size": [
+        150,
+        109
+      ]
+    },
+    {
+      "id": "p287-1272-schema",
+      "file": "images/p287-1272-schema.jpg",
+      "page": 287,
+      "pages": [
+        287
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris blanche de souche A",
+        "ar": "فأر أبيض سلالة أ"
+      },
+      "size": [
+        117,
+        72
+      ]
+    },
+    {
+      "id": "p287-1273-schema",
+      "file": "images/p287-1273-schema.jpg",
+      "page": 287,
+      "pages": [
+        287
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris grise de souche B",
+        "ar": "فأر رمادي سلالة ب"
+      },
+      "size": [
+        159,
+        72
+      ]
+    },
+    {
+      "id": "p287-1274-schema",
+      "file": "images/p287-1274-schema.jpg",
+      "page": 287,
+      "pages": [
+        287
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris grise marquée pour expérience",
+        "ar": "فأر رمادي مُسَوَّق للتجربة"
+      },
+      "size": [
+        137,
+        72
+      ]
+    },
+    {
+      "id": "p287-1275-schema",
+      "file": "images/p287-1275-schema.jpg",
+      "page": 287,
+      "pages": [
+        287
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris grise de souche B",
+        "ar": "فأر رمادي سلالة ب"
+      },
+      "size": [
+        160,
+        72
+      ]
+    },
+    {
+      "id": "p287-1276-schema",
+      "file": "images/p287-1276-schema.jpg",
+      "page": 287,
+      "pages": [
+        287
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris grise de souche B",
+        "ar": "فأر رمادي سلالة ب"
+      },
+      "size": [
+        144,
+        72
+      ]
+    },
+    {
+      "id": "p288-1280-schema",
+      "file": "images/p288-1280-schema.jpg",
+      "page": 288,
+      "pages": [
+        288
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Injection d'extrait de rate à des souris",
+        "ar": "حقن خميرة الطحال بفئران"
+      },
+      "size": [
+        433,
+        475
+      ]
+    },
+    {
+      "id": "p288-1281-schema",
+      "file": "images/p288-1281-schema.jpg",
+      "page": 288,
+      "pages": [
+        288
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Injection de levures tuées à des souris",
+        "ar": "حقن خميرة ميتة بفئران"
+      },
+      "size": [
+        412,
+        472
+      ]
+    },
+    {
+      "id": "p289-1285-schema",
+      "file": "images/p289-1285-schema.jpg",
+      "page": 289,
+      "pages": [
+        289
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Protocole d'inoculation et test sérique sur souris",
+        "ar": "بروتوكول حقن وتحقق مصل على فئران"
+      },
+      "size": [
+        702,
+        769
+      ]
+    },
+    {
+      "id": "p290-1290-micrographie",
+      "file": "images/p290-1290-micrographie.jpg",
+      "page": 290,
+      "pages": [
+        290
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Frottis sanguin coloré montrant globules rouges et neutrophile",
+        "ar": "مسحة دم ملونة تظهر الكريات الحمراء والخلايا المتعادلة"
+      },
+      "size": [
+        922,
+        231
+      ]
+    },
+    {
+      "id": "p290-1291-micrographie",
+      "file": "images/p290-1291-micrographie.jpg",
+      "page": 290,
+      "pages": [
+        290
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule immunitaire colorée, noyau et granulations visibles",
+        "ar": "خلية مناعية ملونة، النواة والحبيبات ظاهرة"
+      },
+      "size": [
+        148,
+        191
+      ]
+    },
+    {
+      "id": "p290-1292-micrographie",
+      "file": "images/p290-1292-micrographie.jpg",
+      "page": 290,
+      "pages": [
+        290
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Macrophage coloré vu en microscopie",
+        "ar": "بلعمي ملون تحت المجهر"
+      },
+      "size": [
+        209,
+        203
+      ]
+    },
+    {
+      "id": "p290-1293-micrographie",
+      "file": "images/p290-1293-micrographie.jpg",
+      "page": 290,
+      "pages": [
+        290
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Macrophage avec noyau lobé en microscopie",
+        "ar": "بلعمي بنواة مجزأة تحت المجهر"
+      },
+      "size": [
+        200,
+        203
+      ]
+    },
+    {
+      "id": "p290-1289-graphique",
+      "file": "images/p290-1289-graphique.jpg",
+      "page": 290,
+      "pages": [
+        290
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbe de variation d'un paramètre biologique au cours du temps",
+        "ar": "منحني تغير معامل بيولوجي عبر الزمن"
+      },
+      "size": [
+        362,
+        275
+      ]
+    },
+    {
+      "id": "p291-1297-schema",
+      "file": "images/p291-1297-schema.jpg",
+      "page": 291,
+      "pages": [
+        291
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Dessin d'une souris de laboratoire, témoin",
+        "ar": "رسم فأر مختبر، شاهد"
+      },
+      "size": [
+        204,
+        94
+      ]
+    },
+    {
+      "id": "p291-1298-schema",
+      "file": "images/p291-1298-schema.jpg",
+      "page": 291,
+      "pages": [
+        291
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris de laboratoire recevant une injection",
+        "ar": "فأر مختبر يتلقى حقنة"
+      },
+      "size": [
+        164,
+        94
+      ]
+    },
+    {
+      "id": "p292-1302-schema",
+      "file": "images/p292-1302-schema.jpg",
+      "page": 292,
+      "pages": [
+        292
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Silhouette humaine montrant le thymus",
+        "ar": "شكل بشري يظهر الغدة الصعترية (التوتة)"
+      },
+      "size": [
+        343,
+        246
+      ]
+    },
+    {
+      "id": "p292-1305-schema",
+      "file": "images/p292-1305-schema.jpg",
+      "page": 292,
+      "pages": [
+        292
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Dessin d'une souris de laboratoire",
+        "ar": "رسم فأر مختبر"
+      },
+      "size": [
+        135,
+        62
+      ]
+    },
+    {
+      "id": "p292-1306-schema",
+      "file": "images/p292-1306-schema.jpg",
+      "page": 292,
+      "pages": [
+        292
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris recevant une injection expérimentale",
+        "ar": "فأر يتلقى حقنة تجريبية"
+      },
+      "size": [
+        161,
+        89
+      ]
+    },
+    {
+      "id": "p292-1307-schema",
+      "file": "images/p292-1307-schema.jpg",
+      "page": 292,
+      "pages": [
+        292
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Souris recevant une injection de produit",
+        "ar": "فأر يتلقى حقنة بمادة"
+      },
+      "size": [
+        161,
+        76
+      ]
+    },
+    {
+      "id": "p292-1308-schema",
+      "file": "images/p292-1308-schema.jpg",
+      "page": 292,
+      "pages": [
+        292
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Dessin d'une souris de laboratoire",
+        "ar": "رسم فأر مختبر"
+      },
+      "size": [
+        142,
+        66
+      ]
+    },
+    {
+      "id": "p292-1303-photo",
+      "file": "images/p292-1303-photo.jpg",
+      "page": 292,
+      "pages": [
+        292
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Souris nue (athymique) sans thymus",
+        "ar": "فأر عارٍ (بلا غدة صعترية)"
+      },
+      "size": [
+        469,
+        161
+      ]
+    },
+    {
+      "id": "p292-1304-photo",
+      "file": "images/p292-1304-photo.jpg",
+      "page": 292,
+      "pages": [
+        292
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Souris normale avec marqueur et flèche",
+        "ar": "فأر عادي مع علامة وسهم"
+      },
+      "size": [
+        266,
+        225
+      ]
+    },
+    {
+      "id": "p293-1312-schema",
+      "file": "images/p293-1312-schema.jpg",
+      "page": 293,
+      "pages": [
+        293
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure moléculaire d'un anticorps et membrane",
+        "ar": "بنية جزيئية لجسم مضاد وغشاء"
+      },
+      "size": [
+        340,
+        280
+      ]
+    },
+    {
+      "id": "p293-1313-schema",
+      "file": "images/p293-1313-schema.jpg",
+      "page": 293,
+      "pages": [
+        293
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Dispositif expérimental avec lame et support",
+        "ar": "جهاز تجريبي مع شريحة وقاعدة"
+      },
+      "size": [
+        322,
+        278
+      ]
+    },
+    {
+      "id": "p293-0236-graphique",
+      "file": "images/p293-0236-graphique.jpg",
+      "page": 293,
+      "pages": [
+        293
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbe de dosage d'un anticorps après injection",
+        "ar": "منحنى قياس جسم مضاد بعد حقن"
+      },
+      "size": [
+        532,
+        382
+      ]
+    },
+    {
+      "id": "p294-1318-schema",
+      "file": "images/p294-1318-schema.jpg",
+      "page": 294,
+      "pages": [
+        294
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "schéma de molécules CMH et complexes immunitaires",
+        "ar": "مخطط جزيئات MHC والمعقدات المناعية"
+      },
+      "size": [
+        837,
+        407
+      ]
+    },
+    {
+      "id": "p294-1317-micrographie",
+      "file": "images/p294-1317-micrographie.jpg",
+      "page": 294,
+      "pages": [
+        294
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule immunitaire observée en microscopie",
+        "ar": "خلية مناعية ملاحظة تحت المجهر"
+      },
+      "size": [
+        328,
+        298
+      ]
+    },
+    {
+      "id": "p294-0232-graphique",
+      "file": "images/p294-0232-graphique.jpg",
+      "page": 294,
+      "pages": [
+        294
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbe d'évolution d'un taux après intervention",
+        "ar": "منحنى تطور مستوى بعد تدخل"
+      },
+      "size": [
+        418,
+        309
+      ]
+    },
+    {
+      "id": "p295-1323-schema",
+      "file": "images/p295-1323-schema.jpg",
+      "page": 295,
+      "pages": [
+        295
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma d'un anticorps fixé sur un antigène",
+        "ar": "مخطط جسم مضاد مثبت على مستضد"
+      },
+      "size": [
+        359,
+        279
+      ]
+    },
+    {
+      "id": "p295-1325-schema",
+      "file": "images/p295-1325-schema.jpg",
+      "page": 295,
+      "pages": [
+        295
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Micrographie et schéma de molécules du CMH",
+        "ar": "صورة مجهرية ومخطط جزيئات MHC"
+      },
+      "size": [
+        425,
+        265
+      ]
+    },
+    {
+      "id": "p295-1324-graphique",
+      "file": "images/p295-1324-graphique.jpg",
+      "page": 295,
+      "pages": [
+        295
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbes d'immunodiffusion (précipitation en gel)",
+        "ar": "منحنيات انتشار المناعة (ترسب في الجيل)"
+      },
+      "size": [
+        180,
+        264
+      ]
+    },
+    {
+      "id": "p295-1322-photo",
+      "file": "images/p295-1322-photo.jpg",
+      "page": 295,
+      "pages": [
+        295
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Immunofluorescence de cellules immunitaires marquées",
+        "ar": "فلورة مناعية للخلايا المناعية المُسَوَّقة"
+      },
+      "size": [
+        449,
+        298
+      ]
+    },
+    {
+      "id": "p296-1329-schema",
+      "file": "images/p296-1329-schema.jpg",
+      "page": 296,
+      "pages": [
+        296
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Expérience d'immunisation et transfert de sérum chez le lapin",
+        "ar": "تجربة تحصيل ونقل مصل لدى الأرنب"
+      },
+      "size": [
+        742,
+        242
+      ]
+    },
+    {
+      "id": "p296-1330-schema",
+      "file": "images/p296-1330-schema.jpg",
+      "page": 296,
+      "pages": [
+        296
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure tridimensionnelle d'un anticorps",
+        "ar": "البنية ثلاثية الأبعاد لجسم مضاد"
+      },
+      "size": [
+        215,
+        206
+      ]
+    },
+    {
+      "id": "p296-1331-schema",
+      "file": "images/p296-1331-schema.jpg",
+      "page": 296,
+      "pages": [
+        296
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure d'un anticorps avec chaînes lourdes et légères",
+        "ar": "بنية جسم مضاد بسلاوط ثقيلة وخفيفة"
+      },
+      "size": [
+        454,
+        268
+      ]
+    },
+    {
+      "id": "p297-1335-schema",
+      "file": "images/p297-1335-schema.jpg",
+      "page": 297,
+      "pages": [
+        297
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Coupes d'organe lymphoïde à différents stades",
+        "ar": "مقاطع عضو لمفاوي في مراحل مختلفة"
+      },
+      "size": [
+        514,
+        204
+      ]
+    },
+    {
+      "id": "p297-1336-schema",
+      "file": "images/p297-1336-schema.jpg",
+      "page": 297,
+      "pages": [
+        297
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Organes lymphoïdes localisés sur corps humain",
+        "ar": "أعضاء لمفاوية موزعة على جسم الإنسان"
+      },
+      "size": [
+        396,
+        413
+      ]
+    },
+    {
+      "id": "p298-1340-schema",
+      "file": "images/p298-1340-schema.jpg",
+      "page": 298,
+      "pages": [
+        298
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Différenciation des lymphocytes T et B",
+        "ar": "تميّل لمفاويات T و B"
+      },
+      "size": [
+        840,
+        635
+      ]
+    },
+    {
+      "id": "p298-1341-graphique",
+      "file": "images/p298-1341-graphique.jpg",
+      "page": 298,
+      "pages": [
+        298
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Évolution des lymphocytes et macrophages après greffe",
+        "ar": "تطور لمفاويات والبلعميات بعد زراعة"
+      },
+      "size": [
+        477,
+        345
+      ]
+    },
+    {
+      "id": "p298-1342-graphique",
+      "file": "images/p298-1342-graphique.jpg",
+      "page": 298,
+      "pages": [
+        298
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Évolution des cellules immunitaires des organes lymphoïdes",
+        "ar": "تطور الخلايا المناعية للغدد اللمفاوية"
+      },
+      "size": [
+        461,
+        331
+      ]
+    },
+    {
+      "id": "p301-1352-schema",
+      "file": "images/p301-1352-schema.jpg",
+      "page": 301,
+      "pages": [
+        301
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure d'un anticorps (chaînes et sites de liaison)",
+        "ar": "بنية جسم مضاد (سلاوط ومواقع ربط)"
+      },
+      "size": [
+        573,
+        368
+      ]
+    },
+    {
+      "id": "p302-1356-schema",
+      "file": "images/p302-1356-schema.jpg",
+      "page": 302,
+      "pages": [
+        302
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Cycle de présentation de l'antigène par les CPA",
+        "ar": "دور عرض المستضد بالخلايا المقدمة للمستضد"
+      },
+      "size": [
+        945,
+        910
+      ]
+    }
+  ]
+}

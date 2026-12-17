@@ -1,0 +1,240 @@
+{
+  "chapter": "t5-c4-dysfonctionnement-immunitaire",
+  "count": 13,
+  "images": [
+    {
+      "id": "p327-1474-photo",
+      "file": "images/p327-1474-photo.jpg",
+      "page": 327,
+      "pages": [
+        327
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Visage présentant un œdème allergique (immunodépression)",
+        "ar": "وجه يعاني من وذمة حساسية (إضعاف مناعي)"
+      },
+      "size": [
+        418,
+        270
+      ]
+    },
+    {
+      "id": "p327-1475-photo",
+      "file": "images/p327-1475-photo.jpg",
+      "page": 327,
+      "pages": [
+        327
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Dermite de contact allergique au poignet",
+        "ar": "التهاب جلدي تحسسي عند المعصم"
+      },
+      "size": [
+        433,
+        188
+      ]
+    },
+    {
+      "id": "p327-1476-photo",
+      "file": "images/p327-1476-photo.jpg",
+      "page": 327,
+      "pages": [
+        327
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Test cutané allergique positif sur l'avant-bras",
+        "ar": "اختبار جلدي حساسي موجب على الساعد"
+      },
+      "size": [
+        442,
+        226
+      ]
+    },
+    {
+      "id": "p328-1480-photo",
+      "file": "images/p328-1480-photo.jpg",
+      "page": 328,
+      "pages": [
+        328
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Patient immunodéprimé présentant lésions cutanées",
+        "ar": "مريضعم إضعاف مناعي يعاني من آفات جلدية"
+      },
+      "size": [
+        406,
+        406
+      ]
+    },
+    {
+      "id": "p330-1487-schema",
+      "file": "images/p330-1487-schema.jpg",
+      "page": 330,
+      "pages": [
+        330
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Présentation d'antigène par lymphocyte et activation",
+        "ar": "تقديم مستضد بلمفاويات وتنشيط"
+      },
+      "size": [
+        581,
+        226
+      ]
+    },
+    {
+      "id": "p330-1488-schema",
+      "file": "images/p330-1488-schema.jpg",
+      "page": 330,
+      "pages": [
+        330
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Cellule présentatrice activant un lymphocyte",
+        "ar": "خلية مقدمة تنشط لمفاويات"
+      },
+      "size": [
+        287,
+        299
+      ]
+    },
+    {
+      "id": "p330-1496-graphique",
+      "file": "images/p330-1496-graphique.jpg",
+      "page": 330,
+      "pages": [
+        330
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbes cinétiques comparées sur axes coordonnés",
+        "ar": "منحنيات كينتية مقارنة على محاور إحداثيات"
+      },
+      "size": [
+        799,
+        491
+      ]
+    },
+    {
+      "id": "p331-1492-schema",
+      "file": "images/p331-1492-schema.jpg",
+      "page": 331,
+      "pages": [
+        331
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure virale avec génome et enveloppe annotés",
+        "ar": "بنية فيروسية مع جينوم وغلاف ملاحظين"
+      },
+      "size": [
+        360,
+        338
+      ]
+    },
+    {
+      "id": "p333-1501-schema",
+      "file": "images/p333-1501-schema.jpg",
+      "page": 333,
+      "pages": [
+        333
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Cycle viral : fusion membranaire et réplication",
+        "ar": "دورة فيروسية: اندماج غشائي وتضاعف"
+      },
+      "size": [
+        652,
+        659
+      ]
+    },
+    {
+      "id": "p333-1500-graphique",
+      "file": "images/p333-1500-graphique.jpg",
+      "page": 333,
+      "pages": [
+        333
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Deux courbes de décroissance avec phases marquées",
+        "ar": "منحنيتي انخفاض بمراحل محددة"
+      },
+      "size": [
+        557,
+        388
+      ]
+    },
+    {
+      "id": "p334-1505-schema",
+      "file": "images/p334-1505-schema.jpg",
+      "page": 334,
+      "pages": [
+        334
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Activation lymphocytaire par cellules présentatrices",
+        "ar": "تنشيط لمفاويات بواسطة خلايا مقدمة"
+      },
+      "size": [
+        793,
+        323
+      ]
+    },
+    {
+      "id": "p335-1509-schema",
+      "file": "images/p335-1509-schema.jpg",
+      "page": 335,
+      "pages": [
+        335
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Cycle viral intracellulaire, transcription et assemblage",
+        "ar": "دورة فيروسية داخل خلية، نسخ وتجميع"
+      },
+      "size": [
+        376,
+        464
+      ]
+    },
+    {
+      "id": "p338-1519-schema",
+      "file": "images/p338-1519-schema.jpg",
+      "page": 338,
+      "pages": [
+        338
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Virion enveloppé en coupe avec génome central",
+        "ar": "فيروس مغلف بمقطع وجينوم مركزي"
+      },
+      "size": [
+        168,
+        146
+      ]
+    }
+  ]
+}

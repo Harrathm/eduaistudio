@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Générique d'ouverture",
+  "durationSeconds": 3.0,
+  "durationFrames": 90,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S01_intro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s01-intro ../../output/creation-cours-en-ligne/scenes/S01-intro/preview.mp4 --frames=0-89 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s01-intro ../../output/creation-cours-en-ligne/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [
+    "assets/brand/logo-white.png"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "HexLattice",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Pilote générateur d'ouverture : fond Navy plat, trame HexLattice ≤ 15 % s'estompant, logotype officiel centré (logo-white.png), titre Playfair 72 blanc centré, fondu croisé logo→titre 8 frames ease-out-expo, sortie fondu. Aucune icône graduation-cap séparée (déjà dans le logotype officiel).",
+  "inputHash": "397aa42b55f23e43",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s01-intro"
+  }
+}

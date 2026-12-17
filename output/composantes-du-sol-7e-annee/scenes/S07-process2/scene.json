@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S07",
+  "lessonSlug": "composantes-du-sol-7e-annee",
+  "engine": "remotion",
+  "title": "الكشف عن الدبال بالحرق",
+  "durationSeconds": 25.5,
+  "durationFrames": 765,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/composantes-du-sol-7e-annee/S07_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s07-process ../../output/composantes-du-sol-7e-annee/render/scenes/S07.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s07-process ../../output/composantes-du-sol-7e-annee/render/scenes/S07.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S07.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LabShell",
+    "LeaderLabel",
+    "IndicatorVial",
+    "SpeedBadge"
+  ],
+  "status": "previewed",
+  "notes": "تجربة كشف متسلسلة واحدة — Remotion يوثق الخطوات بدقة دون حاجة لمحرك آليات. | Built manually (Science Lab, RTL): composantes-du-sol-s07-process",
+  "inputHash": "5c454ffb1f4bce63",
+  "engineSpecific": {
+    "compositionId": "composantes-du-sol-s07-process"
+  }
+}

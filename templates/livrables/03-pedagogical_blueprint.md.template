@@ -1,0 +1,52 @@
+# Pedagogical Blueprint — {slug}
+
+> Produit par : Pedagogical Designer (Étape 4-5 du workflow 14 étapes)
+> Date : {date}
+> Slug : {slug}
+> Langue : {langue}
+
+## 1. Problématique centrale
+
+{problematique_centrale}
+
+Cette question guide toute la vidéo et trouve sa résolution à la conclusion.
+
+## 2. Démarche scientifique appliquée
+
+{demarche_scientifique}
+
+Étapes retenues : {etapes_demarche} (adaptées au sujet, pas imposées artificiellement).
+
+## 3. Parcours d'apprentissage — étapes successives
+
+| Étape | Objectif de l'étape | Situation pédagogique | Question scientifique | Observation | Interprétation | Conclusion |
+|-------|---------------------|----------------------|----------------------|-------------|----------------|------------|
+| Étape 1 | {objectif_etape1} | {situation_1} | {question_1} | {observation_1} | {interpretation_1} | {conclusion_1} |
+| Étape 2 | {objectif_etape2} | {situation_2} | {question_2} | {observation_2} | {interpretation_2} | {conclusion_2} |
+| Étape 3 | {objectif_etape3} | {situation_3} | {question_3} | {observation_3} | {interpretation_3} | {conclusion_3} |
+
+## 4. Progression du simple au complexe
+
+| Niveau | Notion | Justification du positionnement |
+|--------|--------|--------------------------------|
+| Niveau 1 (simple) | {notion_simple} | {justification} |
+| Niveau 2 (intermédiaire) | {notion_inter} | {justification} |
+| Niveau 3 (complexe) | {notion_complexe} | {justification} |
+
+## 5. Questions scientifiques par étape
+
+| Scène | Question posée | Réponse apportée dans quelle scène |
+|-------|----------------|-----------------------------------|
+| Sxx | {question_sxx} | Syy |
+| Sxx | {question_syy} | Szz |
+
+## 6. Décisions du Pedagogical Designer
+
+- Problématique centrale : {problematique_resume}
+- Étapes du parcours : {nombre_etapes}
+- Démarche scientifique : {demarche_appliquee}
+- Points nécessitant validation utilisateur : {points_validation}
+
+---
+*Généré par : Pedagogical Designer — EDUAI Motion Studio v3.9*
+*Statut : {statut}*

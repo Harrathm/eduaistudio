@@ -1,0 +1,182 @@
+﻿{
+    "scenes":  [
+                   {
+                       "id":  "S01",
+                       "statut":  "OK",
+                       "rendu":  3,
+                       "planifie":  3,
+                       "ecart":  0,
+                       "taille":  "0.4 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S02",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.47 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S03",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.72 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S04",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.52 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S05",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.44 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S06",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.44 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S07",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.36 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S08",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.45 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S09",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.47 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S10",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.56 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S11",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.4 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S12",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.59 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S13",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.38 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S14",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.44 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S15",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.33 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S16",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.37 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S17",
+                       "statut":  "OK",
+                       "rendu":  6,
+                       "planifie":  6,
+                       "ecart":  0,
+                       "taille":  "0.38 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S18",
+                       "statut":  "OK",
+                       "rendu":  5,
+                       "planifie":  5,
+                       "ecart":  0,
+                       "taille":  "0.38 Mo",
+                       "erreur":  ""
+                   },
+                   {
+                       "id":  "S19",
+                       "statut":  "OK",
+                       "rendu":  5,
+                       "planifie":  5,
+                       "ecart":  0,
+                       "taille":  "0.26 Mo",
+                       "erreur":  ""
+                   }
+               ],
+    "final":  "output\\evolution-biologique\\render\\evolution-biologique_1080p.mp4",
+    "concatOut":  "concat Ôû© scenes.txt: 19 sc├¿nes dans l\u0027ordre du storyboard (relatif ├á scenes/)\r\nconcat Ôû© ffmpeg concat en cours...\r\nconcat Ôû© merged.mp4 pr├¬t ÔÇö output\\evolution-biologique\\render\\merged.mp4\r\nconcat Ôû© dur├®e ffprobe 109.00s vs storyboard 109.0s ÔåÆ OK (╬ö 0.00s)\r\nconcat Ôû© ├®tape suivante: python engines/mastering/master.py output\\evolution-biologique --profile standard\r\n",
+    "concatCode":  0,
+    "failures":  [
+
+                 ],
+    "finalDuration":  109
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "la-mitose",
+  "engine": "blender",
+  "title": "Chromosome répliqué en X",
+  "durationSeconds": 37.5,
+  "durationFrames": 1125,
+  "entryFile": "scene.py",
+  "previewCommand": "blender --background --python output/la-mitose/scenes/S05-3d/scene.py -- --output output/la-mitose/scenes/S05-3d/preview.mp4 --frames 0-60",
+  "renderCommand": "blender --background --python output/la-mitose/scenes/S05-3d/scene.py -- --output output/la-mitose/render/scenes/S05.mp4 --frames 0-1125",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [],
+  "status": "draft",
+  "notes": "La structure en X et son relief ne se comprennent qu'en 3D ; scène Blender unique autorisée par vidéo.",
+  "engineSpecific": {
+    "scriptFile": "scene.py"
+  }
+}

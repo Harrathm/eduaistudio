@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-nerveux-jonction-neuromusculaire",
+  "title": {
+    "fr": "Jonction neuromusculaire — terminaison motrice, ACh et plis sous-neuraux",
+    "ar": "المفصل العصبي العضلي — النهاية المحركة والأستيل كولين والأثنات"
+  },
+  "domain": "svt",
+  "chapter": "muscle-squelettique",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — muscle squelettique",
+  "tags": [
+    "jonction-neuromusculaire",
+    "acetylcholine",
+    "plis-sous-neuraux",
+    "motoneurone"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/neuro.py",
+    "function": "build_neuromuscular_junction",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "jonction-neuromusculaire.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "muscle-squelettique",
+      "roles": [
+        "transmission du message nerveux à la fibre musculaire (ch.3)"
+      ]
+    },
+    {
+      "video": "effets-drogues",
+      "roles": [
+        "curare et myasthénie — blocage des récepteurs ACh"
+      ]
+    },
+    {
+      "video": "reflexe-myotatique",
+      "roles": [
+        "dernier maillon de l'arc réflexe"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, ch.10 The Muscular System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "muscle-squelettique",
+    "harvested": "2026-12-02"
+  },
+  "notes": "ثلاث بصلات متفرعة فوق الليف مع أثنات تحت عصبية — مطابق لصور المجهر الإلكتروني في الكتاب. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 3 : Le fonctionnement du muscle squelettique، ص 208-218"
+}

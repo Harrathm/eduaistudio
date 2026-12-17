@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Problème : le PDF ne suffit pas",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S02_hook.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s02-hook ../../output/creation-cours-en-ligne/scenes/S02-hook/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s02-hook ../../output/creation-cours-en-ligne/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "ChipRow",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Hook problème par contraste visuel : badge Programme officiel tunisien en haut à gauche, titre Playfair 72 blanc centré souligné trait Orange 100, fondu croisé 8 frames ease-out-expo, sortie fondu. Aucune icône (aucun fichier adapté dans assets/icons).",
+  "inputHash": "483d8915d7d20784",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s02-hook"
+  }
+}

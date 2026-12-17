@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "fonction-reproductrice-homme",
+  "engine": "blender",
+  "title": "البنية المجسمة للخصية",
+  "durationSeconds": 32.0,
+  "durationFrames": 960,
+  "entryFile": "scene.py",
+  "previewCommand": "blender --background --python output/fonction-reproductrice-homme/scenes/S04-3d/scene.py -- --output output/fonction-reproductrice-homme/scenes/S04-3d/preview.mp4 --frames 0-60",
+  "renderCommand": "Blender render",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell"
+  ],
+  "status": "final",
+  "notes": "Blender build_testis scene | Integrated into final video 238s | Rendered",
+  "engineSpecific": {
+    "scriptFile": "scene.py"
+  }
+}

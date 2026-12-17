@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "structure-cellule",
+  "engine": "remotion",
+  "title": "المكونات المشتركة للخلية",
+  "durationSeconds": 6.5,
+  "durationFrames": 195,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/structure-cellule/S02_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx S02-concept ../../output/structure-cellule/previews/S02.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx S02-concept ../../output/structure-cellule/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "DiagramLabel"
+  ],
+  "status": "final",
+  "notes": "تخطيط تشريحي بتسميات وأسهم — مصفوفة المحركات توجّه Remotion مع SmartArrow وDiagramLabel الجاهزين في مكتبة v2",
+  "engineSpecific": {
+    "compositionId": "S02-concept"
+  }
+}

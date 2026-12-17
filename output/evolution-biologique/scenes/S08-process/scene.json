@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Complexification — déduction",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S08_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s08-process ../../output/evolution-biologique/scenes/S08-process/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s08-process ../../output/evolution-biologique/scenes/S08-process/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "KineticTitle",
+    "NodeFlow",
+    "TracePath",
+    "MicroCamera",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S08 complexification déduction (6,0 s, fr, LTR) : KineticTitle titre, NodeFlow 3 stations numérotées (onsets vocaux), TracePath flèche complexification, MicroCamera push-in ≤ 110 % sur mammifère. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "31442de1638a8241",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s08-process"
+  }
+}

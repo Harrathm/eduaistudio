@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "remotion",
+  "title": "Outro : EndCard",
+  "durationSeconds": 23.0,
+  "durationFrames": 690,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/les-fondations-du-machine-learning/S13_outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S13-outro ../../output/les-fondations-du-machine-learning/render/scenes/S13.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S13-outro ../../output/les-fondations-du-machine-learning/render/scenes/S13.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [
+    "graduation-cap"
+  ],
+  "componentsUsed": [
+    "EndCard"
+  ],
+  "status": "previewed",
+  "notes": "Outro standard de chaîne — Remotion EndCard avec abonnement et teasing du module suivant (sans année ni numéro inventés)",
+  "inputHash": "be06327bb1720a55",
+  "engineSpecific": {
+    "compositionId": "S13-outro"
+  }
+}

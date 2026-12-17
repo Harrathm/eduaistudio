@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Accroche — ancêtre commun",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S02_hook.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s02-hook ../../output/evolution-biologique/scenes/S02-hook/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s02-hook ../../output/evolution-biologique/scenes/S02-hook/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "BadgePanel",
+    "KineticTitle",
+    "Characters",
+    "ChatBubbles",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S02 hook ancêtre commun (6,0 s, fr, LTR) : BadgePanel « Programme Officiel Tunisien », KineticTitle question cascade, Characters (duo enseignante-élève) cluster latéral, ChatBubbles réponse tuteur IA, chiffre clé 3 espèces. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade. Aucun halo ni pulsation.",
+  "inputHash": "39d7f2f2d1eee64b",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s02-hook"
+  }
+}

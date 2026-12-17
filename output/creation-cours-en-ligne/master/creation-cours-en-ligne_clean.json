@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/mastering.schema.json",
+  "lessonSlug": "creation-cours-en-ligne",
+  "profile": "clean",
+  "profileDescription": "نسخة نظيفة: صوت التعليق فقط دون موسيقى — للتدريس الصفي والمراجعة",
+  "audioMaster": "master\\audio-master.wav",
+  "loudnessTargetLufs": -16,
+  "outputs": [
+    {
+      "file": "master\\creation-cours-en-ligne_clean-1080p.mp4",
+      "resolution": "1920x1080",
+      "crf": 18
+    }
+  ],
+  "subtitles": {
+    "mode": "soft-srt",
+    "burn": false
+  },
+  "brandMusic": null,
+  "durationSeconds": 121.0,
+  "status": "mastered"
+}

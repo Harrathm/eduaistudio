@@ -1,0 +1,1 @@
+In this lesson you will define identity and access management, separate authentication from authorization, and compare MFA, RBAC, least privilege and single sign-on. You will see how one login opens many services, and why least privilege protects accounts. You will see how access reviews catch privilege creep early.

@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Principe — ancêtre plus éloigné",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S13_process4.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s13-process4 ../../output/evolution-biologique/scenes/S13-process4/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s13-process4 ../../output/evolution-biologique/scenes/S13-process4/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "KineticTitle",
+    "TracePath",
+    "MicroCamera",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S13 principe ancêtre plus éloigné (6,0 s, fr, LTR) : KineticTitle mot à mot avec stagger 6, TracePath allonge l'axe temporel avec pastille Orange sur 'ancêtre', MicroCamera zoom ≤ 110 % sur le mot 'éloigné'. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "22db5f90c20f8d74",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s13-process4"
+  }
+}

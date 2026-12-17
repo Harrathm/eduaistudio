@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "la-meiose-capsule-fr",
+  "engine": "remotion",
+  "title": "Diversité et reproduction sexuée",
+  "durationSeconds": 11.5,
+  "durationFrames": 345,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-meiose-capsule-fr/S05-outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx meiose-S05-outro ../../output/la-meiose-capsule-fr/render/scenes/S05.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx meiose-S05-outro ../../output/la-meiose-capsule-fr/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "SummaryMap"
+  ],
+  "status": "final",
+  "notes": "Synthèse finale liant méiose, diversité génétique et reproduction — conclusion pédagogique de la capsule",
+  "engineSpecific": {
+    "compositionId": "meiose-S05-outro"
+  }
+}

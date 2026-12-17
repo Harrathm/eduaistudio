@@ -1,0 +1,33 @@
+{
+  "name": "eduai-motion-2d",
+  "version": "2.9.0",
+  "private": true,
+  "description": "2D Motion Engine — مكتبة عناصر EDUAI Motion Studio (Remotion)",
+  "scripts": {
+    "assets:sync": "node sync-assets.js",
+    "predev": "node sync-assets.js",
+    "dev": "remotion studio",
+    "prerender": "node sync-assets.js",
+    "prestill": "node sync-assets.js",
+    "render": "remotion render",
+    "still": "remotion still",
+    "render:demo": "node sync-assets.js && remotion render src/index.tsx EduaiDemo out/eduai-demo.mp4 --crf=18",
+    "render:stories": "node sync-assets.js && remotion render src/index.tsx EduaiStories out/eduai-stories.mp4 --crf=20",
+    "still:demo": "node sync-assets.js && remotion still src/index.tsx EduaiDemo out/eduai-demo-frame.jpg --frame=45",
+    "lint": "node scripts/eduai-verify.mjs",
+    "typecheck": "tsc --noEmit",
+    "verify": "node scripts/eduai-verify.mjs && tsc --noEmit",
+    "docs": "node scripts/gen-components-doc.mjs",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.240",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.240"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}

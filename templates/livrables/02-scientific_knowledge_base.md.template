@@ -1,0 +1,54 @@
+# Scientific Knowledge Base — {slug}
+
+> Produit par : Scientific Expert (Étape 2 du workflow 14 étapes)
+> Date : {date}
+> Slug : {slug}
+> Langue : {langue}
+
+## 1. Faits scientifiques validés
+
+Chaque fait est relié à une source identifiable. Aucun fait sans source n'est accepté.
+
+| ID | Valeur | Unité | Formulation ({langue}) | Source | Confiance |
+|----|--------|-------|------------------------|--------|-----------|
+| F01 | {valeur_1} | {unite_1} | {statement_1} | {source_1} | high |
+| F02 | {valeur_2} | {unite_2} | {statement_2} | {source_2} | high |
+| F03 | {valeur_3} | {unite_3} | {statement_3} | {source_3} | medium |
+
+## 2. Relations de cause à effet
+
+| Cause | Effet | Explication | Scène(s) concernée(s) |
+|-------|-------|-------------|----------------------|
+| {cause_1} | {effet_1} | {explication} | Sxx, Syy |
+| {cause_2} | {effet_2} | {explication} | Sxx, Syy |
+
+## 3. Terminologie validée
+
+| Terme ({langue}) | Terme (FR) | Terme (AR) | Définition | Première apparition (scène) |
+|------------------|------------|------------|------------|----------------------------|
+| {terme_1} | {terme_fr_1} | {terme_ar_1} | {definition_1} | Sxx |
+| {terme_2} | {terme_fr_2} | {terme_ar_2} | {definition_2} | Sxx |
+
+## 4. Contradictions potentielles détectées
+
+| Contradiction | Résolution | Scène(s) |
+|---------------|------------|----------|
+| {contradiction_1} | {resolution_1} | Sxx |
+| {contradiction_2} | {resolution_2} | Sxx |
+
+## 5. Connaissance établie vs hypothèse vs modèle
+
+| Affirmation | Statut | Justification | Source |
+|-------------|--------|---------------|--------|
+| {affirmation_1} | connaissance établie | {justification} | {source} |
+| {affirmation_2} | modèle explicatif | {justification} | {source} |
+
+## 6. Décisions du Scientific Expert
+
+- Faits avec confiance « low » : {faits_low} (nécessitent validation utilisateur)
+- Simplifications refusées : {simplifications_refusees}
+- Points de vigilance scientifique : {points_vigilance}
+
+---
+*Généré par : Scientific Expert — EDUAI Motion Studio v3.9*
+*Statut : {statut}*

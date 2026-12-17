@@ -1,0 +1,564 @@
+{
+  "chapter": "t4-c1-tissu-nerveux",
+  "count": 31,
+  "images": [
+    {
+      "id": "p161-0696-schema",
+      "file": "images/p161-0696-schema.jpg",
+      "page": 161,
+      "pages": [
+        161
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Système nerveux humain (vue d'ensemble)",
+        "ar": "الجهاز العصبي البشري (نظرة عامة)"
+      },
+      "size": [
+        415,
+        662
+      ]
+    },
+    {
+      "id": "p161-0691-photo",
+      "file": "images/p161-0691-photo.jpg",
+      "page": 161,
+      "pages": [
+        161
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Fossil d'Archaeopteryx",
+        "ar": "حفريات أركيوبتركس"
+      },
+      "size": [
+        283,
+        424
+      ]
+    },
+    {
+      "id": "p162-0700-schema",
+      "file": "images/p162-0700-schema.jpg",
+      "page": 162,
+      "pages": [
+        162
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Anatomie du cerveau humain",
+        "ar": "تشريح الدماغ البشري"
+      },
+      "size": [
+        501,
+        308
+      ]
+    },
+    {
+      "id": "p162-0701-schema",
+      "file": "images/p162-0701-schema.jpg",
+      "page": 162,
+      "pages": [
+        162
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Section de la moelle épinière et vertèbre",
+        "ar": "مقطع النخاع الشوكي والفقرة"
+      },
+      "size": [
+        515,
+        363
+      ]
+    },
+    {
+      "id": "p164-0708-schema",
+      "file": "images/p164-0708-schema.jpg",
+      "page": 164,
+      "pages": [
+        164
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Système nerveux humain en vue antérieure",
+        "ar": "الجهاز العصبي البشري من الأمام"
+      },
+      "size": [
+        396,
+        471
+      ]
+    },
+    {
+      "id": "p164-0710-schema",
+      "file": "images/p164-0710-schema.jpg",
+      "page": 164,
+      "pages": [
+        164
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Système nerveux central, encéphale et moelle épinière",
+        "ar": "الجهاز العصبي المركزي، الدماغ والنخاع الشوكي"
+      },
+      "size": [
+        149,
+        487
+      ]
+    },
+    {
+      "id": "p164-0709-photo",
+      "file": "images/p164-0709-photo.jpg",
+      "page": 164,
+      "pages": [
+        164
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Dissection ventrale du système nerveux d'un mammifère",
+        "ar": "تشريح للجهاز العصبي الثديي من البطن"
+      },
+      "size": [
+        231,
+        484
+      ]
+    },
+    {
+      "id": "p164-0711-photo",
+      "file": "images/p164-0711-photo.jpg",
+      "page": 164,
+      "pages": [
+        164
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Coupe frontale du cerveau humain",
+        "ar": "مقطع عرضي للدماغ البشري"
+      },
+      "size": [
+        297,
+        237
+      ]
+    },
+    {
+      "id": "p164-0712-photo",
+      "file": "images/p164-0712-photo.jpg",
+      "page": 164,
+      "pages": [
+        164
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Coupe transversale de la moelle épinière",
+        "ar": "مقطع عرضي للنخاع الشوكي"
+      },
+      "size": [
+        350,
+        232
+      ]
+    },
+    {
+      "id": "p165-0716-micrographie",
+      "file": "images/p165-0716-micrographie.jpg",
+      "page": 165,
+      "pages": [
+        165
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Neurones colorés observés au microscope",
+        "ar": "عصبونات ملونة ملاحظة بالمجهر"
+      },
+      "size": [
+        566,
+        326
+      ]
+    },
+    {
+      "id": "p166-0720-micrographie",
+      "file": "images/p166-0720-micrographie.jpg",
+      "page": 166,
+      "pages": [
+        166
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Coupes de fibres nerveuses avec myéline",
+        "ar": "مقاطع للييفات العصبية مع النخاعين"
+      },
+      "size": [
+        299,
+        158
+      ]
+    },
+    {
+      "id": "p166-0721-micrographie",
+      "file": "images/p166-0721-micrographie.jpg",
+      "page": 166,
+      "pages": [
+        166
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Neurone moteur coloré, corps cellulaire et dendrites",
+        "ar": "عصبون حركي ملون، جسم خلوي وزوائد شجرية"
+      },
+      "size": [
+        407,
+        346
+      ]
+    },
+    {
+      "id": "p166-0722-micrographie",
+      "file": "images/p166-0722-micrographie.jpg",
+      "page": 166,
+      "pages": [
+        166
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Corps cellulaire d'un neurone observé au microscope",
+        "ar": "جسم خلوي لعصبون مرصود بالمجهر"
+      },
+      "size": [
+        457,
+        346
+      ]
+    },
+    {
+      "id": "p167-0727-schema",
+      "file": "images/p167-0727-schema.jpg",
+      "page": 167,
+      "pages": [
+        167
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure d'une fibre nerveuse myélinisée",
+        "ar": "بنية ييفة عصبية مائلة"
+      },
+      "size": [
+        441,
+        200
+      ]
+    },
+    {
+      "id": "p167-0729-schema",
+      "file": "images/p167-0729-schema.jpg",
+      "page": 167,
+      "pages": [
+        167
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma du corps cellulaire d'un neurone",
+        "ar": "مخطط لجسم خلوي لعصبون"
+      },
+      "size": [
+        252,
+        254
+      ]
+    },
+    {
+      "id": "p167-0742-schema",
+      "file": "images/p167-0742-schema.jpg",
+      "page": 167,
+      "pages": [
+        167
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma d'un neurone avec dendrites et axone",
+        "ar": "مخطط لعصبون مع زوائد شجرية ومحور عصبي"
+      },
+      "size": [
+        270,
+        359
+      ]
+    },
+    {
+      "id": "p167-0726-micrographie",
+      "file": "images/p167-0726-micrographie.jpg",
+      "page": 167,
+      "pages": [
+        167
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Fibres nerveuses myélinisées en microscopie électronique",
+        "ar": "الييفات العصبية المائلة بالمجهر الإلكتروني"
+      },
+      "size": [
+        375,
+        262
+      ]
+    },
+    {
+      "id": "p167-0728-micrographie",
+      "file": "images/p167-0728-micrographie.jpg",
+      "page": 167,
+      "pages": [
+        167
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Coupes de nerf, faisceaux de fibres nerveuses",
+        "ar": "مقاطع عصبية، حزم من الييفات العصبية"
+      },
+      "size": [
+        374,
+        254
+      ]
+    },
+    {
+      "id": "p167-0735-micrographie",
+      "file": "images/p167-0735-micrographie.jpg",
+      "page": 167,
+      "pages": [
+        167
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Neurones et cellules gliales colorées",
+        "ar": "عصون وخلايا دبقية ملونة"
+      },
+      "size": [
+        292,
+        207
+      ]
+    },
+    {
+      "id": "p167-0730-photo",
+      "file": "images/p167-0730-photo.jpg",
+      "page": 167,
+      "pages": [
+        167
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Fibres nerveuses myélinisées en microscopie électronique",
+        "ar": "الييفات العصبية المائلة بالمجهر الإلكتروني"
+      },
+      "size": [
+        327,
+        255
+      ]
+    },
+    {
+      "id": "p167-0731-photo",
+      "file": "images/p167-0731-photo.jpg",
+      "page": 167,
+      "pages": [
+        167
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Reconstitution 3D d'un nerf et ses fibres",
+        "ar": "إعادة بناء ثلاثية الأبعاد لعصبون و الييفاته"
+      },
+      "size": [
+        266,
+        255
+      ]
+    },
+    {
+      "id": "p168-0736-schema",
+      "file": "images/p168-0736-schema.jpg",
+      "page": 168,
+      "pages": [
+        168
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Régénération d'un neurone sectionné",
+        "ar": "تجدد عصبون مقطوع"
+      },
+      "size": [
+        410,
+        269
+      ]
+    },
+    {
+      "id": "p168-0737-schema",
+      "file": "images/p168-0737-schema.jpg",
+      "page": 168,
+      "pages": [
+        168
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Étapes de la régénération nerveuse après section",
+        "ar": "مراحل تجدد العصب بعد القطع"
+      },
+      "size": [
+        302,
+        208
+      ]
+    },
+    {
+      "id": "p168-0738-schema",
+      "file": "images/p168-0738-schema.jpg",
+      "page": 168,
+      "pages": [
+        168
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "schéma du réflexe myotatique et ses phénomènes",
+        "ar": "مخطط للمنعكس العضلي و ظواهره"
+      },
+      "size": [
+        447,
+        224
+      ]
+    },
+    {
+      "id": "p169-0743-schema",
+      "file": "images/p169-0743-schema.jpg",
+      "page": 169,
+      "pages": [
+        169
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "contacts entre neurones, synapses numérotées",
+        "ar": "اتصالات بين عصون، مشابك عصبية مرقمة"
+      },
+      "size": [
+        640,
+        465
+      ]
+    },
+    {
+      "id": "p169-0744-micrographie",
+      "file": "images/p169-0744-micrographie.jpg",
+      "page": 169,
+      "pages": [
+        169
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "micrographie de neurones en fluorescence",
+        "ar": "صورة مجهرية لعصون بالفلورة"
+      },
+      "size": [
+        357,
+        225
+      ]
+    },
+    {
+      "id": "p170-0748-schema",
+      "file": "images/p170-0748-schema.jpg",
+      "page": 170,
+      "pages": [
+        170
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "système nerveux autonome et organes cibles",
+        "ar": "الجهاز العصبي اللاإرادي وأعضاء المستهدف"
+      },
+      "size": [
+        320,
+        498
+      ]
+    },
+    {
+      "id": "p171-0752-schema",
+      "file": "images/p171-0752-schema.jpg",
+      "page": 171,
+      "pages": [
+        171
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "structure d'un neurone avec gaine de myéline",
+        "ar": "بنية عصبون مع غمد نخاعين"
+      },
+      "size": [
+        829,
+        318
+      ]
+    },
+    {
+      "id": "p171-0753-schema",
+      "file": "images/p171-0753-schema.jpg",
+      "page": 171,
+      "pages": [
+        171
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "divers types de neurones",
+        "ar": "أنواع متعددة من العصون"
+      },
+      "size": [
+        430,
+        349
+      ]
+    },
+    {
+      "id": "p172-0757-schema",
+      "file": "images/p172-0757-schema.jpg",
+      "page": 172,
+      "pages": [
+        172
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "contacts synaptiques sur corps cellulaire d'un neurone",
+        "ar": "اتصالات مشبكية على جسم خلوي لعصبون"
+      },
+      "size": [
+        290,
+        229
+      ]
+    },
+    {
+      "id": "p172-0758-schema",
+      "file": "images/p172-0758-schema.jpg",
+      "page": 172,
+      "pages": [
+        172
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "section de moelle épinière et arc réflexe",
+        "ar": "مقطن النخاع الشوكي ومنعكس قوسي"
+      },
+      "size": [
+        491,
+        246
+      ]
+    }
+  ]
+}

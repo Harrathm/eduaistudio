@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S14",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "engine": "remotion",
+  "title": "Pénis et scrotum en coupe",
+  "durationSeconds": 22.5,
+  "durationFrames": 675,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/appareil-reproducteur-homme/S14_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s14-diagram ../../output/appareil-reproducteur-homme/scenes/S14-diagram5/preview.mp4 --frames=0-90 --scale=0.5 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s14-diagram ../../output/appareil-reproducteur-homme/render/scenes/S14.mp4 --codec=h264 --crf=18 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "output": "render/scenes/S14.mp4",
+  "assetsUsed": [
+    "testis"
+  ],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SceneShell",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Coupe transversale étiquetée de deux organes fixes : Remotion (DiagramLabel), la 3D n'ajouterait qu'un coût.",
+  "inputHash": "f3bbdac2d2a65ee8",
+  "engineSpecific": {
+    "compositionId": "appareil-reproducteur-homme-s14-diagram"
+  }
+}

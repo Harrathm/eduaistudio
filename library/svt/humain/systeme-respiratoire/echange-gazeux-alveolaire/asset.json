@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-respiration-alveole",
+  "title": {
+    "fr": "Échanges gazeux alvéolo-capillaires — diffusion O2 / CO2",
+    "ar": "التبادلات الغازية بين الحويصلة والشعرة — انتشار O2 وCO2"
+  },
+  "domain": "svt",
+  "chapter": "respiration",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "3eme-sciences-experimentales",
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT (Tunisie) — Respiration : échanges alvéolo-capillaires",
+  "tags": [
+    "alveole",
+    "capillaire",
+    "diffusion",
+    "o2",
+    "co2",
+    "hematie"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/phenomena.py",
+    "function": "build_alveolus_exchange",
+    "params": {
+      "particle_count": 5,
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "echange-gazeux-alveolaire.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "echanges-gazeux",
+      "roles": [
+        "acteur principal : le passage à travers la paroi alvéolaire"
+      ]
+    },
+    {
+      "video": "respiration",
+      "roles": [
+        "structure du système respiratoire en aval"
+      ]
+    },
+    {
+      "video": "transport-des-gaz",
+      "roles": [
+        "hématies aplaties dans le capillaire"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, §22.4 Gas Exchange",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "respiration",
+    "harvested": "2026-12-01"
+  },
+  "notes": "جسيمات O2 سماوية تعبر نحو الدم وCO2 كهرمانية عكساً + animate_exchange(t) لعبور دوري متواصل بطور مزاح لكل جسيم."
+}

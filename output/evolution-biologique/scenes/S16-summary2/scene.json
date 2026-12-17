@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S16",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Synthèse — points clés (2)",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S16_summary2.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s16-summary2 ../../output/evolution-biologique/scenes/S16-summary2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s16-summary2 ../../output/evolution-biologique/scenes/S16-summary2/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S16.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "ChipRow",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S16 synthèse points clés 2/2 (6,0 s, fr, LTR) : ChipRow 3 puces avec staggered 6 images. Étiquettes embryons/molécules/parenté. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "301f07705f725b37",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s16-summary2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "engine": "remotion",
+  "title": "Carte des objectifs",
+  "durationSeconds": 15.0,
+  "durationFrames": 450,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/appareil-reproducteur-homme/S03_objectives.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s03-objectives ../../output/appareil-reproducteur-homme/scenes/S03-objectives/preview.mp4 --frames=0-90 --scale=0.5 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s03-objectives ../../output/appareil-reproducteur-homme/render/scenes/S03.mp4 --codec=h264 --crf=18 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [
+    "testis"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "Icon",
+    "SceneShell",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Carte d'objectifs : liste typographique animée, aucune mécanique spatiale — Remotion.",
+  "inputHash": "12ff7d8da4d264b8",
+  "engineSpecific": {
+    "compositionId": "appareil-reproducteur-homme-s03-objectives"
+  }
+}

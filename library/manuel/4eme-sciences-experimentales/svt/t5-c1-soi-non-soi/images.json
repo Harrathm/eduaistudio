@@ -1,0 +1,658 @@
+{
+  "chapter": "t5-c1-soi-non-soi",
+  "count": 36,
+  "images": [
+    {
+      "id": "p264-1153-photo",
+      "file": "images/p264-1153-photo.jpg",
+      "page": 264,
+      "pages": [
+        264
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Tableau historique, vaccination contre la rage",
+        "ar": "لوحة تاريخية، التلقيح ضد السعار"
+      },
+      "size": [
+        330,
+        328
+      ]
+    },
+    {
+      "id": "p264-1154-photo",
+      "file": "images/p264-1154-photo.jpg",
+      "page": 264,
+      "pages": [
+        264
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Louis Pasteur expérimentant dans son laboratoire",
+        "ar": "لويس باستير يجرّب في مختبره"
+      },
+      "size": [
+        396,
+        328
+      ]
+    },
+    {
+      "id": "p264-1155-photo",
+      "file": "images/p264-1155-photo.jpg",
+      "page": 264,
+      "pages": [
+        264
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Rougeole : éruption cutanée sur le cou",
+        "ar": "الحصبة: طفح جلدي على الرقبة"
+      },
+      "size": [
+        250,
+        279
+      ]
+    },
+    {
+      "id": "p264-1156-photo",
+      "file": "images/p264-1156-photo.jpg",
+      "page": 264,
+      "pages": [
+        264
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Homme malade, symptômes respiratoires visibles",
+        "ar": "مريض، أعراض تنفسية مرئية"
+      },
+      "size": [
+        264,
+        281
+      ]
+    },
+    {
+      "id": "p266-1163-photo",
+      "file": "images/p266-1163-photo.jpg",
+      "page": 266,
+      "pages": [
+        266
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Lésion cutanée vaccinale avec ombilication centrale",
+        "ar": "إصابة جلدية من التلقيح مع سرة مركزية"
+      },
+      "size": [
+        461,
+        279
+      ]
+    },
+    {
+      "id": "p266-1164-photo",
+      "file": "images/p266-1164-photo.jpg",
+      "page": 266,
+      "pages": [
+        266
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Lésion cutanée noire, anthrax ou tumeur",
+        "ar": "إصابة جلدية سوداء،炭疽 أو ورم"
+      },
+      "size": [
+        450,
+        260
+      ]
+    },
+    {
+      "id": "p267-1168-photo",
+      "file": "images/p267-1168-photo.jpg",
+      "page": 267,
+      "pages": [
+        267
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Poche de sang groupe B+ pour transfusion",
+        "ar": "كيس دم من فصيلة B+ لنقل الدم"
+      },
+      "size": [
+        161,
+        259
+      ]
+    },
+    {
+      "id": "p267-1169-photo",
+      "file": "images/p267-1169-photo.jpg",
+      "page": 267,
+      "pages": [
+        267
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Patient sous monitoring dans unité de soins",
+        "ar": "مريض تحت المراقبة في وحدة العناية"
+      },
+      "size": [
+        333,
+        295
+      ]
+    },
+    {
+      "id": "p268-1173-schema",
+      "file": "images/p268-1173-schema.jpg",
+      "page": 268,
+      "pages": [
+        268
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Silhouette humaine avec flèches désignant organes cibles",
+        "ar": "شكل بشري مع أسهم تشير إلى أعضاء مستهدفة"
+      },
+      "size": [
+        303,
+        252
+      ]
+    },
+    {
+      "id": "p268-1175-micrographie",
+      "file": "images/p268-1175-micrographie.jpg",
+      "page": 268,
+      "pages": [
+        268
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Macrophage en microscopie électronique (MEB)",
+        "ar": "بلعمي في مجهر إلكتروني (MEB)"
+      },
+      "size": [
+        335,
+        262
+      ]
+    },
+    {
+      "id": "p268-1174-photo",
+      "file": "images/p268-1174-photo.jpg",
+      "page": 268,
+      "pages": [
+        268
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Pustule vaccinale sur doigt",
+        "ar": "بثرة تلقيمية على الإصبع"
+      },
+      "size": [
+        395,
+        238
+      ]
+    },
+    {
+      "id": "p269-1181-schema",
+      "file": "images/p269-1181-schema.jpg",
+      "page": 269,
+      "pages": [
+        269
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Agglutination des globules rouges : testcroix et test positif",
+        "ar": "تجمّع الكريات الحمراء: اختبار الصليب واختبار موجب"
+      },
+      "size": [
+        439,
+        235
+      ]
+    },
+    {
+      "id": "p269-1182-schema",
+      "file": "images/p269-1182-schema.jpg",
+      "page": 269,
+      "pages": [
+        269
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Expérience de mélange sangs et résultats d'agglutination",
+        "ar": "تجربة خلط الدم ونتائج التجمّع"
+      },
+      "size": [
+        477,
+        351
+      ]
+    },
+    {
+      "id": "p269-1179-micrographie",
+      "file": "images/p269-1179-micrographie.jpg",
+      "page": 269,
+      "pages": [
+        269
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Globules rouges agglutinés et non agglutinés",
+        "ar": "الكريات الحمراء المتجمّمة وغير المتجمّمة"
+      },
+      "size": [
+        484,
+        207
+      ]
+    },
+    {
+      "id": "p269-1180-micrographie",
+      "file": "images/p269-1180-micrographie.jpg",
+      "page": 269,
+      "pages": [
+        269
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellules sanguines colorées au microscope",
+        "ar": "خلايا دموية ملونة بالمجهر"
+      },
+      "size": [
+        211,
+        196
+      ]
+    },
+    {
+      "id": "p270-1187-schema",
+      "file": "images/p270-1187-schema.jpg",
+      "page": 270,
+      "pages": [
+        270
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Synthèse d'anticorps par lymphocyte B",
+        "ar": "تركيب الأجسام المضادة بواسطة لمفاويات B"
+      },
+      "size": [
+        453,
+        224
+      ]
+    },
+    {
+      "id": "p271-1191-schema",
+      "file": "images/p271-1191-schema.jpg",
+      "page": 271,
+      "pages": [
+        271
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Globule rouge avec antigènes de groupe sanguin",
+        "ar": "كريات حمراء مع مستضدات فصيلة دم"
+      },
+      "size": [
+        137,
+        136
+      ]
+    },
+    {
+      "id": "p271-1618-schema",
+      "file": "images/p271-1618-schema.jpg",
+      "page": 271,
+      "pages": [
+        271,
+        277
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Symbole de groupe sanguin A et B (codominance)",
+        "ar": "رمز فصيلة الدم (أ) و (ب) (السيادة المشتركة)"
+      },
+      "size": [
+        63,
+        30
+      ]
+    },
+    {
+      "id": "p271-1619-schema",
+      "file": "images/p271-1619-schema.jpg",
+      "page": 271,
+      "pages": [
+        271,
+        277
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Symbole de groupe sanguin AB",
+        "ar": "رمز فصيلة الدم (أ ب)"
+      },
+      "size": [
+        76,
+        40
+      ]
+    },
+    {
+      "id": "p271-1620-schema",
+      "file": "images/p271-1620-schema.jpg",
+      "page": 271,
+      "pages": [
+        271,
+        277
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Globule rouge porteur d'antigènes A",
+        "ar": "كريات حمراء حاملة لمستضدات (أ)"
+      },
+      "size": [
+        155,
+        156
+      ]
+    },
+    {
+      "id": "p271-1621-schema",
+      "file": "images/p271-1621-schema.jpg",
+      "page": 271,
+      "pages": [
+        271,
+        277
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Globule rouge porteur d'antigènes B",
+        "ar": "كريات حمراء حاملة لمستضدات (ب)"
+      },
+      "size": [
+        162,
+        171
+      ]
+    },
+    {
+      "id": "p272-1195-schema",
+      "file": "images/p272-1195-schema.jpg",
+      "page": 272,
+      "pages": [
+        272
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de la circulation sanguine fœtale et maternité",
+        "ar": "مخطط الدورة الدمية الجنينية والولادة"
+      },
+      "size": [
+        594,
+        555
+      ]
+    },
+    {
+      "id": "p272-1201-schema",
+      "file": "images/p272-1201-schema.jpg",
+      "page": 272,
+      "pages": [
+        272
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Greffe de peau entre lapins, expérience de rejet",
+        "ar": "زرع جلد بين أرانب، تجربة الرفض"
+      },
+      "size": [
+        202,
+        97
+      ]
+    },
+    {
+      "id": "p272-1202-schema",
+      "file": "images/p272-1202-schema.jpg",
+      "page": 272,
+      "pages": [
+        272
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Greffe de tumeur entre souris, rejet initial",
+        "ar": "زرع ورم بين فئران، رفض أولي"
+      },
+      "size": [
+        315,
+        92
+      ]
+    },
+    {
+      "id": "p272-1203-schema",
+      "file": "images/p272-1203-schema.jpg",
+      "page": 272,
+      "pages": [
+        272
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Greffe de tumeur entre souris congéniques",
+        "ar": "زرع ورم بين فئرات متشابهة وراثيا"
+      },
+      "size": [
+        309,
+        82
+      ]
+    },
+    {
+      "id": "p272-1204-schema",
+      "file": "images/p272-1204-schema.jpg",
+      "page": 272,
+      "pages": [
+        272
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Greffe de tumeur entre souris de même souche",
+        "ar": "زرع ورم بين فئرات من نفس السلالة"
+      },
+      "size": [
+        316,
+        82
+      ]
+    },
+    {
+      "id": "p272-1205-schema",
+      "file": "images/p272-1205-schema.jpg",
+      "page": 272,
+      "pages": [
+        272
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Greffe de tumeur acceptée entre souris identiques",
+        "ar": "زرع ورض مقبول بين فئرات متماثلة"
+      },
+      "size": [
+        302,
+        97
+      ]
+    },
+    {
+      "id": "p272-1196-photo",
+      "file": "images/p272-1196-photo.jpg",
+      "page": 272,
+      "pages": [
+        272
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Nouveau-né avec ictère, jaunisse cutanée visible",
+        "ar": "رضيع مع اليرقان، يرقان الجلد مرئي"
+      },
+      "size": [
+        319,
+        475
+      ]
+    },
+    {
+      "id": "p273-1200-graphique",
+      "file": "images/p273-1200-graphique.jpg",
+      "page": 273,
+      "pages": [
+        273
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbe de rejet de greffe après transplantation",
+        "ar": "منحني رفض الزرع بعد الزرع"
+      },
+      "size": [
+        509,
+        323
+      ]
+    },
+    {
+      "id": "p275-1212-schema",
+      "file": "images/p275-1212-schema.jpg",
+      "page": 275,
+      "pages": [
+        275
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure du gène des immunoglobulines, segments",
+        "ar": "هيكل جène الأجسام المناعية، أجزاء"
+      },
+      "size": [
+        517,
+        329
+      ]
+    },
+    {
+      "id": "p275-1213-schema",
+      "file": "images/p275-1213-schema.jpg",
+      "page": 275,
+      "pages": [
+        275
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Récepteur membranaire des lymphocytes B, structure",
+        "ar": "مستقبل غشائي لللمفاويات B، هيكله"
+      },
+      "size": [
+        424,
+        273
+      ]
+    },
+    {
+      "id": "p275-1214-schema",
+      "file": "images/p275-1214-schema.jpg",
+      "page": 275,
+      "pages": [
+        275
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Fragment isolé de récepteur membranaire",
+        "ar": "قطعة معزولة من المستقبل الغشائي"
+      },
+      "size": [
+        257,
+        117
+      ]
+    },
+    {
+      "id": "p275-1215-schema",
+      "file": "images/p275-1215-schema.jpg",
+      "page": 275,
+      "pages": [
+        275
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Fragment isolé de récepteur membranaire",
+        "ar": "قطعة معزولة من المستقبل الغشائي"
+      },
+      "size": [
+        152,
+        112
+      ]
+    },
+    {
+      "id": "p276-1219-schema",
+      "file": "images/p276-1219-schema.jpg",
+      "page": 276,
+      "pages": [
+        276
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Phagocytose et présentation de l'antigène",
+        "ar": "البلعمة وعرض المستضد"
+      },
+      "size": [
+        919,
+        621
+      ]
+    },
+    {
+      "id": "p277-1223-schema",
+      "file": "images/p277-1223-schema.jpg",
+      "page": 277,
+      "pages": [
+        277
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Lymphocyte avec récepteurs membranaires colorés",
+        "ar": "لمفاويات بمستقبلات غشائية ملونة"
+      },
+      "size": [
+        174,
+        171
+      ]
+    },
+    {
+      "id": "p277-1224-schema",
+      "file": "images/p277-1224-schema.jpg",
+      "page": 277,
+      "pages": [
+        277
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Lymphocyte sans récepteurs spécifiques visibles",
+        "ar": "لمفاويات بلا مستقبلات محددة ظاهرة"
+      },
+      "size": [
+        150,
+        150
+      ]
+    }
+  ]
+}

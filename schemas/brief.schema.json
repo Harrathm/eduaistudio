@@ -1,0 +1,99 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EDUAI Project Brief",
+  "description": "Mémoire de projet compacte générée par scripts/plan_brief.py (v3.6) — digest déterministe destiné aux agents LLM à la place des fichiers de config complets.",
+  "type": "object",
+  "required": ["kind", "version", "slug", "language", "format", "motion", "brand"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "kind": { "const": "eduai-project-brief" },
+    "version": { "const": 1 },
+    "generatedAt": { "type": "string", "format": "date" },
+    "slug": { "type": "string" },
+    "stale": { "type": "boolean", "description": "true si régénéré après modification du storyboard — les agents doivent le régénérer avant usage." },
+    "storyboardHash": { "type": ["string", "null"] },
+    "language": {
+      "type": "object",
+      "required": ["key", "direction", "wpm"],
+      "properties": {
+        "key": { "enum": ["ar", "fr", "en"] },
+        "direction": { "enum": ["rtl", "ltr"] },
+        "voiceTag": { "type": ["string", "null"] },
+        "wpm": { "type": "number" }
+      }
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "totalDuration": { "type": ["number", "null"] },
+        "sceneBounds": { "type": "object" },
+        "voiceoverWords": { "type": "object" },
+        "quizScenes": { "type": ["number", "null"] },
+        "plans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "plan": { "type": ["integer", "null"] },
+              "sceneType": { "type": ["string", "null"] },
+              "window": { "type": ["object", "null"] },
+              "duration": { "type": ["object", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "motion": {
+      "type": "object",
+      "properties": {
+        "easingName": { "type": ["string", "null"] },
+        "staggerFrames": { "type": ["number", "null"] },
+        "zoomMax": { "type": ["number", "null"] },
+        "cutCadenceSeconds": { "type": ["number", "null"] },
+        "genericMaxFrames": { "type": ["number", "null"] }
+      }
+    },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "bgDeep": { "type": ["string", "null"] },
+        "bgSurface": { "type": ["string", "null"] },
+        "primary": { "type": ["string", "null"] },
+        "primarySoft": { "type": ["string", "null"] },
+        "textPrimary": { "type": ["string", "null"] },
+        "textSecondary": { "type": ["string", "null"] },
+        "typography": { "type": "object" }
+      }
+    },
+    "lessonReady": { "type": "boolean" },
+    "storyboardReady": { "type": "boolean" },
+    "sceneIndex": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "engine", "duration"],
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "type": "string" },
+          "engine": { "enum": ["remotion", "manim", "blender"] },
+          "plan": { "type": ["integer", "null"] },
+          "duration": { "type": "number" },
+          "words": { "type": "integer" },
+          "chapter": { "type": "string" },
+          "title": { "type": "string" }
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "properties": {
+        "scenes": { "type": "integer" },
+        "approved": { "type": "integer" },
+        "durationSeconds": { "type": ["number", "null"] },
+        "words": { "type": "integer" }
+      }
+    }
+  },
+  "additionalProperties": true
+}

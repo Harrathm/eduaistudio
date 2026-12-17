@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-ovaire-coupe",
+  "title": {
+    "fr": "Coupe d'ovaire — cortex, médulla et succession des stades folliculaires",
+    "ar": "مقطع مبيض — القشرة واللب وتعاقب الأطوار الجريبية"
+  },
+  "domain": "svt",
+  "chapter": "fonction-reproductrice-femme",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — fonction reproductrice femme",
+  "tags": [
+    "ovaire",
+    "folliculogenese",
+    "corps-jaune",
+    "cortex",
+    "medulla"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/reproduction.py",
+    "function": "build_ovary_section",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "ovaire-coupe.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "fonction-reproductrice-femme",
+      "roles": [
+        "activité 3 : la folliculogenèse — lecture des 5 stades du cortex"
+      ]
+    },
+    {
+      "video": "cycle-sexuel",
+      "roles": [
+        "position du follicule mûr au 14ème jour puis du corps jaune"
+      ]
+    },
+    {
+      "video": "menopause",
+      "roles": [
+        "épuisement du stock folliculaire — illustration"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, ch.27 The Reproductive System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "fonction-reproductrice-femme",
+    "harvested": "2026-12-02"
+  },
+  "notes": "الأطوار الخمسة مرتبة على القشرة بحجم متزايد — البييضات المتوهجة كهرمانياً داخل الأطوار المتأخرة. الجسم الأصفر يميّز ما بعد الإباضة. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 2 : La fonction reproductrice chez la femme، ص 28-33"
+}

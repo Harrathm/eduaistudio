@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-ganglion",
+  "title": {
+    "fr": "Ganglion lymphatique — capsule, cortex à follicules et médulla",
+    "ar": "العقدة اللمفية — المحفظة والقشرة بالجريبات والنخاع"
+  },
+  "domain": "svt",
+  "chapter": "reponse-immunitaire",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La réponse immunitaire",
+  "tags": [
+    "ganglion",
+    "follicule",
+    "medulla",
+    "vaisseaux-lymphatiques"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/immunity.py",
+    "function": "build_lymph_node",
+    "params": {
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "ganglion-lymphatique.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "reponse-immunitaire-specifique",
+      "roles": [
+        "lieu de rencontre antigène-lymphocytes"
+      ]
+    },
+    {
+      "video": "vaccination",
+      "roles": [
+        "où se construit le souvenir immunitaire"
+      ]
+    },
+    {
+      "video": "structure-systeme-immunitaire",
+      "roles": [
+        "acteur principal : anatomie fonctionnelle"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, §21.1 Anatomy of the Lymphatic and Immune Systems",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "reponse-immunitaire",
+    "harvested": "2026-12-01"
+  },
+  "notes": "أوعية واردة سماوية من المحيط ووعاء صادر من السرة (hilum) — الجريبات متوهجة زرقاء ثلجية حيث تنضج اللمفاويات B."
+}

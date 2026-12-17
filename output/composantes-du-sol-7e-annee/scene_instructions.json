@@ -1,0 +1,3180 @@
+{
+  "$schema": "schemas/scene_instructions.schema.json",
+  "lesson_slug": "composantes-du-sol-7e-annee",
+  "instructions": [
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S01",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يستدعي فهمَ التربة بوصفها مزيجًا لا مادة واحدة، ويطرح سؤال الدرس المركزي.",
+      "scientific_concepts": [
+        "حقيقة F01"
+      ],
+      "prerequisites": [],
+      "incoming_context": "",
+      "narration": {
+        "text": "انظر إلى حفنة التراب بين يديك. هل هي صخر مفتّت؟ في الحقيقة، التربة (Le sol) مزيج من عناصر متعددة. اكتشفها معنا!",
+        "essential_message": "يستدعي فهمَ التربة بوصفها مزيجًا لا مادة واحدة، ويطرح سؤال الدرس المركزي.",
+        "language": "ar",
+        "word_count": 21,
+        "estimated_duration": 11.0
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant AnimatedTitle du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "LeaderLabel",
+              "AnimatedTitle"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s01.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "انظر",
+              "start": 0.75,
+              "end": 1.224
+            },
+            {
+              "w": "إلى",
+              "start": 1.28,
+              "end": 1.636
+            },
+            {
+              "w": "حفنة",
+              "start": 1.692,
+              "end": 2.166
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S01"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "بداية الفيلم: لا انتقال وارد.",
+        "duration_seconds": 0.27,
+        "visual_continuity": ""
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S02 (بطاقة الأهداف): يهيّئ سؤال مفتوح: التربة ليست صخرًا واحدًا — ما عناصر المزيج؟",
+        "prepares_next_scene": "سؤال مفتوح: التربة ليست صخرًا واحدًا — ما عناصر المزيج؟",
+        "duration_seconds": 0.27,
+        "visual_continuity": "حفنة التربة المركزية وأسهم التسميات الفارغة تبقى مرجعًا بصريًا حتى S03."
+      },
+      "outgoing_context": "سؤال مفتوح: التربة ليست صخرًا واحدًا — ما عناصر المزيج؟",
+      "duration": 11.0,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S01",
+        "word_count": 21,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F01"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S02",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يعرض أهداف التعلم الأربعة قبل الشرح ليوجّه انتباه التلميذ.",
+      "scientific_concepts": [
+        "حقيقة F01",
+        "حقيقة F16"
+      ],
+      "prerequisites": [
+        "S01"
+      ],
+      "incoming_context": "سؤال الافتتاحية عن عناصر المزيج ينتظر جوابًا منهجيًا منظمًا.",
+      "narration": {
+        "text": "في نهاية هذا الدرس ستكون قادرا على تمييز مكونات التربة الخمسة، وشرح مصدر كل مكوّن، واستعمال الكاشف المناسب للكشف عنه، وتفسير سلوك الماء داخل التربة. وسنختم ببطاقة ملخص تجمع الكاشفات الستة والصيغتين معًا.",
+        "essential_message": "يعرض أهداف التعلم الأربعة قبل الشرح ليوجّه انتباه التلميذ.",
+        "language": "ar",
+        "word_count": 33,
+        "estimated_duration": 16.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant ChapterCard du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "ChapterCard"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s02.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "في",
+              "start": 0.75,
+              "end": 0.924
+            },
+            {
+              "w": "نهاية",
+              "start": 0.975,
+              "end": 1.41
+            },
+            {
+              "w": "هذا",
+              "start": 1.461,
+              "end": 1.722
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S02"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S01: سؤال الافتتاحية عن عناصر المزيج ينتظر جوابًا منهجيًا منظمًا.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "حفنة التربة في S01 تتلاشى؛ تبقى الخلفية الفاتحة والشعار."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S03 (التربة مزيج من عديد العناصر): يهيّئ أهداف الدرس الأربعة: المكونات الخمسة، المصادر، الكاشفات، سلوك الماء.",
+        "prepares_next_scene": "أهداف الدرس الأربعة: المكونات الخمسة، المصادر، الكاشفات، سلوك الماء.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "وعد الأهداف في S02 يهيّئ خريطة الدرس التي ستُملأ في S03."
+      },
+      "outgoing_context": "أهداف الدرس الأربعة: المكونات الخمسة، المصادر، الكاشفات، سلوك الماء.",
+      "duration": 16.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S02",
+        "word_count": 33,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F01",
+        "F16"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S03",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يقدّم التربة مزيجًا رباعي المكونات بمصادرها العامة.",
+      "scientific_concepts": [
+        "حقيقة F01"
+      ],
+      "prerequisites": [
+        "S02"
+      ],
+      "incoming_context": "أهداف الدرس الأربعة المعلنة في S02 بانتظار التنفيذ.",
+      "narration": {
+        "text": "التربة مزيج من عديد العناصر، وليست مادة واحدة بسيطة. تتكون من مواد معدنية صلبة، ومن مواد عضوية، ومن ماء وأملاح معدنية ذائبة، ومن هواء يتخلل المسام. كل عنصر منها له مصدر مختلف، وله كاشف عملي خاص به. في هذا الفصل سنمر على المكونات واحدا واحدا، ثم نتعلم كيف نكشف عن كل مكوّن بتجربة بسيطة. وانظر كيف تتداخل هذه العناصر في كل نقطة من التربة.",
+        "essential_message": "يقدّم التربة مزيجًا رباعي المكونات بمصادرها العامة.",
+        "language": "ar",
+        "word_count": 64,
+        "estimated_duration": 31.0
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "LeaderLabel"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s03.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "التربة",
+              "start": 0.75,
+              "end": 1.372
+            },
+            {
+              "w": "مزيج",
+              "start": 1.421,
+              "end": 1.835
+            },
+            {
+              "w": "من",
+              "start": 1.884,
+              "end": 2.091
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S03"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S02: أهداف الدرس الأربعة المعلنة في S02 بانتظار التنفيذ.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "خريطة فصل C1 وشريط التقدم مستمران من S02."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S04 (المواد المعدنية الصلبة: الرمل والطين): يهيّئ خريطة المكونات الأربعة بوصفها إطارًا عامًا قبل التفصيل.",
+        "prepares_next_scene": "خريطة المكونات الأربعة بوصفها إطارًا عامًا قبل التفصيل.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "المناطق الأربع الملونة في S03 تُفصَّل مكوّنًا مكوّنًا في S04-S11."
+      },
+      "outgoing_context": "خريطة المكونات الأربعة بوصفها إطارًا عامًا قبل التفصيل.",
+      "duration": 31.0,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S03",
+        "word_count": 64,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F01"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S04",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يميّز المواد المعدنية الصلبة (رمل/طين) ويصلها بتفتيت الصخرة الأم.",
+      "scientific_concepts": [
+        "حقيقة F02"
+      ],
+      "prerequisites": [
+        "S03"
+      ],
+      "incoming_context": "الإطار الرباعي العام للمكونات من S03؛ المطلوب الآن مصدر كل مكوّن.",
+      "narration": {
+        "text": "النوع الأول هو المواد المعدنية الصلبة، وهي ناتجة عن تفتيت الصخرة الأم عبر الزمن. من أهم أمثلتها الرمل (Le sable) والطين (L'argile). لاحظ أن كلا المادتين معدنيتان وصلبتان، لكنهما تختلفان في حجم الحبيبات وفي سلوكهما عند إضافة الماء إليهما. فكلاهما وليد تفتيت الصخرة الأم، لا وليد كائنات حية.",
+        "essential_message": "يميّز المواد المعدنية الصلبة (رمل/طين) ويصلها بتفتيت الصخرة الأم.",
+        "language": "ar",
+        "word_count": 48,
+        "estimated_duration": 23.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "LeaderLabel"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s04.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "النوع",
+              "start": 0.75,
+              "end": 1.228
+            },
+            {
+              "w": "الأول",
+              "start": 1.281,
+              "end": 1.759
+            },
+            {
+              "w": "هو",
+              "start": 1.812,
+              "end": 2.003
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S04"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S03: الإطار الرباعي العام للمكونات من S03؛ المطلوب الآن مصدر كل مكوّن.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "المنطقة المعدنية من مقطع S03 تكبر في S04؛ لون الحبيبات ثابت (#8F5610)."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S05 (الكشف عن الرمل والطين): يهيّئ الرمل والطين معدنيان صلبان مختلفا الحجم من الصخرة الأم.",
+        "prepares_next_scene": "الرمل والطين معدنيان صلبان مختلفا الحجم من الصخرة الأم.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "اللوحتان المقارنتان في S04 تمرّران سؤال التحقق العملي إلى S05."
+      },
+      "outgoing_context": "الرمل والطين معدنيان صلبان مختلفا الحجم من الصخرة الأم.",
+      "duration": 23.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S04",
+        "word_count": 48,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F02"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S05",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يكشف الرمل بخدوش الصفيحتين والطين بالعجينة اللدنة.",
+      "scientific_concepts": [
+        "حقيقة F03",
+        "حقيقة F04"
+      ],
+      "prerequisites": [
+        "S04"
+      ],
+      "incoming_context": "ادّعاء S04 أن الرمل والطين من تفتيت الصخرة الأم بانتظار التحقق.",
+      "narration": {
+        "text": "نكشف عن الرمل بوضع قليل من التربة بين صفيحتين زجاجيتين ودلكهما. إذا ظهرت خدوش على الصفيحتين، فهذا دليل على وجود الرمل. أما الطين فنكشفه بصب الماء على التربة. إذا تكوّنت عجينة لدنة متماسكة، نستنتج أن التربة تحتوي على الطين. تجربتان بسيطتان، ونتيجتان واضحتان لا تخطئهما العين. وهاتان التجربتان هما المعتمدتان للكشف عنهما عمليًا في المختبر.",
+        "essential_message": "يكشف الرمل بخدوش الصفيحتين والطين بالعجينة اللدنة.",
+        "language": "ar",
+        "word_count": 55,
+        "estimated_duration": 27.0
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant IndicatorVial du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "LeaderLabel",
+              "IndicatorVial"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s05.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "نكشف",
+              "start": 0.75,
+              "end": 1.143
+            },
+            {
+              "w": "عن",
+              "start": 1.198,
+              "end": 1.395
+            },
+            {
+              "w": "الرمل",
+              "start": 1.451,
+              "end": 1.941
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S05"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S04: ادّعاء S04 أن الرمل والطين من تفتيت الصخرة الأم بانتظار التحقق.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "لون الرمل/الطين البني (#8F5610) ثابت من S04 إلى S05."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S06 (المواد العضوية: الدبال): يهيّئ كاشفان أولان مثبتان: الخدوش للرمل والعجينة للطين.",
+        "prepares_next_scene": "كاشفان أولان مثبتان: الخدوش للرمل والعجينة للطين.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "نتيجة الكشف تثبّت وجود مكوّن معدني قابل للملاحظة قبل الانتقال للعضوي في S06."
+      },
+      "outgoing_context": "كاشفان أولان مثبتان: الخدوش للرمل والعجينة للطين.",
+      "duration": 27.0,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S05",
+        "word_count": 55,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F03",
+        "F04"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S06",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يعرّف الدبال ويصله بتساقط الأوراق وبقايا الكائنات الميتة.",
+      "scientific_concepts": [
+        "حقيقة F05"
+      ],
+      "prerequisites": [
+        "S05",
+        "S03"
+      ],
+      "incoming_context": "المكون المعدني تحقق منه مخبريًا؛ يبقى المكون العضوي في الخريطة.",
+      "narration": {
+        "text": "النوع الثاني هو المواد العضوية، وهي ناتجة عن تساقط الأوراق وبقايا الكائنات الحية الميتة. تتحول هذه البقايا داخل التربة فتكوّن الدبال (L'humus). لاحظ أن مصدر الدبال حيوي، بخلاف الرمل والطين اللذين مصدرهما الصخرة الأم. هذا الفرق في المصدر سيساعدك على تمييزهما بسهولة. ومن بقايا الكائنات الحية الميتة يأتي الجزء الأكبر من هذا المكوّن.",
+        "essential_message": "يعرّف الدبال ويصله بتساقط الأوراق وبقايا الكائنات الميتة.",
+        "language": "ar",
+        "word_count": 53,
+        "estimated_duration": 26.0
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "LeaderLabel"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s06.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "النوع",
+              "start": 0.75,
+              "end": 1.193
+            },
+            {
+              "w": "الثاني",
+              "start": 1.245,
+              "end": 1.777
+            },
+            {
+              "w": "هو",
+              "start": 1.828,
+              "end": 2.006
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S06"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S03: المكون المعدني تحقق منه مخبريًا؛ يبقى المكون العضوي في الخريطة.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "منطقة الدبال الداكنة من مقطع S03 تصبح البطاقة المركزية في S06."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S07 (الكشف عن الدبال بالحرق): يهيّئ الدبال ناتج عضوي من بقايا حية ميتة، مختلف المصدر عن المعادن.",
+        "prepares_next_scene": "الدبال ناتج عضوي من بقايا حية ميتة، مختلف المصدر عن المعادن.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "سلسلة المصدر في S06 (أوراق ← تفكيك ← دبال) تُختبر بالنار في S07."
+      },
+      "outgoing_context": "الدبال ناتج عضوي من بقايا حية ميتة، مختلف المصدر عن المعادن.",
+      "duration": 26.0,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S06",
+        "word_count": 53,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F05"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S07",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يكشف الدبال بتصاعد دخان أسود عند الحرق فوق النار.",
+      "scientific_concepts": [
+        "حقيقة F06"
+      ],
+      "prerequisites": [
+        "S06"
+      ],
+      "incoming_context": "فرضية S06 أن الدبال مادة عضوية قابلة للاحتراق تنتظر دليلًا حسيًا.",
+      "narration": {
+        "text": "للكشف عن الدبال، نضع التربة في أنبوب ونضعه فوق النار. نتحصل على تربة مسودّة، يصاحبها تصاعد دخان أسود. هذا الدخان الأسود دليل قاطع على وجود الدبال في مكوّنات التربة. احفظ هذه الإشارة البصرية جيدا: سواد زائد ودخان أسود يعنيان مادة عضوية محترقة. وتذكّر أن هذا الكشف يتم دائمًا بإشراف الأستاذ داخل المختبر.",
+        "essential_message": "يكشف الدبال بتصاعد دخان أسود عند الحرق فوق النار.",
+        "language": "ar",
+        "word_count": 52,
+        "estimated_duration": 25.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant IndicatorVial du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "IndicatorVial",
+              "LeaderLabel"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s07.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "للكشف",
+              "start": 0.75,
+              "end": 1.242
+            },
+            {
+              "w": "عن",
+              "start": 1.294,
+              "end": 1.491
+            },
+            {
+              "w": "الدبال،",
+              "start": 1.543,
+              "end": 2.232
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S07"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S06: فرضية S06 أن الدبال مادة عضوية قابلة للاحتراق تنتظر دليلًا حسيًا.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "شكل الدبال المسوّد في S06 يظهر مسودًّا فعلًا داخل الأنبوب في S07."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S08 (الماء والأملاح المعدنية الذائبة): يهيّئ دخان أسود = دليل الدبال؛ تحذير سلامة بإشراف الأستاذ.",
+        "prepares_next_scene": "دخان أسود = دليل الدبال؛ تحذير سلامة بإشراف الأستاذ.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "إشارة الدخان الأسود تُحفظ بصريًا وتُستعاد في ملخص S17."
+      },
+      "outgoing_context": "دخان أسود = دليل الدبال؛ تحذير سلامة بإشراف الأستاذ.",
+      "duration": 25.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S07",
+        "word_count": 52,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F06"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S08",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يشرح نشأة الماء والأملاح المعدنية الذائبة من التحلل والتفكيك.",
+      "scientific_concepts": [
+        "حقيقة F07"
+      ],
+      "prerequisites": [
+        "S03",
+        "S05"
+      ],
+      "incoming_context": "اكتمل المكونان الصلبان (معدني وعضوي)؛ بقي السائل والغاز في الخريطة.",
+      "narration": {
+        "text": "النوع الثالث هو الماء والأملاح المعدنية الذائبة (Les sels minéraux dissous). تنشأ الأملاح عن تحلل الصخرة الأم، وعن تفكيك المواد العضوية أيضا. أما الماء فيوجد داخل مسام التربة بين الحبيبات. لذلك تجتمع في التربة مكونات صلبة وسائلة وغازية في توازن دقيق. ويذوب كثير من هذه الأملاح في ماء التربة ذاته.",
+        "essential_message": "يشرح نشأة الماء والأملاح المعدنية الذائبة من التحلل والتفكيك.",
+        "language": "ar",
+        "word_count": 50,
+        "estimated_duration": 24.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "LeaderLabel"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s08.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "النوع",
+              "start": 0.75,
+              "end": 1.207
+            },
+            {
+              "w": "الثالث",
+              "start": 1.256,
+              "end": 1.804
+            },
+            {
+              "w": "هو",
+              "start": 1.854,
+              "end": 2.036
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S08"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S05: اكتمل المكونان الصلبان (معدني وعضوي)؛ بقي السائل والغاز في الخريطة.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "جيوب الماء الزرقاء (#9CCFD3) من مقطع S03 تتوسع في S08."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S09 (الكشف عن الماء والأملاح): يهيّئ الماء والأملاح من مصدرين: تحلل الصخرة الأم وتفكيك العضويات.",
+        "prepares_next_scene": "الماء والأملاح من مصدرين: تحلل الصخرة الأم وتفكيك العضويات.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "ذوبان الأملاح في مسام الماء يهيّئ كشفَي البخار والفوران في S09."
+      },
+      "outgoing_context": "الماء والأملاح من مصدرين: تحلل الصخرة الأم وتفكيك العضويات.",
+      "duration": 24.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S08",
+        "word_count": 50,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F07"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S09",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يكشف الماء بالبخار عند التسخين والأملاح بالفوران مع حمض كلور الماء.",
+      "scientific_concepts": [
+        "حقيقة F08",
+        "حقيقة F09"
+      ],
+      "prerequisites": [
+        "S08"
+      ],
+      "incoming_context": "مصدرا الماء والأملاح المعلنان في S08 بانتظار دليلين مخبريين.",
+      "narration": {
+        "text": "نكشف عن وجود الماء بتسخين التربة داخل أنبوب. يتصاعد بخار الماء فنستنتج أن التربة تحتوي على الماء. وللكشف عن الأملاح المعدنية، نصب قطرات من حمض كلور الماء فوق التربة. نلاحظ فورانا واضحا يدل على احتواء التربة على الأملاح المعدنية الذائبة. بخار يعني الماء، وفوران يعني الأملاح. فتصبح النتيجة مرئية للعين بوضوح: بخار صاعد وفوران فوق السطح.",
+        "essential_message": "يكشف الماء بالبخار عند التسخين والأملاح بالفوران مع حمض كلور الماء.",
+        "language": "ar",
+        "word_count": 56,
+        "estimated_duration": 27.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant IndicatorVial du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "IndicatorVial",
+              "LeaderLabel"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s09.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "نكشف",
+              "start": 0.75,
+              "end": 1.143
+            },
+            {
+              "w": "عن",
+              "start": 1.197,
+              "end": 1.394
+            },
+            {
+              "w": "وجود",
+              "start": 1.448,
+              "end": 1.842
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S09"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S08: مصدرا الماء والأملاح المعلنان في S08 بانتظار دليلين مخبريين.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "لون الماء الزجاجي (#9CCFD3) ثابت من S08 إلى S09."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S10 (الهواء داخل التربة): يهيّئ بخار = ماء؛ فوران = أملاح معدنية ذائبة.",
+        "prepares_next_scene": "بخار = ماء؛ فوران = أملاح معدنية ذائبة.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "الكشفان السائلان يغلقان ثنائية الماء/الأملاح ويفتحان مكوّن الهواء في S10."
+      },
+      "outgoing_context": "بخار = ماء؛ فوران = أملاح معدنية ذائبة.",
+      "duration": 27.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S09",
+        "word_count": 56,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F08",
+        "F09"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S10",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يشرح نفاذ الهواء إلى التربة بالحرث والثقوب وجحور الحيوانات.",
+      "scientific_concepts": [
+        "حقيقة F10"
+      ],
+      "prerequisites": [
+        "S03",
+        "S09"
+      ],
+      "incoming_context": "المكونات الصلبة والسائلة اكتملت؛ بقي الهواء الغازي في الخريطة.",
+      "narration": {
+        "text": "المكوّن الرابع هو الهواء. ينفذ الهواء إلى التربة عن طريق الحرث، وبالثقوب والحفر والجحور التي تحفرها الحيوانات داخلها. لاحظ أن الهواء لا يبقى محبوسا في الأعلى، بل يتخلل الطبقات عبر هذه المنافذ الصغيرة. وهكذا تتسرب الغازات إلى أعماق التربة باستمرار. ومن دون هذه المنافذ يبقى الهواء سطحيًا ولا يصل إلى العمق.",
+        "essential_message": "يشرح نفاذ الهواء إلى التربة بالحرث والثقوب وجحور الحيوانات.",
+        "language": "ar",
+        "word_count": 51,
+        "estimated_duration": 25.0
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "LeaderLabel"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s10.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "المكوّن",
+              "start": 0.75,
+              "end": 1.377
+            },
+            {
+              "w": "الرابع",
+              "start": 1.427,
+              "end": 1.964
+            },
+            {
+              "w": "هو",
+              "start": 2.014,
+              "end": 2.193
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S10"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S09: المكونات الصلبة والسائلة اكتملت؛ بقي الهواء الغازي في الخريطة.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "جيوب الهواء البيضاء من مقطع S03 تصبح موضوع S10 المركزي."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S11 (الكشف عن الهواء بالفقاعات): يهيّئ الهواء يدخل من السطح عبر منافذ إلى جيوب داخلية.",
+        "prepares_next_scene": "الهواء يدخل من السطح عبر منافذ إلى جيوب داخلية.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "منافذ دخول الهواء في S10 تُثبت عمليًا بفقاعات الماء في S11."
+      },
+      "outgoing_context": "الهواء يدخل من السطح عبر منافذ إلى جيوب داخلية.",
+      "duration": 25.0,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S10",
+        "word_count": 51,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F10"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S11",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يكشف الهواء المحبوس بفقاعات صاعدة من طوبة تربة في دورق ماء.",
+      "scientific_concepts": [
+        "حقيقة F11"
+      ],
+      "prerequisites": [
+        "S10"
+      ],
+      "incoming_context": "ادّعاء S10 أن الهواء يتخلل المسام بانتظار مشاهدة مباشرة.",
+      "narration": {
+        "text": "للكشف عن الهواء، نأخذ تربة متماسكة على شكل طوبة، ونضعها في دورق به ماء. نلاحظ تصاعد فقاعات هوائية تنطلق من التربة نحو السطح. هذه الفقاعات دليل مباشر على أن التربة تحتوي على الهواء داخل مسامها. لقد رأينا الهواء الخارج من التربة بأعيننا. فالفقاعات الصاعدة شاهد عيان على الهواء المتخلل للمسام.",
+        "essential_message": "يكشف الهواء المحبوس بفقاعات صاعدة من طوبة تربة في دورق ماء.",
+        "language": "ar",
+        "word_count": 50,
+        "estimated_duration": 24.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant IndicatorVial du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant SpeedBadge du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "IndicatorVial",
+              "SpeedBadge"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s11.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "للكشف",
+              "start": 0.75,
+              "end": 1.23
+            },
+            {
+              "w": "عن",
+              "start": 1.282,
+              "end": 1.474
+            },
+            {
+              "w": "الهواء،",
+              "start": 1.525,
+              "end": 2.198
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S11"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S10: ادّعاء S10 أن الهواء يتخلل المسام بانتظار مشاهدة مباشرة.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "جيوب الهواء البيضاء في S10 تُفرغ فقاعات في دورق S11."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S12 (أنواع التربة الأربعة): يهيّئ فقاعات صاعدة في زمن حقيقي = هواء محبوس في التربة.",
+        "prepares_next_scene": "فقاعات صاعدة في زمن حقيقي = هواء محبوس في التربة.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "اكتمال المكونات الأربعة يمهّد لتصنيف الأنواع في S12."
+      },
+      "outgoing_context": "فقاعات صاعدة في زمن حقيقي = هواء محبوس في التربة.",
+      "duration": 24.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S11",
+        "word_count": 50,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F11"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S12",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يصنّف أنواع التربة الأربعة ويردّ اختلافها للنسب والأحجام والتراص.",
+      "scientific_concepts": [
+        "حقيقة F12"
+      ],
+      "prerequisites": [
+        "S05",
+        "S07",
+        "S09",
+        "S11"
+      ],
+      "incoming_context": "المكونات الأربعة وكاشفاتها الستة اكتملت؛ المطلوب الآن تصنيف المزيج.",
+      "narration": {
+        "text": "تختلف خصائص التربة باختلاف نسب مكوناتها وأحجام حبيباتها وكيفية تراصها. لذلك نميز أنواعا متعددة: التربة الدبّالية، والتربة الكلسية، والتربة الرملية، والتربة الطينية. تذكّر أن النوع يتحدد غالبا بالمكوّن الغالب وبطريقة تراص الحبيبات داخل المزيج الكلي. فالنوع صورة عن نسب المكونات أكثر منه اسمًا شكليًا.",
+        "essential_message": "يصنّف أنواع التربة الأربعة ويردّ اختلافها للنسب والأحجام والتراص.",
+        "language": "ar",
+        "word_count": 44,
+        "estimated_duration": 22.0
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant ComparisonSplit du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "LeaderLabel",
+              "ComparisonSplit"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s12.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "تختلف",
+              "start": 0.75,
+              "end": 1.208
+            },
+            {
+              "w": "خصائص",
+              "start": 1.267,
+              "end": 1.725
+            },
+            {
+              "w": "التربة",
+              "start": 1.784,
+              "end": 2.333
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S12"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S11: المكونات الأربعة وكاشفاتها الستة اكتملت؛ المطلوب الآن تصنيف المزيج.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "ألوان الخلطات الأربع تستعيد ألوان المكونات (دبال داكن، رمل خشن...)."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S13 (التربة الطينية: مثال مفصل): يهيّئ أربعة أنواع: دبّالية وكلسية ورملية وطينية بنسب مكونات مختلفة.",
+        "prepares_next_scene": "أربعة أنواع: دبّالية وكلسية ورملية وطينية بنسب مكونات مختلفة.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "تصنيف الأنواع يفتح دراسة حالة الطينية مفصّلًا في S13."
+      },
+      "outgoing_context": "أربعة أنواع: دبّالية وكلسية ورملية وطينية بنسب مكونات مختلفة.",
+      "duration": 22.0,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S12",
+        "word_count": 44,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F12"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S13",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يحلّل التربة الطينية: تراص الحبيبات يعطي نفاذية ضعيفة واستباقية عالية.",
+      "scientific_concepts": [
+        "حقيقة F13",
+        "حقيقة F14",
+        "حقيقة F15"
+      ],
+      "prerequisites": [
+        "S12"
+      ],
+      "incoming_context": "أحد الأنواع الأربعة في S12 (الطينية) يُختار مثالًا مفصّلًا.",
+      "narration": {
+        "text": "خذ التربة الطينية (Le sol argileux) مثالا. تتكون من حبيبات صغيرة متراصة بشدة، فتصبح مسامها ضيقة جدا. يعطيها ذلك نفاذية (La perméabilité) ضعيفة، لأن الماء يمر ببطء عبر مسامها. وفي المقابل تكون استباقيتها (La capacité de rétention en eau) عالية، لأن الماء يبقى محتبسا فيها. لذلك تعد تربة صعبة الاستغلال. ولذلك يصعب حرثها واستغلالها في الزراعة رغم غنى مكوناتها.",
+        "essential_message": "يحلّل التربة الطينية: تراص الحبيبات يعطي نفاذية ضعيفة واستباقية عالية.",
+        "language": "ar",
+        "word_count": 59,
+        "estimated_duration": 28.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant LeaderLabel du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant MeasurementCallout du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "LeaderLabel",
+              "MeasurementCallout"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s13.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "خذ",
+              "start": 0.75,
+              "end": 0.953
+            },
+            {
+              "w": "التربة",
+              "start": 1.009,
+              "end": 1.619
+            },
+            {
+              "w": "الطينية",
+              "start": 1.675,
+              "end": 2.387
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S13"
+          ]
+        },
+        "motion_primitive": "MeasurementCallout"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S12: أحد الأنواع الأربعة في S12 (الطينية) يُختار مثالًا مفصّلًا.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "حبيبات الطين الصفيحية من S04 تعود مُتراصة في S13."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S14 (قياس النفاذية): يهيّئ السبب (تراص) والنتيجتان (نفاذية ضعيفة/استباقية عالية) والصعوبة العملية.",
+        "prepares_next_scene": "السبب (تراص) والنتيجتان (نفاذية ضعيفة/استباقية عالية) والصعوبة العملية.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "المسردان الكميان في S13 يُقاسان بصيغتين في S14 وS15."
+      },
+      "outgoing_context": "السبب (تراص) والنتيجتان (نفاذية ضعيفة/استباقية عالية) والصعوبة العملية.",
+      "duration": 28.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S13",
+        "word_count": 59,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F13",
+        "F14",
+        "F15"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S14",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يحسب النفاذية: حجم الماء المسكوب مقسومًا على زمن نفاذ الماء.",
+      "scientific_concepts": [
+        "حقيقة F14"
+      ],
+      "prerequisites": [
+        "S13"
+      ],
+      "incoming_context": "وصف النفاذية الضعيفة في S13 بانتظار تعريف إجرائي قابل للحساب.",
+      "narration": {
+        "text": "النفاذية هي مدى سماح التربة بمرور الماء عبر مسامها. نقيسها عمليا بسكب حجم معلوم من الماء وقياس زمن نفاذه. فتحسب: النفاذية تساوي حجم الماء المسكوب مقسوما على زمن نفاذ الماء. كلما كان الزمن قصيرا كان مرور الماء أسرع وكانت النفاذية أعلى. فوحدة النفاذية إذن تجمع بين الحجم والزمن في رقم واحد.",
+        "essential_message": "يحسب النفاذية: حجم الماء المسكوب مقسومًا على زمن نفاذ الماء.",
+        "language": "ar",
+        "word_count": 51,
+        "estimated_duration": 25.0
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant MeasurementCallout du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant FormulaCard du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "MeasurementCallout",
+              "FormulaCard"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s14.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "النفاذية",
+              "start": 0.75,
+              "end": 1.52
+            },
+            {
+              "w": "هي",
+              "start": 1.569,
+              "end": 1.762
+            },
+            {
+              "w": "مدى",
+              "start": 1.811,
+              "end": 2.1
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S14"
+          ]
+        },
+        "motion_primitive": "MeasurementCallout"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S13: وصف النفاذية الضعيفة في S13 بانتظار تعريف إجرائي قابل للحساب.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "قمع التربة الطينية في S13 يعود مختبرَ قياس في S14."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S15 (قياس الاستباقية): يهيّئ صيغة النفاذية = مسكوب ÷ زمن النفاذ (دون أرقام مخترعة).",
+        "prepares_next_scene": "صيغة النفاذية = مسكوب ÷ زمن النفاذ (دون أرقام مخترعة).",
+        "duration_seconds": 0.27,
+        "visual_continuity": "زمن النفاذ المقاس يهيّئ سؤال احتباس الماء المتبقي في S15."
+      },
+      "outgoing_context": "صيغة النفاذية = مسكوب ÷ زمن النفاذ (دون أرقام مخترعة).",
+      "duration": 25.0,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S14",
+        "word_count": 51,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F14"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S15",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يحسب الاستباقية: حجم المسكوب ناقص حجم النافذ = الماء المحتبس.",
+      "scientific_concepts": [
+        "حقيقة F15"
+      ],
+      "prerequisites": [
+        "S14"
+      ],
+      "incoming_context": "صيغة النفاذية مكتملة؛ بقي قياس الماء المحتبس كمًّا.",
+      "narration": {
+        "text": "أما الاستباقية فهي مدى قدرة التربة على احتباس الماء. نقيس حجم الماء المسكوب أولا، ثم حجم الماء النافذ المار عبرها. فتحسب: الاستباقية تساوي حجم الماء المسكوب ناقص حجم الماء النافذ. الفرق بين الحجمين هو الماء المحتبس داخل التربة فعليا. وهذا الفرق المحسوب هو نفسه الماء الذي تحتفظ به التربة.",
+        "essential_message": "يحسب الاستباقية: حجم المسكوب ناقص حجم النافذ = الماء المحتبس.",
+        "language": "ar",
+        "word_count": 49,
+        "estimated_duration": 24.0
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant MeasurementCallout du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant FormulaCard du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "MeasurementCallout",
+              "FormulaCard"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s15.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "أما",
+              "start": 0.75,
+              "end": 1.028
+            },
+            {
+              "w": "الاستباقية",
+              "start": 1.078,
+              "end": 2.004
+            },
+            {
+              "w": "فهي",
+              "start": 2.055,
+              "end": 2.332
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S15"
+          ]
+        },
+        "motion_primitive": "MeasurementCallout"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S14: صيغة النفاذية مكتملة؛ بقي قياس الماء المحتبس كمًّا.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "أسطوانتا القياس المدرجتان تواصلان لغة المختبر من S14."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S16 (اختبار سريع): يهيّئ صيغة الاستباقية = مسكوب − نافذ، والفرق هو الماء المحتبس.",
+        "prepares_next_scene": "صيغة الاستباقية = مسكوب − نافذ، والفرق هو الماء المحتبس.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "الصيغتان الكميتان تُحفظان في شريط سفلي من خريطة الملخص S17."
+      },
+      "outgoing_context": "صيغة الاستباقية = مسكوب − نافذ، والفرق هو الماء المحتبس.",
+      "duration": 24.0,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S15",
+        "word_count": 49,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F15"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S16",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يسترجع الكاشفات وصفات الطينية قبل التلخيص (استرجاع نشط).",
+      "scientific_concepts": [
+        "حقيقة F03",
+        "حقيقة F13"
+      ],
+      "prerequisites": [
+        "S15"
+      ],
+      "incoming_context": "كل المعارف مكتملة (مكونات، كاشفات، أنواع، صيغتان) بانتظار تثبيت.",
+      "narration": {
+        "text": "اختبر فهمك. سؤال أول: وضعت تربة بين صفيحتين زجاجيتين فلاحظت خدوشا واضحة. ما المكوّن الذي كشفته؟ سؤال ثان: تربة حبيباتها صغيرة ومتراصة. ما صفة نفاذيتها واستباقيتها؟ أوقف الفيديو لحظة وفكر، ثم قارن إجابتك بالملخص الموالي. سؤال ثالث: ما الكاشف الذي يدل على وجود الدبال في التربة؟",
+        "essential_message": "يسترجع الكاشفات وصفات الطينية قبل التلخيص (استرجاع نشط).",
+        "language": "ar",
+        "word_count": 46,
+        "estimated_duration": 22.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant QuizCard du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-2",
+          "type": "diagram",
+          "role": "Composant SpeedBadge du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "QuizCard",
+              "SpeedBadge"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s16.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "اختبر",
+              "start": 0.75,
+              "end": 1.301
+            },
+            {
+              "w": "فهمك",
+              "start": 1.362,
+              "end": 1.803
+            },
+            {
+              "w": "سؤال",
+              "start": 1.864,
+              "end": 2.305
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S16"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S15: كل المعارف مكتملة (مكونات، كاشفات، أنواع، صيغتان) بانتظار تثبيت.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "بطاقة الاختبار تستعمل بنية البطاقات البيضاء نفسها."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S17 (خريطة الملخص): يهيّئ أسئلة استرجاع بلا أجوبة ظاهرة؛ تثبيت نشط قبل الملخص.",
+        "prepares_next_scene": "أسئلة استرجاع بلا أجوبة ظاهرة؛ تثبيت نشط قبل الملخص.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "إيقاف «أوقف الفيديو وفكّر» يهيّئ التلميذ لتلقي الملخص التصحيحي."
+      },
+      "outgoing_context": "أسئلة استرجاع بلا أجوبة ظاهرة؛ تثبيت نشط قبل الملخص.",
+      "duration": 22.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S16",
+        "word_count": 46,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F03",
+        "F13"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S17",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يلخّص المكونات وكاشفاتها وصيغتي الماء في خريطة واحدة.",
+      "scientific_concepts": [
+        "حقيقة F01",
+        "حقيقة F16",
+        "حقيقة F12"
+      ],
+      "prerequisites": [
+        "S16"
+      ],
+      "incoming_context": "أسئلة الاسترجاع في S16 عُلّقت بانتظار تصحيح ضمني في الملخص.",
+      "narration": {
+        "text": "لنلخص معا. تتكون التربة من مواد معدنية صلبة من تفتيت الصخرة الأم، ومواد عضوية تكوّن الدبال، وماء وأملاح ذائبة، وهواء نافذ عبر المسام. لكل مكوّن كاشف: الخدوش للرمل، والعجينة للطين، والدخان الأسود للدبال، والبخار للماء، والفوران للأملاح، والفقاعات للهواء. وتختلف الأنواع بالنسب والتراص. وتذكّر دائمًا أن الأنواع الأربعة أسماء لنسب مختلفة من المكونات نفسها.",
+        "essential_message": "يلخّص المكونات وكاشفاتها وصيغتي الماء في خريطة واحدة.",
+        "language": "ar",
+        "word_count": 54,
+        "estimated_duration": 26.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant SummaryMap du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "SummaryMap"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s17.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "لنلخص",
+              "start": 0.75,
+              "end": 1.249
+            },
+            {
+              "w": "معا",
+              "start": 1.311,
+              "end": 1.61
+            },
+            {
+              "w": "تتكون",
+              "start": 1.672,
+              "end": 2.171
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S17"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S16: أسئلة الاسترجاع في S16 عُلّقت بانتظار تصحيح ضمني في الملخص.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "لون الدبال الداكن وبنية المناطق الأربع تعودان من S03."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خروج نحو S18 (الخاتمة والدعوة للاشتراك): يهيّئ خريطة المزيج الكاملة قابلة للحفظ والمراجعة.",
+        "prepares_next_scene": "خريطة المزيج الكاملة قابلة للحفظ والمراجعة.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "الملخص يغلق الخريطة ويمرّر الدعوة الأخيرة إلى S18."
+      },
+      "outgoing_context": "خريطة المزيج الكاملة قابلة للحفظ والمراجعة.",
+      "duration": 26.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S17",
+        "word_count": 54,
+        "duration_match": false
+      },
+      "review_status": "approved",
+      "source_facts": [
+        "F01",
+        "F16",
+        "F12"
+      ]
+    },
+    {
+      "$schema": "schemas/scene_instructions.schema.json",
+      "scene_id": "S18",
+      "lesson_slug": "composantes-du-sol-7e-annee",
+      "learning_objective": "يختم الدرس بدعوة اشتراك ومراجعة الكاشفات والصيغتين.",
+      "scientific_concepts": [
+        "مقدمة الدرس"
+      ],
+      "prerequisites": [
+        "S17"
+      ],
+      "incoming_context": "خريطة الملخص المكتملة بانتظار إغلاق رسمي قصير.",
+      "narration": {
+        "text": "بهذا فككنا مزيج التربة عنصرا عنصرا. راجع الكاشفات الستة، واشترك في EDUAI Learning. نلتقي في الدرس الموالي.",
+        "essential_message": "يختم الدرس بدعوة اشتراك ومراجعة الكاشفات والصيغتين.",
+        "language": "ar",
+        "word_count": 17,
+        "estimated_duration": 9.5
+      },
+      "visual_elements": [
+        {
+          "element_id": "lab-shell",
+          "type": "diagram",
+          "role": "Paillasse claire Science Lab commune à toutes les scènes",
+          "visual_identity": {
+            "color": "#EDF4F1",
+            "size": "plein écran 1920×1080",
+            "position": "fond"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "chapter-pill",
+          "type": "badge",
+          "role": "Repère de chapitre courant (LabShell)",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "pastille ~26px",
+            "position": "haut de scène"
+          },
+          "continuity": {
+            "same_as_scene": "S02",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-0",
+          "type": "diagram",
+          "role": "Composant LabShell du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        },
+        {
+          "element_id": "comp-1",
+          "type": "diagram",
+          "role": "Composant EndCard du storyboard",
+          "visual_identity": {
+            "color": "#14303A",
+            "size": "zone centrale",
+            "position": "centre"
+          },
+          "continuity": {
+            "same_as_scene": "S01",
+            "evolution": "inchangée"
+          }
+        }
+      ],
+      "animation_instructions": {
+        "engine_specific": {
+          "remotion": {
+            "components": [
+              "LabShell",
+              "EndCard"
+            ],
+            "easing": "ease-out-expo",
+            "staggerFrames": 6,
+            "zoomMax": 1.1,
+            "entry": "src/scenes/composantes-du-sol-7e-annee/s18.tsx"
+          }
+        },
+        "sync_with_voiceover": {
+          "word_timings": [
+            {
+              "w": "بهذا",
+              "start": 0.75,
+              "end": 1.106
+            },
+            {
+              "w": "فككنا",
+              "start": 1.16,
+              "end": 1.605
+            },
+            {
+              "w": "مزيج",
+              "start": 1.659,
+              "end": 2.015
+            }
+          ],
+          "visual_events": [
+            "Entrée des éléments visuels synchronisée avec la narration de S18"
+          ]
+        },
+        "motion_primitive": "TransitionStack"
+      },
+      "transition_in": {
+        "type": "fade",
+        "justification": "دخول منظم من S17: خريطة الملخص المكتملة بانتظار إغلاق رسمي قصير.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "شعار EDUAI Learning الأسود يختم هوية Science Lab الفاتحة."
+      },
+      "transition_out": {
+        "type": "fade",
+        "justification": "خاتمة الفيلم.",
+        "prepares_next_scene": "رسالة ختامية: راجع البطاقة المرافقة، واشترك في EDUAI Learning.",
+        "duration_seconds": 0.27,
+        "visual_continuity": "نهاية الفيلم؛ تُحفظ الكاشفات الست والصيغتان للمراجعة اللاحقة."
+      },
+      "outgoing_context": "رسالة ختامية: راجع البطاقة المرافقة، واشترك في EDUAI Learning.",
+      "duration": 9.5,
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "engine": "remotion",
+      "voiceover_sync": {
+        "scene_id_in_voice": "S18",
+        "word_count": 17,
+        "duration_match": true
+      },
+      "review_status": "approved",
+      "source_facts": []
+    }
+  ]
+}

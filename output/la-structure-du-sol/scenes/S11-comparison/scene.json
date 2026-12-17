@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "la-structure-du-sol",
+  "engine": "remotion",
+  "title": "اختبار الاستباقية",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-structure-du-sol/S11_comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s11-comparison ../../output/la-structure-du-sol/scenes/S11-comparison/preview.mp4 --frames=0-1 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s11-comparison ../../output/la-structure-du-sol/render/scenes/S11.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [],
+  "componentsUsed": ["SceneShell", "ComparisonSplit", "CounterStat", "TransitionStack"],
+  "inputHash": "e3f4a5b6c7d8e9f0",
+  "status": "previewed",
+  "notes": "اختبار الاستباقية — La structure du sol (6,0 s, ar, RTL). Même dispositif, mesure de l'eau retenue, ComparaisonSplit, CounterStat, transitions cut-in / fade-out. Un seul accent Orange 100. Prévisualisation frames 0-1 rendus, compilation OK.",
+  "engineSpecific": {
+    "compositionId": "la-structure-du-sol-s11-comparison"
+  }
+}

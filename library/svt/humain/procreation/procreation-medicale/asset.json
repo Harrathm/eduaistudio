@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-pma",
+  "title": {
+    "fr": "Procréation médicalement assistée — étapes de la FIVETE",
+    "ar": "الإخصاب طبي المساعد — مراحل الإلقاح في الأنبوب ونقل الجنين"
+  },
+  "domain": "svt",
+  "chapter": "procreation",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — procreation",
+  "tags": [
+    "fivete",
+    "fiv",
+    "pma",
+    "sterilite",
+    "transfert-embryon"
+  ],
+  "asset": {
+    "file": "procreation-medicale.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "procreation-medicale.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "procreation",
+      "roles": [
+        "les 5 étapes de la FIVETE — doc du manuel ch.3"
+      ]
+    },
+    {
+      "video": "bioethique",
+      "roles": [
+        "débat éthique autour de la PMA — ouverture"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, ch.43 Animal Reproduction and Development",
+      "url": "https://openstax.org/books/biology-2e/pages/43-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "procreation",
+    "harvested": "2026-12-02"
+  },
+  "notes": "مسار من 5 محطات مرقمة (تحريض → سحب → إلقاح مخبري → زرع → نقل) بمفردات عربية/فرنسية. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 3 : La procréation، ص 73-80"
+}

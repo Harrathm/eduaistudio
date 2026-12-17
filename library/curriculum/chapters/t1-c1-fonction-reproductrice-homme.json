@@ -1,0 +1,358 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t1-c1-fonction-reproductrice-homme",
+  "lessonId": "SVT4SE-REPRO-HOMME",
+  "slug": "fonction-reproductrice-homme",
+  "theme": {
+    "id": "t1",
+    "title": {
+      "fr": "Reproduction humaine et santé",
+      "ar": "التكاثر البشري والصحة"
+    }
+  },
+  "chapter": {
+    "number": 1,
+    "pages": {
+      "start": 6,
+      "end": 25
+    }
+  },
+  "title": {
+    "fr": "La fonction reproductrice chez l'homme",
+    "ar": "الوظيفة التناسلية عند الرجل"
+  },
+  "durationTargetSec": 420,
+  "objectives": [
+    "Identifier les structures et les fonctions du testicule",
+    "Décrire la spermatogenèse",
+    "Expliquer l'origine des caractères sexuels secondaires",
+    "Expliquer le mécanisme de régulation du fonctionnement de l'appareil génital mâle"
+  ],
+  "questions": [
+    "Où et comment se forme le sperme ? De quoi est-il formé ?",
+    "Quelle est l'origine des caractères sexuels secondaires ?",
+    "Le fonctionnement de l'appareil génital mâle est-il soumis à un contrôle ?"
+  ],
+  "prerequisites": [
+    "La méiose : deux divisions (réductionnelle et équationnelle)",
+    "Notion d'hormone et de glande endocrine (réception par cellules cibles)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الخصية",
+      "fr": "Testicule",
+      "definition": "غدة تناسلية ذكرية مزدوجة: وظيفة خارجية الإفراز (إنتاج النطاف) وداخلية الإفراز (التستوستيرون عبر خلايا لايديغ)"
+    },
+    {
+      "ar": "النطاف",
+      "fr": "Spermatozoïdes",
+      "definition": "خلايا جنسية ذكرية مُطفّرة (n=23): رأس بأكروزوم + قطعة وسطى بمتقدرات + سوط"
+    },
+    {
+      "ar": "التكوّن النطفي",
+      "fr": "Spermatogenèse",
+      "definition": "تعاقب: تكاثر بالانقسام المتساوي → نمو → نضج بالانقسام الاختزالي → تمايز (74 يوماً)"
+    },
+    {
+      "ar": "خلايا سيرتولي",
+      "fr": "Cellules de Sertoli",
+      "definition": "خلايا جدرية داعمة غذائية تفرز ABP (بروتين رابط للتستوستيرون) والإنهيبين"
+    },
+    {
+      "ar": "التستوستيرون",
+      "fr": "Testostérone",
+      "definition": "هرمون جنسي ذكوري تفرزه خلايا لايديغ: يحدد الصفات الجنسية الأولية والثانوية ويحفز التكوّن النطفي"
+    },
+    {
+      "ar": "الجونادوستيمولينات",
+      "fr": "Gonadostimulines (FSH/LH)",
+      "definition": "هرمونات النخامية: FSH تحفز التكوّن النطفي عبر سيرتولي وLH تحفز إفراز التستوستيرون عبر لايديغ"
+    },
+    {
+      "ar": "GnRH",
+      "fr": "GnRH (gonadolibérine)",
+      "definition": "نيوروهورمون يفرزه الوطاء بنبضات كل 90 دقيقة ويحفز النخامية على إفراز LH وFSH"
+    },
+    {
+      "ar": "الرجوع السالب",
+      "fr": "Rétrocontrôle négatif",
+      "definition": "ارتفاع التستوستيرون يكبح المحور الوطائي-النخامي فينخفض الإفراز ثم يستقر التوازن"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "بنية الجهاز التناسلي الرجالي",
+      "type": "structure",
+      "visualMetaphor": "مخطط تشريحي تبادلي التسميات مع سهم مسار النطاف",
+      "engineSuggestion": "remotion",
+      "domain": "anatomy",
+      "assets": [
+        "svt-humain-vue-appareil-masculin"
+      ]
+    },
+    {
+      "name": "البنية النسيجية للخصية",
+      "type": "structure",
+      "visualMetaphor": "مقطع ثلاثي الأبعاد: أنابيب ملتفة وخلايا لايديغ متوهجة بينها",
+      "engineSuggestion": "blender",
+      "domain": "anatomy",
+      "assets": [
+        "svt-humain-testicule"
+      ]
+    },
+    {
+      "name": "التكوّن النطفي",
+      "type": "process",
+      "visualMetaphor": "تعاقب الخلايا الجنسية من المحيط نحو التجويف مع نموّ نطيفة مكتملة",
+      "engineSuggestion": "blender",
+      "domain": "genetics",
+      "assets": [
+        "svt-cellule-meiose"
+      ]
+    },
+    {
+      "name": "التنظيم الهرموني",
+      "type": "regulation",
+      "visualMetaphor": "محور ثلاثي العقد: وطاء ← نخامية ← خصية مع جسيمات هرمونية متحركة ورجوع سالب",
+      "engineSuggestion": "blender",
+      "domain": "hormone",
+      "assets": [
+        "svt-humain-testicule"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "100-180",
+      "unit": "مليون/مل",
+      "statementAr": "يحتوي المليلتر من المني على 100 إلى 180 مليون نطفة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "74",
+      "unit": "يوماً",
+      "statementAr": "يستغرق التكوّن النطفي عند الرجل 74 يوماً",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "700",
+      "unit": "ng/100ml",
+      "statementAr": "يستقر معدل التستوستيرون عند البالغ حوالي 700 نانوغرام لكل 100 مل بلازما",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "90",
+      "unit": "دقيقة",
+      "statementAr": "يُفرز GnRH بنبضات تتكرر كل 90 دقيقة تقريباً",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "12-13",
+      "unit": "سنة",
+      "statementAr": "تبدأ البلوغ عند الذكر حوالي 12-13 سنة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "البلوغ والصفات الجنسية",
+      "summary": "تفعيل المحور الوطائي-النخامي-الخصوي عند البلوغ: التستوستيرون يحدد الصفات الأولية والثانوية ويستمر في الحفاظ عليها",
+      "relatedConcepts": [
+        "التنظيم الهرموني"
+      ]
+    },
+    {
+      "heading": "بنية الجهاز التناسلي الرجالي",
+      "summary": "غددتان (الخصيتان) + طرق منوية (بربخ، أسهر، إحليل) + غدد ملحقة (حويصلات، بروستات، كاوبر) + عضو التزاوج",
+      "relatedConcepts": [
+        "بنية الجهاز التناسلي الرجالي"
+      ]
+    },
+    {
+      "heading": "الخصية غدة مزدوجة الوظيفة",
+      "summary": "وظيفة خارجية الإفراز في الأنابيب المنوية (النطاف) وداخلية الإفراز في النسيج البيني (التستوستيرون) — التجارب: الإخصاء والطعم والحقن",
+      "relatedConcepts": [
+        "البنية النسيجية للخصية"
+      ]
+    },
+    {
+      "heading": "التكوّن النطفي",
+      "summary": "أربع مراحل: تكاثر، نمو، نضج (انقسام اختزالي: خفض 2n←n)، تمايز — خلايا سيرتولي داعمة ومغذية",
+      "relatedConcepts": [
+        "التكوّن النطفي"
+      ]
+    },
+    {
+      "heading": "تنظيم الوظيفة الخصوية",
+      "summary": "GnRH بنبضات ← LH/FSH ← الخصية؛ التستوستيرون والإنهيبين يمارسان رجوعاً سالباً على المحور",
+      "relatedConcepts": [
+        "التنظيم الهرموني"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: 100 مليون نطفة يومياً",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "خلفية المختبر، عنوان الدرس يهبط، ثم عدّاد متصاعد يتوقف عند 100 مليون مع أيقونة نطفة نابضة",
+      "animationNotes": "AnimatedTitle ثم CounterStat؛ تلاشي نظيف",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "بنية الجهاز التناسلي",
+      "type": "structure",
+      "engine": "remotion",
+      "durationSec": 55,
+      "visualDescription": "مخطط تشريحي تُرسم تسمياته تباعاً من الأعلى للأسفل مع سهم مسار النطاف حتى الفتحة البولية التناسلية",
+      "animationNotes": "RevealIt متتابع كل 4 إطارات؛ سهم متحرك يرافق التعليق",
+      "assets": [
+        "svt-humain-vue-appareil-masculin"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "الخصية من الداخل",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 60,
+      "visualDescription": "مقطع ثلاثي الأبعاد: محفظة شفافة تحتضن أنابيب منوية ملتفة وخلايا لايديغ متوهجة كهرمانياً بينها",
+      "animationNotes": "دوران بطيء 360°؛ توهج لايديغ يشتد عند ذكر وظيفتها الإفرازية",
+      "assets": [
+        "svt-humain-testicule"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "رحلة التكوّن النطفي",
+      "type": "process",
+      "engine": "blender",
+      "durationSec": 75,
+      "visualDescription": "جدار الأنبوب المنوي: من المحيط (خلايا أم) نحو التجويف تتعاقب الأطوار حتى تنطلق النطافة في التجويف",
+      "animationNotes": "كاميرا تدور داخل الأنبوب؛ لافتات مراحل تظهر فوق كل صف خلوي",
+      "assets": [
+        "svt-cellule-meiose",
+        "svt-humain-testicule"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "بنية النطفة ووظيفتها",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 40,
+      "visualDescription": "نطفة عملاقة: أكروزوم متوهج، نواة، قطعة وسطى بحلزون متقدرات، سوط يتموج",
+      "animationNotes": "بنّاء U1 build_spermatozoon مباشرة من المشهد؛ موجة سوطية بمعادلة جيبية",
+      "assets": []
+    },
+    {
+      "id": "S06",
+      "title": "المحور الهرموني",
+      "type": "regulation",
+      "engine": "blender",
+      "durationSec": 70,
+      "visualDescription": "محور وطاء-نخامية-خصية بثلاث عقد متوهجة وجسيمات هرمونية تسري في المجرى الدموي",
+      "animationNotes": "نبضات GnRH كل 90 دقيقة تظهر كومضات؛ رجوع سالب بسهم أحمر يعود للأعلى",
+      "assets": [
+        "svt-humain-testicule"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "تطبيق باك: تحليل تجارب الإخصاء",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "لوح تجارب: إخصاء ← ضمور؛ طعم خصية ← استرجاع الصفات؛ حقن تستوستيرون ← استرجاع دون خصوبة",
+      "animationNotes": "ComparisonSplit بين حالتين مع خلاصة الرجوع السالب",
+      "assets": []
+    },
+    {
+      "id": "S08",
+      "title": "خلاصة وترقيم",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 28,
+      "visualDescription": "خريطة ذهنية للفصل: بنية ← تكوّن نطفي ← تنظيم، مع دعوة للاشتراك",
+      "animationNotes": "KineticText للنقاط الثلاث؛ شاشة ختام بالهوية",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "أين تجري آخر مراحل تكوين النطاف (النضج والتمايز)؟",
+      "options": [
+        "في الأنابيب المنوية داخل الخصية",
+        "في البربخ حيث تكتمل النضج والتخزين",
+        "في الحويصلة المنوية",
+        "في البروستات"
+      ],
+      "answer": 1,
+      "explanation": "الأنابيب تنتج النطائف غير الناضجة؛ البربخ مكان العبور والنضج والتخزين كما يظهر في بنية الجهاز التناسلي."
+    },
+    {
+      "question": "ماذا نستنتج من ارتفاع FSH وLH بعد الإخصاء مباشرة؟",
+      "options": [
+        "أن الخصية تفرز هرمونات محفزة للنخامية",
+        "وجود رجوع سالب: غياب التستوستيرون يرفع إفراز النخامية",
+        "أن الوطاء توقف إفراز GnRH",
+        "أن الإخصاء لا يؤثر في المحور"
+      ],
+      "answer": 1,
+      "explanation": "الإخصاء يرفع الجونادوستيمولينات لأن رجوع التستوستيرون السالب قد زال — وهذا دليل الرجوع السالب."
+    },
+    {
+      "question": "الخلايا القنوية غير القادرة على الانقسام في جدار الأنبوب المنوي هي:",
+      "options": [
+        "الخلايا الأم (spermatogonies)",
+        "العسرات المنوية I",
+        "العسرات المنوية II والنطائف",
+        "خلايا سيرتولي"
+      ],
+      "answer": 3,
+      "explanation": "خلايا سيرتولي خلايا داعمة غذائية لا تنقسم؛ الخلايا الجنسية وحدها تتعاقب انقسامياً."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-humain-vue-appareil-masculin",
+      "svt-humain-testicule",
+      "svt-humain-epididyme",
+      "svt-humain-glandes-annexes",
+      "svt-humain-voies-spermatiques",
+      "svt-cellule-meiose"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "خلط البربخ بالخصية",
+      "correct": "البربخ أنبوب عبور ونضج لا مصنع للنطاف — الإنتاج في الأنابيب المنوية"
+    },
+    {
+      "wrong": "الظن أن التستوستيرون يُفرز في الأنابيب",
+      "correct": "بل في خلايا لايديغ البينية"
+    },
+    {
+      "wrong": "الظن أن الانقسام الاختزالي يحدث كله دفعة واحدة",
+      "correct": "بل مرحلتان متمايزتان"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+    "Dossier livré: examples/fonction-reproductrice-homme (lesson.json + storyboard.json)"
+  ]
+}

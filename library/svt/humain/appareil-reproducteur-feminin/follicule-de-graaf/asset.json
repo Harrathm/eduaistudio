@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-follicule-de-graaf",
+  "title": {
+    "fr": "Follicule mûr de De Graaf — thèques, granulosa, antrum et ovocyte I",
+    "ar": "جريب دي غراف الناضج — الأغلفة والحبيبات والجوف والبييضة"
+  },
+  "domain": "svt",
+  "chapter": "fonction-reproductrice-femme",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — fonction reproductrice femme",
+  "tags": [
+    "follicule-de-graaf",
+    "cumulus-oophorus",
+    "zone-pellucide",
+    "antrum",
+    "theques"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/reproduction.py",
+    "function": "build_follicle_mature",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "follicule-de-graaf.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "fonction-reproductrice-femme",
+      "roles": [
+        "schéma annoté du follicule mûr (doc 5b du manuel)"
+      ]
+    },
+    {
+      "video": "fecondation",
+      "roles": [
+        "l'ovocyte II expulsé provient de ce follicule"
+      ]
+    },
+    {
+      "video": "cycle-sexuel",
+      "roles": [
+        "pic LH → rupture du follicule mûr"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, ch.43 Animal Reproduction and Development",
+      "url": "https://openstax.org/books/biology-2e/pages/43-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "fonction-reproductrice-femme",
+    "harvested": "2026-12-02"
+  },
+  "notes": "مطابق للمخطط 5ب في الكتاب: الأغلفة متتالية بشفافية متدرجة لرؤية التلة البيضية في القلب. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 2 : La fonction reproductrice chez la femme، ص 31-32"
+}

@@ -1,0 +1,155 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EDUAI,Inter,54,&H00FFFFFF,&H002B6BFF,&H004A2E1A,&H802A1B0D,0,0,0,0,100,100,0,0,1,2.4,1.2,2,90,90,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.75,0:00:03.29,EDUAI,,0,0,0,,Ninety percent of breaches today start
+Dialogue: 0,0:00:03.33,0:00:05.66,EDUAI,,0,0,0,,with stolen credentials Who are you
+Dialogue: 0,0:00:05.69,0:00:08.60,EDUAI,,0,0,0,,and what exactly are you allowed to do in any
+Dialogue: 0,0:00:08.64,0:00:09.50,EDUAI,,0,0,0,,system at all
+Dialogue: 0,0:00:10.75,0:00:13.44,EDUAI,,0,0,0,,In this lesson you will define identity
+Dialogue: 0,0:00:13.49,0:00:15.61,EDUAI,,0,0,0,,and access management separate
+Dialogue: 0,0:00:15.66,0:00:18.03,EDUAI,,0,0,0,,authentication from authorization
+Dialogue: 0,0:00:18.07,0:00:20.58,EDUAI,,0,0,0,,and compare MFA RBAC least privilege
+Dialogue: 0,0:00:20.62,0:00:23.71,EDUAI,,0,0,0,,and single sign-on You will see how one login
+Dialogue: 0,0:00:23.75,0:00:26.04,EDUAI,,0,0,0,,opens many services and why least
+Dialogue: 0,0:00:26.08,0:00:28.88,EDUAI,,0,0,0,,privilege protects accounts You will see
+Dialogue: 0,0:00:28.93,0:00:32.14,EDUAI,,0,0,0,,how access reviews catch privilege creep early
+Dialogue: 0,0:00:33.75,0:00:36.32,EDUAI,,0,0,0,,Identity and access management IAM
+Dialogue: 0,0:00:36.36,0:00:39.56,EDUAI,,0,0,0,,controls who enters a system and what they
+Dialogue: 0,0:00:39.61,0:00:41.67,EDUAI,,0,0,0,,may do once inside It begins
+Dialogue: 0,0:00:41.72,0:00:44.77,EDUAI,,0,0,0,,with identification claiming an identity
+Dialogue: 0,0:00:44.81,0:00:47.96,EDUAI,,0,0,0,,typically by typing a username Next comes
+Dialogue: 0,0:00:48.01,0:00:50.61,EDUAI,,0,0,0,,authentication proving the claimed
+Dialogue: 0,0:00:50.66,0:00:53.35,EDUAI,,0,0,0,,identity is genuine with a password
+Dialogue: 0,0:00:53.40,0:00:56.81,EDUAI,,0,0,0,,a token or biometric evidence Authentication
+Dialogue: 0,0:00:56.86,0:00:59.72,EDUAI,,0,0,0,,answers who are you Then authorization
+Dialogue: 0,0:00:59.77,0:01:02.55,EDUAI,,0,0,0,,what may an authenticated user access
+Dialogue: 0,0:01:02.60,0:01:05.95,EDUAI,,0,0,0,,or do These are two separate sequential steps
+Dialogue: 0,0:01:05.99,0:01:08.82,EDUAI,,0,0,0,,never the same one A digital identity
+Dialogue: 0,0:01:08.87,0:01:11.85,EDUAI,,0,0,0,,is the set of attributes and credentials
+Dialogue: 0,0:01:11.90,0:01:14.63,EDUAI,,0,0,0,,uniquely representing a user device
+Dialogue: 0,0:01:14.68,0:01:17.59,EDUAI,,0,0,0,,or service Confusing them is a mistake
+Dialogue: 0,0:01:17.63,0:01:21.20,EDUAI,,0,0,0,,that leaves accounts over-privileged or wrongly
+Dialogue: 0,0:01:21.25,0:01:23.67,EDUAI,,0,0,0,,blocked and it seriously weakens
+Dialogue: 0,0:01:23.71,0:01:25.24,EDUAI,,0,0,0,,controls that follow
+Dialogue: 0,0:01:26.75,0:01:29.96,EDUAI,,0,0,0,,Authentication and authorization are often
+Dialogue: 0,0:01:30.01,0:01:32.72,EDUAI,,0,0,0,,confused but they are distinct steps
+Dialogue: 0,0:01:32.76,0:01:35.26,EDUAI,,0,0,0,,Authentication proves who you are
+Dialogue: 0,0:01:35.31,0:01:38.51,EDUAI,,0,0,0,,with a password a token or a fingerprint
+Dialogue: 0,0:01:38.56,0:01:41.51,EDUAI,,0,0,0,,Authorization then decides what you may
+Dialogue: 0,0:01:41.55,0:01:44.68,EDUAI,,0,0,0,,access a student may read a course while
+Dialogue: 0,0:01:44.72,0:01:47.69,EDUAI,,0,0,0,,a teacher may edit it One step verifies
+Dialogue: 0,0:01:47.74,0:01:50.39,EDUAI,,0,0,0,,identity the next grants permission
+Dialogue: 0,0:01:50.44,0:01:52.61,EDUAI,,0,0,0,,Skipping authorization after
+Dialogue: 0,0:01:52.65,0:01:55.81,EDUAI,,0,0,0,,authentication is a security gap A badge
+Dialogue: 0,0:01:55.86,0:01:58.69,EDUAI,,0,0,0,,at the gate proves identity a keycard
+Dialogue: 0,0:01:58.74,0:02:01.89,EDUAI,,0,0,0,,opens only specific doors A student reads
+Dialogue: 0,0:02:01.94,0:02:04.82,EDUAI,,0,0,0,,a course but cannot edit it a teacher
+Dialogue: 0,0:02:04.87,0:02:07.61,EDUAI,,0,0,0,,edits an administrator manages users
+Dialogue: 0,0:02:07.66,0:02:10.51,EDUAI,,0,0,0,,Excessive privileges amplify mistakes
+Dialogue: 0,0:02:10.55,0:02:13.69,EDUAI,,0,0,0,,and compromised-account damage every time
+Dialogue: 0,0:02:13.74,0:02:16.29,EDUAI,,0,0,0,,Remove rights when a role changes
+Dialogue: 0,0:02:16.33,0:02:18.07,EDUAI,,0,0,0,,no exceptions no delays
+Dialogue: 0,0:02:19.75,0:02:22.50,EDUAI,,0,0,0,,Authentication factors come in three
+Dialogue: 0,0:02:22.55,0:02:25.68,EDUAI,,0,0,0,,categories Something you know a password
+Dialogue: 0,0:02:25.73,0:02:28.27,EDUAI,,0,0,0,,or PIN Something you have a phone
+Dialogue: 0,0:02:28.31,0:02:31.62,EDUAI,,0,0,0,,a security token or a smart card Something
+Dialogue: 0,0:02:31.67,0:02:34.28,EDUAI,,0,0,0,,you are a fingerprint face or iris
+Dialogue: 0,0:02:34.33,0:02:37.15,EDUAI,,0,0,0,,Multi-factor authentication requires
+Dialogue: 0,0:02:37.20,0:02:40.01,EDUAI,,0,0,0,,evidence from two or more independent
+Dialogue: 0,0:02:40.06,0:02:43.15,EDUAI,,0,0,0,,categories A password plus a phone code
+Dialogue: 0,0:02:43.20,0:02:46.56,EDUAI,,0,0,0,,is MFA two passwords are not Each factor must
+Dialogue: 0,0:02:46.60,0:02:49.57,EDUAI,,0,0,0,,be independent so compromising one does
+Dialogue: 0,0:02:49.62,0:02:52.27,EDUAI,,0,0,0,,not compromise the others A strong
+Dialogue: 0,0:02:52.32,0:02:55.49,EDUAI,,0,0,0,,password alone is not enough passwords can
+Dialogue: 0,0:02:55.54,0:02:58.19,EDUAI,,0,0,0,,be phished leaked or guessed Adding
+Dialogue: 0,0:02:58.24,0:03:01.61,EDUAI,,0,0,0,,an independent second factor greatly reduces
+Dialogue: 0,0:03:01.65,0:03:04.82,EDUAI,,0,0,0,,account-takeover risk because an attacker
+Dialogue: 0,0:03:04.86,0:03:07.96,EDUAI,,0,0,0,,who steals your password still lacks your
+Dialogue: 0,0:03:08.01,0:03:09.92,EDUAI,,0,0,0,,phone or your fingerprint
+Dialogue: 0,0:03:11.25,0:03:13.68,EDUAI,,0,0,0,,Watch MFA in action The user types
+Dialogue: 0,0:03:13.72,0:03:17.02,EDUAI,,0,0,0,,a username and password factor one something
+Dialogue: 0,0:03:17.06,0:03:19.22,EDUAI,,0,0,0,,they know The system then asks
+Dialogue: 0,0:03:19.26,0:03:22.36,EDUAI,,0,0,0,,for a second factor a one-time code shown
+Dialogue: 0,0:03:22.40,0:03:25.19,EDUAI,,0,0,0,,on their phone The user enters the code
+Dialogue: 0,0:03:25.23,0:03:27.82,EDUAI,,0,0,0,,within the time limit Only when both
+Dialogue: 0,0:03:27.86,0:03:30.29,EDUAI,,0,0,0,,factors succeed is access granted
+Dialogue: 0,0:03:30.33,0:03:33.60,EDUAI,,0,0,0,,If the phone code is missing or wrong the door
+Dialogue: 0,0:03:33.64,0:03:36.70,EDUAI,,0,0,0,,stays closed even with a correct password
+Dialogue: 0,0:03:36.74,0:03:39.44,EDUAI,,0,0,0,,The code expires after thirty seconds
+Dialogue: 0,0:03:39.49,0:03:42.08,EDUAI,,0,0,0,,so a stolen code is quickly useless
+Dialogue: 0,0:03:42.12,0:03:45.45,EDUAI,,0,0,0,,for an attacker The two factors travel through
+Dialogue: 0,0:03:45.49,0:03:48.51,EDUAI,,0,0,0,,different channels your computer and your
+Dialogue: 0,0:03:48.55,0:03:51.30,EDUAI,,0,0,0,,phone which is why stealing one factor
+Dialogue: 0,0:03:51.34,0:03:53.74,EDUAI,,0,0,0,,is never enough every single time
+Dialogue: 0,0:03:55.25,0:03:58.16,EDUAI,,0,0,0,,Role-based access control or RBAC assigns
+Dialogue: 0,0:03:58.20,0:04:00.97,EDUAI,,0,0,0,,permissions to roles not to individuals
+Dialogue: 0,0:04:01.01,0:04:03.97,EDUAI,,0,0,0,,A student a teacher and an administrator
+Dialogue: 0,0:04:04.01,0:04:06.75,EDUAI,,0,0,0,,each hold a different role and receive
+Dialogue: 0,0:04:06.79,0:04:09.33,EDUAI,,0,0,0,,only the permissions that role needs
+Dialogue: 0,0:04:09.38,0:04:12.56,EDUAI,,0,0,0,,The principle of least privilege goes further
+Dialogue: 0,0:04:12.60,0:04:14.77,EDUAI,,0,0,0,,grant each user or process only
+Dialogue: 0,0:04:14.81,0:04:18.07,EDUAI,,0,0,0,,the minimum access required for its legitimate
+Dialogue: 0,0:04:18.11,0:04:20.80,EDUAI,,0,0,0,,tasks and nothing more Giving everyone
+Dialogue: 0,0:04:20.85,0:04:23.79,EDUAI,,0,0,0,,administrator rights makes nothing easier
+Dialogue: 0,0:04:23.84,0:04:26.38,EDUAI,,0,0,0,,it amplifies mistakes and the damage
+Dialogue: 0,0:04:26.42,0:04:29.56,EDUAI,,0,0,0,,of a compromised account Permissions travel
+Dialogue: 0,0:04:29.60,0:04:32.26,EDUAI,,0,0,0,,with the role When roles change access
+Dialogue: 0,0:04:32.31,0:04:34.96,EDUAI,,0,0,0,,changes with it no edits no privileges
+Dialogue: 0,0:04:35.01,0:04:37.67,EDUAI,,0,0,0,,Review access rights each term to keep
+Dialogue: 0,0:04:37.71,0:04:40.45,EDUAI,,0,0,0,,them aligned with each role and nothing
+Dialogue: 0,0:04:40.49,0:04:41.63,EDUAI,,0,0,0,,beyond that role
+Dialogue: 0,0:04:43.25,0:04:46.19,EDUAI,,0,0,0,,Knowledge check Which step answers
+Dialogue: 0,0:04:46.24,0:04:49.16,EDUAI,,0,0,0,,the question 'what may you do ' Is
+Dialogue: 0,0:04:49.21,0:04:52.67,EDUAI,,0,0,0,,it A authentication B authorization C
+Dialogue: 0,0:04:52.72,0:04:56.17,EDUAI,,0,0,0,,identification or D single sign-on Take
+Dialogue: 0,0:04:56.23,0:04:59.78,EDUAI,,0,0,0,,a moment the answer comes after the pause
+Dialogue: 0,0:04:59.84,0:05:03.11,EDUAI,,0,0,0,,The correct answer is B authorization
+Dialogue: 0,0:05:03.16,0:05:05.69,EDUAI,,0,0,0,,Authentication proves who you
+Dialogue: 0,0:05:05.74,0:05:09.66,EDUAI,,0,0,0,,are authorization decides what you may do They
+Dialogue: 0,0:05:09.72,0:05:13.22,EDUAI,,0,0,0,,are separate steps checked in order every
+Dialogue: 0,0:05:13.27,0:05:14.89,EDUAI,,0,0,0,,time for every user
+Dialogue: 0,0:05:16.25,0:05:19.20,EDUAI,,0,0,0,,Single sign-on or SSO lets you log in once
+Dialogue: 0,0:05:19.25,0:05:22.20,EDUAI,,0,0,0,,at a trusted identity provider and reach
+Dialogue: 0,0:05:22.24,0:05:25.23,EDUAI,,0,0,0,,several services without signing in again
+Dialogue: 0,0:05:25.27,0:05:28.14,EDUAI,,0,0,0,,The identity provider authenticates you
+Dialogue: 0,0:05:28.18,0:05:31.06,EDUAI,,0,0,0,,and issues a token Each service accepts
+Dialogue: 0,0:05:31.10,0:05:33.90,EDUAI,,0,0,0,,that token as proof so you are not asked
+Dialogue: 0,0:05:33.95,0:05:36.86,EDUAI,,0,0,0,,for your password everywhere In practice
+Dialogue: 0,0:05:36.90,0:05:39.35,EDUAI,,0,0,0,,the user opens the learning portal
+Dialogue: 0,0:05:39.39,0:05:42.50,EDUAI,,0,0,0,,is redirected to the identity provider logs
+Dialogue: 0,0:05:42.54,0:05:44.95,EDUAI,,0,0,0,,in there and returns with a token
+Dialogue: 0,0:05:44.99,0:05:47.87,EDUAI,,0,0,0,,that opens the library the gradebook and
+Dialogue: 0,0:05:47.91,0:05:51.10,EDUAI,,0,0,0,,the mailbox in one go SSO cuts password reuse
+Dialogue: 0,0:05:51.14,0:05:54.05,EDUAI,,0,0,0,,and improves security One strong gateway
+Dialogue: 0,0:05:54.10,0:05:56.62,EDUAI,,0,0,0,,replaces many weak ones and session
+Dialogue: 0,0:05:56.66,0:05:59.46,EDUAI,,0,0,0,,timeouts limit how long a stolen token
+Dialogue: 0,0:05:59.50,0:06:01.02,EDUAI,,0,0,0,,stays valid for users
+Dialogue: 0,0:06:02.25,0:06:05.05,EDUAI,,0,0,0,,Here is what to remember IAM manages
+Dialogue: 0,0:06:05.10,0:06:08.39,EDUAI,,0,0,0,,identity and access Identification claims
+Dialogue: 0,0:06:08.44,0:06:11.06,EDUAI,,0,0,0,,who you are Authentication proves
+Dialogue: 0,0:06:11.12,0:06:14.26,EDUAI,,0,0,0,,it Authorization decides what you may do
+Dialogue: 0,0:06:14.31,0:06:17.51,EDUAI,,0,0,0,,Multi-factor authentication asks for two
+Dialogue: 0,0:06:17.56,0:06:20.60,EDUAI,,0,0,0,,independent factors something you know
+Dialogue: 0,0:06:20.65,0:06:23.57,EDUAI,,0,0,0,,have or are Role-based access control
+Dialogue: 0,0:06:23.63,0:06:26.66,EDUAI,,0,0,0,,grants permissions through roles Least
+Dialogue: 0,0:06:26.71,0:06:30.05,EDUAI,,0,0,0,,privilege means minimum access only Single
+Dialogue: 0,0:06:30.11,0:06:33.16,EDUAI,,0,0,0,,sign-on means one login at the identity
+Dialogue: 0,0:06:33.21,0:06:36.05,EDUAI,,0,0,0,,provider for many services The risks
+Dialogue: 0,0:06:36.10,0:06:39.58,EDUAI,,0,0,0,,are weak or stolen credentials and excessive
+Dialogue: 0,0:06:39.63,0:06:42.39,EDUAI,,0,0,0,,privileges the fixes are MFA access
+Dialogue: 0,0:06:42.44,0:06:45.74,EDUAI,,0,0,0,,reviews and least privilege Review who has
+Dialogue: 0,0:06:45.80,0:06:48.85,EDUAI,,0,0,0,,access each term and remove rights when
+Dialogue: 0,0:06:48.90,0:06:50.09,EDUAI,,0,0,0,,a role changes
+Dialogue: 0,0:06:51.75,0:06:55.00,EDUAI,,0,0,0,,That is IAM know who is in and limit what
+Dialogue: 0,0:06:55.04,0:06:58.40,EDUAI,,0,0,0,,they can do Subscribe for the next lesson
+Dialogue: 0,0:06:58.44,0:07:01.53,EDUAI,,0,0,0,,on IAM risks See you soon all learners

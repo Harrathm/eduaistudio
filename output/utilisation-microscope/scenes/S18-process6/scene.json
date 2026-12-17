@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S18",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "الخطوة 4: التوضيح الدقيق",
+  "durationSeconds": 11.5,
+  "durationFrames": 345,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S18-process.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S18-process ../../output/utilisation-microscope/previews/utilisation-microscope-S18-process.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S18-process ../../output/utilisation-microscope/render/scenes/S18.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S18.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "Icon",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "الخطوة 4 من الوثيقة — وظيفة الضابط الصغير في سياقها الصحيح.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S18-process"
+  }
+}

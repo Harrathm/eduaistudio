@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "immunite-fr",
+  "engine": "manim",
+  "title": "الطور الفعال الخلوي: التحلل",
+  "durationSeconds": 28.5,
+  "durationFrames": 855,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S11-process5/scene.py S11ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S11-process5/scene.py S11ProcessScene",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py"
+  ],
+  "status": "draft",
+  "notes": "آلية تحلل خلوي دقيقة (تعرف، إفراز، بلمرة، قنوات، تفتت) → Manim حصراً؛ اقتراح lesson.json: manim",
+  "engineSpecific": {
+    "sceneClass": "S11ProcessScene"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Contexte — police de corps DM Sans",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S09_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s09-concept ../../output/test-design-v39/render/scenes/S09.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s09-concept ../../output/test-design-v39/render/scenes/S09.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [],
+  "status": "draft",
+  "notes": "Valide la police de corps DM Sans et son repli arabe Tajawal.",
+  "inputHash": "368b1c9f40bd14a7",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s09-concept"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S19",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Conclusion — appel à l'action",
+  "durationSeconds": 5.0,
+  "durationFrames": 150,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S19_outro2.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s19-outro2 ../../output/evolution-biologique/scenes/S19-outro2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s19-outro2 ../../output/evolution-biologique/scenes/S19-outro2/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S19.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "CTAPill",
+    "FooterBand",
+    "Mascot",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S19 CTA appel/action (5,0 s, fr, LTR) : CTAPill 'Abonnez-vous' orange Navy ; FooterBand calligraphié 'علوم الحياة والأرض' en bas ; Mascot ronde Navy en coin. Zero littéral couleur/durée. Tous tokens theme.ts.",
+  "inputHash": "43f37e24cee80444",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s19-outro2"
+  }
+}

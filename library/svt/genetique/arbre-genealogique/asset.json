@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-genetique-arbre-genealogique",
+  "title": {
+    "fr": "Arbre généalogique — transmission autosomique récessive (3 générations)",
+    "ar": "الشجرة العائلية — انتقال صفة جسمية متنحية عبر ثلاثة أجيال"
+  },
+  "domain": "svt",
+  "chapter": "genetique-humaine",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — genetique humaine",
+  "tags": [
+    "arbre-genealogique",
+    "pedigree",
+    "autosomal",
+    "recessif",
+    "consanguinite"
+  ],
+  "asset": {
+    "file": "arbre-genealogique.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "arbre-genealogique.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "genetique-humaine",
+      "roles": [
+        "lecture d'un pedigree — convention carré/cercle (ch.2)"
+      ]
+    },
+    {
+      "video": "consanguinite",
+      "roles": [
+        "mariage entre apparentés et risque de maladie récessive"
+      ]
+    },
+    {
+      "video": "conseil-genetique",
+      "roles": [
+        "calcul de risque à partir de l'arbre"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, ch.12 Mendel's Experiments and Heredity",
+      "url": "https://openstax.org/books/biology-2e/pages/12-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "genetique-humaine",
+    "harvested": "2026-12-02"
+  },
+  "notes": "ثلاثة أجيال برموز دولية (مربع=ذكر، دائرة=أنثى، مصمت=مصاب، منقّط=حامل) مع مفتاح قراءة عربي. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 2 : La génétique humaine، ص 126-135"
+}

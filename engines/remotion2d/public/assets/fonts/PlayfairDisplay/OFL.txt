@@ -1,0 +1,5 @@
+Playfair Display
+Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display)
+
+Sous licence SIL Open Font License 1.1 — https://openfontlicense.org / https://fonts.google.com/specimen/Playfair+Display
+Redistribution et usage commercial autorises (OFL).

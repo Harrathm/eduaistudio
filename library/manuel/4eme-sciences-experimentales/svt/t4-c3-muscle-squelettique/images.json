@@ -1,0 +1,582 @@
+{
+  "chapter": "t4-c3-muscle-squelettique",
+  "count": 32,
+  "images": [
+    {
+      "id": "p208-0903-schema",
+      "file": "images/p208-0903-schema.jpg",
+      "page": 208,
+      "pages": [
+        208
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Dispositif expérimental d'enregistrement de la contraction musculaire",
+        "ar": "جهاز تجريبي لتسجيل انقباض العضلة"
+      },
+      "size": [
+        695,
+        368
+      ]
+    },
+    {
+      "id": "p208-0908-schema",
+      "file": "images/p208-0908-schema.jpg",
+      "page": 208,
+      "pages": [
+        208
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Synapse et libération de neurotransmetteur par exocytose",
+        "ar": "المشبك العصبي وإفراز الناقل العصبي بالخارجية الخلوية"
+      },
+      "size": [
+        355,
+        336
+      ]
+    },
+    {
+      "id": "p208-0913-schema",
+      "file": "images/p208-0913-schema.jpg",
+      "page": 208,
+      "pages": [
+        208
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Potentiels d'action et schéma du neurone et synapse",
+        "ar": "كمومات العمل ومخطط العصبون والمشبك العصبي"
+      },
+      "size": [
+        519,
+        526
+      ]
+    },
+    {
+      "id": "p208-0921-schema",
+      "file": "images/p208-0921-schema.jpg",
+      "page": 208,
+      "pages": [
+        208
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Muscles du corps humain en vue antérieure",
+        "ar": "عضلات جسم الإنسان من الأمام"
+      },
+      "size": [
+        585,
+        906
+      ]
+    },
+    {
+      "id": "p210-0929-schema",
+      "file": "images/p210-0929-schema.jpg",
+      "page": 210,
+      "pages": [
+        210
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Coupe d'un muscle strié avec faisceaux et fibres",
+        "ar": "مقطع عضلة متعرجة مع حزم وألياف"
+      },
+      "size": [
+        591,
+        237
+      ]
+    },
+    {
+      "id": "p210-0931-schema",
+      "file": "images/p210-0931-schema.jpg",
+      "page": 210,
+      "pages": [
+        210
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure de la fibre musculaire striée, myofibrilles striations",
+        "ar": "تركيب الألياف العضلية المتعرجة، اللييفات العضلية والتعرجات"
+      },
+      "size": [
+        470,
+        261
+      ]
+    },
+    {
+      "id": "p210-0975-schema",
+      "file": "images/p210-0975-schema.jpg",
+      "page": 210,
+      "pages": [
+        210
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Fibre musculaire au repos, sarcomères et striations",
+        "ar": "الألياف العضلة في حالة راحة، القسيمات العضلية والتعرجات"
+      },
+      "size": [
+        329,
+        183
+      ]
+    },
+    {
+      "id": "p210-0930-micrographie",
+      "file": "images/p210-0930-micrographie.jpg",
+      "page": 210,
+      "pages": [
+        210
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Micrographie de fibres musculaires striées squelettiques",
+        "ar": "صورة مجهرية للألياف العضلية المتعرجة الهيكلية"
+      },
+      "size": [
+        455,
+        299
+      ]
+    },
+    {
+      "id": "p211-0936-schema",
+      "file": "images/p211-0936-schema.jpg",
+      "page": 211,
+      "pages": [
+        211
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure du sarcomère et disposition des filaments",
+        "ar": "تركيب القسيم العضلي وترتيب الخيوط"
+      },
+      "size": [
+        183,
+        338
+      ]
+    },
+    {
+      "id": "p211-0938-schema",
+      "file": "images/p211-0938-schema.jpg",
+      "page": 211,
+      "pages": [
+        211
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Jonction neuromusculaire, structure ultrastructurale colorée",
+        "ar": "المشبك العضلي العصبي، التركيب فوق الدقيق الملون"
+      },
+      "size": [
+        539,
+        316
+      ]
+    },
+    {
+      "id": "p211-0935-micrographie",
+      "file": "images/p211-0935-micrographie.jpg",
+      "page": 211,
+      "pages": [
+        211
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Micrographie électronique du sarcomère, bandes A, I, H, Z",
+        "ar": "صورة مجهرية إلكترونية للقسيم العضلي، الشرائط A, I, H, Z"
+      },
+      "size": [
+        631,
+        400
+      ]
+    },
+    {
+      "id": "p211-0937-micrographie",
+      "file": "images/p211-0937-micrographie.jpg",
+      "page": 211,
+      "pages": [
+        211
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Micrographie de plaques motrices sur fibres musculaires",
+        "ar": "صورة مجهرية للوحات الحركية على الألياف العضلية"
+      },
+      "size": [
+        382,
+        291
+      ]
+    },
+    {
+      "id": "p212-0942-schema",
+      "file": "images/p212-0942-schema.jpg",
+      "page": 212,
+      "pages": [
+        212
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Stimulation musculaire et enregistrement des potentiels d'action",
+        "ar": "تحفيز العضلة وتسجيل كمومات العمل"
+      },
+      "size": [
+        794,
+        439
+      ]
+    },
+    {
+      "id": "p213-0946-schema",
+      "file": "images/p213-0946-schema.jpg",
+      "page": 213,
+      "pages": [
+        213
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Expérience d'enregistrement de l'activité d'un motoneurone",
+        "ar": "تجربة تسجيل نشاط عصبون حركي"
+      },
+      "size": [
+        591,
+        295
+      ]
+    },
+    {
+      "id": "p213-0947-schema",
+      "file": "images/p213-0947-schema.jpg",
+      "page": 213,
+      "pages": [
+        213
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Enregistrements de potentiels en fonction de l'intensité de stimulation",
+        "ar": "تسجيلات الكمومات حسب شدة التحفيز"
+      },
+      "size": [
+        288,
+        402
+      ]
+    },
+    {
+      "id": "p213-0948-micrographie",
+      "file": "images/p213-0948-micrographie.jpg",
+      "page": 213,
+      "pages": [
+        213
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Micrographie électronique de la plaque motrice, vésicules synaptiques",
+        "ar": "صورة مجهرية إلكترونية للوح الحركي، الحويصلات المشبكية"
+      },
+      "size": [
+        652,
+        534
+      ]
+    },
+    {
+      "id": "p214-0954-schema",
+      "file": "images/p214-0954-schema.jpg",
+      "page": 214,
+      "pages": [
+        214
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Réflexe de retrait de la patte de grenouille",
+        "ar": "منعكس سحب رجل الضفدع"
+      },
+      "size": [
+        434,
+        232
+      ]
+    },
+    {
+      "id": "p214-0952-graphique",
+      "file": "images/p214-0952-graphique.jpg",
+      "page": 214,
+      "pages": [
+        214
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Potentiel d'action musculaire, durée et phases",
+        "ar": "كموم العمل العضلي، المدة والمراحل"
+      },
+      "size": [
+        413,
+        235
+      ]
+    },
+    {
+      "id": "p214-0953-graphique",
+      "file": "images/p214-0953-graphique.jpg",
+      "page": 214,
+      "pages": [
+        214
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Latence entre stimulation et contraction musculaire",
+        "ar": "زمن الانتظار بين التحفيز وانقباض العضلة"
+      },
+      "size": [
+        413,
+        167
+      ]
+    },
+    {
+      "id": "p214-0955-graphique",
+      "file": "images/p214-0955-graphique.jpg",
+      "page": 214,
+      "pages": [
+        214
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbes de potentiels d'action et de contraction musculaire",
+        "ar": "منحنيات كمومات وانقباض العضلة"
+      },
+      "size": [
+        360,
+        304
+      ]
+    },
+    {
+      "id": "p215-0960-graphique",
+      "file": "images/p215-0960-graphique.jpg",
+      "page": 215,
+      "pages": [
+        215
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbes de tension musculaire lors de stimulations répétées",
+        "ar": "منحنيات توتر العضلة عند التحفيزات المتكررة"
+      },
+      "size": [
+        532,
+        272
+      ]
+    },
+    {
+      "id": "p216-0964-schema",
+      "file": "images/p216-0964-schema.jpg",
+      "page": 216,
+      "pages": [
+        216
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Ultrastructure de la fibre musculaire striée",
+        "ar": "التركيب فوق الدقيق للألياف العضلية المتعرجة"
+      },
+      "size": [
+        415,
+        358
+      ]
+    },
+    {
+      "id": "p216-0965-schema",
+      "file": "images/p216-0965-schema.jpg",
+      "page": 216,
+      "pages": [
+        216
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Jonction neuromusculaire et synapse",
+        "ar": "المشبك العضلي العصبي والمشبك العصبي"
+      },
+      "size": [
+        589,
+        143
+      ]
+    },
+    {
+      "id": "p216-0966-schema",
+      "file": "images/p216-0966-schema.jpg",
+      "page": 216,
+      "pages": [
+        216
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Modèle moléculaire du coulissement actine-myosine",
+        "ar": "النموذج الجزيئي لانزلاق الأكتين والمايوسين"
+      },
+      "size": [
+        475,
+        180
+      ]
+    },
+    {
+      "id": "p216-0959-tableau",
+      "file": "images/p216-0959-tableau.jpg",
+      "page": 216,
+      "pages": [
+        216
+      ],
+      "type": "tableau",
+      "typeAr": "جدول",
+      "desc": {
+        "fr": "Consommation musculaire au repos et en activité",
+        "ar": "استهلاك العضلة في الراحة والنشاط"
+      },
+      "size": [
+        535,
+        233
+      ]
+    },
+    {
+      "id": "p217-0970-tableau",
+      "file": "images/p217-0970-tableau.jpg",
+      "page": 217,
+      "pages": [
+        217
+      ],
+      "type": "tableau",
+      "typeAr": "جدول",
+      "desc": {
+        "fr": "Constituants musculaires avant et après contraction",
+        "ar": "مكونات العضلة قبل وبعد الانقباض"
+      },
+      "size": [
+        480,
+        292
+      ]
+    },
+    {
+      "id": "p219-0979-schema",
+      "file": "images/p219-0979-schema.jpg",
+      "page": 219,
+      "pages": [
+        219
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Ultrastructure annotée du muscle strié squelettique",
+        "ar": "التركيب فوق الدقيق المُحدَّث للعضلة المتعرجة الهيكلية"
+      },
+      "size": [
+        790,
+        453
+      ]
+    },
+    {
+      "id": "p219-0980-schema",
+      "file": "images/p219-0980-schema.jpg",
+      "page": 219,
+      "pages": [
+        219
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Synapse à acétylcholine et récepteurs postsynaptiques",
+        "ar": "مشبك عصبي بأسيتيل كولين ومستقبلات ما بعد المشبكية"
+      },
+      "size": [
+        510,
+        415
+      ]
+    },
+    {
+      "id": "p220-0984-schema",
+      "file": "images/p220-0984-schema.jpg",
+      "page": 220,
+      "pages": [
+        220
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure du sarcomère au repos et contracté",
+        "ar": "تركيب القسيم العضلي في حالة الراحة والانقباض"
+      },
+      "size": [
+        768,
+        423
+      ]
+    },
+    {
+      "id": "p222-0991-schema",
+      "file": "images/p222-0991-schema.jpg",
+      "page": 222,
+      "pages": [
+        222
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma du réflexe myotatique et commande motrice",
+        "ar": "مخطط المنعكس العضلي والتحكم الحركي"
+      },
+      "size": [
+        907,
+        1303
+      ]
+    },
+    {
+      "id": "p224-0999-schema",
+      "file": "images/p224-0999-schema.jpg",
+      "page": 224,
+      "pages": [
+        224
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Ultrastructure de la cellule musculaire relaxée et contractée",
+        "ar": "التركيب فوق الدقيق للخلية العضلية المرتخية والمنقبضة"
+      },
+      "size": [
+        406,
+        410
+      ]
+    },
+    {
+      "id": "p224-1000-graphique",
+      "file": "images/p224-1000-graphique.jpg",
+      "page": 224,
+      "pages": [
+        224
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Relation longueur-tension du muscle",
+        "ar": "العلاقة بين الطول والشد في العضلة"
+      },
+      "size": [
+        323,
+        437
+      ]
+    }
+  ]
+}

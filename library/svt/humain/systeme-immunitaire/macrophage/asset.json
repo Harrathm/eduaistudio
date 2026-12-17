@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-macrophage",
+  "title": {
+    "fr": "Macrophage — cellule phagocytaire amiboïde",
+    "ar": "البلعم الكبير — خلية بلعمية أشبه بالأميبا"
+  },
+  "domain": "svt",
+  "chapter": "reponse-immunitaire",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La réponse immunitaire",
+  "tags": [
+    "macrophage",
+    "phagocytose",
+    "pseudopodes",
+    "immunite-innee"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/immunity.py",
+    "function": "build_macrophage",
+    "params": {
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "macrophage.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "immunite-innee",
+      "roles": [
+        "acteur principal : première ligne de défense non spécifique"
+      ]
+    },
+    {
+      "video": "phagocytose",
+      "roles": [
+        "vue rapprochée de la cellule avant l'englobement"
+      ]
+    },
+    {
+      "video": "reponse-inflammatoire",
+      "roles": [
+        "recrutement et rôle des macrophages"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, §21.2 Barrier Defenses and the Innate Immune Response",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "publisher": "OpenStax"
+    },
+    {
+      "title": "OpenStax — Biology 2e, §42.1 Innate Immune Response",
+      "url": "https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "reponse-immunitaire",
+    "harvested": "2026-12-01"
+  },
+  "notes": "كتلة برتقالية (anatomy) بفصوص وأقدام كاذبة — الحويصلات الهضمية متوهجة كهرمانياً داخل السيتوبلازم."
+}

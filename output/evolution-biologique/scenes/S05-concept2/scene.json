@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Définition — phylogénie",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S05_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s05-concept2 ../../output/evolution-biologique/scenes/S05-concept2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s05-concept2 ../../output/evolution-biologique/scenes/S05-concept2/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "KineticTitle",
+    "TracePath",
+    "LowerThird",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S05 définition phylogénie (6,0 s, fr, LTR) : KineticTitle titre, TracePath dessine les branches de l'arbre phylogénétique (tronc + 3 branches), nœuds Orange 100 aux joints, LowerThird « Définition — phylogénie ». Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "26c80090bd90d0a3",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s05-concept2"
+  }
+}

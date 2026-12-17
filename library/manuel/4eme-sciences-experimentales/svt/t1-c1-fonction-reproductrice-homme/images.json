@@ -1,0 +1,564 @@
+{
+  "chapter": "t1-c1-fonction-reproductrice-homme",
+  "count": 31,
+  "images": [
+    {
+      "id": "p005-0021-photo",
+      "file": "images/p005-0021-photo.jpg",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Embryon humain dans l'utérus avec placenta",
+        "ar": "جنين بشري في الرحم مع المشيمة"
+      },
+      "size": [
+        398,
+        350
+      ]
+    },
+    {
+      "id": "p007-0030-schema",
+      "file": "images/p007-0030-schema.jpg",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Étapes de la méiose et crossing-over des chromosomes",
+        "ar": "أطوار الانقسام الاختزالي والتبادل الصبغي العابر"
+      },
+      "size": [
+        657,
+        476
+      ]
+    },
+    {
+      "id": "p007-0028-photo",
+      "file": "images/p007-0028-photo.jpg",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Groupe d'adolescents, illustration du développement pubertaire",
+        "ar": "مجموعة من المراهقين، توضيح للتطور الجنسي"
+      },
+      "size": [
+        452,
+        301
+      ]
+    },
+    {
+      "id": "p007-0029-photo",
+      "file": "images/p007-0029-photo.jpg",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Adolescent se rasant, signe de la puberté masculine",
+        "ar": "مراهق يحلق، علامة البلوغ الذكوري"
+      },
+      "size": [
+        453,
+        301
+      ]
+    },
+    {
+      "id": "p008-0034-schema",
+      "file": "images/p008-0034-schema.jpg",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de la sécrétion hormonale et transport sanguin",
+        "ar": "مخطط إفراز الهرمونات ونقلها بالدم"
+      },
+      "size": [
+        597,
+        485
+      ]
+    },
+    {
+      "id": "p009-0038-schema",
+      "file": "images/p009-0038-schema.jpg",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Appareil génital masculin avec légendes à compléter",
+        "ar": "الأعضاء التناسلية الذكرية مع عناوين للإكمال"
+      },
+      "size": [
+        459,
+        406
+      ]
+    },
+    {
+      "id": "p009-0039-schema",
+      "file": "images/p009-0039-schema.jpg",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Coupe sagittale de l'appareil génital masculin",
+        "ar": "مقطع سهمي للأعضاء التناسلية الذكرية"
+      },
+      "size": [
+        459,
+        299
+      ]
+    },
+    {
+      "id": "p010-0044-schema",
+      "file": "images/p010-0044-schema.jpg",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Coupe longitudinale du testicule montrant les tubes séminifères",
+        "ar": "مقطع طولي للخصية يظهر الأنابيب المنوية"
+      },
+      "size": [
+        255,
+        301
+      ]
+    },
+    {
+      "id": "p010-0043-micrographie",
+      "file": "images/p010-0043-micrographie.jpg",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Coupe histologique de tubes séminifères",
+        "ar": "مقطع نسيجي للأنابيب المنوية"
+      },
+      "size": [
+        318,
+        198
+      ]
+    },
+    {
+      "id": "p010-0045-micrographie",
+      "file": "images/p010-0045-micrographie.jpg",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Coupes de testicule, tubes séminifères à différents stades",
+        "ar": "مقاطع للخصية، أنابيب منوية بمراحل مختلفة"
+      },
+      "size": [
+        227,
+        186
+      ]
+    },
+    {
+      "id": "p011-0049-micrographie",
+      "file": "images/p011-0049-micrographie.jpg",
+      "page": 11,
+      "pages": [
+        11
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Spermatozoïdes observés au microscope optique",
+        "ar": "نطائف ملاحظة بالمجهر الضوئي"
+      },
+      "size": [
+        170,
+        243
+      ]
+    },
+    {
+      "id": "p012-0053-schema",
+      "file": "images/p012-0053-schema.jpg",
+      "page": 12,
+      "pages": [
+        12
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure du spermatozoïde avec échelle de mesure",
+        "ar": "تركيب النطيفة مع مقياس القياس"
+      },
+      "size": [
+        456,
+        113
+      ]
+    },
+    {
+      "id": "p012-0055-schema",
+      "file": "images/p012-0055-schema.jpg",
+      "page": 12,
+      "pages": [
+        12
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Spermatogenèse, étapes de formation des spermatozoïdes",
+        "ar": "النطافية، مراحل تكوين النطائف"
+      },
+      "size": [
+        555,
+        406
+      ]
+    },
+    {
+      "id": "p012-0054-micrographie",
+      "file": "images/p012-0054-micrographie.jpg",
+      "page": 12,
+      "pages": [
+        12
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Coupe histologique de tube séminifère et spermatozoïdes",
+        "ar": "مقطع نسيجي للقناة المنوية والنطائف"
+      },
+      "size": [
+        278,
+        400
+      ]
+    },
+    {
+      "id": "p013-0059-schema",
+      "file": "images/p013-0059-schema.jpg",
+      "page": 13,
+      "pages": [
+        13
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Hypothalamus et complexe hypothalamo-hypophysaire",
+        "ar": "تحت السرير البصري والوحدة تحت السرير البصري-النخامية"
+      },
+      "size": [
+        408,
+        405
+      ]
+    },
+    {
+      "id": "p015-0066-schema",
+      "file": "images/p015-0066-schema.jpg",
+      "page": 15,
+      "pages": [
+        15
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Régulation hormonale entre hypothalamus, hypophyse et testicule",
+        "ar": "تنظيم هرموني بين تحت السرير البصري والنخامية والخصية"
+      },
+      "size": [
+        274,
+        214
+      ]
+    },
+    {
+      "id": "p015-0067-graphique",
+      "file": "images/p015-0067-graphique.jpg",
+      "page": 15,
+      "pages": [
+        15
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Enregistrements des sécrétions hormonales pulsatoires",
+        "ar": "تسجيلات الإفرازات الهرمونية النبضية"
+      },
+      "size": [
+        461,
+        738
+      ]
+    },
+    {
+      "id": "p017-0074-schema",
+      "file": "images/p017-0074-schema.jpg",
+      "page": 17,
+      "pages": [
+        17
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Coupe sagittale de l'appareil génital masculin légendé",
+        "ar": "مقطع سهمي للجهاز التناسلي الذكري مع تسميات"
+      },
+      "size": [
+        500,
+        334
+      ]
+    },
+    {
+      "id": "p017-0075-micrographie",
+      "file": "images/p017-0075-micrographie.jpg",
+      "page": 17,
+      "pages": [
+        17
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Section de tubes séminifères au microscope",
+        "ar": "مقطع أنابيب منوية بالمجهر"
+      },
+      "size": [
+        397,
+        397
+      ]
+    },
+    {
+      "id": "p019-0575-schema",
+      "file": "images/p019-0575-schema.jpg",
+      "page": 19,
+      "pages": [
+        19
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique d'une famille (hérédité)",
+        "ar": "شجرة عائلية لعائلة (وراثة)"
+      },
+      "size": [
+        283,
+        207
+      ]
+    },
+    {
+      "id": "p019-0576-schema",
+      "file": "images/p019-0576-schema.jpg",
+      "page": 19,
+      "pages": [
+        19
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de sélection des spermatozoïdes par densité",
+        "ar": "مخطط اختيار النطائف بالكثافة"
+      },
+      "size": [
+        283,
+        207
+      ]
+    },
+    {
+      "id": "p019-0577-schema",
+      "file": "images/p019-0577-schema.jpg",
+      "page": 19,
+      "pages": [
+        19
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Empreinte ADN : profils génétiques comparés",
+        "ar": "بصمة الحمض النووي: ملامح وراثية مقارنة"
+      },
+      "size": [
+        425,
+        441
+      ]
+    },
+    {
+      "id": "p019-0083-schema",
+      "file": "images/p019-0083-schema.jpg",
+      "page": 19,
+      "pages": [
+        19
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Résultat de typage sanguin (réactions d'agglutination)",
+        "ar": "نتيجة تحديد فصيلة الدم (تفاعلات التكتل)"
+      },
+      "size": [
+        539,
+        310
+      ]
+    },
+    {
+      "id": "p019-0082-micrographie",
+      "file": "images/p019-0082-micrographie.jpg",
+      "page": 19,
+      "pages": [
+        19
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Coupe histologique de l'ovaire avec follicules et spermatozoïdes",
+        "ar": "مقطع نسيجي للمبيض مع الجريبات والنطائف"
+      },
+      "size": [
+        301,
+        338
+      ]
+    },
+    {
+      "id": "p020-0087-schema",
+      "file": "images/p020-0087-schema.jpg",
+      "page": 20,
+      "pages": [
+        20
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique d'une famille sur générations",
+        "ar": "شجرة عائلية لعائدة عبر أجيال"
+      },
+      "size": [
+        615,
+        366
+      ]
+    },
+    {
+      "id": "p021-0091-schema",
+      "file": "images/p021-0091-schema.jpg",
+      "page": 21,
+      "pages": [
+        21
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Régulation hormonale de la testostérone (rétrocontrôles)",
+        "ar": "التنظيم الهرموني للتيستوستيرون (التحكمات الراجعة)"
+      },
+      "size": [
+        557,
+        643
+      ]
+    },
+    {
+      "id": "p023-0098-micrographie",
+      "file": "images/p023-0098-micrographie.jpg",
+      "page": 23,
+      "pages": [
+        23
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en anaphase de mitose (dessin d'observation)",
+        "ar": "خلية في الأنافة من الانقسام المتساوي (رسم ملاحظة)"
+      },
+      "size": [
+        218,
+        228
+      ]
+    },
+    {
+      "id": "p023-0099-micrographie",
+      "file": "images/p023-0099-micrographie.jpg",
+      "page": 23,
+      "pages": [
+        23
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en anaphase de méiose II (dessin)",
+        "ar": "خلية في الأنافة من الانقسام الاختزالي الثاني (رسم)"
+      },
+      "size": [
+        219,
+        216
+      ]
+    },
+    {
+      "id": "p024-0104-schema",
+      "file": "images/p024-0104-schema.jpg",
+      "page": 24,
+      "pages": [
+        24
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Appareil génital masculin, coupe avec spermatogenèse",
+        "ar": "الجهاز التناسلي الذكور، مقطع مع النطفة"
+      },
+      "size": [
+        282,
+        209
+      ]
+    },
+    {
+      "id": "p025-0100-micrographie",
+      "file": "images/p025-0100-micrographie.jpg",
+      "page": 25,
+      "pages": [
+        25
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en téléphase de mitose (dessin)",
+        "ar": "خلية في الطور النهائي للانقسام المتساوي (رسم)"
+      },
+      "size": [
+        219,
+        223
+      ]
+    },
+    {
+      "id": "p025-0105-graphique",
+      "file": "images/p025-0105-graphique.jpg",
+      "page": 25,
+      "pages": [
+        25
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Variations cycliques des hormones GnRH et LH",
+        "ar": "التغيرات الدورية للهرمونات GnRH وLH"
+      },
+      "size": [
+        520,
+        460
+      ]
+    }
+  ]
+}

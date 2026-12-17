@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "Objectifs du cours",
+  "durationSeconds": 16.0,
+  "durationFrames": 480,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/S02_objectives.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S02-objectives ../../output/immunite-fr/render/scenes/S02.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S02-objectives ../../output/immunite-fr/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [
+    "target",
+    "layers"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "CalloutBadge"
+  ],
+  "status": "previewed",
+  "notes": "La carte du voyage annonce les quatre blocs du thème en une seule scène d'anticipation, sans surcharger l'écran.",
+  "engineSpecific": {
+    "compositionId": "S02-objectives"
+  }
+}

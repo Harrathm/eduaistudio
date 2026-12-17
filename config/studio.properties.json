@@ -1,0 +1,214 @@
+{
+  "$comment": "EDUAI Motion Studio v2 — بطاقة هوية الاستوديو. الخيارات المعتمدة بقرار المستخدم: الأسلوب البصري hybrid، المجال svt، الأتمتة semi. كل أدوات v2 تقرأ هذه الهوية ولا تكررها. | v3.6: entrées upgrades antérieures archivées dans docs/UPGRADE-LOG.md",
+  "studio": "EDUAI Motion Studio",
+  "version": "3.9.0",
+  "codename": "الوكيل العميق — استوديو يحسّن نفسه ويكتب مراجعه ويقرأ كتبه",
+  "identity": {
+    "visualStyle": "hybrid",
+    "visualStyleDefinition": "مزج مدروس داخل الفيديو الواحد: Remotion للواجهات والمخططات ثنائية الأبعاد + Manim للآليات العلمية الدقيقة + Blender للقطات المجسمة — تحت هوية بصرية موحدة (charte graphique 2026: كحلي #0D1B2A + برتقالي #FF6B2B + كريم، Cormorant Garamond/DM Sans للاتيني وCairo/Tajawal للعربي، v3.2: الترميز العلمي كله داخل اللوحة) وقواعد مزج صارمة",
+    "domain": "svt",
+    "domainDefinition": "علوم الحياة والأرض وفق المنهاج التونسي — السنة الرابعة علوم تجريبية، مع قابلية التوسع لمواد أخرى لاحقاً دون تغيير البنية",
+    "automation": "semi",
+    "automationDefinition": "الأتمتة تُنجز الروتين (توليد المشاهد، الصوت، الإتقان، التصدير) والبشر يبقون على البوابات الحاسمة"
+  },
+  "humanGates": [
+    "الموافقة على الستوري بورد قبل أي بناء (مرحلة 2)",
+    "قرار «مقبول» من المراجعة العلمية قبل التصدير النهائي",
+    "مراجعة بيانات النشر (عنوان/وصف/وسوم) قبل الرفع لأي منصة",
+    "قرار استبدال مشهد Blender ببديل Remotion عند غاب المحرك"
+  ],
+  "automatedStages": [
+    "توليد هيكل كل مشهد من الستوري بورد (Unit 4)",
+    "توليد التعليق الصوتي لكل مشهد + التوقيتات (Unit 3)",
+    "بناء الترجمة المتزامنة SRT/ASS (Unit 5)",
+    "خلط الصوت والموسيقى والتطبيع LUFS + موسيقى مقدمة/خاتمة العلامة بمحاذاة الستوري بورد (Unit 5 — v3.3)",
+    "إعادة التأطير والمقاطع المختصرة والمصغرات (Unit 6)",
+    "المزامنة كلمة-بكلمة بالاستماع الفعلي ASR (sync_asr.py — Unit 3)",
+    "سرير مؤثرات صوتية إجرائي/CC0 مع سجل تراخيص (Unit 5)",
+    "بوابة جودة ما قبل النشر qa_check (مدة/ألوان/ترجمة/توقيتات)"
+  ],
+  "units": {
+    "u1_scientific_3d": {
+      "title": "Scientific 3D Engine",
+      "status": "active",
+      "entry": "engines/blender/library/",
+      "assetsCount": 56,
+      "catalog": "engines/blender/library/LIBRARY.md",
+      "v25Note": "حزمة v2.5: +immunity.py (8 بنّائين) و+molecular.py (3) + البلاستيدة في cells.py والانقسام الاختزالي والتبادلات الغازية في phenomena.py + مفتاحا THEME: immunity/pathogen",
+      "v37Note": "حزمة v3.7: +geology.py (10 بنّائين) و+bio_advanced.py (5) — مجال الجيولوجيا مفتوح، مع detail lite وpreview_grid وrender_profiles"
+    },
+    "u2_motion_graphics_library": {
+      "title": "Motion Graphics Library",
+      "status": "active",
+      "entry": "engines/remotion2d/src/components/",
+      "componentsCount": 25,
+      "catalog": "engines/remotion2d/src/library/library.json",
+      "v22Note": "مكتبة v2.2 (حزمة v3.7): +GeoTimeline وRockCycle وStratColumn وPedigreeChart وPunnettSquare وPhylogenyTree — جيولوجيا ووراثة"
+    },
+    "u3_ai_voice": {
+      "title": "AI Voice Engine",
+      "status": "active",
+      "entry": "engines/voice/",
+      "languages": [
+        "ar-TN",
+        "ar-MSA",
+        "fr-FR",
+        "en-GB"
+      ],
+      "defaultProvider": "edge-tts",
+      "v24Note": "لغة الدرس تُقرأ تلقائياً من storyboard.voiceoverLanguage — دروس fr/en كاملة من التحليل إلى الترجمة",
+      "v34Note": "الأداء الافتراضي للعربية تونسي (ar-TN-Reem/Hedi أصيلة في edge-tts) ما لم يحدد المستعمل نبرة أخرى صراحة"
+    },
+    "u4_scene_generator": {
+      "title": "Scene Generator",
+      "status": "active",
+      "entry": "engines/scene-generator/generate.py",
+      "guard": "يتوقف إن لم تكن كل المشاهد approved"
+    },
+    "u5_mastering": {
+      "title": "Audio & Video Mastering",
+      "status": "active",
+      "entry": "engines/mastering/",
+      "profiles": [
+        "standard",
+        "clean",
+        "burned-ar"
+      ]
+    },
+    "u6_social_export": {
+      "title": "Social Media Export",
+      "status": "active",
+      "entry": "engines/social-export/",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "reels",
+        "tiktok"
+      ]
+    },
+    "u7_asset_library": {
+      "title": "Anatomical Asset Library",
+      "status": "active",
+      "entry": "library/",
+      "schema": "library/schemas/asset.manifest.schema.json",
+      "index": "library/INDEX.json",
+      "cli": "python scripts/library.py",
+      "commands": [
+        "/library",
+        "/save-asset",
+        "/scan-textbook"
+      ],
+      "assetsCount": 58,
+      "gate": "أصل validated لا يُنشر إلا بعد بوابة المراجعة العلمية",
+      "chapters": [
+        "reproduction-humaine",
+        "reponse-immunitaire",
+        "genetique-moleculaire",
+        "activite-enzymatique",
+        "brassage-genetique",
+        "photosynthese",
+        "respiration"
+      ],
+      "v25Note": "16 أصلاً جديداً في v2.5: فصل المناعة (9) + بيولوجيا خلوية (5) + البلاستيدة والتبادلات الغازية — كلها review/pending تنتظر بوابة المراجعة",
+      "v39Note": "فلاتر --level/--domain + إعادة هيكلة بنك الكتب إلى manuel/<niveau>/<matiere>/"
+    },
+    "u9_textbook_images": {
+      "title": "Banque d'images du manuel scolaire",
+      "status": "active",
+      "entry": "library/manuel/4eme-sciences-experimentales/svt/",
+      "imagesCount": 482,
+      "chaptersCount": 15,
+      "cli": "python scripts/manuel_images.py",
+      "v39Note": "إعادة هيكلة v3.9: manuel/<niveau>/<matiere>/<chapitre>/ — نفس المحتوى والمعرفات"
+    },
+    "u10_academic_reference": {
+      "title": "Academic Reference Export",
+      "status": "active",
+      "entry": "engines/reference-export/",
+      "agent": "academic-reference",
+      "command": "/academic-reference",
+      "schema": "schemas/reference.schema.json",
+      "deps": "reportlab + arabic-reshaper + python-bidi",
+      "output": "output/<slug>/social/reference/<slug>_reference_<lang>.pdf",
+      "v39Note": "مرجع أكاديمي PDF بهوية charte 2026 ينشر مع الفيديو في صفحة EDUAI Learning — لا حقيقة بلا مصدر (بوابة validate.py)"
+    },
+    "u11_textbook_scanner": {
+      "title": "Textbook Scanner",
+      "status": "active",
+      "entry": "engines/textbook-scanner/scan.py",
+      "command": "/scan-textbook",
+      "renderers": "PyMuPDF | pdftoppm | يدوي",
+      "languages": [
+        "ar",
+        "fr"
+      ],
+      "target": "library/manuel/<niveau>/<matiere>/<chapitre>/",
+      "gate": "لا يدخل المكتبة إلا فصل موصوف كاملاً (desc fr/ar + type لكل صورة)",
+      "v39Note": "كتب مدرسية ممسوحة ضوئياً → أصول مكتبة حسب المستوى والمادة، والوصف بالموديل الموحّد VL"
+    },
+    "deep_agent": {
+      "title": "Deep Agent (auto-improvement)",
+      "status": "active",
+      "agent": "deep-agent",
+      "command": "/deep-improve",
+      "auditEngine": "scripts/deep_audit.py",
+      "backlog": "docs/DEEP-BACKLOG.md",
+      "reports": "output/deep-audit/report-*.md",
+      "rule": "تحسين واحد لكل دورة، محروس بـ brand_check + validate قبل/بعد، والتراجع الفوري عند الكسر",
+      "v39Note": "يحلل أداء الأداة ويحسّن منتجات الوكلاء واحداً واحداً: مكوّنات الموشن، بنّاءو 3D، أصول المكتبة، وأداة المصحح العلمي"
+    }
+  },
+  "v1EnginesUnchanged": [
+    "SVT Intelligence Engine (svt-editor)",
+    "Storyboard Generator (storyboard-architect)",
+    "Review & Render Engine (scientific-reviewer + render-engineer)"
+  ],
+  "upgrades": {
+    "v3.9.0": {
+      "date": "2026-12-13",
+      "highlights": [
+        "موديل موحّد واحد لكل الوكلاء الثلاثة عشر عبر opencode (nemotron-3.5-super-vl-free: رؤية + تحليل + كود، نافذة 1M) — switch-provider وprovider-fallback يطبقان سياسة الواحد ويحرسها deep_audit",
+        "deep-agent + /deep-improve + scripts/deep_audit.py: تدقيق عميق بالبيانات (حراس، جرد، مكتبة، دروس، وحدة الموديل، بوابة Remotion) ثم تحسين واحد لكل دورة محروس بالحراس، بسجل docs/DEEP-BACKLOG.md",
+        "وكيل academic-reference + محرك U10 engines/reference-export: مرجع أكاديمي PDF بهوية charte 2026 (عربي RTL بالتشكيل الصحيح عبر قاعدة قياس ثم bidi بالسطر + سقوط أشكال العرض) ينشر مع الفيديو في صفحة EDUAI Learning — مثال جاهز في الدرس المرجعي",
+        "ماسح الكتب U11 engines/textbook-scanner: كتب ممسوحة ضوئياً عربي/فرنسي → أصول reference-image منظمة حسب المستوى والمادة library/manuel/<niveau>/<matiere>/، بمنطقة تحضير وبوابة وصف كاملة قبل دخول المكتبة",
+        "إعادة هيكلة بنك الكتب الحالي (482 صورة، 15 فصلاً) إلى البنية الجديدة بلا تغيير محتوى — وfلاتر --level/--domain في library.py وrglob في manuel_images.py",
+        "validate.py يتعرف reference.schema.json (نوع جديد كامل البوابة الآلية) وdiscover_all يفحص reference.json في الدروس"
+      ]
+    },
+    "v3.4.0": {
+      "date": "2026-12-09",
+      "highlights": [
+        "الأداء الصوتي الافتراضي للعربية يصبح تونسياً: كان الصوت المولد مشرقياً (مصري ar-EG-Salma افتراضياً) بينما التطبيق موجه أساساً للتونسيين — الآن كل تعليق عربي يولَّد بأداء تونسي أصيل من edge-tts (ar-TN-ReemNeural افتراضياً وar-TN-HediNeural بديلاً رجالياً، كلاهما مجاني بلا مفتاح) والنص يبقى فصحى بنطق وأداء تونسيين؛ wpm 130 دون تغيير فلا تنزاح ميزانيات الكلمات",
+        "نبرة أخرى (مشرقية/خليجية) فقط عند الطلب الصريح: --lang ar-MSA أو --voice — والدارجة الخالصة تبقى للـ Hook/الإعلان عبر تسجيل بشري أو ElevenLabs",
+        "سلسلة القرار موحدة عبر الملفات: video.properties presets.ar.voiceTag=ar-TN + lang_utils LANG_TAGS + voices.json defaultLanguage + tts.languages (ar-TN أولاً) + README/providers/pipeline — الطلب الصريح يعوّض دائماً",
+        "«حرفية الأشكال» في محرك 3D: المظهر ينتقل من مواد مسطحة إلى مستوى رندرات المجهر الطبية المرجعية — أغشية بلورية شبه شفافة بوهج حواف (عقدة فريزنل)، عضيات مصقولة منتفخة (subsurface+sheen+coat بتوهج داخلي خافت)، نوى متوهجة، كله داخل لوحة العلامة حصراً (كحلي/برتقالي/كريم)",
+        "طبقة سينمائية كاملة لكل مشهد 3D: عمق ميدان f/2.6-2.8 بؤرته الموضوع، غبار بوكيه عائم يصبح دوائر ضوء خارج البؤرة، خلايا شقيقة مموّهة في عمق الخلفية (add_depth_layers)، هالة حجمية كحلية خافتة، وbloom ناعم (Fog Glow) عبر المركّب — يعمل في EEVEE وCycles معاً",
+        "القالبان المرجعيان أعيد بناؤهما بالمظهر الجديد: cell_3d.py (غشاء كريمي بلوري + نواة برتقالية متوهجة داخل محفظة زجاجية + متقدرات كبسولية مصقولة + ER دافئة) وorgan_3d.py (محفظة الغمد بلورية + أنابيب مصقولة) — وواجهة eduai_materials متوافقة رجعياً 100٪ مع كل بنّائي المكتبة الثلاثين",
+        "جودة رندر إضافية: ظلال ناعمة 1024 وraytracing عند توفرهما وuse_high_quality_normals — كلها بحارس hasattr فلا تنكسر على الإصدارات الأقدم"
+      ]
+    },
+    "v3.6.0": {
+      "date": "2026-12-11",
+      "highlights": [
+        "audit technique complet (architecture + tokens) puis implémentation des quick wins et moyens",
+        "brief.json déterministe (scripts/plan_brief.py) — digest ~5KB remplaçant ~55KB de lectures",
+        "cache par scène: inputHash dans scene.json + generate.py --changed-only + porte --only scopée",
+        "kash TTS v3.6 (textHash) + sync-assets incrémental + scripts/concat.py (fusion déterministe)",
+        "AGENTS.md v3.6 compressé 24.2KB -> 15.3KB + section §11 économie du contexte",
+        "corrections: échafaudage Manim cassé, identité v2.7 périmée, ffmpeg littéral, résolution devinée, doublon package.json",
+        "docs/exemplar-storyboard-min.json (exemplaire compact) + docs/UPGRADE-LOG.md (archivage upgrades)"
+      ]
+    },
+    "v3.8.0": {
+      "date": "2026-12-11",
+      "highlights": [
+        "« purge anti-AI-slop » du thème de marque: l'objectif est que les vidéos ressemblent à une production éditoriale humaine, pas à un rendu d'IA générique",
+        "tokens: colors.glass (translucide) remplacé par colors.panel opaque #1A2E4A/#2C4A6E — fin du verre dépoli; gradients décoratifs supprimés (fonds Navy 100 à plat, texte plein, barres/boutons en aplat); shadow.card = none et plus aucun glow 0 0 Xpx; bg.vignette supprimé",
+        "Remotion: SceneShell sans halos diagonaux ni vignette ni pastille lumineuse; EndCard sans pulsation ni dégradé CTA (aplat Orange 100 conforme au design v2); KineticText surligne par soulignement plat (l'option glow retirée); TransitionStack sans transition glow; tous les composants partagés en aplats — zéro textShadow/drop-shadow/linear-gradient/radial-gradient",
+        "Blender: bloom désactivé par défaut (setup_film_look bloom=0), bokeh flottant retiré par défaut (count=0), brume volumétrique retirée par défaut (density=0), Fresnel membranaire réduit à un liseré discret, intro de marque sans plan de lueur de fond — la profondeur 3D vient des matériaux (subsurface/sheen) et de l'éclairage trois points, pas des effets",
+        "icône sparkles retirée du catalogue (marqueur n°1 du look IA) + garde automatisée dans scripts/brand_check.py: aucun dégradé/lueur/ombre portée/textShadow dans les composants et scènes Remotion, bloom/bokeh/brume à zéro par défaut côté Blender",
+        "doctrine: config/brand.md §5bis « règle anti-AI-slop » — la profondeur vient de la hiérarchie des surfaces navy et des filets, jamais d'un effet; en cas de doute la version la plus sobre reste la bonne"
+      ]
+    }
+  }
+}

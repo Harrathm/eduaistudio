@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "manim",
+  "title": "Classification supervisée : la droite séparatrice",
+  "durationSeconds": 41.0,
+  "durationFrames": 1230,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/les-fondations-du-machine-learning/render/media output/les-fondations-du-machine-learning/scenes/S06-process/scene.py S06ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/les-fondations-du-machine-learning/render/media output/les-fondations-du-machine-learning/scenes/S06-process/scene.py S06ProcessScene",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/diagram_scene.py"
+  ],
+  "status": "previewed",
+  "notes": "Frontière de décision en droite séparatrice (conforme à la source p.13-14) avec nouveau cas projeté — Manim pour la précision géométrique",
+  "inputHash": "ce806fc6852632bb",
+  "engineSpecific": {
+    "sceneClass": "S06ProcessScene"
+  }
+}

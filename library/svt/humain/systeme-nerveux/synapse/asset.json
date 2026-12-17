@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-nerveux-synapse",
+  "title": {
+    "fr": "Synapse chimique — 4 états de la transmission (repos → fixation)",
+    "ar": "المشبك الكيميائي — أربع حالات للنقل (راحة → تثبيت)"
+  },
+  "domain": "svt",
+  "chapter": "tissu-nerveux",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — tissu nerveux",
+  "tags": [
+    "synapse",
+    "vesicules",
+    "neurotransmetteur",
+    "recepteurs",
+    "fente-synaptique"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/neuro.py",
+    "function": "build_synapse",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview --stage resting"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "synapse.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "tissu-nerveux",
+      "roles": [
+        "transmission synaptique — les 4 états du manuel ch.1"
+      ]
+    },
+    {
+      "video": "effets-drogues",
+      "roles": [
+        "où agissent les drogues : vésicules, récepteurs, recapture"
+      ]
+    },
+    {
+      "video": "jonction-neuromusculaire",
+      "roles": [
+        "pré-requis avant la jonction ch.3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, ch.12 Nervous Tissue",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "tissu-nerveux",
+    "harvested": "2026-12-02"
+  },
+  "notes": "حويصلات زجاجية، جزيئات الناقل كهرمانية متوهجة تعبر الشق، والمستقبلات تخضرّ عند التثبيت — ترميز لوني ثابت عبر دروس المحور الرابع. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 1 : Le tissu nerveux، ص 166-170"
+}

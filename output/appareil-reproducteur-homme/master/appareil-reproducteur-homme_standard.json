@@ -1,0 +1,30 @@
+{
+  "$schema": "schemas/mastering.schema.json",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "profile": "standard",
+  "profileDescription": "النسخة القياسية للنشر: تعليق صوتي + موسيقى خفيفة بـ ducking + مؤثرات عند الانتقالات",
+  "audioMaster": "master\\audio-master.wav",
+  "loudnessTargetLufs": -16,
+  "outputs": [
+    {
+      "file": "master\\appareil-reproducteur-homme_youtube-1080p.mp4",
+      "resolution": "1920x1080",
+      "crf": 18
+    },
+    {
+      "file": "master\\appareil-reproducteur-homme_preview-720p.mp4",
+      "resolution": "1280x720",
+      "crf": 28
+    }
+  ],
+  "subtitles": {
+    "mode": "soft-srt",
+    "burn": false
+  },
+  "brandMusic": {
+    "intro": "assets/music/brand-intro-sting.mp3",
+    "outro": "assets/music/brand-outro-sting.mp3"
+  },
+  "durationSeconds": 431.5,
+  "status": "mastered"
+}

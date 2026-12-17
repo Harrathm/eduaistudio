@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S15",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "engine": "remotion",
+  "title": "Conclusion et appel à l'action",
+  "durationSeconds": 12,
+  "durationFrames": 360,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/machine-learning-en-une-semaine/S15_outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S15-outro ../../output/machine-learning-en-une-semaine/render/scenes/S15.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S15-outro ../../output/machine-learning-en-une-semaine/render/scenes/S15.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S15.mp4",
+  "assetsUsed": [
+    "graduation-cap"
+  ],
+  "componentsUsed": [
+    "EndCard"
+  ],
+  "status": "draft",
+  "notes": "Fin avec logo, CTA et ouverture vers la suite — continuité de la chaîne.",
+  "engineSpecific": {
+    "compositionId": "S15-outro"
+  }
+}

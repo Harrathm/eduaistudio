@@ -1,0 +1,836 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "SVT-4SE-EVOL-01",
+  "slug": "evolution-biologique",
+  "title": "L'évolution biologique — preuves et phylogénie",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 109.0,
+  "format": "brand-standard",
+  "voiceoverLanguage": "fr",
+  "voiceoverWordsTotal": 200,
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "Définition et phylogénie",
+      "domain": "biology"
+    },
+    {
+      "id": "C2",
+      "title": "Anatomie comparée",
+      "domain": "anatomy"
+    },
+    {
+      "id": "C3",
+      "title": "Embryologie comparée",
+      "domain": "biology"
+    },
+    {
+      "id": "C4",
+      "title": "Biologie moléculaire et arbre phylogénétique",
+      "domain": "genetics"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0.0,
+      "duration": 3.0,
+      "chapter": null,
+      "plan": 1,
+      "title": "Générique d'ouverture",
+      "visualDescription": "Fond Navy 100 à plat avec trame hexagonale moléculaire discrète (≤ 15 %) qui s'estompe ; le tracé circuit s'illumine nœud par nœud jusqu'au nœud Orange 100 posé sur la coiffe de diplômé ; logotype EDUAI Learning posé net en Cormorant Garamond, sans halo ni pulsation. ≤ 90 images.",
+      "animationNotes": "KineticTitle en Cormorant Garamond Italic Orange 100 ; circuit s'allume ease-out-expo ; nœud Orange 100 s'active au dernier mot ; fondu de sortie propre.",
+      "onScreenText": {
+        "fr": "Évolution biologique — les preuves",
+        "terms": [
+          "théorie de l'évolution biologique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Bienvenue : évolution biologique.",
+        "words": 3
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "KineticTitle"
+        },
+        {
+          "type": "component",
+          "ref": "circuit"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Générique de marque ≤ 3 s, pur Remotion (KineticTitle + circuit) — pas de 3D nécessaire."
+    },
+    {
+      "id": "S02",
+      "type": "hook",
+      "engine": "remotion",
+      "start": 3.0,
+      "duration": 6.0,
+      "chapter": null,
+      "plan": 2,
+      "title": "Accroche — ancêtre commun",
+      "visualDescription": "Badge « Programme Officiel Tunisien » (Navy 85, filet Orange 30, fanion ≤ 2 %) en tête de colonne ; question de l'élève en blanc 72 px soulignée Orange 100 ; duo enseignante-élève en cluster latéral ; bulle de réponse du tuteur IA. Chiffre clé Orange 60.",
+      "animationNotes": "fondu court 8 images + décalage stagger 6 ; question apparaît mot à mot (KineticTitle) ; bulle IA entre 400 ms après la question.",
+      "onScreenText": {
+        "fr": "L'homme, le chien, la poule : ancêtre commun ?",
+        "terms": [
+          "ancêtre commun"
+        ]
+      },
+      "voiceover": {
+        "fr": "L'homme, le chien et la poule partagent-ils un ancêtre commun ? Observez.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "badgePanel"
+        },
+        {
+          "type": "component",
+          "ref": "characters"
+        },
+        {
+          "type": "component",
+          "ref": "chatBubbles"
+        },
+        {
+          "type": "component",
+          "ref": "KineticTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Hook à la problématique de l'élève — Remotion (badgePanel, characters, chatBubbles) plus rapide que 3D."
+    },
+    {
+      "id": "S03",
+      "type": "hook",
+      "engine": "remotion",
+      "start": 9.0,
+      "duration": 6.0,
+      "chapter": null,
+      "plan": 2,
+      "title": "Chiffre clé — membre antérieur",
+      "visualDescription": "Quatre squelettes de membre antérieur (homme, chat, oiseau, baleine) alignés ; les os H, R, C, M, P s'allument en même couleur à chaque espèce ; pastille Orange 100 avec chiffre clé.",
+      "animationNotes": "DiagramLabel par étiquette à filet (leader line, ancre Orange 100 Ø 6 px) ; os homologues activés en stagger 6 ; MicroCamera zoom ≤ 110 % sur chaque membre à son tour.",
+      "onScreenText": {
+        "fr": "Membre antérieur : même plan, fonctions différentes",
+        "terms": [
+          "organe homologue"
+        ]
+      },
+      "voiceover": {
+        "fr": "Comparez le membre antérieur de l'homme, du chat et de la baleine.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Comparaison structurelle étiquetée — Remotion (DiagramLabel + SmartArrow), plus adapté que Blender pour des squelettes 2D."
+    },
+    {
+      "id": "S04",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 15.0,
+      "duration": 6.0,
+      "chapter": "C1",
+      "plan": 3,
+      "title": "Définition — évolution biologique",
+      "visualDescription": "Un tronc unique se divise en branches représentant les espèces actuelles ; le mot « ancêtre commun » s'ancre avec une pastille Orange 100 ; lower third Navy 85 à filet orange.",
+      "animationNotes": "KineticTitle construit mot à mot + filet tracé ; nœud Orange 100 s'allume sur « ancêtre commun » ; ease-out-expo, pas de rebond.",
+      "onScreenText": {
+        "fr": "Toutes les espèces : une seule espèce ancestrale",
+        "terms": [
+          "théorie de l'évolution biologique",
+          "ancêtre commun"
+        ]
+      },
+      "voiceover": {
+        "fr": "Toutes les espèces dérivent d'une seule et unique espèce ancestrale.",
+        "words": 10
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "KineticTitle"
+        },
+        {
+          "type": "component",
+          "ref": "NodeFlow"
+        },
+        {
+          "type": "component",
+          "ref": "lowerThird"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Définition conceptuelle avec métaphore d'arbre — Remotion (KineticTitle + NodeFlow) suffit."
+    },
+    {
+      "id": "S05",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 21.0,
+      "duration": 6.0,
+      "chapter": "C1",
+      "plan": 3,
+      "title": "Définition — phylogénie",
+      "visualDescription": "Arbre phylogénétique schématique : nœuds de parenté et branches ; le titre « phylogénie » s'affiche en blanc 72 px avec filet Orange 100 ; lower third persistant.",
+      "animationNotes": "KineticTitle + TracePath qui dessine les branches ; étiquettes à filet (leader line) pour chaque nœud ; stagger 6 images.",
+      "onScreenText": {
+        "fr": "Phylogénie : liens de parenté entre espèces",
+        "terms": [
+          "phylogénie"
+        ]
+      },
+      "voiceover": {
+        "fr": "La phylogénie représente les liens de parenté entre espèces au cours du temps.",
+        "words": 13
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "KineticTitle"
+        },
+        {
+          "type": "component",
+          "ref": "TracePath"
+        },
+        {
+          "type": "component",
+          "ref": "lowerThird"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F02"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Définition de la phylogénie — Remotion (KineticTitle + TracePath) pour l'arbre en construction."
+    },
+    {
+      "id": "S06",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 27.0,
+      "duration": 6.0,
+      "chapter": "C2",
+      "plan": 3,
+      "title": "Membre antérieur — organes homologues",
+      "visualDescription": "Quatre squelettes de membre antérieur superposés ; mêmes os H, R, C, M, P en couleur identique, proportions et fonctions différentes selon l'espèce ; pastille Orange 100 sur chaque os homologue.",
+      "animationNotes": "DiagramLabel avec étiquettes à filet (ancre Orange 100 Ø 6 px, texte Crème 30 px) ; os homologues s'allument en stagger 6 ; MicroCamera ≤ 110 %.",
+      "onScreenText": {
+        "fr": "H, R, C, M, P — même plan osseux",
+        "terms": [
+          "organe homologue"
+        ]
+      },
+      "voiceover": {
+        "fr": "Membre antérieur des tétrapodes : même plan, os H, R, C, M, P.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Tablaux comparatifs étiquetés — Remotion (ComparisonSplit + DiagramLabel), parfait pour l'anatomie 2D statique."
+    },
+    {
+      "id": "S07",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 33.0,
+      "duration": 6.0,
+      "chapter": "C2",
+      "plan": 3,
+      "title": "Cœur des vertébrés — complexification",
+      "visualDescription": "Trois cœurs côte à côte (poisson 2 loges, reptile 2 oreillettes + 1 ventricule cloison incomplète, oiseau/mammifère 4 loges) ; flèche courbe Orange 100 trace la progression poisson → mammifère.",
+      "animationNotes": "ComparisonSplit en 3 panneaux ; flèche de flux (flowArrow) tracée ease-out-expo à la voix ; chaque loge s'allume avec un nœud Orange 100 numéroté.",
+      "onScreenText": {
+        "fr": "Cœur : 2 loges poisson, 4 oiseaux/mammifères",
+        "terms": [
+          "complexification"
+        ]
+      },
+      "voiceover": {
+        "fr": "Cœur : 2 loges poisson, 4 oiseaux/mammifères, cloison incomplète chez le reptile.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F07",
+        "F08",
+        "F09"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Comparaison ternaire de cœurs — Remotion (ComparisonSplit + SmartArrow), plus léger que Blender."
+    },
+    {
+      "id": "S08",
+      "type": "process",
+      "engine": "remotion",
+      "start": 39.0,
+      "duration": 6.0,
+      "chapter": "C2",
+      "plan": 3,
+      "title": "Complexification — déduction",
+      "visualDescription": "Flèche ascendante du poisson vers le mammifère montrant l'augmentation de la complexité des organes homologues ; chaque palier = nœud Orange 100 numéroté ; texte de déduction à droite.",
+      "animationNotes": "NodeFlow avec stations numérotées activées aux mots ; TracePath dessine la flèche de complexification ; MicroCamera push-in ≤ 110 % sur le mammifère.",
+      "onScreenText": {
+        "fr": "Complexification : poisson → mammifère",
+        "terms": [
+          "complexification",
+          "filiation"
+        ]
+      },
+      "voiceover": {
+        "fr": "Du poisson au mammifère, les organes se complexifient : preuve d'un ancêtre commun.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "NodeFlow"
+        },
+        {
+          "type": "component",
+          "ref": "TracePath"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Processus séquentiel — Remotion (NodeFlow + TracePath) synchronisé à la voix."
+    },
+    {
+      "id": "S09",
+      "type": "process",
+      "engine": "remotion",
+      "start": 45.0,
+      "duration": 6.0,
+      "chapter": "C3",
+      "plan": 4,
+      "title": "Embryologie — stade précoce",
+      "visualDescription": "Quatre embryons de vertébrés quasi identiques au stade 1 ; fentes branchiales et queue mises en évidence par pastilles Orange 100 ; médaillon d'écosystème tunisien en option.",
+      "animationNotes": "NodeFlow avec 4 embryons activés en stagger 6 ; fentes branchiales surlignées au mot-clé ; InsetVignette pour le détail.",
+      "onScreenText": {
+        "fr": "Embryons précoces : fentes branchiales et queue",
+        "terms": [
+          "fentes branchiales"
+        ]
+      },
+      "voiceover": {
+        "fr": "Stade précoce : les embryons de vertébrés se ressemblent, fentes branchiales et queue.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "NodeFlow"
+        },
+        {
+          "type": "component",
+          "ref": "InsetVignette"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F10"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Schéma d'embryons comparés — Remotion (NodeFlow + DiagramLabel), pas de 3D justifié."
+    },
+    {
+      "id": "S10",
+      "type": "process",
+      "engine": "remotion",
+      "start": 51.0,
+      "duration": 6.0,
+      "chapter": "C3",
+      "plan": 4,
+      "title": "Embryologie — divergence et déduction",
+      "visualDescription": "Les embryons divergent aux stades avancés ; fentes persistantes chez le poisson, régressant chez les vertébrés terrestres ; pastilles « poisson le plus primitif » et « mammifères le plus évolué ».",
+      "animationNotes": "TracePath montre la divergence ; nœuds Orange 100 sur poisson et mammifère ; MicroCamera ≤ 110 % sur chaque stade.",
+      "onScreenText": {
+        "fr": "Poisson primitif, mammifères évolués",
+        "terms": [
+          "filiation"
+        ]
+      },
+      "voiceover": {
+        "fr": "Poisson le plus primitif, mammifères le plus évolués : déduisez la filiation.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "TracePath"
+        },
+        {
+          "type": "component",
+          "ref": "NodeFlow"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F11",
+        "F12"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Processus de divergence — Remotion (TracePath + NodeFlow), assez pour l'embryologie 2D."
+    },
+    {
+      "id": "S11",
+      "type": "formula",
+      "engine": "remotion",
+      "start": 57.0,
+      "duration": 6.0,
+      "chapter": "C4",
+      "plan": 4,
+      "title": "Biologie moléculaire — 13 acides aminés",
+      "visualDescription": "Trois chaînes de 13 perles colorées alignées (homme, chien, poule) ; 10 perles identiques surlignées crème, les autres différenciées ; double hélice d'ADN en fond discret.",
+      "animationNotes": "KineticText révèle la séquence mot à mot ; perles identiques s'allument en stagger 6 ; dnaHelix en arrière-plan à opacité 8 %.",
+      "onScreenText": {
+        "fr": "13 AA, 10 identiques — molécules homologues",
+        "terms": [
+          "biologie moléculaire",
+          "molécule homologue",
+          "gène ancestral"
+        ]
+      },
+      "voiceover": {
+        "fr": "13 acides aminés, 10 identiques chez l'homme, le chien et la poule.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "KineticText"
+        },
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F03"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Séquences moléculaires alignées — Remotion (KineticText + ChipRow), aucun besoin de Manim."
+    },
+    {
+      "id": "S12",
+      "type": "formula",
+      "engine": "remotion",
+      "start": 63.0,
+      "duration": 6.0,
+      "chapter": "C4",
+      "plan": 4,
+      "title": "Différences moléculaires — 1 / 3 / 2",
+      "visualDescription": "Trois comparaisons côte à côte : Homme–Chien (1 substitution Valine→Isoleucine 13ᵉ), Homme–Poule (3 différences), Chien–Poule (2 différences) ; chiffres clés en Orange 60.",
+      "animationNotes": "ComparisonSplit en 3 panneaux ; substitutions flashent à l'apparition ; stagger 6 images entre les panneaux.",
+      "onScreenText": {
+        "fr": "Écarts : Homme-chien 1, homme-poule 3, chien-poule 2",
+        "terms": [
+          "substitution"
+        ]
+      },
+      "voiceover": {
+        "fr": "Homme-chien 1 différence, homme-poule 3, chien-poule 2 : plus d'écart, ancêtre plus loin.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Comparaison chiffrée — Remotion (ComparisonSplit + CounterStat), parfait pour les écarts moléculaires."
+    },
+    {
+      "id": "S13",
+      "type": "process",
+      "engine": "remotion",
+      "start": 69.0,
+      "duration": 6.0,
+      "chapter": "C4",
+      "plan": 4,
+      "title": "Principe — ancêtre plus éloigné",
+      "visualDescription": "Le principe s'affiche en grand : plus de différences = ancêtre commun plus éloigné ; flèche de temps qui s'allonge avec le nombre d'écarts ; pastille Orange 100 sur le mot-clé.",
+      "animationNotes": "KineticTitle mot à mot ; TracePath allonge l'axe du temps ; MicroCamera zoom ≤ 110 % sur le chiffre clé.",
+      "onScreenText": {
+        "fr": "Plus d'écart = ancêtre plus éloigné",
+        "terms": [
+          "biologie moléculaire"
+        ]
+      },
+      "voiceover": {
+        "fr": "Plus les séquences diffèrent, plus l'ancêtre commun est éloigné dans le temps.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "KineticTitle"
+        },
+        {
+          "type": "component",
+          "ref": "TracePath"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F13"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Principe énoncé cinétiquement — Remotion (KineticTitle + TracePath)."
+    },
+    {
+      "id": "S14",
+      "type": "process",
+      "engine": "remotion",
+      "start": 75.0,
+      "duration": 6.0,
+      "chapter": "C4",
+      "plan": 4,
+      "title": "Arbre phylogénétique — A1 et A2",
+      "visualDescription": "Arbre à deux nœuds : A1 ancêtre des trois espèces (homme, chien, poule), A2 ancêtre de l'homme et du chien uniquement ; branches qui se construisent aux mots.",
+      "animationNotes": "PhylogenyTree se construit nœud par nœud ; A1 puis A2 s'allument avec pastille Orange 100 ; étiquettes espèces en bout de branche.",
+      "onScreenText": {
+        "fr": "Arbre : A1 (trois), A2 (homme + chien)",
+        "terms": [
+          "arbre phylogénétique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Arbre : A1 ancêtre des trois, A2 ancêtre de l'homme et du chien.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "PhylogenyTree"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F14"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Arbre phylogénétique à deux nœuds — Remotion (PhylogenyTree) comme prescrit par la matrice."
+    },
+    {
+      "id": "S15",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 81.0,
+      "duration": 6.0,
+      "chapter": null,
+      "plan": 5,
+      "title": "Synthèse — points clés (1)",
+      "visualDescription": "Carte récapitulative claire sur navy : 3 points essentiels (ancêtre commun unique, organes homologues, cœur complexifié), chacun précédé d'une puce Orange 100 ; chiffres clés en Orange 60.",
+      "animationNotes": "scoreCard (gabarit carte de résultats) ; une puce apparaît à la fois, aparición posée sans effet élastique.",
+      "onScreenText": {
+        "fr": "Synthèse : ancêtre commun, homologues, cœur",
+        "terms": [
+          "ancêtre commun",
+          "organe homologue",
+          "complexification"
+        ]
+      },
+      "voiceover": {
+        "fr": "Retenir : ancêtre commun unique, organes homologues, cœur complexifié.",
+        "words": 8
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "scoreCard"
+        },
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Synthèse visuelle — Remotion (scoreCard + ChipRow), aucun moteur 3D."
+    },
+    {
+      "id": "S16",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 87.0,
+      "duration": 6.0,
+      "chapter": null,
+      "plan": 5,
+      "title": "Synthèse — points clés (2)",
+      "visualDescription": "Suite de la carte récapitulative : embryons apparentés et biologie moléculaire confirment la parenté ; pastilles Orange 100 ; texte DM Sans crème.",
+      "animationNotes": "ChipRow avec stagger 6 images ; chaque puce s'affiche après la précédente ; aucune animation élastique.",
+      "onScreenText": {
+        "fr": "Embryons + molécules confirment la parenté",
+        "terms": [
+          "embryologie comparée",
+          "biologie moléculaire"
+        ]
+      },
+      "voiceover": {
+        "fr": "Embryons apparentés et biologie moléculaire confirment la parenté des espèces.",
+        "words": 10
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Deuxième puce de synthèse — Remotion (ChipRow), cohérent avec le plan 5."
+    },
+    {
+      "id": "S17",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 93.0,
+      "duration": 6.0,
+      "chapter": null,
+      "plan": 5,
+      "title": "Synthèse — arbre phylogénétique",
+      "visualDescription": "Dernière puce : reconstituer un arbre phylogénétique à partir des différences moléculaires ; miniature de l'arbre A1/A2 en encart ; calme avant le CTA.",
+      "animationNotes": "ChipRow dernière puce ; InsetVignette montre l'arbre récapitulatif ; fondu préparatoire à l'outro.",
+      "onScreenText": {
+        "fr": "Arbre phylogénétique à partir des écarts",
+        "terms": [
+          "arbre phylogénétique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Vous savez reconstituer un arbre phylogénétique à partir des différences moléculaires.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        },
+        {
+          "type": "component",
+          "ref": "InsetVignette"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Troisième puce de synthèse — Remotion (ChipRow + InsetVignette)."
+    },
+    {
+      "id": "S18",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 99.0,
+      "duration": 5.0,
+      "chapter": null,
+      "plan": 6,
+      "title": "Conclusion — message de clôture",
+      "visualDescription": "Navy 100 sobre ; logo blanc complet EDUAI Learning + rappel chapitre/niveau ; message de clôture centré en blanc Cormorant Garamond.",
+      "animationNotes": "EndCard avec logo ; message apparaît en KineticTitle ; fondu propre vers la carte CTA.",
+      "onScreenText": {
+        "fr": "C'est la fin du cours",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "C'est la fin du cours. Rendez-vous au prochain chapitre.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "EndCard"
+        },
+        {
+          "type": "component",
+          "ref": "KineticTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Première partie de l'outro — Remotion (EndCard + KineticTitle)."
+    },
+    {
+      "id": "S19",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 104.0,
+      "duration": 5.0,
+      "chapter": null,
+      "plan": 6,
+      "title": "Conclusion — appel à l'action",
+      "visualDescription": "Preuve de valeur discrète (mascotte IA ou tablette notée) ; unique pastille CTA Orange 100 « Abonnez-vous » texte Navy 100 ; bandeau de pied calligraphié علوم الحياة والأرض + icônes plateforme + URL eduai.learning.",
+      "animationNotes": "ctaPill plein Orange 100 à texte Navy 100 ; footerBand calligraphié en bas ; fondu propre et arrêt net sur l'écran de fin.",
+      "onScreenText": {
+        "fr": "Abonnez-vous — EDUAI Learning",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Abonnez-vous à EDUAI Learning pour la suite.",
+        "words": 7
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ctaPill"
+        },
+        {
+          "type": "component",
+          "ref": "footerBand"
+        },
+        {
+          "type": "component",
+          "ref": "mascot"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Deuxième partie de l'outro avec CTA unique — Remotion (ctaPill + footerBand) comme prescrit plan 6."
+    }
+  ]
+}

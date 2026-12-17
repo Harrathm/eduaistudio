@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "engine": "remotion",
+  "title": "Jour 1 — Qu'est-ce que le machine learning ?",
+  "durationSeconds": 36,
+  "durationFrames": 1080,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/machine-learning-en-une-semaine/S03_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03-concept ../../output/machine-learning-en-une-semaine/render/scenes/S03.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03-concept ../../output/machine-learning-en-une-semaine/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [
+    "brain"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "LowerThird",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "Définition centrale du jour 1 avec la date et le chiffre 7 issus des faits, sans équation.",
+  "engineSpecific": {
+    "compositionId": "S03-concept"
+  }
+}

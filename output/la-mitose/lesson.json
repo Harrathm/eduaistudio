@@ -1,0 +1,235 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "SVT4SE-MITOSE",
+  "slug": "la-mitose",
+  "language": "fr",
+  "title": "La mitose — division cellulaire indirecte",
+  "titleFr": "La mitose — division cellulaire indirecte",
+  "subject": "biology",
+  "level": "4ème année secondaire — Sciences expérimentales",
+  "country": "Tunisia",
+  "durationTarget": { "min": 480, "max": 480 },
+  "objectives": [
+    "Définir la mitose comme division cellulaire indirecte et la distinguer de la division cellulaire directe (amitose).",
+    "Décrire les quatre phases successives de la mitose (prophase, métaphase, anaphase, télophase) et les événements chromosomiques qui marquent chacune d'elles.",
+    "Expliquer le rôle de la réplication de l'ADN et du fuseau mitotique dans le maintien de la formule chromosomique (2n = 46 chez l'être humain) d'une cellule à l'autre.",
+    "Interpréter un schéma ou un micrographe de cellule en division pour en identifier le stade mitotique et justifier la réponse.",
+    "Relier la mitose au cycle cellulaire et à ses rôles biologiques : croissance de l'organisme, réparation des tissus et reproduction asexuée."
+  ],
+  "prerequisites": [
+    "Structure de la cellule eucaryote (noyau, cytoplasme, membrane plasmique)",
+    "Notion de chromatine et de chromosome ; formule chromosomique (2n diploïde / n haploïde)",
+    "Phases générales du cycle cellulaire : interphase et phase de division",
+    "Duplication du matériel génétique avant toute division cellulaire"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الانقسام الخيطي",
+      "fr": "Mitose",
+      "definition": "Division cellulaire indirecte au cours de laquelle une cellule mère se divise en deux cellules filles génétiquement identiques, possédant la même formule chromosomique que la cellule mère (conservation du 2n)."
+    },
+    {
+      "ar": "الصبغي",
+      "fr": "Chromosome",
+      "definition": "Structure formée par la condensation de la chromatine durant la division cellulaire ; chez l'être humain, une cellule somatique en contient 46 (2n) organisés en 23 paires."
+    },
+    {
+      "ar": "الكروماتيد",
+      "fr": "Chromatide",
+      "definition": "Chacune des deux moitiés d'un chromosome répliqué, résultant de la réplication de l'ADN ; les deux chromatides sœurs sont reliées entre elles par le centromère."
+    },
+    {
+      "ar": "المركز الصبغي (الكسرة)",
+      "fr": "Centromère",
+      "definition": "Région rétrécie du chromosome où les deux chromatides sœurs sont attachées et où se fixent les fibres du fuseau mitotique."
+    },
+    {
+      "ar": "المغزل الانقسامي",
+      "fr": "Fuseau mitotique",
+      "definition": "Ensemble de microtubules qui se forme durant la mitose entre les deux pôles de la cellule et assure l'alignement puis la séparation des chromatides."
+    },
+    {
+      "ar": "الصفيحة الاستوائية",
+      "fr": "Plaque équatoriale",
+      "definition": "Ligne imaginaire située au milieu de la cellule sur laquelle les chromosomes s'alignent durant la métaphase, à égale distance des deux pôles."
+    },
+    {
+      "ar": "الطور التمهيدي",
+      "fr": "Prophase",
+      "definition": "Première phase de la mitose : la chromatine se condense en chromosomes visibles, l'enveloppe nucléaire se fragmente et le fuseau mitotique commence à se former."
+    },
+    {
+      "ar": "الطور الاستوائي",
+      "fr": "Métaphase",
+      "definition": "Deuxième phase de la mitose : les chromosomes s'alignent sur la plaque équatoriale et les fibres du fuseau s'attachent à leurs centromères."
+    },
+    {
+      "ar": "الطور الانفصالي",
+      "fr": "Anaphase",
+      "definition": "Troisième phase de la mitose : les chromatides sœurs se séparent et sont attirées vers les pôles opposés de la cellule par le raccourcissement des fibres du fuseau."
+    },
+    {
+      "ar": "الطور النهائي",
+      "fr": "Télophase",
+      "definition": "Dernière phase de la mitose : les chromatides parviennent aux pôles, se déscondensent en chromatine, deux nouveaux noyaux se forment et la cellule se compartimente en deux."
+    },
+    {
+      "ar": "الخلية الأم",
+      "fr": "Cellule mère",
+      "definition": "Cellule qui entre en division mitotique et donne naissance, après duplication de son matériel génétique, à deux cellules filles."
+    },
+    {
+      "ar": "الخلايا الابنة",
+      "fr": "Cellules filles",
+      "definition": "Deux cellules issues de la mitose d'une même cellule mère ; génétiquement identiques à celle-ci et entre elles, et diploïdes (2n)."
+    },
+    {
+      "ar": "الدورة الخلوية",
+      "fr": "Cycle cellulaire",
+      "definition": "Suite d'événements par laquelle une cellule croît, réplique son ADN et se divise ; il alterne une longue interphase et une phase de division mitotique plus courte."
+    },
+    {
+      "ar": "تكرار الحمض النووي",
+      "fr": "Réplication de l'ADN",
+      "definition": "Processus par lequel la molécule d'ADN se duplique avant la division cellulaire, de sorte que chaque cellule fille reçoive une copie complète et identique du génome."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "La mitose : définition et rôle biologique",
+      "type": "process",
+      "visualMetaphor": "Une cellule qui se scinde en deux cellules filles identiques, avec un compteur conservant 2n à chaque étape",
+      "engineSuggestion": "remotion",
+      "domain": "genetics"
+    },
+    {
+      "name": "Les quatre phases de la mitose",
+      "type": "process",
+      "visualMetaphor": "Quatre panneaux chronologiques de gauche à droite montrant la condensation, l'alignement, la séparation et la formation de deux noyaux",
+      "engineSuggestion": "manim",
+      "domain": "genetics"
+    },
+    {
+      "name": "Le fuseau mitotique et la plaque équatoriale",
+      "type": "structure",
+      "visualMetaphor": "Des fibres polaires rayonnant des pôles vers le centre comme des cordes alignant les chromosomes sur une ligne centrale",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Le cycle cellulaire et l'interphase",
+      "type": "cycle",
+      "visualMetaphor": "Un disque circulaire où l'interphase occupe la majeure partie et la mitose une petite tranche",
+      "engineSuggestion": "remotion",
+      "domain": "genetics"
+    },
+    {
+      "name": "Chromosome répliqué et centromère (structure en X)",
+      "type": "structure",
+      "visualMetaphor": "Structure en X tridimensionnelle reliée en son centre, avec les fibres du fuseau s'y accrochant",
+      "engineSuggestion": "blender",
+      "domain": "genetics"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "2n = 46",
+      "unit": "chromosomes",
+      "statementFr": "Chez l'être humain, une cellule somatique porte 46 chromosomes (formule diploïde 2n) ; chaque cellule fille issue de la mitose conserve 2n = 46.",
+      "statementAr": "الخلية الجسمية عند الإنسان تحمل 46 صبغياً (الصيغة الثنائية 2n)، وكل خلية ابنة تنتج عن الانقسام الخيطي تحتفظ بـ 2n = 46.",
+      "source": "Livre scolaire SVT 4ème Sciences Expérimentales — ministère de l'Éducation, République tunisienne (unité division cellulaire / mitose)",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "4",
+      "unit": "phases",
+      "statementFr": "La mitose comporte quatre phases successives : prophase, métaphase, anaphase et télophase.",
+      "statementAr": "يتكون الانقسام الخيطي من أربعة أطوار متتالية: الطور التمهيدي، الطور الاستوائي، الطور الانفصالي، الطور النهائي.",
+      "source": "Livre scolaire SVT 4ème Sciences Expérimentales — ministère de l'Éducation, République tunisienne",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "2",
+      "unit": "chromatides par chromosome",
+      "statementFr": "Après la réplication de l'ADN (phase S de l'interphase), chaque chromosome comporte deux chromatides sœurs réunies au centromère.",
+      "statementAr": "بعد تكرار الحمض النووي في طور S من الطور الطوري، يتكون كل صبغي من كروماتيدين شقيقين متصلين عند المركز الصبغي (الكسرة).",
+      "source": "Livre scolaire SVT 4ème Sciences Expérimentales — ministère de l'Éducation, République tunisienne",
+      "confidence": "medium"
+    },
+    {
+      "id": "F04",
+      "value": "2",
+      "unit": "cellules filles",
+      "statementFr": "La mitose aboutit à deux cellules filles génétiquement identiques à la cellule mère et entre elles (clones cellulaires).",
+      "statementAr": "ينتهي الانقسام الخيطي إلى خليتين ابنتين متماثلتين وراثياً مع الخلية الأم ومع بعضهما البعض (نسخ خلوية استنساخية).",
+      "source": "Livre scolaire SVT 4ème Sciences Expérimentales — ministère de l'Éducation, République tunisienne",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "≈24",
+      "unit": "heures",
+      "statementFr": "La durée totale du cycle cellulaire varie selon le type cellulaire, souvent autour de 24 heures dont seule une partie est occupée par la mitose.",
+      "statementAr": "تختلف مدة الدورة الخلوية حسب نوع الخلية، وهي غالباً حوالي 24 ساعة يكون الطور الانقسامي جزءاً منها فقط.",
+      "source": "Référence générale en biologie cellulaire (données indicatives, non spécifiquement au programme tunisien)",
+      "confidence": "low"
+    },
+    {
+      "id": "F06",
+      "value": "phase S",
+      "unit": "de l'interphase",
+      "statementFr": "La réplication de l'ADN a lieu pendant l'interphase (phase S), avant le début de la mitose ; aucune réplication n'a lieu durant la mitose elle-même.",
+      "statementAr": "يحدث تكرار الحمض النووي خلال الطور الطوري (طور S) قبل بدء الانقسام الخيطي، ولا يحدث أي تكرار أثناء الانقسام نفسه.",
+      "source": "Livre scolaire SVT 4ème Sciences Expérimentales — ministère de l'Éducation, République tunisienne",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La mitose : définition et rôle",
+      "summary": "Définition de la division cellulaire indirecte (mitose), distinction avec la division directe, et rôles biologiques : croissance de l'organisme, réparation des tissus et reproduction asexuée, avec conservation de la formule chromosomique (2n).",
+      "relatedConcepts": ["La mitose : définition et rôle biologique"]
+    },
+    {
+      "heading": "Les quatre phases de la mitose",
+      "summary": "Déroulement détaillé de la prophase, métaphase, anaphase et télophase : condensation de la chromatine, alignement des chromosomes sur la plaque équatoriale, séparation des chromatides sœurs et formation de deux noyaux filles.",
+      "relatedConcepts": ["Les quatre phases de la mitose", "Le fuseau mitotique et la plaque équatoriale"]
+    },
+    {
+      "heading": "Le cycle cellulaire et l'importance de la mitose",
+      "summary": "Place de la mitose dans le cycle cellulaire (interphase et phase S de réplication de l'ADN), et importance pour l'identité génétique et la stabilité du nombre chromosomique d'une génération cellulaire à l'autre.",
+      "relatedConcepts": ["Le cycle cellulaire et l'interphase"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "La mitose divise le nombre de chromosomes par deux : une cellule 2n donne deux cellules n.",
+      "correct": "Faux : la mitose conserve la formule chromosomique (2n → 2n). La réduction du nombre de chromosomes est l'apanage de la méiose, qui produit des cellules sexuelles haploïdes."
+    },
+    {
+      "wrong": "Chromatine et chromosome désignent le même objet à tout moment de la vie de la cellule.",
+      "correct": "Faux : la chromatine est le matériel génétique dispersé dans le noyau durant l'interphase ; elle se condense pour former des chromosomes visibles durant la division."
+    },
+    {
+      "wrong": "Les deux cellules filles issues d'une mitose sont génétiquement différentes l'une de l'autre.",
+      "correct": "Faux : elles sont des clones, génétiquement identiques à la cellule mère et entre elles, sauf mutation accidentelle."
+    }
+  ],
+  "references": [
+    {
+      "title": "Livre scolaire de Sciences de la Vie et de la Terre — 4ème année Sciences Expérimentales",
+      "source": "Ministère de l'Éducation, République tunisienne (unité : division cellulaire et mitose)"
+    },
+    {
+      "title": "Programme officiel et progression pédagogique SVT 4ème Sciences Expérimentales",
+      "source": "Direction générale des programmes et des formations — Ministère de l'Éducation (Tunisie)"
+    },
+    {
+      "title": "Biologie cellulaire et génétique — référence universitaire générale",
+      "source": "Ouvrage de référence académique (type biologie cellulaire), utilisé uniquement pour corroborer les mécanismes et durées cellulaires"
+    }
+  ]
+}

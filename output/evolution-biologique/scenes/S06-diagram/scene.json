@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Membre antérieur — organes homologues",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S06_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s06-diagram ../../output/evolution-biologique/scenes/S06-diagram/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s06-diagram ../../output/evolution-biologique/scenes/S06-diagram/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "KineticTitle",
+    "DiagramLabel",
+    "MicroCamera",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S06 organes homologues (6,0 s, fr, LTR) : 4 membres (Homme/Chat/Oiseau/Baleine) avec proportions d'espèce, os H-R-C-M-P s'allument Orange 100 (stagger 6), MicroCamera zoom ≤ 110 %, DiagramLabel « Os homologue ». Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "cee26710ed20e96f",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s06-diagram"
+  }
+}

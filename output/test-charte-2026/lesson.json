@@ -1,0 +1,105 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "test-charte-2026",
+  "slug": "test-charte-2026",
+  "title": "اختبار الهوية البصرية: الخلية النباتية",
+  "titleFr": "Test de la charte visuelle: la cellule végétale",
+  "subject": "biology",
+  "level": "4ème année secondaire — Sciences expérimentales",
+  "country": "Tunisia",
+  "language": "ar",
+  "objectives": [
+    "تعريف أهم العناصر المشتركة في الخلية النباتية.",
+    "تمييز البلاستيدات الخضراء ووظيفتها الأساسية.",
+    "إبراز هوية EDUAI الجديدة دون إغفال الدقة العلمية."
+  ],
+  "prerequisites": [
+    "معرفة عامة بمفهوم الخلية ووظيفتها الحيوية.",
+    "معرفة أن النباتات تقوم بعملية التركيب الضوئي."
+  ],
+  "keyTerms": [
+    {
+      "ar": "خلية نباتية",
+      "fr": "cellule végétale",
+      "definition": "وحدة بنائية نباتية محاطة بجدار سيليلوزي وتحتوي عضيات متخصصة."
+    },
+    {
+      "ar": "بلاستيدة خضراء",
+      "fr": "chloroplaste",
+      "definition": "عضية خضراء تجري فيها عملية التركيب الضوئي وتحويل الطاقة الضوئية."
+    },
+    {
+      "ar": "جدار سيليلوزي",
+      "fr": "paroi cellulosique",
+      "definition": "غلاف صلب خارج غشاء الخلية يمنحها الدعم ويحفظ شكلها."
+    },
+    {
+      "ar": "فجوة عصارية",
+      "fr": "vacuole",
+      "definition": "حجرة مائية مركزية تخزن المواد وتساعد الخلية على المحافظة على ضغطها."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "التركيب البنيوي للخلية النباتية",
+      "type": "structure",
+      "visualMetaphor": "مقارنة خلية بنظام حواجز وفضاء مركزي يدعم بنية النبات.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "التركيب الضوئي في البلاستيدات الخضراء",
+      "type": "process",
+      "visualMetaphor": "استقبال الضوء وتحويله إلى طاقة كيميائية داخل عضية خضراء.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "chloroplast",
+      "unit": "عضية",
+      "statementAr": "توجد البلاستيدات الخضراء في خلايا النباتات وهي مكان إجراء التركيب الضوئي.",
+      "source": "OpenStax Biology 2e, Chapter 4, Eukaryotic Cells",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "central vacuole",
+      "unit": "عضية",
+      "statementAr": "تحتفظ الفجوة العصارية المركزية بالماء والمواد وتدعم امتلاء الخلية والنسيج النباتي.",
+      "source": "OpenStax Biology 2e, Chapter 4, Plant Cells",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "بنية الخلية النباتية",
+      "summary": "تتسم الخلية النباتية بجدار سيليلوزي وغشاء وخلايا عضيات متخصصة، ومن بينها الفجوة العصارية المركزية.",
+      "relatedConcepts": ["التركيب البنيوي للخلية النباتية"]
+    },
+    {
+      "heading": "التركيب الضوئي",
+      "summary": "تستخدم البلاستيدات الخضراء الضوء لتشغيل تفاعلات تنتج مركبات عضوية تخزن الطاقة الكيميائية.",
+      "relatedConcepts": ["التركيب الضوئي في البلاستيدات الخضراء"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "الخلية النباتية لا تحتوي على عضيات أو أنها تتكون من جدار فقط.",
+      "correct": "تحتوي الخلية النباتية على غشاء وجدار وعضيات منها النواة والبلاستيدات الخضراء والفجوة العصارية."
+    }
+  ],
+  "references": [
+    {
+      "title": "OpenStax Biology 2e",
+      "source": "OpenStax, Chapter 4: Cell Structure",
+      "url": "https://openstax.org/books/biology-2e/pages/4-introduction"
+    }
+  ],
+  "durationTarget": {
+    "min": 20,
+    "max": 30
+  }
+}

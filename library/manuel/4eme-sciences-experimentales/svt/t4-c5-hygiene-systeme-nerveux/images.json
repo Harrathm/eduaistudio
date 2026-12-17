@@ -1,0 +1,186 @@
+{
+  "chapter": "t4-c5-hygiene-systeme-nerveux",
+  "count": 10,
+  "images": [
+    {
+      "id": "p249-1093-schema",
+      "file": "images/p249-1093-schema.jpg",
+      "page": 249,
+      "pages": [
+        249
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Régulation de la tension artérielle, baroréflexe",
+        "ar": "تنظيم الضغط الدمي، المنعكس الضاغط"
+      },
+      "size": [
+        745,
+        812
+      ]
+    },
+    {
+      "id": "p249-1097-photo",
+      "file": "images/p249-1097-photo.jpg",
+      "page": 249,
+      "pages": [
+        249
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Élève étudiant, stress et travail intellectuel",
+        "ar": "تلميذ يدرس، التوتر والعمل الفكري"
+      },
+      "size": [
+        282,
+        276
+      ]
+    },
+    {
+      "id": "p249-1098-photo",
+      "file": "images/p249-1098-photo.jpg",
+      "page": 249,
+      "pages": [
+        249
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Mégots de cigarettes, dangers du tabac",
+        "ar": "حشيشة السجائر، مخاطر التدخين"
+      },
+      "size": [
+        345,
+        218
+      ]
+    },
+    {
+      "id": "p249-1099-photo",
+      "file": "images/p249-1099-photo.jpg",
+      "page": 249,
+      "pages": [
+        249
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Résidus sur papier filtre, analyse d'échantillon",
+        "ar": "بقايا على ورق الترشيح، تحليل عينة"
+      },
+      "size": [
+        355,
+        226
+      ]
+    },
+    {
+      "id": "p249-1100-photo",
+      "file": "images/p249-1100-photo.jpg",
+      "page": 249,
+      "pages": [
+        249
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Foule en deuil, émotion et santé",
+        "ar": "جمهور حزين، عاطفة وصحة"
+      },
+      "size": [
+        422,
+        275
+      ]
+    },
+    {
+      "id": "p251-1107-photo",
+      "file": "images/p251-1107-photo.jpg",
+      "page": 251,
+      "pages": [
+        251
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Feuille de cannabis, plante psychoactive",
+        "ar": "ورقة من نبتة القنب، نبتة مؤثرة في الجهاز العصبي"
+      },
+      "size": [
+        203,
+        360
+      ]
+    },
+    {
+      "id": "p251-1108-photo",
+      "file": "images/p251-1108-photo.jpg",
+      "page": 251,
+      "pages": [
+        251
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Poudre blanche, drogue, cocaïne",
+        "ar": "مسحوب أبيض، مخدر، الكوكايين"
+      },
+      "size": [
+        211,
+        298
+      ]
+    },
+    {
+      "id": "p257-1128-schema",
+      "file": "images/p257-1128-schema.jpg",
+      "page": 257,
+      "pages": [
+        257
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Cerveau et centres nerveux en coupe",
+        "ar": "المخ والمراكز العصبية في مقطع"
+      },
+      "size": [
+        269,
+        228
+      ]
+    },
+    {
+      "id": "p257-1129-schema",
+      "file": "images/p257-1129-schema.jpg",
+      "page": 257,
+      "pages": [
+        257
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Synapse et neurotransmetteurs, schéma comparatif",
+        "ar": "المشبك العصبي والنواقل العصبية، مخطط مقارن"
+      },
+      "size": [
+        606,
+        265
+      ]
+    },
+    {
+      "id": "p261-1143-schema",
+      "file": "images/p261-1143-schema.jpg",
+      "page": 261,
+      "pages": [
+        261
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Synapse, libération de neurotransmetteurs",
+        "ar": "المشبك العصبي، إطلاق النواقل العصبية"
+      },
+      "size": [
+        606,
+        421
+      ]
+    }
+  ]
+}

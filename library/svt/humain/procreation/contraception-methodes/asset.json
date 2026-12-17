@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-contraception",
+  "title": {
+    "fr": "Méthodes contraceptives — mécanismes et efficacité comparée",
+    "ar": "وسائل منع الحمل — الآليات ومقارنة الفعالية"
+  },
+  "domain": "svt",
+  "chapter": "procreation",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — procreation",
+  "tags": [
+    "contraception",
+    "preservatif",
+    "pilule",
+    "diu",
+    "sterilet",
+    "mode-daction"
+  ],
+  "asset": {
+    "file": "contraception-methodes.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "contraception-methodes.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "procreation",
+      "roles": [
+        "inventaire des méthodes et leur point d'action (ch.3)"
+      ]
+    },
+    {
+      "video": "hygiene-sexuelle",
+      "roles": [
+        "préservatif : double protection contraception + IST"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, ch.43 Animal Reproduction and Development",
+      "url": "https://openstax.org/books/biology-2e/pages/43-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "procreation",
+    "harvested": "2026-12-02"
+  },
+  "notes": "كل وسيلة في بطاقة: الآلية + ملاحظة صحية — مقارنة RTL منظمة عمودياً. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 3 : La procréation، ص 67-72"
+}

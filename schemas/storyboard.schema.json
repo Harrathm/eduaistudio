@@ -1,0 +1,215 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "storyboard.schema.json",
+  "title": "Storyboard — ناتج Storyboard Generator",
+  "description": "خطة إنتاج الفيديو: مشاهد موقّتة متسلسلة مع تعليق صوتي كامل",
+  "type": "object",
+  "required": [
+    "$schema", "lessonId", "slug", "title", "fps", "resolution",
+    "totalDuration", "voiceoverLanguage", "voiceoverWordsTotal", "scenes"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/storyboard.schema.json" },
+    "lessonId": { "type": "string", "minLength": 3 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "title": { "type": "string", "minLength": 5 },
+    "fps": { "type": "integer", "minimum": 24, "maximum": 60 },
+    "resolution": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer" },
+        "height": { "type": "integer" }
+      }
+    },
+    "totalDuration": { "type": "number", "minimum": 60 },
+    "format": {
+      "type": "string",
+      "enum": ["brand-standard", "lesson-full"],
+      "description": "v3.1.0 — صيغة الستوري بورد. brand-standard = storyboard type charte 2026 (6 لوحات ≈ 2:00)؛ غياب الحقل = lesson-full (توافق مع الدروس القديمة)"
+    },
+    "voiceoverLanguage": {
+      "type": "string",
+      "enum": ["ar", "fr", "en"],
+      "description": "لغة التعليق الصوتي والنص على الشاشة — من lesson.json.language، والافتراضي ar (v2.3)"
+    },
+    "voiceoverWordsTotal": { "type": "integer", "minimum": 0 },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^C[0-9]{1,2}$" },
+          "title": { "type": "string" },
+          "domain": {
+            "type": "string",
+            "enum": ["biology", "geology", "hormone", "genetics", "anatomy"]
+          }
+        }
+      }
+    },
+    "scenes": {
+      "type": "array", "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "type", "engine", "start", "duration", "chapter", "title",
+          "visualDescription", "animationNotes", "onScreenText", "voiceover",
+          "rationale"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^S[0-9]{2}$" },
+          "type": {
+            "type": "string",
+            "enum": [
+              "intro", "hook", "objectives", "concept", "diagram", "process",
+              "formula", "3d", "comparison", "quiz", "summary", "outro"
+            ]
+          },
+          "plan": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6,
+            "description": "v3.1.0 — رقم اللوحة في صيغة brand-standard (1 جينيريك … 6 خاتمة CTA)؛ يتصاعد ولا يتكرر رجوعاً"
+          },
+          "engine": { "type": "string", "enum": ["remotion", "manim", "blender"] },
+          "start": { "type": "number", "minimum": 0 },
+          "duration": { "type": "number", "exclusiveMinimum": 0 },
+          "chapter": { "type": ["string", "null"] },
+          "title": { "type": "string", "minLength": 3 },
+          "visualDescription": { "type": "string", "minLength": 40 },
+          "animationNotes": { "type": "string", "minLength": 20 },
+          "onScreenText": {
+            "type": "object",
+            "minProperties": 1,
+            "description": "مفتاح لغة الدرس إلزامي دلالياً (ar أو fr أو en حسب voiceoverLanguage) — يتحقق validate.py",
+            "properties": {
+              "ar": { "type": "string" },
+              "fr": { "type": "string" },
+              "en": { "type": "string" },
+              "terms": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 2 }
+              }
+            }
+          },
+          "voiceover": {
+            "type": "object",
+            "required": ["words"],
+            "minProperties": 2,
+            "description": "مفتاح لغة الدرس إلزامي دلالياً (ar أو fr أو en حسب voiceoverLanguage) — يتحقق validate.py",
+            "properties": {
+              "ar": { "type": "string", "minLength": 10 },
+              "fr": { "type": "string", "minLength": 10 },
+              "en": { "type": "string", "minLength": 10 },
+              "words": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "assets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["type", "ref"],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": ["icon", "background", "component", "model", "audio"]
+                },
+                "ref": { "type": "string", "minLength": 3 }
+              }
+            }
+          },
+          "transitions": {
+            "type": "object",
+            "properties": {
+              "in": { "type": "string", "enum": ["fade", "slide", "pop", "none", "cut", "zoom", "wipe"] },
+              "out": { "type": "string", "enum": ["fade", "slide", "pop", "none", "cut", "zoom", "wipe"] },
+              "in_justification": { "type": "string", "minLength": 0, "description": "Pourquoi cette transition d'entrée est narrativement justifiée" },
+              "out_justification": { "type": "string", "minLength": 0, "description": "Pourquoi cette transition de sortie est narrativement justifiée" },
+              "prepares_next_scene": { "type": "string", "minLength": 0, "description": "Information préparée pour la scène suivante" },
+              "visual_continuity_in": { "type": "string", "description": "Élément visuel conservé depuis la scène précédente" },
+              "visual_continuity_out": { "type": "string", "description": "Élément visuel conservé vers la scène suivante" }
+            }
+          },
+          "factsUsed": { "type": "array", "items": { "type": "string" } },
+          "reviewStatus": {
+            "type": "string",
+            "enum": ["pending", "approved", "needs-changes"]
+          },
+          "rationale": { "type": "string", "minLength": 10 },
+          "learning_objective": { "type": "string", "minLength": 10, "description": "Objectif d'apprentissage précis de cette scène" },
+          "scientific_concepts": { "type": "array", "items": { "type": "string", "minLength": 3 }, "description": "Concepts scientifiques mobilisés (liés à lesson.json → concepts/facts)" },
+          "prerequisites": { "type": "array", "items": { "type": "string", "pattern": "^S[0-9]{2}$" }, "description": "IDs des scènes dont cette scène dépend (graphe de dépendances)" },
+          "incoming_context": { "type": "string", "minLength": 0, "description": "Contexte reçu de la scène précédente" },
+          "outgoing_context": { "type": "string", "minLength": 0, "description": "Contexte transmis à la scène suivante" },
+          "continuity_constraints": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["type", "description", "enforced_by"],
+              "properties": {
+                "type": { "type": "string", "enum": ["scientific", "pedagogical", "narrative", "visual", "temporal"] },
+                "description": { "type": "string", "minLength": 5 },
+                "enforced_by": { "type": "string", "enum": ["Continuity Engine", "Scientific Pedagogical QC", "human", "Visual Continuity Director"] }
+              }
+            }
+          },
+          "visualRefs": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^V[0-9]{2}$" },
+            "description": "v3.9 — Éléments visuels récurrents de la bible visuelle (V01…), annotations du Visual Continuity Director"
+          },
+          "addressesMisconceptions": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 3 },
+            "description": "v3.9 — Conceptions erronées ciblées par cette scène (liées à lesson.json → misconceptions)"
+          },
+          "narrativeRole": {
+            "type": "string",
+            "minLength": 5,
+            "description": "v3.9 — Rôle de cette scène dans le fil narratif (ex: accroche, résolution partielle de la problématique, préparation du suivant)"
+          },
+          "learningObjective": {
+            "type": "string",
+            "minLength": 10,
+            "description": "v3.9 — Objectif d'apprentissage précis de cette scène (alias de learning_objective)"
+          },
+          "concepts": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 3 },
+            "description": "v3.9 — Concepts scientifiques mobilisés (alias de scientific_concepts)"
+          },
+          "dependsOn": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^S[0-9]{2}$" },
+            "description": "v3.9 — IDs des scènes dont cette scène dépend (alias de prerequisites)"
+          },
+          "transitionIn": {
+            "type": "string",
+            "enum": ["fade", "slide", "pop", "none", "cut", "zoom", "wipe"],
+            "description": "v3.9 — Type de transition d'entrée (alias de transitions.in)"
+          },
+          "transitionOut": {
+            "type": "string",
+            "enum": ["fade", "slide", "pop", "none", "cut", "zoom", "wipe"],
+            "description": "v3.9 — Type de transition de sortie (alias de transitions.out)"
+          },
+          "continuityConstraints": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["type", "description", "enforced_by"],
+              "properties": {
+                "type": { "type": "string", "enum": ["scientific", "pedagogical", "narrative", "visual", "temporal"] },
+                "description": { "type": "string", "minLength": 5 },
+                "enforced_by": { "type": "string", "enum": ["Continuity Engine", "Scientific Pedagogical QC", "human", "Visual Continuity Director"] }
+              }
+            },
+            "description": "v3.9 — Liste des contraintes de continuité (alias de continuity_constraints)"
+          }
+        }
+      }
+    }
+  }
+}

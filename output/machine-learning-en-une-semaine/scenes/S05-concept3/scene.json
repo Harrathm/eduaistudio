@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "engine": "remotion",
+  "title": "Jour 2 — Régression linéaire f(x) = wx + b",
+  "durationSeconds": 33,
+  "durationFrames": 990,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/machine-learning-en-une-semaine/S05_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S05-concept ../../output/machine-learning-en-une-semaine/render/scenes/S05.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S05-concept ../../output/machine-learning-en-une-semaine/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [
+    "activity"
+  ],
+  "componentsUsed": [
+    "FormulaCard",
+    "DiagramLabel"
+  ],
+  "status": "draft",
+  "notes": "Formule simple révélée mot à mot : idéal pour Remotion, pas besoin de Manim ici.",
+  "engineSpecific": {
+    "compositionId": "S05-concept"
+  }
+}

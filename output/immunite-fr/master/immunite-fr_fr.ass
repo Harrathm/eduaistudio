@@ -1,0 +1,176 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EDUAI,Cairo,54,&H00FFFFFF,&H0000D1FF,&H00081019,&H80000000,-1,0,0,0,100,100,0,0,1,2.4,1.2,2,90,90,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.75,0:00:03.10,EDUAI,,0,0,0,,Chaque seconde vos plasmocytes peuvent
+Dialogue: 0,0:00:03.14,0:00:05.54,EDUAI,,0,0,0,,produire cinq mille anticorps Une armée
+Dialogue: 0,0:00:05.58,0:00:08.17,EDUAI,,0,0,0,,moléculaire sur mesure Comment votre corps
+Dialogue: 0,0:00:08.21,0:00:11.10,EDUAI,,0,0,0,,sait-il exactement qui détruire et qui épargner
+Dialogue: 0,0:00:12.25,0:00:14.45,EDUAI,,0,0,0,,Au programme identifier les marqueurs
+Dialogue: 0,0:00:14.49,0:00:17.07,EDUAI,,0,0,0,,du soi de l'ABO aux molécules HLA distinguer
+Dialogue: 0,0:00:17.11,0:00:19.50,EDUAI,,0,0,0,,immunité humorale et immunité cellulaire
+Dialogue: 0,0:00:19.55,0:00:22.06,EDUAI,,0,0,0,,dérouler la réponse immunitaire spécifique
+Dialogue: 0,0:00:22.10,0:00:24.17,EDUAI,,0,0,0,,étape par étape et enfin comprendre
+Dialogue: 0,0:00:24.21,0:00:25.22,EDUAI,,0,0,0,,allergies et SIDA
+Dialogue: 0,0:00:28.25,0:00:31.13,EDUAI,,0,0,0,,Commençons par un paradoxe médical la peau
+Dialogue: 0,0:00:31.18,0:00:33.66,EDUAI,,0,0,0,,greffée est acceptée sur une brûlure
+Dialogue: 0,0:00:33.70,0:00:36.49,EDUAI,,0,0,0,,du même patient mais rejetée sur un autre
+Dialogue: 0,0:00:36.54,0:00:39.40,EDUAI,,0,0,0,,L'organisme tolère le soi et refuse le non
+Dialogue: 0,0:00:39.44,0:00:41.78,EDUAI,,0,0,0,,soi Un antigène est toute molécule
+Dialogue: 0,0:00:41.82,0:00:43.99,EDUAI,,0,0,0,,étrangère capable de déclencher
+Dialogue: 0,0:00:44.04,0:00:47.17,EDUAI,,0,0,0,,une réponse immunitaire microbe toxine pollen
+Dialogue: 0,0:00:47.22,0:00:49.73,EDUAI,,0,0,0,,ou cellule d'allogreffe Sa signature
+Dialogue: 0,0:00:49.77,0:00:52.69,EDUAI,,0,0,0,,précise l'épitope oriente toute la défense
+Dialogue: 0,0:00:52.75,0:00:54.51,EDUAI,,0,0,0,,Sur les hématies se trouvent
+Dialogue: 0,0:00:54.55,0:00:57.47,EDUAI,,0,0,0,,des glycoprotéines les agglutinogènes A et B
+Dialogue: 0,0:00:57.51,0:00:59.92,EDUAI,,0,0,0,,dans le plasma circulent des anticorps
+Dialogue: 0,0:00:59.97,0:01:02.68,EDUAI,,0,0,0,,les agglutinines anti-A et anti-B Une règle
+Dialogue: 0,0:01:02.73,0:01:05.27,EDUAI,,0,0,0,,d'or un agglutinogène et son agglutinine
+Dialogue: 0,0:01:05.31,0:01:07.70,EDUAI,,0,0,0,,ne coexistent jamais dans le même sang
+Dialogue: 0,0:01:07.74,0:01:09.55,EDUAI,,0,0,0,,sinon l'agglutination bloque
+Dialogue: 0,0:01:09.60,0:01:11.43,EDUAI,,0,0,0,,la circulation C'est la règle
+Dialogue: 0,0:01:11.47,0:01:14.15,EDUAI,,0,0,0,,des transfusions Autre marqueur le facteur
+Dialogue: 0,0:01:14.19,0:01:16.44,EDUAI,,0,0,0,,Rhésus présent chez 85 des sujets il
+Dialogue: 0,0:01:16.48,0:01:18.48,EDUAI,,0,0,0,,explique la maladie hémolytique
+Dialogue: 0,0:01:18.52,0:01:20.93,EDUAI,,0,0,0,,du nouveau-né évitée par une injection
+Dialogue: 0,0:01:20.97,0:01:23.31,EDUAI,,0,0,0,,d'anticorps anti-D dans les 72 heures
+Dialogue: 0,0:01:23.35,0:01:25.04,EDUAI,,0,0,0,,qui suivent l'accouchement
+Dialogue: 0,0:01:27.25,0:01:29.98,EDUAI,,0,0,0,,Pour les greffes la statistique est nette
+Dialogue: 0,0:01:30.03,0:01:32.53,EDUAI,,0,0,0,,greffons acceptés entre vrais jumeaux
+Dialogue: 0,0:01:32.58,0:01:35.23,EDUAI,,0,0,0,,rejetés entre personnes non apparentées
+Dialogue: 0,0:01:35.27,0:01:38.27,EDUAI,,0,0,0,,La réussite augmente avec le degré de parenté
+Dialogue: 0,0:01:38.31,0:01:40.79,EDUAI,,0,0,0,,En cause les marqueurs HLA découverts
+Dialogue: 0,0:01:40.84,0:01:43.72,EDUAI,,0,0,0,,par Jean Dausset en 1956 Ces glycoprotéines
+Dialogue: 0,0:01:43.76,0:01:45.94,EDUAI,,0,0,0,,recouvrent toute cellule nucléée
+Dialogue: 0,0:01:45.99,0:01:48.54,EDUAI,,0,0,0,,identiques c'est l'histocompatibilité
+Dialogue: 0,0:01:48.59,0:01:51.40,EDUAI,,0,0,0,,différentes le greffon est rejeté en douze
+Dialogue: 0,0:01:51.44,0:01:53.50,EDUAI,,0,0,0,,jours puis en quatre jours lors
+Dialogue: 0,0:01:53.55,0:01:54.91,EDUAI,,0,0,0,,d'une seconde greffe
+Dialogue: 0,0:01:54.75,0:01:57.60,EDUAI,,0,0,0,,Passons aux acteurs L'immunité spécifique
+Dialogue: 0,0:01:57.66,0:02:00.25,EDUAI,,0,0,0,,possède quatre propriétés spécificité
+Dialogue: 0,0:02:00.30,0:02:02.48,EDUAI,,0,0,0,,mémoire immunologique diversité
+Dialogue: 0,0:02:02.53,0:02:04.91,EDUAI,,0,0,0,,et transférabilité Les expériences
+Dialogue: 0,0:02:04.96,0:02:08.05,EDUAI,,0,0,0,,de transfert le montrent le sérum d'un animal
+Dialogue: 0,0:02:08.10,0:02:10.60,EDUAI,,0,0,0,,immunisé protège contre la diphtérie
+Dialogue: 0,0:02:10.65,0:02:13.82,EDUAI,,0,0,0,,mais pas contre la tuberculose les lymphocytes
+Dialogue: 0,0:02:13.88,0:02:16.38,EDUAI,,0,0,0,,vivants font l'inverse Deux réponses
+Dialogue: 0,0:02:16.43,0:02:18.91,EDUAI,,0,0,0,,coexistent donc la RIMH à médiation
+Dialogue: 0,0:02:18.96,0:02:21.22,EDUAI,,0,0,0,,humorale par anticorps et la RIMC
+Dialogue: 0,0:02:21.25,0:02:23.59,EDUAI,,0,0,0,,Tous les lymphocytes naissent dans
+Dialogue: 0,0:02:21.27,0:02:23.99,EDUAI,,0,0,0,,à médiation cellulaire par lymphocytes
+Dialogue: 0,0:02:23.63,0:02:26.67,EDUAI,,0,0,0,,la moelle osseuse rouge à partir de cellules
+Dialogue: 0,0:02:26.71,0:02:29.57,EDUAI,,0,0,0,,souches Une partie y achève sa maturation
+Dialogue: 0,0:02:29.61,0:02:32.50,EDUAI,,0,0,0,,les LB armés d'immunoglobulines de surface
+Dialogue: 0,0:02:32.54,0:02:34.74,EDUAI,,0,0,0,,en forme de Y Les autres migrent
+Dialogue: 0,0:02:34.78,0:02:37.83,EDUAI,,0,0,0,,vers le thymus et acquièrent le récepteur TCR
+Dialogue: 0,0:02:37.87,0:02:40.43,EDUAI,,0,0,0,,ce sont les LT La preuve expérimentale
+Dialogue: 0,0:02:40.47,0:02:43.41,EDUAI,,0,0,0,,La souris nude sans thymus vit trois mois à
+Dialogue: 0,0:02:43.45,0:02:46.67,EDUAI,,0,0,0,,peine et accepte des greffes d'espèces voisines
+Dialogue: 0,0:02:49.75,0:02:51.78,EDUAI,,0,0,0,,Zoom sur l'effecteur de la RIMH
+Dialogue: 0,0:02:51.82,0:02:54.51,EDUAI,,0,0,0,,l'anticorps une immunoglobuline Sa forme
+Dialogue: 0,0:02:54.56,0:02:57.33,EDUAI,,0,0,0,,en Y assemble quatre chaînes deux lourdes
+Dialogue: 0,0:02:57.38,0:02:59.80,EDUAI,,0,0,0,,et deux légères reliées par des ponts
+Dialogue: 0,0:02:59.85,0:03:02.21,EDUAI,,0,0,0,,disulfures Les extrémités variables
+Dialogue: 0,0:03:02.26,0:03:04.46,EDUAI,,0,0,0,,forment le site de reconnaissance
+Dialogue: 0,0:03:04.50,0:03:07.35,EDUAI,,0,0,0,,d'un épitope précis le fragment constant Fc
+Dialogue: 0,0:03:07.39,0:03:10.10,EDUAI,,0,0,0,,la queue assure la fonction effectrice se
+Dialogue: 0,0:03:10.14,0:03:11.60,EDUAI,,0,0,0,,poser sur un phagocyte
+Dialogue: 0,0:03:13.25,0:03:15.53,EDUAI,,0,0,0,,L'infection franchit les barrières
+Dialogue: 0,0:03:15.57,0:03:17.72,EDUAI,,0,0,0,,naturelles la réponse spécifique
+Dialogue: 0,0:03:17.77,0:03:20.30,EDUAI,,0,0,0,,s'installe dans les organes lymphoïdes
+Dialogue: 0,0:03:20.35,0:03:22.28,EDUAI,,0,0,0,,secondaires rate et ganglions
+Dialogue: 0,0:03:22.33,0:03:25.19,EDUAI,,0,0,0,,Le macrophage ingère l'antigène et présente
+Dialogue: 0,0:03:25.24,0:03:27.92,EDUAI,,0,0,0,,ses peptides associés au HLA de classe II
+Dialogue: 0,0:03:27.97,0:03:30.48,EDUAI,,0,0,0,,c'est la cellule présentatrice Les LT4
+Dialogue: 0,0:03:30.53,0:03:33.09,EDUAI,,0,0,0,,complémentaires sont sélectionnés puis
+Dialogue: 0,0:03:33.13,0:03:35.92,EDUAI,,0,0,0,,activés par l'interleukine 1 Ils libèrent
+Dialogue: 0,0:03:35.97,0:03:38.30,EDUAI,,0,0,0,,l'interleukine 2 qui amplifie tous
+Dialogue: 0,0:03:38.35,0:03:41.05,EDUAI,,0,0,0,,les lymphocytes spécifiques LB LT4 et LT8
+Dialogue: 0,0:03:39.75,0:03:42.30,EDUAI,,0,0,0,,L'antigène joue alors au tri sévère parmi
+Dialogue: 0,0:03:42.34,0:03:44.93,EDUAI,,0,0,0,,des millions de clones préexistants seuls
+Dialogue: 0,0:03:44.97,0:03:47.38,EDUAI,,0,0,0,,ceux dont les récepteurs correspondent
+Dialogue: 0,0:03:47.42,0:03:49.54,EDUAI,,0,0,0,,à ses épitopes sont retenus C'est
+Dialogue: 0,0:03:49.58,0:03:52.33,EDUAI,,0,0,0,,la sélection clonale Le clone sélectionné se
+Dialogue: 0,0:03:52.37,0:03:54.96,EDUAI,,0,0,0,,multiplie par mitoses successives puis se
+Dialogue: 0,0:03:55.00,0:03:57.62,EDUAI,,0,0,0,,différencie plasmocytes du côté de la RIMH
+Dialogue: 0,0:03:57.66,0:03:59.75,EDUAI,,0,0,0,,LT cytotoxiques du côté de la RIMC
+Dialogue: 0,0:03:59.79,0:04:02.18,EDUAI,,0,0,0,,une partie devient cellules mémoire à
+Dialogue: 0,0:04:02.22,0:04:03.16,EDUAI,,0,0,0,,très longue vie
+Dialogue: 0,0:04:06.25,0:04:08.78,EDUAI,,0,0,0,,Première riposte la phase effectrice
+Dialogue: 0,0:04:08.83,0:04:11.52,EDUAI,,0,0,0,,humorale Un plasmocyte produit jusqu'à
+Dialogue: 0,0:04:11.56,0:04:14.22,EDUAI,,0,0,0,,cinq mille anticorps par seconde Fixés
+Dialogue: 0,0:04:14.27,0:04:17.35,EDUAI,,0,0,0,,sur l'antigène ils forment le complexe immun
+Dialogue: 0,0:04:17.40,0:04:20.13,EDUAI,,0,0,0,,qui neutralise le microbe Le complément
+Dialogue: 0,0:04:20.18,0:04:23.11,EDUAI,,0,0,0,,activé par ces complexes perce la membrane
+Dialogue: 0,0:04:23.16,0:04:25.55,EDUAI,,0,0,0,,bactérienne de pores mortels Enfin
+Dialogue: 0,0:04:25.60,0:04:28.08,EDUAI,,0,0,0,,l'opsonisation les anticorps posent
+Dialogue: 0,0:04:28.13,0:04:31.28,EDUAI,,0,0,0,,le microbe sur les récepteurs des macrophages
+Dialogue: 0,0:04:30.75,0:04:33.14,EDUAI,,0,0,0,,Face à une cellule infectée la RIMC
+Dialogue: 0,0:04:31.33,0:04:33.31,EDUAI,,0,0,0,,et la phagocytose s'accélère
+Dialogue: 0,0:04:33.18,0:04:35.32,EDUAI,,0,0,0,,déploie ses unités d'élite Le LT
+Dialogue: 0,0:04:35.36,0:04:37.96,EDUAI,,0,0,0,,cytotoxique reconnaît le peptide viral
+Dialogue: 0,0:04:38.00,0:04:40.76,EDUAI,,0,0,0,,associé au HLA de classe I puis s'y colle
+Dialogue: 0,0:04:40.80,0:04:43.30,EDUAI,,0,0,0,,Il libère la perforine qui polymérise
+Dialogue: 0,0:04:43.34,0:04:45.73,EDUAI,,0,0,0,,et perce la membrane de canaux L'eau
+Dialogue: 0,0:04:45.77,0:04:48.73,EDUAI,,0,0,0,,et les enzymes protéolytiques s'engouffrent
+Dialogue: 0,0:04:48.77,0:04:50.37,EDUAI,,0,0,0,,la cellule cible se lyse
+Dialogue: 0,0:04:52.75,0:04:55.16,EDUAI,,0,0,0,,Retenez cette courbe après une seconde
+Dialogue: 0,0:04:55.20,0:04:57.75,EDUAI,,0,0,0,,injection du même antigène la production
+Dialogue: 0,0:04:57.80,0:04:59.79,EDUAI,,0,0,0,,d'anticorps devient plus rapide
+Dialogue: 0,0:04:59.83,0:05:02.49,EDUAI,,0,0,0,,plus intense plus durable qu'à la première
+Dialogue: 0,0:05:02.54,0:05:05.04,EDUAI,,0,0,0,,rencontre Les cellules mémoire stockées
+Dialogue: 0,0:05:05.08,0:05:06.68,EDUAI,,0,0,0,,depuis le premier contact
+Dialogue: 0,0:05:06.72,0:05:09.07,EDUAI,,0,0,0,,en sont responsables C'est la mémoire
+Dialogue: 0,0:05:09.11,0:05:11.81,EDUAI,,0,0,0,,immunologique fondement du rappel vaccinal
+Dialogue: 0,0:05:11.75,0:05:14.30,EDUAI,,0,0,0,,Et quand la défense tourne à l'excès
+Dialogue: 0,0:05:14.36,0:05:17.37,EDUAI,,0,0,0,,Un allergène pollen médicament ou poussière
+Dialogue: 0,0:05:17.42,0:05:20.02,EDUAI,,0,0,0,,pourtant inoffensif déclenche des IgE
+Dialogue: 0,0:05:20.08,0:05:22.89,EDUAI,,0,0,0,,qui viennent sensibiliser les mastocytes
+Dialogue: 0,0:05:22.94,0:05:26.04,EDUAI,,0,0,0,,de la peau et des muqueuses Au second contact
+Dialogue: 0,0:05:26.09,0:05:29.13,EDUAI,,0,0,0,,la liaison allergène-IgE libère brutalement
+Dialogue: 0,0:05:29.18,0:05:31.75,EDUAI,,0,0,0,,l'histamine vasodilatation sécrétion
+Dialogue: 0,0:05:31.80,0:05:34.53,EDUAI,,0,0,0,,de mucus contraction des muscles lisses
+Dialogue: 0,0:05:34.58,0:05:36.40,EDUAI,,0,0,0,,Rougeurs asthme voire choc
+Dialogue: 0,0:05:35.75,0:05:38.87,EDUAI,,0,0,0,,Dernier cas le plus grave le SIDA causé
+Dialogue: 0,0:05:36.45,0:05:38.66,EDUAI,,0,0,0,,anaphylactique c'est l'allergie
+Dialogue: 0,0:05:38.92,0:05:42.31,EDUAI,,0,0,0,,par le VIH identifié en 1983 Ce rétrovirus
+Dialogue: 0,0:05:42.36,0:05:45.22,EDUAI,,0,0,0,,porte deux ARN et une transcriptase
+Dialogue: 0,0:05:45.27,0:05:48.57,EDUAI,,0,0,0,,reverse Il se fixe sur les récepteurs CD4
+Dialogue: 0,0:05:48.62,0:05:51.69,EDUAI,,0,0,0,,des LT4 et des macrophages L'ARN viral
+Dialogue: 0,0:05:51.74,0:05:54.74,EDUAI,,0,0,0,,est transcrit en ADN puis le provirus
+Dialogue: 0,0:05:54.78,0:05:57.86,EDUAI,,0,0,0,,s'intègre au chromosome du LT4 Les LT4
+Dialogue: 0,0:05:57.91,0:06:00.62,EDUAI,,0,0,0,,détruits l'orchestration entière
+Dialogue: 0,0:06:00.67,0:06:03.46,EDUAI,,0,0,0,,s'effondre maladies opportunistes
+Dialogue: 0,0:06:02.25,0:06:05.21,EDUAI,,0,0,0,,Petit test Lors d'une transfusion pourquoi
+Dialogue: 0,0:06:03.51,0:06:05.09,EDUAI,,0,0,0,,phase SIDA déclarée
+Dialogue: 0,0:06:05.26,0:06:07.88,EDUAI,,0,0,0,,les hématies du donneur peuvent-elles
+Dialogue: 0,0:06:07.93,0:06:10.47,EDUAI,,0,0,0,,s'agglutiner chez le receveur Prenez
+Dialogue: 0,0:06:10.52,0:06:13.46,EDUAI,,0,0,0,,le temps de réfléchir Oui les agglutinines
+Dialogue: 0,0:06:13.51,0:06:16.50,EDUAI,,0,0,0,,du receveur rencontrent les agglutinogènes
+Dialogue: 0,0:06:16.54,0:06:19.43,EDUAI,,0,0,0,,du donneur jamais l'inverse Les anticorps
+Dialogue: 0,0:06:19.48,0:06:22.54,EDUAI,,0,0,0,,du donneur dilués dans le plasma ne comptent
+Dialogue: 0,0:06:22.59,0:06:25.01,EDUAI,,0,0,0,,pas Voilà le piège classique du bac
+Dialogue: 0,0:06:24.25,0:06:26.79,EDUAI,,0,0,0,,Résumons Le soi se distingue du non soi
+Dialogue: 0,0:06:26.83,0:06:29.26,EDUAI,,0,0,0,,grâce aux marqueurs ABO Rhésus et HLA
+Dialogue: 0,0:06:29.30,0:06:31.86,EDUAI,,0,0,0,,L'immunité spécifique déploie une RIMH
+Dialogue: 0,0:06:31.91,0:06:34.87,EDUAI,,0,0,0,,par anticorps et une RIMC par LT cytotoxiques
+Dialogue: 0,0:06:34.91,0:06:37.66,EDUAI,,0,0,0,,sous l'effet de la coopération cellulaire
+Dialogue: 0,0:06:37.70,0:06:40.48,EDUAI,,0,0,0,,et des interleukines Trois idées à graver
+Dialogue: 0,0:06:40.52,0:06:42.38,EDUAI,,0,0,0,,la reconnaissance du non soi
+Dialogue: 0,0:06:42.42,0:06:44.92,EDUAI,,0,0,0,,dans le contexte du soi la coopération
+Dialogue: 0,0:06:44.96,0:06:47.71,EDUAI,,0,0,0,,indispensable entre acteurs et la mémoire
+Dialogue: 0,0:06:47.75,0:06:50.17,EDUAI,,0,0,0,,qui protège longtemps Ces schémas-là
+Dialogue: 0,0:06:50.21,0:06:51.88,EDUAI,,0,0,0,,reviennent souvent au bac
+Dialogue: 0,0:06:53.25,0:06:55.31,EDUAI,,0,0,0,,Il ne vous reste plus qu'à réviser
+Dialogue: 0,0:06:55.34,0:06:57.59,EDUAI,,0,0,0,,les schémas de synthèse Abonnez-vous
+Dialogue: 0,0:06:57.63,0:07:00.54,EDUAI,,0,0,0,,pour la suite nous détaillerons chaque chapitre
+Dialogue: 0,0:07:00.57,0:07:01.97,EDUAI,,0,0,0,,Bon courage pour le bac

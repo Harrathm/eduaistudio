@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "reflexe-myotatique",
+  "engine": "manim",
+  "title": "قوس المنعكس العضلي",
+  "durationSeconds": 44.5,
+  "durationFrames": 1335,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/reflexe-myotatique/render/media output/reflexe-myotatique/scenes/S06-process2/scene.py S06ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/reflexe-myotatique/render/media output/reflexe-myotatique/scenes/S06-process2/scene.py S06ProcessScene",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py"
+  ],
+  "status": "draft",
+  "notes": "آلية متسلسلة بدقة علمية (تشابك مباشر، اتجاه واحد) تفرض محرك Manim",
+  "engineSpecific": {
+    "sceneClass": "S06ProcessScene"
+  }
+}

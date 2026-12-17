@@ -1,0 +1,178 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "SVT4SE-REFLEXE-MYOTATIQUE",
+  "slug": "reflexe-myotatique",
+  "language": "fr",
+  "title": "Étude d'une réaction motrice : le réflexe myotatique",
+  "titleFr": "Étude d'une réaction motrice : le réflexe myotatique",
+  "subject": "biology",
+  "level": "4ème année secondaire — Sciences expérimentales",
+  "country": "Tunisia",
+  "curriculumChapter": {
+    "id": "t4-c2-reflexe-myotatique",
+    "theme": "Neurophysiologie",
+    "pages": {
+      "start": 174,
+      "end": 207
+    }
+  },
+  "durationTarget": {
+    "min": 360,
+    "max": 460
+  },
+  "objectives": [
+    "Identifier les supports anatomiques du réflexe myotatique",
+    "Expliquer la naissance, la propagation et la transmission du message nerveux",
+    "Expliquer le rôle intégrateur des centres nerveux"
+  ],
+  "prerequisites": [
+    "Structure du neurone, de la synapse et potentiel d'action (chapitre 1)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "المنعكس العضلي",
+      "fr": "Réflexe myotatique",
+      "definition": "Contraction musculaire involontaire provoquée par l'étirement du muscle : réflexe monosynaptique (rotulien, achilléen) dont le centre est la moelle épinière."
+    },
+    {
+      "ar": "المغزل العصبي العضلي",
+      "fr": "Fuseau neuromusculaire",
+      "definition": "Récepteur sensoriel situé dans le muscle qui détecte son étalement et transforme l'énergie mécanique en potentiel récepteur."
+    },
+    {
+      "ar": "قوس المنعكس",
+      "fr": "Arc réflexe",
+      "definition": "Boucle complète : récepteur ← neurone sensitif ← centre (moelle) ← neurone moteur ← jonction neuromusculaire ← muscle."
+    },
+    {
+      "ar": "النخاع الشوكي",
+      "fr": "Moelle épinière",
+      "definition": "Cordage nerveux dans le canal rachidien : substance grise en forme de papillon (cornes dorsale et ventrale) dans la substance blanche."
+    },
+    {
+      "ar": "التكامل العصبي",
+      "fr": "Intégration nerveuse",
+      "definition": "Capacité d'un centre nerveux à intégrer messages inhibiteurs et excitateurs et à produire une réponse adaptée : sommation, inhibition, intégration."
+    },
+    {
+      "ar": "الكمون المستقبلي",
+      "fr": "Potentiel de récepteur",
+      "definition": "Potentiel gradué proportionnel à l'intensité du stimulus à l'extrémité du neurone sensitif (site de transduction)."
+    },
+    {
+      "ar": "العصبون البيني",
+      "fr": "Interneurone",
+      "definition": "Neurone court situé dans la moelle reliant deux neurones ; base des circuits polysynaptiques et de l'inhibition réciproque."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Arc réflexe myotatique",
+      "type": "structure",
+      "visualMetaphor": "Coupe rachidienne : fuseau ← ganglion dorsal ← synapse ← cornée ventrale ← muscle",
+      "engineSuggestion": "blender",
+      "domain": "biology",
+      "assets": [
+        "svt-nerveux-arc-reflexe"
+      ]
+    },
+    {
+      "name": "Transduction au fuseau neuromusculaire",
+      "type": "process",
+      "visualMetaphor": "Marteau étire le muscle ← fuseau → potentiel récepteur selon l'intensité",
+      "engineSuggestion": "remotion",
+      "domain": "biology",
+      "assets": [
+        "svt-nerveux-arc-reflexe"
+      ]
+    },
+    {
+      "name": "Intégration spinale",
+      "type": "process",
+      "visualMetaphor": "Synapse centrale : excitateurs et inhibiteurs sur le neurone moteur",
+      "engineSuggestion": "blender",
+      "domain": "biology",
+      "assets": [
+        "svt-nerveux-synapse"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "—",
+      "unit": "—",
+      "statementAr": "المنعكس الدوراني (rotulien) أحادي المشبك: عصبون حسي Ia يشتبك مباشرة على العصبون المحرك",
+      "statementFr": "Le réflexe rotulien est monosynaptique : le neurone sensitif Ia fait synapse directement sur le neurone moteur.",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "—",
+      "unit": "—",
+      "statementAr": "إصابة النخاع الشوكي السفلى تُزيل المنعكس الدوراني، وقطع العصب الوركي يبطله — تحديد المسار",
+      "statementFr": "Une lésion de la moelle épinière basse supprime le réflexe rotulien ; sectionner le nerf sciatique l'abolit — identification du trajet.",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "—",
+      "unit": "—",
+      "statementAr": "الإثارة المتزامنة للطرق الصاعدة يوقف تقلص العضلة المضادة: تثبيط متبادل بالعصبونات البينية",
+      "statementFr": "L'excitation simultanée des voies montantes arrête la contraction du muscle antagoniste : inhibition réciproque via les interneurones.",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Manifestations du réflexe myotatique",
+      "summary": "Coup sur le tendon ← étirement ← contraction involontaire immédiate : test clinique (rotulien/achilléen)",
+      "relatedConcepts": [
+        "Arc réflexe myotatique"
+      ]
+    },
+    {
+      "heading": "Récepteurs et nerfs du parcours",
+      "summary": "Fuseau récepteur ; neurone sensitif Ia, ganglion dorsal ; neurone moteur, cornée ventrale",
+      "relatedConcepts": [
+        "Arc réflexe myotatique",
+        "Transduction au fuseau neuromusculaire"
+      ]
+    },
+    {
+      "heading": "Le centre : la moelle épinière",
+      "summary": "Cornée dorsale réceptrice, cornée ventrale émettrice ; interneurones, réflexes composés et inhibition réciproque",
+      "relatedConcepts": [
+        "Intégration spinale"
+      ]
+    },
+    {
+      "heading": "Vitesse de conduction et tracé du message",
+      "summary": "Mesure de la vitesse par potentiels évoqués : intégrité du trajet (clinique)",
+      "relatedConcepts": []
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Croire que le réflexe 'monte au cerveau puis redescend'",
+      "correct": "Le trajet est spinal, direct et involontaire"
+    },
+    {
+      "wrong": "Confondre le ganglion de la racine dorsale et la cornée dorsale",
+      "correct": "La première regroupe les corps cellulaires des neurones sensitifs hors de la moelle ; la seconde fait partie de la substance grise interne"
+    }
+  ],
+  "references": [
+    {
+      "title": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "source": "مكتبة المنهاج U8 — EDUAI Motion Studio"
+    },
+    {
+      "title": "خطة المشاهد والأصول وأسئلة التقييم",
+      "source": "library/curriculum/chapters/t4-c2-reflexe-myotatique.json (مكتبة المنهاج U8)"
+    }
+  ]
+}

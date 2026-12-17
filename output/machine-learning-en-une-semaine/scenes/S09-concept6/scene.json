@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "engine": "remotion",
+  "title": "Jour 5 — Détection d'anomalies (LOF)",
+  "durationSeconds": 35.5,
+  "durationFrames": 1065,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/machine-learning-en-une-semaine/S09_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S09-concept ../../output/machine-learning-en-une-semaine/render/scenes/S09.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S09-concept ../../output/machine-learning-en-une-semaine/render/scenes/S09.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [
+    "alert-triangle"
+  ],
+  "componentsUsed": [
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "Point isolé dans un nuage : composition 2D simple, pas besoin de modélisation 3D.",
+  "engineSpecific": {
+    "compositionId": "S09-concept"
+  }
+}

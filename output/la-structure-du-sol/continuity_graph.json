@@ -1,0 +1,282 @@
+{
+  "S01": {
+    "prerequisites": [],
+    "dependents": [
+      "S02"
+    ],
+    "incoming_context": "",
+    "outgoing_context": "موضوع التربة كماءل للدراسة",
+    "learning_objective": "تعريف موضوع الدرس: التربة",
+    "scientific_concepts": [
+      "التربة"
+    ],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 3.0,
+    "engine": "remotion"
+  },
+  "S02": {
+    "prerequisites": [
+      "S01"
+    ],
+    "dependents": [
+      "S03"
+    ],
+    "incoming_context": "موضوع التربة كماءل للدراسة",
+    "outgoing_context": "عينة التربة كعنصر دراسي",
+    "learning_objective": "صياغة الإشكالية المركزية: مكونات التربة",
+    "scientific_concepts": [
+      "التربة",
+      "المكونات"
+    ],
+    "source_facts": [
+      "F01"
+    ],
+    "transition_in": "fade",
+    "transition_out": "slide",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S03": {
+    "prerequisites": [
+      "S02"
+    ],
+    "dependents": [
+      "S04"
+    ],
+    "incoming_context": "عينة التربة كعنصر دراسي",
+    "outgoing_context": "عينة جاهزة للاختبارات",
+    "learning_objective": "ملاحظة التربة كمزيجheterogeneous",
+    "scientific_concepts": [
+      "التربة",
+      "المواد"
+    ],
+    "source_facts": [
+      "F01"
+    ],
+    "transition_in": "slide",
+    "transition_out": "cut",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S04": {
+    "prerequisites": [
+      "S03"
+    ],
+    "dependents": [
+      "S05"
+    ],
+    "incoming_context": "عينة جاهزة للاختبارات",
+    "outgoing_context": "الرمل identified كmetallic solid",
+    "learning_objective": "التعرف على الرمل كمادة معدنية صلبة",
+    "scientific_concepts": [
+      "الرمل",
+      "المادة المعدنية الصلبة"
+    ],
+    "source_facts": [
+      "F02"
+    ],
+    "transition_in": "cut",
+    "transition_out": "cut",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S05": {
+    "prerequisites": [
+      "S04"
+    ],
+    "dependents": [
+      "S06"
+    ],
+    "incoming_context": "الرمل identified كmetallic solid",
+    "outgoing_context": "الطين identified كmetallic solid ناعم",
+    "learning_objective": "التعرف على الطين كمادة معدنية ناعمة",
+    "scientific_concepts": [
+      "الطين",
+      "العجينة البلاستيكية"
+    ],
+    "source_facts": [
+      "F03"
+    ],
+    "transition_in": "cut",
+    "transition_out": "cut",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S06": {
+    "prerequisites": [
+      "S05"
+    ],
+    "dependents": [
+      "S07"
+    ],
+    "incoming_context": "الطين identified كmetallic solid ناعم",
+    "outgoing_context": "الهوموس identified كمادة organique",
+    "learning_objective": "التعرف على الهوموس كمادة عضوية",
+    "scientific_concepts": [
+      "الهوموس",
+      "المادة العضوية"
+    ],
+    "source_facts": [
+      "F04"
+    ],
+    "transition_in": "cut",
+    "transition_out": "cut",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S07": {
+    "prerequisites": [
+      "S06"
+    ],
+    "dependents": [
+      "S08"
+    ],
+    "incoming_context": "الهوموس identified كمادة organique",
+    "outgoing_context": "الماء identified في المسام",
+    "learning_objective": "التعرف على الماء في مسام التربة",
+    "scientific_concepts": [
+      "الماء",
+      "البخار"
+    ],
+    "source_facts": [
+      "F06"
+    ],
+    "transition_in": "cut",
+    "transition_out": "cut",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S08": {
+    "prerequisites": [
+      "S07"
+    ],
+    "dependents": [
+      "S09"
+    ],
+    "incoming_context": "الماء identified في المسام",
+    "outgoing_context": "الأملاح identified كmetallic dissous",
+    "learning_objective": "التعرف على الأملاح المعدنية ذائبة",
+    "scientific_concepts": [
+      "الأملاح المعدنية",
+      "الحمض"
+    ],
+    "source_facts": [
+      "F05"
+    ],
+    "transition_in": "cut",
+    "transition_out": "cut",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S09": {
+    "prerequisites": [
+      "S08"
+    ],
+    "dependents": [
+      "S10"
+    ],
+    "incoming_context": "الأملاح identified كmetallic dissous",
+    "outgoing_context": "الهواء identified في المسام، كل المكونات identified",
+    "learning_objective": "التعرف على الهواء في مسام التربة",
+    "scientific_concepts": [
+      "الهواء",
+      "الفقاعات"
+    ],
+    "source_facts": [
+      "F06"
+    ],
+    "transition_in": "cut",
+    "transition_out": "zoom",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S10": {
+    "prerequisites": [
+      "S09"
+    ],
+    "dependents": [
+      "S11"
+    ],
+    "incoming_context": "كل المكونات identified، التربة في قمع",
+    "outgoing_context": "الرمل più permeable من الطين",
+    "learning_objective": "مقارنة النفاذية بين الرمل والطين",
+    "scientific_concepts": [
+      "النفةذية",
+      "التربة الرملية",
+      "التربة الطينية"
+    ],
+    "source_facts": [
+      "F07",
+      "F09"
+    ],
+    "transition_in": "zoom",
+    "transition_out": "cut",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S11": {
+    "prerequisites": [
+      "S10"
+    ],
+    "dependents": [
+      "S12"
+    ],
+    "incoming_context": "الرمل più permeable من الطين",
+    "outgoing_context": "الطين più retentif من الرمل، كل الخصائص مقارنة",
+    "learning_objective": "مقارنة الاستباقية بين الرمل والطين",
+    "scientific_concepts": [
+      "الاستباقية",
+      "التربة الطينية"
+    ],
+    "source_facts": [
+      "F08",
+      "F10"
+    ],
+    "transition_in": "cut",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S12": {
+    "prerequisites": [
+      "S11"
+    ],
+    "dependents": [
+      "S13"
+    ],
+    "incoming_context": "الطين più retentif من الرمل، كل الخصائص مقارنة",
+    "outgoing_context": "التربة = 5 composantes، كل компонент identifiable",
+    "learning_objective": "تذكّر 5 مكونات التربة",
+    "scientific_concepts": [
+      "التربة",
+      "الرمل",
+      "الطين",
+      "الهوموس",
+      "الأملاح",
+      "الماء",
+      "الهواء"
+    ],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S13": {
+    "prerequisites": [
+      "S12"
+    ],
+    "dependents": [],
+    "incoming_context": "التربة = 5 composantes، كل компонент identifiable",
+    "outgoing_context": "",
+    "learning_objective": "دعوة للممارسة العملية",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "none",
+    "duration": 6.0,
+    "engine": "remotion"
+  }
+}

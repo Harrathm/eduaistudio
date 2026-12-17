@@ -1,0 +1,132 @@
+{
+  "$comment": "EDUAI Motion Studio v3.4 — Unit 3: ملفات الأصوات. أربع لغات تعليق صوتي: العربية بأداء تونسي (الافتراضي)، نبرات عربية أخرى عند الطلب، الفرنسية، الإنجليزية. المزود الأساسي edge-tts (مجاني، بلا مفتاح) — وفيه أصوات تونسية أصيلة (ar-TN) منذ v3.4. التسجيل البشري يبقى خياراً من الدرجة الأولى.",
+  "version": "3.4.0",
+  "defaultLanguage": "ar-TN",
+  "defaultPolicy": "قاعدة v3.4: كل تعليق عربي يُولَّد بأداء تونسي ما لم يحدد المستعمل نبرة أخرى صراحة — التطبيق موجه أساساً للتونسيين، والنص يبقى فصحى (دقة علمية) بنطق وأداء تونسيين",
+  "languages": {
+    "ar-TN": {
+      "label": "العربية بأداء تونسي (الافتراضي لكل الدروس)",
+      "direction": "rtl",
+      "wpm": 130,
+      "wpmComment": "النص فصحى والنطق والأداء تونسيان — نفس معايرة 130wpm التاريخية فلا تنزاح ميزانيات الكلمات في validate.py",
+      "voices": {
+        "edge-tts": [
+          {
+            "id": "ar-TN-ReemNeural",
+            "gender": "female",
+            "note": "الافتراضي — أداء تونسي أصيل من Microsoft (مجاني في edge-tts)"
+          },
+          {
+            "id": "ar-TN-HediNeural",
+            "gender": "male",
+            "note": "بديل رجالي بنفس الأداء التونسي"
+          }
+        ],
+        "elevenlabs": {
+          "voiceId": " placeholder—من-حسابك ",
+          "model": "eleven_multilingual_v2",
+          "note": "للدارجة التونسية الخالصة أو استنساخ صوت بشري — راجع providers.md"
+        }
+      },
+      "rate": "+4%",
+      "pitch": "+0Hz",
+      "termsStyle": "المصطلح الفرنسي ينطق كما هو: «الخصية (Testicule)»",
+      "usagePolicy": "v3.4: الأداء التونسي هو الافتراضي لكل التعليق العربي (الشرح + Hook + الخاتمة + CTA) — فصحى بنطق وأداء تونسيين. الدارجة الخالصة تبقى خياراً للـ Hook/الخاتمة عند طلبها صراحة (تسجيل بشري أو ElevenLabs)",
+      "_rateNote": "v3.4.1: معايرة إيقاع الصوت التونسي — ReemNeural عند -4% كانت أبطأ من معايرة 130wpm التصميمية (كانت مضبوطة على الصوت المصري السابق)؛ +4% يطابقها مع بقاء طبيعية الأداء"
+    },
+    "ar-MSA": {
+      "label": "العربية بنبرة غير تونسية (مشرقية/خليجية) — عند الطلب فقط",
+      "direction": "rtl",
+      "wpm": 130,
+      "voices": {
+        "edge-tts": [
+          {
+            "id": "ar-EG-SalmaNeural",
+            "gender": "female",
+            "note": "نبرة مصرية — فقط إذا طلب المستعمل صراحة نبرة غير تونسية"
+          },
+          {
+            "id": "ar-SA-ZariyahNeural",
+            "gender": "female",
+            "note": "نبرة خليجية هادئة — بالطلب الصريح"
+          },
+          {
+            "id": "ar-EG-ShakirNeural",
+            "gender": "male",
+            "note": "صوت رجالي — بالطلب الصريح"
+          }
+        ]
+      },
+      "rate": "-4%",
+      "pitch": "+0Hz",
+      "termsStyle": "المصطلح الفرنسي ينطق كما هو: «الخصية (Testicule)»",
+      "usagePolicy": "v3.4: ليست الافتراضية — تُستعمل فقط عند طلب المستعمل نبرة أخرى: --lang ar-MSA أو --voice ar-EG-…/ar-SA-…"
+    },
+    "fr-FR": {
+      "label": "Français — للمصطلحات والمقاطع الثنائية اللغة",
+      "direction": "ltr",
+      "wpm": 150,
+      "voices": {
+        "edge-tts": [
+          {
+            "id": "fr-FR-DeniseNeural",
+            "gender": "female"
+          },
+          {
+            "id": "fr-FR-HenriNeural",
+            "gender": "male"
+          }
+        ]
+      },
+      "rate": "-4%",
+      "pitch": "+0Hz",
+      "usagePolicy": "نسخة فرنسية كاملة للقناة أم مقاطع مصطلحات فقط — يقرر المستخدم عند /voice"
+    },
+    "en-GB": {
+      "label": "English — نسخ دولية",
+      "direction": "ltr",
+      "wpm": 150,
+      "voices": {
+        "edge-tts": [
+          {
+            "id": "en-GB-SoniaNeural",
+            "gender": "female"
+          },
+          {
+            "id": "en-GB-RyanNeural",
+            "gender": "male"
+          }
+        ]
+      },
+      "rate": "-3%",
+      "pitch": "+0Hz",
+      "usagePolicy": "لنسخ YouTube الدولية أو مقاطع promotion"
+    }
+  },
+  "providers": {
+    "edge-tts": {
+      "type": "free",
+      "install": "pip install edge-tts",
+      "limits": "لا مفتاح ولا حصة — غير رسمي لكن مستقر منذ 2023",
+      "quality": "جيد جداً للعربية (أصوات تونسية أصيلة ar-TN منذ v3.4) والفرنسية والإنجليزية؛ الدارجة الخالصة تبقى خارج edge-tts"
+    },
+    "human": {
+      "type": "first-class",
+      "install": "لا شيء — ضع تسجيلك في output/<slug>/voiceover.wav",
+      "limits": "الأفضل جودةً دائماً؛ المزامنة تعتمد sync.py --estimate"
+    },
+    "elevenlabs": {
+      "type": "paid-optional",
+      "install": "مفتاح ELEVENLABS_API_KEY في بيئة opencode الآمنة",
+      "limits": "10 دقائق شهرياً مجاناً ثم مدفوع",
+      "quality": "الأفضل للدارجة التونسية والاستنساخ الصوتي"
+    }
+  },
+  "sync": {
+    "method": "auto",
+    "comment": "auto: توقيتات فعلية من ملف الصوت إن وُجد (ffprobe + توزيع طولي)، وإلا تقدير wpm",
+    "granularity": "word",
+    "outputFile": "voice/voice.json",
+    "toleranceSeconds": 0.25
+  }
+}

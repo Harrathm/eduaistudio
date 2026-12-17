@@ -1,0 +1,693 @@
+{
+ "$schema": "schemas/continuity.schema.json",
+ "kind": "eduai-continuity",
+ "version": 1,
+ "slug": "evolution-biologique-demo",
+ "generatedAt": "2026-12-17T00:00:00",
+ "sourceStoryboardHash": "d34268d1454e06b4",
+ "sceneCount": 6,
+ "dag": {
+  "nodes": [
+   {
+    "id": "S01",
+    "dependsOn": []
+   },
+   {
+    "id": "S02",
+    "dependsOn": [
+     "S01"
+    ]
+   },
+   {
+    "id": "S03",
+    "dependsOn": [
+     "S02"
+    ]
+   },
+   {
+    "id": "S04",
+    "dependsOn": [
+     "S03"
+    ]
+   },
+   {
+    "id": "S05",
+    "dependsOn": [
+     "S04"
+    ]
+   },
+   {
+    "id": "S06",
+    "dependsOn": [
+     "S05"
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "S01",
+    "to": "S02",
+    "label": "prerequisite"
+   },
+   {
+    "from": "S02",
+    "to": "S03",
+    "label": "prerequisite"
+   },
+   {
+    "from": "S03",
+    "to": "S04",
+    "label": "prerequisite"
+   },
+   {
+    "from": "S04",
+    "to": "S05",
+    "label": "prerequisite"
+   },
+   {
+    "from": "S05",
+    "to": "S06",
+    "label": "prerequisite"
+   }
+  ],
+  "acyclic": true,
+  "topologicalOrder": [
+   "S01",
+   "S02",
+   "S03",
+   "S04",
+   "S05",
+   "S06"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "incoming_context": {
+    "establishedConcepts": [],
+    "activeVisualRefs": [],
+    "openNarrativeQuestion": "",
+    "lastTransition": {},
+    "scienceDefinitions": [],
+    "factsUsed": [],
+    "misconceptionsAddressed": [],
+    "budget": {
+     "durationSeconds": 15.0,
+     "words": 17,
+     "wpm": 75.6,
+     "breathingSeconds": 0.5
+    }
+   },
+   "outgoing_context": {
+    "newConcepts": [],
+    "newVisualRefs": [],
+    "preparesNextScene": "Présente la problématique des preuves d'évolution",
+    "narrativeHook": "Accroche",
+    "continuityConstraints": [
+     {
+      "type": "narrative",
+      "description": "La problématique doit être posée avant toute preuve",
+      "enforced_by": "Continuity Engine"
+     }
+    ]
+   },
+   "neighbors": {
+    "previous": null,
+    "next": {
+     "id": "S02",
+     "title": "Anatomie comparée",
+     "voiceover": "",
+     "visualDescription": "Superposition des membres antérieurs de cinq vertébrés avec os colorés identiques par position.",
+     "animationNotes": "DiagramLabel sur chaque os, SmartArrow souligne la correspondance.",
+     "onScreenText": {
+      "fr": "Membres antérieurs : même plan d'organisation",
+      "terms": [
+       "Structure homologue"
+      ]
+     },
+     "transitions": {
+      "in": "slide",
+      "out": "slide",
+      "in_justification": "Glissement cohérent avec la sortie de S01",
+      "out_justification": "Prépare le passage à l'embryologie par glissement",
+      "prepares_next_scene": "Montre l'homologie macroscopique avant l'homologie embryonnaire",
+      "visual_continuity_in": "arbre évolutif conservé",
+      "visual_continuity_out": "couleurs des os homologues conservées pour la suite"
+     }
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "incoming_context": {
+    "establishedConcepts": [],
+    "activeVisualRefs": [],
+    "openNarrativeQuestion": "Suite de : accroche et énoncé de la problématique",
+    "lastTransition": {
+     "type": "slide",
+     "justification": "Glissement vers la première preuve pour maintenir le rythme"
+    },
+    "scienceDefinitions": [
+     {
+      "term": "F01",
+      "fr": "",
+      "definition": "Le membre antérieur des vertébrés tétrapodes partage le même plan d'organisation."
+     }
+    ],
+    "factsUsed": [
+     "F01"
+    ],
+    "misconceptionsAddressed": [
+     "L'homme descend du singe actuel."
+    ],
+    "budget": {
+     "durationSeconds": 18.0,
+     "words": 21,
+     "wpm": 76.4,
+     "breathingSeconds": 0.5
+    }
+   },
+   "outgoing_context": {
+    "newConcepts": [
+     "C01-anatomie-comparee"
+    ],
+    "newVisualRefs": [
+     "V01"
+    ],
+    "preparesNextScene": "Montre l'homologie macroscopique avant l'homologie embryonnaire",
+    "narrativeHook": "Anatomie comparée",
+    "continuityConstraints": [
+     {
+      "type": "visual",
+      "description": "Conserver les couleurs des os établies en S01",
+      "enforced_by": "Visual Continuity Director"
+     },
+     {
+      "type": "scientific",
+      "description": "F01 doit être affichée avec sa définition exacte",
+      "enforced_by": "Continuity Engine"
+     }
+    ]
+   },
+   "neighbors": {
+    "previous": {
+     "id": "S01",
+     "title": "Accroche",
+     "voiceover": "",
+     "visualDescription": "Titre du cours apparaît sur fond kaki, un arbre évolutif se dessine lentement à l'arrière-plan.",
+     "animationNotes": "AnimatedTitle puis apparition progressive des branches de l'arbre.",
+     "onScreenText": {
+      "fr": "Preuves de l'évolution biologique",
+      "terms": []
+     },
+     "transitions": {
+      "in": "fade",
+      "out": "slide",
+      "in_justification": "Ouverture douce du cours",
+      "out_justification": "Glissement vers la première preuve pour maintenir le rythme",
+      "prepares_next_scene": "Présente la problématique des preuves d'évolution",
+      "visual_continuity_in": "aucun (première scène)",
+      "visual_continuity_out": "arbre évolutif en arrière-plan conservé"
+     }
+    },
+    "next": {
+     "id": "S03",
+     "title": "Homologie embryologique",
+     "voiceover": "",
+     "visualDescription": "Superposition d'embryons de poisson, amphibien, oiseau, mammifère avec fentes branchiales et queue mises en évidence.",
+     "animationNotes": "CalloutBadge sur chaque stade embryonnaire, surbrillance des fentes branchiales.",
+     "onScreenText": {
+      "fr": "Embryons de vertébrés : similitudes précoces",
+      "terms": [
+       "Homologie embryologique"
+      ]
+     },
+     "transitions": {
+      "in": "slide",
+      "out": "slide",
+      "in_justification": "Poursuit le glissement horizontal initié en S02",
+      "out_justification": "Prépare le passage à la biologie moléculaire",
+      "prepares_next_scene": "Passe de l'homologie visible à l'homologie moléculaire invisible",
+      "visual_continuity_in": "couleurs des os homologues de S02 réutilisées pour les stades",
+      "visual_continuity_out": "style de superposition conservé pour la molécule"
+     }
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "incoming_context": {
+    "establishedConcepts": [
+     "C01-anatomie-comparee"
+    ],
+    "activeVisualRefs": [
+     "V01"
+    ],
+    "openNarrativeQuestion": "Suite de : première preuve : homologie macroscopique",
+    "lastTransition": {
+     "type": "slide",
+     "justification": "Prépare le passage à l'embryologie par glissement"
+    },
+    "scienceDefinitions": [
+     {
+      "term": "F02",
+      "fr": "",
+      "definition": "Les embryons de vertébrés présentent des fentes branchiales et une queue au stade précoce."
+     }
+    ],
+    "factsUsed": [
+     "F02"
+    ],
+    "misconceptionsAddressed": [],
+    "budget": {
+     "durationSeconds": 18.0,
+     "words": 23,
+     "wpm": 83.6,
+     "breathingSeconds": 0.5
+    }
+   },
+   "outgoing_context": {
+    "newConcepts": [
+     "C02-embryologie"
+    ],
+    "newVisualRefs": [
+     "V02"
+    ],
+    "preparesNextScene": "Passe de l'homologie visible à l'homologie moléculaire invisible",
+    "narrativeHook": "Homologie embryologique",
+    "continuityConstraints": [
+     {
+      "type": "visual",
+      "description": "Style de superposition cohérent avec S02",
+      "enforced_by": "Visual Continuity Director"
+     },
+     {
+      "type": "scientific",
+      "description": "F02 affichée avec sa définition exacte",
+      "enforced_by": "Continuity Engine"
+     }
+    ]
+   },
+   "neighbors": {
+    "previous": {
+     "id": "S02",
+     "title": "Anatomie comparée",
+     "voiceover": "",
+     "visualDescription": "Superposition des membres antérieurs de cinq vertébrés avec os colorés identiques par position.",
+     "animationNotes": "DiagramLabel sur chaque os, SmartArrow souligne la correspondance.",
+     "onScreenText": {
+      "fr": "Membres antérieurs : même plan d'organisation",
+      "terms": [
+       "Structure homologue"
+      ]
+     },
+     "transitions": {
+      "in": "slide",
+      "out": "slide",
+      "in_justification": "Glissement cohérent avec la sortie de S01",
+      "out_justification": "Prépare le passage à l'embryologie par glissement",
+      "prepares_next_scene": "Montre l'homologie macroscopique avant l'homologie embryonnaire",
+      "visual_continuity_in": "arbre évolutif conservé",
+      "visual_continuity_out": "couleurs des os homologues conservées pour la suite"
+     }
+    },
+    "next": {
+     "id": "S04",
+     "title": "Biologie moléculaire",
+     "voiceover": "",
+     "visualDescription": "Deux chaînes d'acides aminés (cytochrome c) alignées, un seul acide aminé différent entre humain et chimpanzé.",
+     "animationNotes": "SmartArrow souligne l'acide aminé différent, compteur de différences.",
+     "onScreenText": {
+      "fr": "Cytochrome c : 1 différence sur 104 acides aminés",
+      "terms": [
+       "Séquence protéique"
+      ]
+     },
+     "transitions": {
+      "in": "slide",
+      "out": "slide",
+      "in_justification": "Maintient le glissement horizontal établi",
+      "out_justification": "Ouvre vers la synthèse phylogénétique",
+      "prepares_next_scene": "Fournit les données pour construire l'arbre phylogénétique",
+      "visual_continuity_in": "style de superposition de S03 réutilisé pour les chaînes",
+      "visual_continuity_out": "code couleur des acides aminés conservé"
+     }
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "incoming_context": {
+    "establishedConcepts": [
+     "C01-anatomie-comparee",
+     "C02-embryologie"
+    ],
+    "activeVisualRefs": [
+     "V01",
+     "V02"
+    ],
+    "openNarrativeQuestion": "Suite de : deuxième preuve : homologie embryonnaire",
+    "lastTransition": {
+     "type": "slide",
+     "justification": "Prépare le passage à la biologie moléculaire"
+    },
+    "scienceDefinitions": [
+     {
+      "term": "F03",
+      "fr": "",
+      "definition": "La cytochrome c de l'homme et du chimpanzé diffère d'un seul acide aminé sur 104."
+     }
+    ],
+    "factsUsed": [
+     "F03"
+    ],
+    "misconceptionsAddressed": [],
+    "budget": {
+     "durationSeconds": 18.0,
+     "words": 25,
+     "wpm": 90.9,
+     "breathingSeconds": 0.5
+    }
+   },
+   "outgoing_context": {
+    "newConcepts": [
+     "C03-biologie-moleculaire"
+    ],
+    "newVisualRefs": [
+     "V03"
+    ],
+    "preparesNextScene": "Fournit les données pour construire l'arbre phylogénétique",
+    "narrativeHook": "Biologie moléculaire",
+    "continuityConstraints": [
+     {
+      "type": "visual",
+      "description": "Code couleur des acides aminés cohérent",
+      "enforced_by": "Visual Continuity Director"
+     },
+     {
+      "type": "scientific",
+      "description": "F03 affichée avec sa définition exacte",
+      "enforced_by": "Continuity Engine"
+     }
+    ]
+   },
+   "neighbors": {
+    "previous": {
+     "id": "S03",
+     "title": "Homologie embryologique",
+     "voiceover": "",
+     "visualDescription": "Superposition d'embryons de poisson, amphibien, oiseau, mammifère avec fentes branchiales et queue mises en évidence.",
+     "animationNotes": "CalloutBadge sur chaque stade embryonnaire, surbrillance des fentes branchiales.",
+     "onScreenText": {
+      "fr": "Embryons de vertébrés : similitudes précoces",
+      "terms": [
+       "Homologie embryologique"
+      ]
+     },
+     "transitions": {
+      "in": "slide",
+      "out": "slide",
+      "in_justification": "Poursuit le glissement horizontal initié en S02",
+      "out_justification": "Prépare le passage à la biologie moléculaire",
+      "prepares_next_scene": "Passe de l'homologie visible à l'homologie moléculaire invisible",
+      "visual_continuity_in": "couleurs des os homologues de S02 réutilisées pour les stades",
+      "visual_continuity_out": "style de superposition conservé pour la molécule"
+     }
+    },
+    "next": {
+     "id": "S05",
+     "title": "Arbre phylogénétique",
+     "voiceover": "",
+     "visualDescription": "Arbre avec nœuds et branches, quatre espèces positionnées selon les caractères dérivés partagés.",
+     "animationNotes": "PhylogenyTree se construit branche par branche, labels d'espèces apparaissent.",
+     "onScreenText": {
+      "fr": "Arbre phylogénétique des vertébrés",
+      "terms": [
+       "Arbre phylogénétique"
+      ]
+     },
+     "transitions": {
+      "in": "slide",
+      "out": "fade",
+      "in_justification": "Poursuit le glissement depuis S04",
+      "out_justification": "Fondu vers la synthèse pour marquer la conclusion",
+      "prepares_next_scene": "Fournit l'arbre complet pour la synthèse finale",
+      "visual_continuity_in": "code couleur des acides aminés de S04 réutilisé pour les branches",
+      "visual_continuity_out": "arbre complet conservé comme fond de la synthèse"
+     }
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "incoming_context": {
+    "establishedConcepts": [
+     "C01-anatomie-comparee",
+     "C02-embryologie",
+     "C03-biologie-moleculaire"
+    ],
+    "activeVisualRefs": [
+     "V01",
+     "V02",
+     "V03"
+    ],
+    "openNarrativeQuestion": "Suite de : troisième preuve : homologie moléculaire",
+    "lastTransition": {
+     "type": "slide",
+     "justification": "Ouvre vers la synthèse phylogénétique"
+    },
+    "scienceDefinitions": [
+     {
+      "term": "F04",
+      "fr": "",
+      "definition": "Un caractère dérivé partagé indique une ascendance commune."
+     }
+    ],
+    "factsUsed": [
+     "F04"
+    ],
+    "misconceptionsAddressed": [],
+    "budget": {
+     "durationSeconds": 18.0,
+     "words": 23,
+     "wpm": 83.6,
+     "breathingSeconds": 0.5
+    }
+   },
+   "outgoing_context": {
+    "newConcepts": [
+     "C04-arbre-phylogenetique"
+    ],
+    "newVisualRefs": [
+     "V04"
+    ],
+    "preparesNextScene": "Fournit l'arbre complet pour la synthèse finale",
+    "narrativeHook": "Arbre phylogénétique",
+    "continuityConstraints": [
+     {
+      "type": "visual",
+      "description": "Arbre conservé en fond pour S06",
+      "enforced_by": "Visual Continuity Director"
+     },
+     {
+      "type": "scientific",
+      "description": "F04 (synapomorphie) expliquée avant construction",
+      "enforced_by": "Continuity Engine"
+     }
+    ]
+   },
+   "neighbors": {
+    "previous": {
+     "id": "S04",
+     "title": "Biologie moléculaire",
+     "voiceover": "",
+     "visualDescription": "Deux chaînes d'acides aminés (cytochrome c) alignées, un seul acide aminé différent entre humain et chimpanzé.",
+     "animationNotes": "SmartArrow souligne l'acide aminé différent, compteur de différences.",
+     "onScreenText": {
+      "fr": "Cytochrome c : 1 différence sur 104 acides aminés",
+      "terms": [
+       "Séquence protéique"
+      ]
+     },
+     "transitions": {
+      "in": "slide",
+      "out": "slide",
+      "in_justification": "Maintient le glissement horizontal établi",
+      "out_justification": "Ouvre vers la synthèse phylogénétique",
+      "prepares_next_scene": "Fournit les données pour construire l'arbre phylogénétique",
+      "visual_continuity_in": "style de superposition de S03 réutilisé pour les chaînes",
+      "visual_continuity_out": "code couleur des acides aminés conservé"
+     }
+    },
+    "next": {
+     "id": "S06",
+     "title": "Synthèse évolutive",
+     "voiceover": "",
+     "visualDescription": "Arbre complet avec temps, récapitulatif des quatre preuves convergent vers l'ascendance commune.",
+     "animationNotes": "SummaryMap récapitule les preuves, LowerThird conclut.",
+     "onScreenText": {
+      "fr": "Ascendance commune : preuves convergentes",
+      "terms": []
+     },
+     "transitions": {
+      "in": "fade",
+      "out": "fade",
+      "in_justification": "Fondu depuis l'arbre de S05 pour marquer la conclusion",
+      "out_justification": "Clôture du cours en douceur",
+      "prepares_next_scene": "aucun (dernière scène)",
+      "visual_continuity_in": "arbre complet de S05 conservé en fond",
+      "visual_continuity_out": "aucun"
+     }
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "incoming_context": {
+    "establishedConcepts": [
+     "C01-anatomie-comparee",
+     "C02-embryologie",
+     "C03-biologie-moleculaire",
+     "C04-arbre-phylogenetique"
+    ],
+    "activeVisualRefs": [
+     "V01",
+     "V02",
+     "V03",
+     "V04"
+    ],
+    "openNarrativeQuestion": "Suite de : synthèse structurante : arbre phylogénétique",
+    "lastTransition": {
+     "type": "fade",
+     "justification": "Fondu vers la synthèse pour marquer la conclusion"
+    },
+    "scienceDefinitions": [
+     {
+      "term": "F05",
+      "fr": "",
+      "definition": "L'arbre phylogénétique est une hypothèse de parenté révisable."
+     }
+    ],
+    "factsUsed": [
+     "F05"
+    ],
+    "misconceptionsAddressed": [
+     "L'évolution a un but vers le « plus parfait »."
+    ],
+    "budget": {
+     "durationSeconds": 18.0,
+     "words": 24,
+     "wpm": 87.3,
+     "breathingSeconds": 0.5
+    }
+   },
+   "outgoing_context": {
+    "newConcepts": [
+     "C05-synthesis-evolutive"
+    ],
+    "newVisualRefs": [
+     "V04"
+    ],
+    "preparesNextScene": "aucun (dernière scène)",
+    "narrativeHook": "Synthèse évolutive",
+    "continuityConstraints": [
+     {
+      "type": "narrative",
+      "description": "La synthèse doit répondre à la problématique de S01",
+      "enforced_by": "Continuity Engine"
+     },
+     {
+      "type": "scientific",
+      "description": "F05 (arbre révisable) mentionnée",
+      "enforced_by": "Continuity Engine"
+     }
+    ]
+   },
+   "neighbors": {
+    "previous": {
+     "id": "S05",
+     "title": "Arbre phylogénétique",
+     "voiceover": "",
+     "visualDescription": "Arbre avec nœuds et branches, quatre espèces positionnées selon les caractères dérivés partagés.",
+     "animationNotes": "PhylogenyTree se construit branche par branche, labels d'espèces apparaissent.",
+     "onScreenText": {
+      "fr": "Arbre phylogénétique des vertébrés",
+      "terms": [
+       "Arbre phylogénétique"
+      ]
+     },
+     "transitions": {
+      "in": "slide",
+      "out": "fade",
+      "in_justification": "Poursuit le glissement depuis S04",
+      "out_justification": "Fondu vers la synthèse pour marquer la conclusion",
+      "prepares_next_scene": "Fournit l'arbre complet pour la synthèse finale",
+      "visual_continuity_in": "code couleur des acides aminés de S04 réutilisé pour les branches",
+      "visual_continuity_out": "arbre complet conservé comme fond de la synthèse"
+     }
+    },
+    "next": null
+   }
+  }
+ ],
+ "transitions": [
+  {
+   "from": "S01",
+   "to": "S02",
+   "inType": "slide",
+   "outType": "slide",
+   "inJustification": "Glissement cohérent avec la sortie de S01",
+   "outJustification": "Glissement vers la première preuve pour maintenir le rythme",
+   "mirrorOk": true
+  },
+  {
+   "from": "S02",
+   "to": "S03",
+   "inType": "slide",
+   "outType": "slide",
+   "inJustification": "Poursuit le glissement horizontal initié en S02",
+   "outJustification": "Prépare le passage à l'embryologie par glissement",
+   "mirrorOk": true
+  },
+  {
+   "from": "S03",
+   "to": "S04",
+   "inType": "slide",
+   "outType": "slide",
+   "inJustification": "Maintient le glissement horizontal établi",
+   "outJustification": "Prépare le passage à la biologie moléculaire",
+   "mirrorOk": true
+  },
+  {
+   "from": "S04",
+   "to": "S05",
+   "inType": "slide",
+   "outType": "slide",
+   "inJustification": "Poursuit le glissement depuis S04",
+   "outJustification": "Ouvre vers la synthèse phylogénétique",
+   "mirrorOk": true
+  },
+  {
+   "from": "S05",
+   "to": "S06",
+   "inType": "fade",
+   "outType": "fade",
+   "inJustification": "Fondu depuis l'arbre de S05 pour marquer la conclusion",
+   "outJustification": "Fondu vers la synthèse pour marquer la conclusion",
+   "mirrorOk": true
+  }
+ ],
+ "coverage": {
+  "totalConcepts": 5,
+  "coveredConcepts": 5,
+  "uncoveredConcepts": [],
+  "sceneConceptsDeclared": [
+   "C01-anatomie-comparee",
+   "C02-embryologie",
+   "C03-biologie-moleculaire",
+   "C04-arbre-phylogenetique",
+   "C05-synthesis-evolutive"
+  ],
+  "sceneConceptsUndeclared": []
+ }
+}

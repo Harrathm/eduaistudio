@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "structure-cellule",
+  "engine": "remotion",
+  "title": "نباتية مقابل حيوانية",
+  "durationSeconds": 7.5,
+  "durationFrames": 225,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/structure-cellule/S03_comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx S03-comparison ../../output/structure-cellule/previews/S03.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx S03-comparison ../../output/structure-cellule/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "ComparisonSplit",
+    "CalloutBadge",
+    "Icon"
+  ],
+  "status": "final",
+  "notes": "مقارنة بنيتين جنباً إلى جنب — ComparisonSplit جاهز في مكتبة U2 ويُستهلك كما هو وفق قاعدة أعد الاستخدام قبل الإنشاء",
+  "engineSpecific": {
+    "compositionId": "S03-comparison"
+  }
+}

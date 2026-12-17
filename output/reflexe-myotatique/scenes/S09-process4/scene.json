@@ -1,0 +1,32 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "reflexe-myotatique",
+  "engine": "remotion",
+  "title": "سرعة التوصيل وتتبع الرسالة",
+  "durationSeconds": 37.0,
+  "durationFrames": 1110,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/reflexe-myotatique/S09_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S09_process ../../output/reflexe-myotatique/render/scenes/S09.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S09_process ../../output/reflexe-myotatique/render/scenes/S09.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [
+    "stethoscope",
+    "zap",
+    "alert-triangle"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "LineChart",
+    "CounterStat",
+    "LowerThird",
+    "CalloutBadge",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "تخطيط نوعي (بدون أي قيمة سرعة مخترعة) مع CounterStat لعدد المشابك = 1 (F01) وLowerThird للاستعمال السريري؛ F02: تباطؤ/غياب الاستجابة يشير إلى إصابة المسار.",
+  "engineSpecific": {
+    "compositionId": "S09_process"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "أدوات القيادة والسند",
+  "durationSeconds": 19.0,
+  "durationFrames": 570,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S05-diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S05-diagram ../../output/utilisation-microscope/previews/utilisation-microscope-S05-diagram.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S05-diagram ../../output/utilisation-microscope/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel",
+    "Icon"
+  ],
+  "status": "draft",
+  "notes": "مخطط تشريحي بتسميات — التمييز بين الضابطين هنا يخدم مقارنة لاحقة في S21.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S05-diagram"
+  }
+}

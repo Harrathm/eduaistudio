@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/asset.manifest.schema.json",
+  "id": "svt-cellule-meiose",
+  "title": {
+    "fr": "Méiose — étapes clés de la prophase I à l'anaphase II",
+    "ar": "الانقسام الاختزالي — المراحل المفتاحية من النموذج الأول إلى النموذج الثاني"
+  },
+  "domain": "svt",
+  "chapter": "brassage-genetique",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — Génétique : brassage et méiose",
+  "tags": [
+    "meiose",
+    "prophase-1",
+    "chiasma",
+    "brassage",
+    "chromosomes-homologues"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/phenomena.py",
+    "function": "build_meiosis_stage",
+    "params": {
+      "stage": "prophase-1",
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview --stage prophase-1"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "meiose.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "brassage-interchromosomique",
+      "roles": [
+        "anaphase-1 : séparation des homologues"
+      ]
+    },
+    {
+      "video": "brassage-intrachromosomique",
+      "roles": [
+        "prophase-1 : chiasma et segment recombiné"
+      ]
+    },
+    {
+      "video": "gametogenese",
+      "roles": [
+        "réduction chromatique en deux divisions"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, §11.1 The Process of Meiosis",
+      "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "brassage-genetique",
+    "harvested": "2026-12-01"
+  },
+  "notes": "الأبوي كهرماني والأمي أخضر في كل مرحلة — سبع مراحل جاهزة (prophase-1 → telophase-2) لسرد كامل بالوضعيات لا بالبناء المتكرر."
+}

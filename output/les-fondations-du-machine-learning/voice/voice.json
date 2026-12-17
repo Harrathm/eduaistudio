@@ -1,0 +1,5380 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "language": "fr-FR",
+  "languageKey": "fr",
+  "provider": "edge-tts",
+  "voiceId": "fr-FR-DeniseNeural",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "Bienvenue dans la série Apprentissage automatique avec Python. Premier module : les fondations du machine learning. Comment une machine peut-elle apprendre sans qu'on lui dicte chaque réponse ? C'est notre point de départ.",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "textHash": "980570b9f0fd",
+      "durationSeconds": 14.88,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Bienvenue",
+          "start": 0.75,
+          "end": 1.336
+        },
+        {
+          "w": "dans",
+          "start": 1.38,
+          "end": 1.641
+        },
+        {
+          "w": "la",
+          "start": 1.685,
+          "end": 1.816
+        },
+        {
+          "w": "série",
+          "start": 1.86,
+          "end": 2.186
+        },
+        {
+          "w": "Apprentissage",
+          "start": 2.23,
+          "end": 3.076
+        },
+        {
+          "w": "automatique",
+          "start": 3.121,
+          "end": 3.837
+        },
+        {
+          "w": "avec",
+          "start": 3.882,
+          "end": 4.142
+        },
+        {
+          "w": "Python",
+          "start": 4.187,
+          "end": 4.577
+        },
+        {
+          "w": "Premier",
+          "start": 4.622,
+          "end": 5.077
+        },
+        {
+          "w": "module",
+          "start": 5.122,
+          "end": 5.513
+        },
+        {
+          "w": "les",
+          "start": 5.557,
+          "end": 5.752
+        },
+        {
+          "w": "fondations",
+          "start": 5.797,
+          "end": 6.448
+        },
+        {
+          "w": "du",
+          "start": 6.493,
+          "end": 6.623
+        },
+        {
+          "w": "machine",
+          "start": 6.667,
+          "end": 7.123
+        },
+        {
+          "w": "learning",
+          "start": 7.168,
+          "end": 7.688
+        },
+        {
+          "w": "Comment",
+          "start": 7.733,
+          "end": 8.189
+        },
+        {
+          "w": "une",
+          "start": 8.233,
+          "end": 8.428
+        },
+        {
+          "w": "machine",
+          "start": 8.473,
+          "end": 8.929
+        },
+        {
+          "w": "peut-elle",
+          "start": 8.973,
+          "end": 9.559
+        },
+        {
+          "w": "apprendre",
+          "start": 9.604,
+          "end": 10.19
+        },
+        {
+          "w": "sans",
+          "start": 10.234,
+          "end": 10.494
+        },
+        {
+          "w": "qu'on",
+          "start": 10.539,
+          "end": 10.865
+        },
+        {
+          "w": "lui",
+          "start": 10.909,
+          "end": 11.104
+        },
+        {
+          "w": "dicte",
+          "start": 11.149,
+          "end": 11.474
+        },
+        {
+          "w": "chaque",
+          "start": 11.519,
+          "end": 11.91
+        },
+        {
+          "w": "réponse",
+          "start": 11.954,
+          "end": 12.41
+        },
+        {
+          "w": "C'est",
+          "start": 12.454,
+          "end": 12.78
+        },
+        {
+          "w": "notre",
+          "start": 12.825,
+          "end": 13.15
+        },
+        {
+          "w": "point",
+          "start": 13.195,
+          "end": 13.52
+        },
+        {
+          "w": "de",
+          "start": 13.565,
+          "end": 13.695
+        },
+        {
+          "w": "départ",
+          "start": 13.739,
+          "end": 14.13
+        }
+      ],
+      "wordsCount": 31
+    },
+    {
+      "sceneId": "S02",
+      "type": "hook",
+      "text": "Une voiture peut-elle apprendre à freiner seule ? Comment un assistant répond-il sans qu'on code chaque phrase ? La réponse tient en deux mots : machine learning. En 1959, Arthur Samuel fait déjà apprendre à un programme le jeu de dames. La machine n'exécute plus seulement des règles : elle tire des régularités de ses exemples. Dans cette vidéo, vous posez les fondations : les trois grandes familles, puis la classification et la régression.",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "textHash": "2ee5e6937884",
+      "durationSeconds": 29.86,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Une",
+          "start": 0.75,
+          "end": 0.962
+        },
+        {
+          "w": "voiture",
+          "start": 1.004,
+          "end": 1.499
+        },
+        {
+          "w": "peut-elle",
+          "start": 1.54,
+          "end": 2.177
+        },
+        {
+          "w": "apprendre",
+          "start": 2.218,
+          "end": 2.855
+        },
+        {
+          "w": "à",
+          "start": 2.896,
+          "end": 3.038
+        },
+        {
+          "w": "freiner",
+          "start": 3.079,
+          "end": 3.574
+        },
+        {
+          "w": "seule",
+          "start": 3.616,
+          "end": 3.969
+        },
+        {
+          "w": "Comment",
+          "start": 4.011,
+          "end": 4.506
+        },
+        {
+          "w": "un",
+          "start": 4.548,
+          "end": 4.689
+        },
+        {
+          "w": "assistant",
+          "start": 4.731,
+          "end": 5.367
+        },
+        {
+          "w": "répond-il",
+          "start": 5.409,
+          "end": 6.045
+        },
+        {
+          "w": "sans",
+          "start": 6.087,
+          "end": 6.369
+        },
+        {
+          "w": "qu'on",
+          "start": 6.411,
+          "end": 6.765
+        },
+        {
+          "w": "code",
+          "start": 6.806,
+          "end": 7.089
+        },
+        {
+          "w": "chaque",
+          "start": 7.131,
+          "end": 7.555
+        },
+        {
+          "w": "phrase",
+          "start": 7.597,
+          "end": 8.021
+        },
+        {
+          "w": "La",
+          "start": 8.062,
+          "end": 8.204
+        },
+        {
+          "w": "réponse",
+          "start": 8.245,
+          "end": 8.74
+        },
+        {
+          "w": "tient",
+          "start": 8.782,
+          "end": 9.136
+        },
+        {
+          "w": "en",
+          "start": 9.177,
+          "end": 9.319
+        },
+        {
+          "w": "deux",
+          "start": 9.36,
+          "end": 9.643
+        },
+        {
+          "w": "mots",
+          "start": 9.685,
+          "end": 9.968
+        },
+        {
+          "w": "machine",
+          "start": 10.009,
+          "end": 10.504
+        },
+        {
+          "w": "learning",
+          "start": 10.546,
+          "end": 11.111
+        },
+        {
+          "w": "En",
+          "start": 11.153,
+          "end": 11.294
+        },
+        {
+          "w": "1959",
+          "start": 11.336,
+          "end": 11.619
+        },
+        {
+          "w": "Arthur",
+          "start": 11.661,
+          "end": 12.085
+        },
+        {
+          "w": "Samuel",
+          "start": 12.126,
+          "end": 12.551
+        },
+        {
+          "w": "fait",
+          "start": 12.592,
+          "end": 12.875
+        },
+        {
+          "w": "déjà",
+          "start": 12.917,
+          "end": 13.2
+        },
+        {
+          "w": "apprendre",
+          "start": 13.241,
+          "end": 13.878
+        },
+        {
+          "w": "à",
+          "start": 13.919,
+          "end": 14.061
+        },
+        {
+          "w": "un",
+          "start": 14.102,
+          "end": 14.244
+        },
+        {
+          "w": "programme",
+          "start": 14.285,
+          "end": 14.922
+        },
+        {
+          "w": "le",
+          "start": 14.963,
+          "end": 15.105
+        },
+        {
+          "w": "jeu",
+          "start": 15.146,
+          "end": 15.359
+        },
+        {
+          "w": "de",
+          "start": 15.4,
+          "end": 15.542
+        },
+        {
+          "w": "dames",
+          "start": 15.583,
+          "end": 15.937
+        },
+        {
+          "w": "La",
+          "start": 15.978,
+          "end": 16.12
+        },
+        {
+          "w": "machine",
+          "start": 16.162,
+          "end": 16.656
+        },
+        {
+          "w": "n'exécute",
+          "start": 16.698,
+          "end": 17.334
+        },
+        {
+          "w": "plus",
+          "start": 17.376,
+          "end": 17.659
+        },
+        {
+          "w": "seulement",
+          "start": 17.701,
+          "end": 18.337
+        },
+        {
+          "w": "des",
+          "start": 18.378,
+          "end": 18.591
+        },
+        {
+          "w": "règles",
+          "start": 18.632,
+          "end": 19.056
+        },
+        {
+          "w": "elle",
+          "start": 19.098,
+          "end": 19.381
+        },
+        {
+          "w": "tire",
+          "start": 19.423,
+          "end": 19.705
+        },
+        {
+          "w": "des",
+          "start": 19.747,
+          "end": 19.959
+        },
+        {
+          "w": "régularités",
+          "start": 20.001,
+          "end": 20.778
+        },
+        {
+          "w": "de",
+          "start": 20.82,
+          "end": 20.962
+        },
+        {
+          "w": "ses",
+          "start": 21.003,
+          "end": 21.215
+        },
+        {
+          "w": "exemples",
+          "start": 21.257,
+          "end": 21.823
+        },
+        {
+          "w": "Dans",
+          "start": 21.864,
+          "end": 22.147
+        },
+        {
+          "w": "cette",
+          "start": 22.189,
+          "end": 22.542
+        },
+        {
+          "w": "vidéo",
+          "start": 22.584,
+          "end": 22.937
+        },
+        {
+          "w": "vous",
+          "start": 22.979,
+          "end": 23.262
+        },
+        {
+          "w": "posez",
+          "start": 23.304,
+          "end": 23.657
+        },
+        {
+          "w": "les",
+          "start": 23.699,
+          "end": 23.911
+        },
+        {
+          "w": "fondations",
+          "start": 23.953,
+          "end": 24.659
+        },
+        {
+          "w": "les",
+          "start": 24.701,
+          "end": 24.913
+        },
+        {
+          "w": "trois",
+          "start": 24.955,
+          "end": 25.308
+        },
+        {
+          "w": "grandes",
+          "start": 25.35,
+          "end": 25.845
+        },
+        {
+          "w": "familles",
+          "start": 25.887,
+          "end": 26.452
+        },
+        {
+          "w": "puis",
+          "start": 26.494,
+          "end": 26.777
+        },
+        {
+          "w": "la",
+          "start": 26.818,
+          "end": 26.96
+        },
+        {
+          "w": "classification",
+          "start": 27.001,
+          "end": 27.991
+        },
+        {
+          "w": "et",
+          "start": 28.033,
+          "end": 28.174
+        },
+        {
+          "w": "la",
+          "start": 28.216,
+          "end": 28.357
+        },
+        {
+          "w": "régression",
+          "start": 28.399,
+          "end": 29.106
+        }
+      ],
+      "wordsCount": 69
+    },
+    {
+      "sceneId": "S03",
+      "type": "objectives",
+      "text": "Dans cette leçon, vous saurez distinguer les trois grandes familles d'apprentissage. Vous expliquerez la classification avec l'exemple chien contre chat, puis la régression avec le prix d'une maison selon sa surface. Vous identifierez les composants de la boucle agent-environnement : agent, environnement, état, action, récompense. Enfin, vous interpréterez une frontière de décision et des clusters sur un graphique 2D. À la fin, vous saurez poser la bonne question selon vos données : des exemples corrigés, des données sans étiquette, ou un système qui décide par étapes ?",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "textHash": "3fa76a1e4acc",
+      "durationSeconds": 35.86,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Dans",
+          "start": 0.75,
+          "end": 1.011
+        },
+        {
+          "w": "cette",
+          "start": 1.052,
+          "end": 1.378
+        },
+        {
+          "w": "leçon",
+          "start": 1.42,
+          "end": 1.746
+        },
+        {
+          "w": "vous",
+          "start": 1.787,
+          "end": 2.048
+        },
+        {
+          "w": "saurez",
+          "start": 2.09,
+          "end": 2.481
+        },
+        {
+          "w": "distinguer",
+          "start": 2.523,
+          "end": 3.175
+        },
+        {
+          "w": "les",
+          "start": 3.216,
+          "end": 3.412
+        },
+        {
+          "w": "trois",
+          "start": 3.453,
+          "end": 3.78
+        },
+        {
+          "w": "grandes",
+          "start": 3.821,
+          "end": 4.278
+        },
+        {
+          "w": "familles",
+          "start": 4.319,
+          "end": 4.841
+        },
+        {
+          "w": "d'apprentissage",
+          "start": 4.882,
+          "end": 5.861
+        },
+        {
+          "w": "Vous",
+          "start": 5.902,
+          "end": 6.163
+        },
+        {
+          "w": "expliquerez",
+          "start": 6.204,
+          "end": 6.922
+        },
+        {
+          "w": "la",
+          "start": 6.963,
+          "end": 7.094
+        },
+        {
+          "w": "classification",
+          "start": 7.135,
+          "end": 8.048
+        },
+        {
+          "w": "avec",
+          "start": 8.09,
+          "end": 8.351
+        },
+        {
+          "w": "l'exemple",
+          "start": 8.392,
+          "end": 8.979
+        },
+        {
+          "w": "chien",
+          "start": 9.021,
+          "end": 9.347
+        },
+        {
+          "w": "contre",
+          "start": 9.388,
+          "end": 9.78
+        },
+        {
+          "w": "chat",
+          "start": 9.821,
+          "end": 10.082
+        },
+        {
+          "w": "puis",
+          "start": 10.123,
+          "end": 10.384
+        },
+        {
+          "w": "la",
+          "start": 10.426,
+          "end": 10.556
+        },
+        {
+          "w": "régression",
+          "start": 10.598,
+          "end": 11.25
+        },
+        {
+          "w": "avec",
+          "start": 11.291,
+          "end": 11.552
+        },
+        {
+          "w": "le",
+          "start": 11.594,
+          "end": 11.724
+        },
+        {
+          "w": "prix",
+          "start": 11.765,
+          "end": 12.026
+        },
+        {
+          "w": "d'une",
+          "start": 12.068,
+          "end": 12.394
+        },
+        {
+          "w": "maison",
+          "start": 12.435,
+          "end": 12.827
+        },
+        {
+          "w": "selon",
+          "start": 12.868,
+          "end": 13.194
+        },
+        {
+          "w": "sa",
+          "start": 13.236,
+          "end": 13.366
+        },
+        {
+          "w": "surface",
+          "start": 13.408,
+          "end": 13.864
+        },
+        {
+          "w": "Vous",
+          "start": 13.906,
+          "end": 14.166
+        },
+        {
+          "w": "identifierez",
+          "start": 14.208,
+          "end": 14.991
+        },
+        {
+          "w": "les",
+          "start": 15.032,
+          "end": 15.228
+        },
+        {
+          "w": "composants",
+          "start": 15.269,
+          "end": 15.921
+        },
+        {
+          "w": "de",
+          "start": 15.963,
+          "end": 16.093
+        },
+        {
+          "w": "la",
+          "start": 16.135,
+          "end": 16.265
+        },
+        {
+          "w": "boucle",
+          "start": 16.307,
+          "end": 16.698
+        },
+        {
+          "w": "agent-environnement",
+          "start": 16.739,
+          "end": 17.979
+        },
+        {
+          "w": "agent",
+          "start": 18.02,
+          "end": 18.346
+        },
+        {
+          "w": "environnement",
+          "start": 18.388,
+          "end": 19.236
+        },
+        {
+          "w": "état",
+          "start": 19.277,
+          "end": 19.538
+        },
+        {
+          "w": "action",
+          "start": 19.58,
+          "end": 19.971
+        },
+        {
+          "w": "récompense",
+          "start": 20.012,
+          "end": 20.665
+        },
+        {
+          "w": "Enfin",
+          "start": 20.706,
+          "end": 21.032
+        },
+        {
+          "w": "vous",
+          "start": 21.074,
+          "end": 21.335
+        },
+        {
+          "w": "interpréterez",
+          "start": 21.376,
+          "end": 22.224
+        },
+        {
+          "w": "une",
+          "start": 22.265,
+          "end": 22.461
+        },
+        {
+          "w": "frontière",
+          "start": 22.502,
+          "end": 23.09
+        },
+        {
+          "w": "de",
+          "start": 23.131,
+          "end": 23.261
+        },
+        {
+          "w": "décision",
+          "start": 23.303,
+          "end": 23.825
+        },
+        {
+          "w": "et",
+          "start": 23.866,
+          "end": 23.996
+        },
+        {
+          "w": "des",
+          "start": 24.038,
+          "end": 24.234
+        },
+        {
+          "w": "clusters",
+          "start": 24.275,
+          "end": 24.797
+        },
+        {
+          "w": "sur",
+          "start": 24.838,
+          "end": 25.034
+        },
+        {
+          "w": "un",
+          "start": 25.075,
+          "end": 25.206
+        },
+        {
+          "w": "graphique",
+          "start": 25.247,
+          "end": 25.834
+        },
+        {
+          "w": "2D",
+          "start": 25.876,
+          "end": 26.006
+        },
+        {
+          "w": "À",
+          "start": 26.048,
+          "end": 26.178
+        },
+        {
+          "w": "la",
+          "start": 26.219,
+          "end": 26.35
+        },
+        {
+          "w": "fin",
+          "start": 26.391,
+          "end": 26.587
+        },
+        {
+          "w": "vous",
+          "start": 26.628,
+          "end": 26.889
+        },
+        {
+          "w": "saurez",
+          "start": 26.931,
+          "end": 27.322
+        },
+        {
+          "w": "poser",
+          "start": 27.363,
+          "end": 27.69
+        },
+        {
+          "w": "la",
+          "start": 27.731,
+          "end": 27.861
+        },
+        {
+          "w": "bonne",
+          "start": 27.903,
+          "end": 28.229
+        },
+        {
+          "w": "question",
+          "start": 28.27,
+          "end": 28.792
+        },
+        {
+          "w": "selon",
+          "start": 28.834,
+          "end": 29.16
+        },
+        {
+          "w": "vos",
+          "start": 29.201,
+          "end": 29.397
+        },
+        {
+          "w": "données",
+          "start": 29.438,
+          "end": 29.895
+        },
+        {
+          "w": "des",
+          "start": 29.936,
+          "end": 30.132
+        },
+        {
+          "w": "exemples",
+          "start": 30.173,
+          "end": 30.695
+        },
+        {
+          "w": "corrigés",
+          "start": 30.737,
+          "end": 31.259
+        },
+        {
+          "w": "des",
+          "start": 31.3,
+          "end": 31.496
+        },
+        {
+          "w": "données",
+          "start": 31.537,
+          "end": 31.994
+        },
+        {
+          "w": "sans",
+          "start": 32.035,
+          "end": 32.296
+        },
+        {
+          "w": "étiquette",
+          "start": 32.337,
+          "end": 32.924
+        },
+        {
+          "w": "ou",
+          "start": 32.966,
+          "end": 33.096
+        },
+        {
+          "w": "un",
+          "start": 33.138,
+          "end": 33.268
+        },
+        {
+          "w": "système",
+          "start": 33.31,
+          "end": 33.766
+        },
+        {
+          "w": "qui",
+          "start": 33.808,
+          "end": 34.003
+        },
+        {
+          "w": "décide",
+          "start": 34.045,
+          "end": 34.436
+        },
+        {
+          "w": "par",
+          "start": 34.478,
+          "end": 34.673
+        },
+        {
+          "w": "étapes",
+          "start": 34.715,
+          "end": 35.106
+        }
+      ],
+      "wordsCount": 84
+    },
+    {
+      "sceneId": "S04",
+      "type": "comparison",
+      "text": "Trois grandes familles. L'apprentissage supervisé ressemble à un élève avec un professeur : on fournit les bonnes réponses, les labels, pour qu'il apprenne à prédire. L'apprentissage non-supervisé est un explorateur sans carte : il reçoit seulement les features, et découvre seul des groupes, des clusters. L'apprentissage par renforcement est un joueur : un agent agit sur un environnement et reçoit une récompense, positive ou négative. Avec des étiquettes, on prédit ; sans étiquettes, on découvre ; avec des récompenses, on apprend par essais et erreurs.",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "textHash": "53e138ca5046",
+      "durationSeconds": 35.78,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Trois",
+          "start": 0.75,
+          "end": 1.087
+        },
+        {
+          "w": "grandes",
+          "start": 1.13,
+          "end": 1.602
+        },
+        {
+          "w": "familles",
+          "start": 1.645,
+          "end": 2.184
+        },
+        {
+          "w": "L'apprentissage",
+          "start": 2.228,
+          "end": 3.238
+        },
+        {
+          "w": "supervisé",
+          "start": 3.282,
+          "end": 3.888
+        },
+        {
+          "w": "ressemble",
+          "start": 3.931,
+          "end": 4.538
+        },
+        {
+          "w": "à",
+          "start": 4.581,
+          "end": 4.716
+        },
+        {
+          "w": "un",
+          "start": 4.759,
+          "end": 4.894
+        },
+        {
+          "w": "élève",
+          "start": 4.937,
+          "end": 5.274
+        },
+        {
+          "w": "avec",
+          "start": 5.318,
+          "end": 5.587
+        },
+        {
+          "w": "un",
+          "start": 5.63,
+          "end": 5.765
+        },
+        {
+          "w": "professeur",
+          "start": 5.809,
+          "end": 6.482
+        },
+        {
+          "w": "on",
+          "start": 6.526,
+          "end": 6.66
+        },
+        {
+          "w": "fournit",
+          "start": 6.704,
+          "end": 7.175
+        },
+        {
+          "w": "les",
+          "start": 7.219,
+          "end": 7.421
+        },
+        {
+          "w": "bonnes",
+          "start": 7.464,
+          "end": 7.869
+        },
+        {
+          "w": "réponses",
+          "start": 7.912,
+          "end": 8.451
+        },
+        {
+          "w": "les",
+          "start": 8.494,
+          "end": 8.696
+        },
+        {
+          "w": "labels",
+          "start": 8.74,
+          "end": 9.144
+        },
+        {
+          "w": "pour",
+          "start": 9.187,
+          "end": 9.457
+        },
+        {
+          "w": "qu'il",
+          "start": 9.5,
+          "end": 9.837
+        },
+        {
+          "w": "apprenne",
+          "start": 9.881,
+          "end": 10.419
+        },
+        {
+          "w": "à",
+          "start": 10.463,
+          "end": 10.598
+        },
+        {
+          "w": "prédire",
+          "start": 10.641,
+          "end": 11.113
+        },
+        {
+          "w": "L'apprentissage",
+          "start": 11.156,
+          "end": 12.167
+        },
+        {
+          "w": "non-supervisé",
+          "start": 12.21,
+          "end": 13.086
+        },
+        {
+          "w": "est",
+          "start": 13.129,
+          "end": 13.331
+        },
+        {
+          "w": "un",
+          "start": 13.375,
+          "end": 13.509
+        },
+        {
+          "w": "explorateur",
+          "start": 13.553,
+          "end": 14.294
+        },
+        {
+          "w": "sans",
+          "start": 14.337,
+          "end": 14.607
+        },
+        {
+          "w": "carte",
+          "start": 14.65,
+          "end": 14.987
+        },
+        {
+          "w": "il",
+          "start": 15.03,
+          "end": 15.165
+        },
+        {
+          "w": "reçoit",
+          "start": 15.209,
+          "end": 15.613
+        },
+        {
+          "w": "seulement",
+          "start": 15.656,
+          "end": 16.263
+        },
+        {
+          "w": "les",
+          "start": 16.306,
+          "end": 16.508
+        },
+        {
+          "w": "features",
+          "start": 16.551,
+          "end": 17.09
+        },
+        {
+          "w": "et",
+          "start": 17.134,
+          "end": 17.269
+        },
+        {
+          "w": "découvre",
+          "start": 17.312,
+          "end": 17.851
+        },
+        {
+          "w": "seul",
+          "start": 17.894,
+          "end": 18.164
+        },
+        {
+          "w": "des",
+          "start": 18.207,
+          "end": 18.409
+        },
+        {
+          "w": "groupes",
+          "start": 18.453,
+          "end": 18.924
+        },
+        {
+          "w": "des",
+          "start": 18.968,
+          "end": 19.17
+        },
+        {
+          "w": "clusters",
+          "start": 19.213,
+          "end": 19.752
+        },
+        {
+          "w": "L'apprentissage",
+          "start": 19.796,
+          "end": 20.806
+        },
+        {
+          "w": "par",
+          "start": 20.849,
+          "end": 21.052
+        },
+        {
+          "w": "renforcement",
+          "start": 21.095,
+          "end": 21.903
+        },
+        {
+          "w": "est",
+          "start": 21.947,
+          "end": 22.149
+        },
+        {
+          "w": "un",
+          "start": 22.192,
+          "end": 22.327
+        },
+        {
+          "w": "joueur",
+          "start": 22.37,
+          "end": 22.775
+        },
+        {
+          "w": "un",
+          "start": 22.818,
+          "end": 22.953
+        },
+        {
+          "w": "agent",
+          "start": 22.996,
+          "end": 23.333
+        },
+        {
+          "w": "agit",
+          "start": 23.376,
+          "end": 23.646
+        },
+        {
+          "w": "sur",
+          "start": 23.689,
+          "end": 23.891
+        },
+        {
+          "w": "un",
+          "start": 23.935,
+          "end": 24.07
+        },
+        {
+          "w": "environnement",
+          "start": 24.113,
+          "end": 24.989
+        },
+        {
+          "w": "et",
+          "start": 25.032,
+          "end": 25.167
+        },
+        {
+          "w": "reçoit",
+          "start": 25.21,
+          "end": 25.615
+        },
+        {
+          "w": "une",
+          "start": 25.658,
+          "end": 25.86
+        },
+        {
+          "w": "récompense",
+          "start": 25.903,
+          "end": 26.577
+        },
+        {
+          "w": "positive",
+          "start": 26.621,
+          "end": 27.16
+        },
+        {
+          "w": "ou",
+          "start": 27.203,
+          "end": 27.338
+        },
+        {
+          "w": "négative",
+          "start": 27.381,
+          "end": 27.92
+        },
+        {
+          "w": "Avec",
+          "start": 27.963,
+          "end": 28.233
+        },
+        {
+          "w": "des",
+          "start": 28.276,
+          "end": 28.478
+        },
+        {
+          "w": "étiquettes",
+          "start": 28.522,
+          "end": 29.196
+        },
+        {
+          "w": "on",
+          "start": 29.239,
+          "end": 29.374
+        },
+        {
+          "w": "prédit",
+          "start": 29.417,
+          "end": 29.821
+        },
+        {
+          "w": "sans",
+          "start": 29.865,
+          "end": 30.134
+        },
+        {
+          "w": "étiquettes",
+          "start": 30.178,
+          "end": 30.851
+        },
+        {
+          "w": "on",
+          "start": 30.895,
+          "end": 31.029
+        },
+        {
+          "w": "découvre",
+          "start": 31.073,
+          "end": 31.612
+        },
+        {
+          "w": "avec",
+          "start": 31.655,
+          "end": 31.925
+        },
+        {
+          "w": "des",
+          "start": 31.968,
+          "end": 32.17
+        },
+        {
+          "w": "récompenses",
+          "start": 32.214,
+          "end": 32.955
+        },
+        {
+          "w": "on",
+          "start": 32.998,
+          "end": 33.133
+        },
+        {
+          "w": "apprend",
+          "start": 33.176,
+          "end": 33.648
+        },
+        {
+          "w": "par",
+          "start": 33.691,
+          "end": 33.893
+        },
+        {
+          "w": "essais",
+          "start": 33.937,
+          "end": 34.341
+        },
+        {
+          "w": "et",
+          "start": 34.384,
+          "end": 34.519
+        },
+        {
+          "w": "erreurs",
+          "start": 34.562,
+          "end": 35.034
+        }
+      ],
+      "wordsCount": 80
+    },
+    {
+      "sceneId": "S05",
+      "type": "diagram",
+      "text": "Regardons la structure des données. En classification, chaque exemple a des features, ici la taille et le poids, et un label, la classe : chien ou chat. Le modèle apprend la relation entre ces features et ce label. Une fois entraîné, on lui présente un nouvel animal : taille 105, poids 140. Il prédit : chien. Les features sont vos variables d'entrée, le label est votre cible. En régression, le label ne sera plus une classe mais un nombre continu, comme un prix en euros. Tout l'entraînement consiste à relier les features à cette cible.",
+      "textFile": "voice/S05.txt",
+      "audioFile": "voice/S05.mp3",
+      "textHash": "93774a7cf08b",
+      "durationSeconds": 38.26,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Regardons",
+          "start": 0.75,
+          "end": 1.444
+        },
+        {
+          "w": "la",
+          "start": 1.484,
+          "end": 1.639
+        },
+        {
+          "w": "structure",
+          "start": 1.679,
+          "end": 2.373
+        },
+        {
+          "w": "des",
+          "start": 2.413,
+          "end": 2.645
+        },
+        {
+          "w": "données",
+          "start": 2.685,
+          "end": 3.225
+        },
+        {
+          "w": "En",
+          "start": 3.265,
+          "end": 3.419
+        },
+        {
+          "w": "classification",
+          "start": 3.46,
+          "end": 4.539
+        },
+        {
+          "w": "chaque",
+          "start": 4.58,
+          "end": 5.042
+        },
+        {
+          "w": "exemple",
+          "start": 5.083,
+          "end": 5.623
+        },
+        {
+          "w": "a",
+          "start": 5.663,
+          "end": 5.817
+        },
+        {
+          "w": "des",
+          "start": 5.858,
+          "end": 6.089
+        },
+        {
+          "w": "features",
+          "start": 6.129,
+          "end": 6.746
+        },
+        {
+          "w": "ici",
+          "start": 6.787,
+          "end": 7.018
+        },
+        {
+          "w": "la",
+          "start": 7.058,
+          "end": 7.213
+        },
+        {
+          "w": "taille",
+          "start": 7.253,
+          "end": 7.716
+        },
+        {
+          "w": "et",
+          "start": 7.756,
+          "end": 7.91
+        },
+        {
+          "w": "le",
+          "start": 7.951,
+          "end": 8.105
+        },
+        {
+          "w": "poids",
+          "start": 8.145,
+          "end": 8.531
+        },
+        {
+          "w": "et",
+          "start": 8.571,
+          "end": 8.725
+        },
+        {
+          "w": "un",
+          "start": 8.766,
+          "end": 8.92
+        },
+        {
+          "w": "label",
+          "start": 8.96,
+          "end": 9.346
+        },
+        {
+          "w": "la",
+          "start": 9.386,
+          "end": 9.541
+        },
+        {
+          "w": "classe",
+          "start": 9.581,
+          "end": 10.044
+        },
+        {
+          "w": "chien",
+          "start": 10.084,
+          "end": 10.47
+        },
+        {
+          "w": "ou",
+          "start": 10.51,
+          "end": 10.664
+        },
+        {
+          "w": "chat",
+          "start": 10.705,
+          "end": 11.013
+        },
+        {
+          "w": "Le",
+          "start": 11.053,
+          "end": 11.208
+        },
+        {
+          "w": "modèle",
+          "start": 11.248,
+          "end": 11.711
+        },
+        {
+          "w": "apprend",
+          "start": 11.751,
+          "end": 12.291
+        },
+        {
+          "w": "la",
+          "start": 12.331,
+          "end": 12.485
+        },
+        {
+          "w": "relation",
+          "start": 12.526,
+          "end": 13.143
+        },
+        {
+          "w": "entre",
+          "start": 13.183,
+          "end": 13.569
+        },
+        {
+          "w": "ces",
+          "start": 13.609,
+          "end": 13.84
+        },
+        {
+          "w": "features",
+          "start": 13.881,
+          "end": 14.498
+        },
+        {
+          "w": "et",
+          "start": 14.538,
+          "end": 14.692
+        },
+        {
+          "w": "ce",
+          "start": 14.733,
+          "end": 14.887
+        },
+        {
+          "w": "label",
+          "start": 14.927,
+          "end": 15.313
+        },
+        {
+          "w": "Une",
+          "start": 15.353,
+          "end": 15.585
+        },
+        {
+          "w": "fois",
+          "start": 15.625,
+          "end": 15.933
+        },
+        {
+          "w": "entraîné",
+          "start": 15.974,
+          "end": 16.591
+        },
+        {
+          "w": "on",
+          "start": 16.631,
+          "end": 16.785
+        },
+        {
+          "w": "lui",
+          "start": 16.826,
+          "end": 17.057
+        },
+        {
+          "w": "présente",
+          "start": 17.097,
+          "end": 17.714
+        },
+        {
+          "w": "un",
+          "start": 17.755,
+          "end": 17.909
+        },
+        {
+          "w": "nouvel",
+          "start": 17.949,
+          "end": 18.412
+        },
+        {
+          "w": "animal",
+          "start": 18.452,
+          "end": 18.915
+        },
+        {
+          "w": "taille",
+          "start": 18.955,
+          "end": 19.418
+        },
+        {
+          "w": "105",
+          "start": 19.458,
+          "end": 19.69
+        },
+        {
+          "w": "poids",
+          "start": 19.73,
+          "end": 20.116
+        },
+        {
+          "w": "140",
+          "start": 20.156,
+          "end": 20.387
+        },
+        {
+          "w": "Il",
+          "start": 20.428,
+          "end": 20.582
+        },
+        {
+          "w": "prédit",
+          "start": 20.622,
+          "end": 21.085
+        },
+        {
+          "w": "chien",
+          "start": 21.126,
+          "end": 21.511
+        },
+        {
+          "w": "Les",
+          "start": 21.551,
+          "end": 21.783
+        },
+        {
+          "w": "features",
+          "start": 21.823,
+          "end": 22.44
+        },
+        {
+          "w": "sont",
+          "start": 22.48,
+          "end": 22.789
+        },
+        {
+          "w": "vos",
+          "start": 22.829,
+          "end": 23.061
+        },
+        {
+          "w": "variables",
+          "start": 23.101,
+          "end": 23.795
+        },
+        {
+          "w": "d'entrée",
+          "start": 23.835,
+          "end": 24.452
+        },
+        {
+          "w": "le",
+          "start": 24.493,
+          "end": 24.647
+        },
+        {
+          "w": "label",
+          "start": 24.687,
+          "end": 25.073
+        },
+        {
+          "w": "est",
+          "start": 25.113,
+          "end": 25.345
+        },
+        {
+          "w": "votre",
+          "start": 25.385,
+          "end": 25.771
+        },
+        {
+          "w": "cible",
+          "start": 25.811,
+          "end": 26.196
+        },
+        {
+          "w": "En",
+          "start": 26.237,
+          "end": 26.391
+        },
+        {
+          "w": "régression",
+          "start": 26.431,
+          "end": 27.203
+        },
+        {
+          "w": "le",
+          "start": 27.243,
+          "end": 27.397
+        },
+        {
+          "w": "label",
+          "start": 27.438,
+          "end": 27.823
+        },
+        {
+          "w": "ne",
+          "start": 27.864,
+          "end": 28.018
+        },
+        {
+          "w": "sera",
+          "start": 28.058,
+          "end": 28.367
+        },
+        {
+          "w": "plus",
+          "start": 28.407,
+          "end": 28.715
+        },
+        {
+          "w": "une",
+          "start": 28.756,
+          "end": 28.987
+        },
+        {
+          "w": "classe",
+          "start": 29.028,
+          "end": 29.49
+        },
+        {
+          "w": "mais",
+          "start": 29.531,
+          "end": 29.839
+        },
+        {
+          "w": "un",
+          "start": 29.879,
+          "end": 30.034
+        },
+        {
+          "w": "nombre",
+          "start": 30.074,
+          "end": 30.537
+        },
+        {
+          "w": "continu",
+          "start": 30.577,
+          "end": 31.117
+        },
+        {
+          "w": "comme",
+          "start": 31.157,
+          "end": 31.543
+        },
+        {
+          "w": "un",
+          "start": 31.583,
+          "end": 31.737
+        },
+        {
+          "w": "prix",
+          "start": 31.778,
+          "end": 32.086
+        },
+        {
+          "w": "en",
+          "start": 32.127,
+          "end": 32.281
+        },
+        {
+          "w": "euros",
+          "start": 32.321,
+          "end": 32.707
+        },
+        {
+          "w": "Tout",
+          "start": 32.747,
+          "end": 33.056
+        },
+        {
+          "w": "l'entraînement",
+          "start": 33.096,
+          "end": 34.176
+        },
+        {
+          "w": "consiste",
+          "start": 34.216,
+          "end": 34.833
+        },
+        {
+          "w": "à",
+          "start": 34.873,
+          "end": 35.027
+        },
+        {
+          "w": "relier",
+          "start": 35.068,
+          "end": 35.531
+        },
+        {
+          "w": "les",
+          "start": 35.571,
+          "end": 35.802
+        },
+        {
+          "w": "features",
+          "start": 35.843,
+          "end": 36.46
+        },
+        {
+          "w": "à",
+          "start": 36.5,
+          "end": 36.654
+        },
+        {
+          "w": "cette",
+          "start": 36.695,
+          "end": 37.08
+        },
+        {
+          "w": "cible",
+          "start": 37.12,
+          "end": 37.506
+        }
+      ],
+      "wordsCount": 92
+    },
+    {
+      "sceneId": "S06",
+      "type": "process",
+      "text": "Voyons la classification en action. Chaque point est un animal : bleus pour les chats, orange pour les chiens, avec deux features, la taille et le poids. Le modèle apprend une frontière de décision, ici une droite qui sépare le plan en deux régions. Notre nouvel animal, taille 105, poids 140, tombe du côté orange. Prédiction : chien. Selon l'algorithme, cette frontière peut être plus complexe, courbe ou même discontinue ; l'essentiel est qu'elle partage l'espace des features. Plus le nouvel animal est proche des chiens, plus la prédiction paraît naturelle, mais c'est bien la frontière apprise qui décide.",
+      "textFile": "voice/S06.txt",
+      "audioFile": "voice/S06.mp3",
+      "textHash": "90f0657cb3ff",
+      "durationSeconds": 40.97,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Voyons",
+          "start": 0.75,
+          "end": 1.183
+        },
+        {
+          "w": "la",
+          "start": 1.225,
+          "end": 1.369
+        },
+        {
+          "w": "classification",
+          "start": 1.411,
+          "end": 2.421
+        },
+        {
+          "w": "en",
+          "start": 2.463,
+          "end": 2.607
+        },
+        {
+          "w": "action",
+          "start": 2.649,
+          "end": 3.082
+        },
+        {
+          "w": "Chaque",
+          "start": 3.124,
+          "end": 3.557
+        },
+        {
+          "w": "point",
+          "start": 3.598,
+          "end": 3.959
+        },
+        {
+          "w": "est",
+          "start": 4.001,
+          "end": 4.218
+        },
+        {
+          "w": "un",
+          "start": 4.259,
+          "end": 4.403
+        },
+        {
+          "w": "animal",
+          "start": 4.445,
+          "end": 4.878
+        },
+        {
+          "w": "bleus",
+          "start": 4.92,
+          "end": 5.281
+        },
+        {
+          "w": "pour",
+          "start": 5.322,
+          "end": 5.611
+        },
+        {
+          "w": "les",
+          "start": 5.653,
+          "end": 5.869
+        },
+        {
+          "w": "chats",
+          "start": 5.911,
+          "end": 6.272
+        },
+        {
+          "w": "orange",
+          "start": 6.313,
+          "end": 6.746
+        },
+        {
+          "w": "pour",
+          "start": 6.788,
+          "end": 7.077
+        },
+        {
+          "w": "les",
+          "start": 7.118,
+          "end": 7.335
+        },
+        {
+          "w": "chiens",
+          "start": 7.376,
+          "end": 7.81
+        },
+        {
+          "w": "avec",
+          "start": 7.851,
+          "end": 8.14
+        },
+        {
+          "w": "deux",
+          "start": 8.182,
+          "end": 8.47
+        },
+        {
+          "w": "features",
+          "start": 8.512,
+          "end": 9.089
+        },
+        {
+          "w": "la",
+          "start": 9.131,
+          "end": 9.275
+        },
+        {
+          "w": "taille",
+          "start": 9.317,
+          "end": 9.75
+        },
+        {
+          "w": "et",
+          "start": 9.792,
+          "end": 9.936
+        },
+        {
+          "w": "le",
+          "start": 9.978,
+          "end": 10.122
+        },
+        {
+          "w": "poids",
+          "start": 10.164,
+          "end": 10.525
+        },
+        {
+          "w": "Le",
+          "start": 10.566,
+          "end": 10.71
+        },
+        {
+          "w": "modèle",
+          "start": 10.752,
+          "end": 11.185
+        },
+        {
+          "w": "apprend",
+          "start": 11.227,
+          "end": 11.732
+        },
+        {
+          "w": "une",
+          "start": 11.774,
+          "end": 11.99
+        },
+        {
+          "w": "frontière",
+          "start": 12.032,
+          "end": 12.682
+        },
+        {
+          "w": "de",
+          "start": 12.723,
+          "end": 12.868
+        },
+        {
+          "w": "décision",
+          "start": 12.909,
+          "end": 13.487
+        },
+        {
+          "w": "ici",
+          "start": 13.528,
+          "end": 13.745
+        },
+        {
+          "w": "une",
+          "start": 13.786,
+          "end": 14.003
+        },
+        {
+          "w": "droite",
+          "start": 14.044,
+          "end": 14.478
+        },
+        {
+          "w": "qui",
+          "start": 14.519,
+          "end": 14.736
+        },
+        {
+          "w": "sépare",
+          "start": 14.777,
+          "end": 15.211
+        },
+        {
+          "w": "le",
+          "start": 15.252,
+          "end": 15.396
+        },
+        {
+          "w": "plan",
+          "start": 15.438,
+          "end": 15.727
+        },
+        {
+          "w": "en",
+          "start": 15.768,
+          "end": 15.913
+        },
+        {
+          "w": "deux",
+          "start": 15.954,
+          "end": 16.243
+        },
+        {
+          "w": "régions",
+          "start": 16.285,
+          "end": 16.79
+        },
+        {
+          "w": "Notre",
+          "start": 16.832,
+          "end": 17.193
+        },
+        {
+          "w": "nouvel",
+          "start": 17.234,
+          "end": 17.667
+        },
+        {
+          "w": "animal",
+          "start": 17.709,
+          "end": 18.142
+        },
+        {
+          "w": "taille",
+          "start": 18.184,
+          "end": 18.617
+        },
+        {
+          "w": "105",
+          "start": 18.658,
+          "end": 18.875
+        },
+        {
+          "w": "poids",
+          "start": 18.916,
+          "end": 19.277
+        },
+        {
+          "w": "140",
+          "start": 19.319,
+          "end": 19.536
+        },
+        {
+          "w": "tombe",
+          "start": 19.577,
+          "end": 19.938
+        },
+        {
+          "w": "du",
+          "start": 19.98,
+          "end": 20.124
+        },
+        {
+          "w": "côté",
+          "start": 20.166,
+          "end": 20.454
+        },
+        {
+          "w": "orange",
+          "start": 20.496,
+          "end": 20.929
+        },
+        {
+          "w": "Prédiction",
+          "start": 20.971,
+          "end": 21.693
+        },
+        {
+          "w": "chien",
+          "start": 21.734,
+          "end": 22.095
+        },
+        {
+          "w": "Selon",
+          "start": 22.137,
+          "end": 22.498
+        },
+        {
+          "w": "l'algorithme",
+          "start": 22.539,
+          "end": 23.406
+        },
+        {
+          "w": "cette",
+          "start": 23.447,
+          "end": 23.808
+        },
+        {
+          "w": "frontière",
+          "start": 23.85,
+          "end": 24.499
+        },
+        {
+          "w": "peut",
+          "start": 24.541,
+          "end": 24.83
+        },
+        {
+          "w": "être",
+          "start": 24.871,
+          "end": 25.16
+        },
+        {
+          "w": "plus",
+          "start": 25.202,
+          "end": 25.49
+        },
+        {
+          "w": "complexe",
+          "start": 25.532,
+          "end": 26.11
+        },
+        {
+          "w": "courbe",
+          "start": 26.151,
+          "end": 26.584
+        },
+        {
+          "w": "ou",
+          "start": 26.626,
+          "end": 26.77
+        },
+        {
+          "w": "même",
+          "start": 26.812,
+          "end": 27.101
+        },
+        {
+          "w": "discontinue",
+          "start": 27.142,
+          "end": 27.936
+        },
+        {
+          "w": "l'essentiel",
+          "start": 27.978,
+          "end": 28.772
+        },
+        {
+          "w": "est",
+          "start": 28.814,
+          "end": 29.03
+        },
+        {
+          "w": "qu'elle",
+          "start": 29.072,
+          "end": 29.577
+        },
+        {
+          "w": "partage",
+          "start": 29.619,
+          "end": 30.124
+        },
+        {
+          "w": "l'espace",
+          "start": 30.166,
+          "end": 30.743
+        },
+        {
+          "w": "des",
+          "start": 30.785,
+          "end": 31.001
+        },
+        {
+          "w": "features",
+          "start": 31.043,
+          "end": 31.62
+        },
+        {
+          "w": "Plus",
+          "start": 31.662,
+          "end": 31.951
+        },
+        {
+          "w": "le",
+          "start": 31.992,
+          "end": 32.137
+        },
+        {
+          "w": "nouvel",
+          "start": 32.178,
+          "end": 32.611
+        },
+        {
+          "w": "animal",
+          "start": 32.653,
+          "end": 33.086
+        },
+        {
+          "w": "est",
+          "start": 33.128,
+          "end": 33.344
+        },
+        {
+          "w": "proche",
+          "start": 33.386,
+          "end": 33.819
+        },
+        {
+          "w": "des",
+          "start": 33.861,
+          "end": 34.077
+        },
+        {
+          "w": "chiens",
+          "start": 34.119,
+          "end": 34.552
+        },
+        {
+          "w": "plus",
+          "start": 34.593,
+          "end": 34.882
+        },
+        {
+          "w": "la",
+          "start": 34.924,
+          "end": 35.068
+        },
+        {
+          "w": "prédiction",
+          "start": 35.11,
+          "end": 35.832
+        },
+        {
+          "w": "paraît",
+          "start": 35.873,
+          "end": 36.306
+        },
+        {
+          "w": "naturelle",
+          "start": 36.348,
+          "end": 36.998
+        },
+        {
+          "w": "mais",
+          "start": 37.039,
+          "end": 37.328
+        },
+        {
+          "w": "c'est",
+          "start": 37.37,
+          "end": 37.731
+        },
+        {
+          "w": "bien",
+          "start": 37.772,
+          "end": 38.061
+        },
+        {
+          "w": "la",
+          "start": 38.102,
+          "end": 38.247
+        },
+        {
+          "w": "frontière",
+          "start": 38.288,
+          "end": 38.938
+        },
+        {
+          "w": "apprise",
+          "start": 38.98,
+          "end": 39.485
+        },
+        {
+          "w": "qui",
+          "start": 39.527,
+          "end": 39.743
+        },
+        {
+          "w": "décide",
+          "start": 39.785,
+          "end": 40.218
+        }
+      ],
+      "wordsCount": 96
+    },
+    {
+      "sceneId": "S07",
+      "type": "process",
+      "text": "Passons à la régression. Ici, la sortie est un prix, une valeur continue, et l'entrée est la surface en mètres carrés. Dans l'exemple du document, une maison de 100 m² vaut 252 000 euros. Le nuage de points montre la relation : plus la surface augmente, plus le prix monte. La droite de meilleure adéquation résume cette tendance et minimise l'écart avec les points observés. Sa pente représente le prix par mètre carré supplémentaire. Pour une nouvelle maison de 105 m², on lit sur la droite environ 288 000 euros. La sortie est un nombre, pas une classe : voilà la différence avec la classification.",
+      "textFile": "voice/S07.txt",
+      "audioFile": "voice/S07.mp3",
+      "textHash": "e7b6315b24ac",
+      "durationSeconds": 42.89,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Passons",
+          "start": 0.75,
+          "end": 1.292
+        },
+        {
+          "w": "à",
+          "start": 1.333,
+          "end": 1.488
+        },
+        {
+          "w": "la",
+          "start": 1.528,
+          "end": 1.683
+        },
+        {
+          "w": "régression",
+          "start": 1.724,
+          "end": 2.498
+        },
+        {
+          "w": "Ici",
+          "start": 2.539,
+          "end": 2.771
+        },
+        {
+          "w": "la",
+          "start": 2.811,
+          "end": 2.966
+        },
+        {
+          "w": "sortie",
+          "start": 3.007,
+          "end": 3.472
+        },
+        {
+          "w": "est",
+          "start": 3.512,
+          "end": 3.744
+        },
+        {
+          "w": "un",
+          "start": 3.785,
+          "end": 3.94
+        },
+        {
+          "w": "prix",
+          "start": 3.981,
+          "end": 4.29
+        },
+        {
+          "w": "une",
+          "start": 4.331,
+          "end": 4.563
+        },
+        {
+          "w": "valeur",
+          "start": 4.604,
+          "end": 5.068
+        },
+        {
+          "w": "continue",
+          "start": 5.109,
+          "end": 5.729
+        },
+        {
+          "w": "et",
+          "start": 5.769,
+          "end": 5.924
+        },
+        {
+          "w": "l'entrée",
+          "start": 5.965,
+          "end": 6.584
+        },
+        {
+          "w": "est",
+          "start": 6.625,
+          "end": 6.857
+        },
+        {
+          "w": "la",
+          "start": 6.898,
+          "end": 7.052
+        },
+        {
+          "w": "surface",
+          "start": 7.093,
+          "end": 7.635
+        },
+        {
+          "w": "en",
+          "start": 7.676,
+          "end": 7.831
+        },
+        {
+          "w": "mètres",
+          "start": 7.871,
+          "end": 8.336
+        },
+        {
+          "w": "carrés",
+          "start": 8.376,
+          "end": 8.841
+        },
+        {
+          "w": "Dans",
+          "start": 8.882,
+          "end": 9.191
+        },
+        {
+          "w": "l'exemple",
+          "start": 9.232,
+          "end": 9.929
+        },
+        {
+          "w": "du",
+          "start": 9.969,
+          "end": 10.124
+        },
+        {
+          "w": "document",
+          "start": 10.165,
+          "end": 10.784
+        },
+        {
+          "w": "une",
+          "start": 10.825,
+          "end": 11.057
+        },
+        {
+          "w": "maison",
+          "start": 11.098,
+          "end": 11.563
+        },
+        {
+          "w": "de",
+          "start": 11.603,
+          "end": 11.758
+        },
+        {
+          "w": "100",
+          "start": 11.799,
+          "end": 12.031
+        },
+        {
+          "w": "m²",
+          "start": 12.072,
+          "end": 12.226
+        },
+        {
+          "w": "vaut",
+          "start": 12.267,
+          "end": 12.577
+        },
+        {
+          "w": "252",
+          "start": 12.617,
+          "end": 12.85
+        },
+        {
+          "w": "000",
+          "start": 12.89,
+          "end": 13.123
+        },
+        {
+          "w": "euros",
+          "start": 13.163,
+          "end": 13.55
+        },
+        {
+          "w": "Le",
+          "start": 13.591,
+          "end": 13.746
+        },
+        {
+          "w": "nuage",
+          "start": 13.786,
+          "end": 14.174
+        },
+        {
+          "w": "de",
+          "start": 14.214,
+          "end": 14.369
+        },
+        {
+          "w": "points",
+          "start": 14.41,
+          "end": 14.874
+        },
+        {
+          "w": "montre",
+          "start": 14.915,
+          "end": 15.379
+        },
+        {
+          "w": "la",
+          "start": 15.42,
+          "end": 15.575
+        },
+        {
+          "w": "relation",
+          "start": 15.615,
+          "end": 16.235
+        },
+        {
+          "w": "plus",
+          "start": 16.276,
+          "end": 16.585
+        },
+        {
+          "w": "la",
+          "start": 16.626,
+          "end": 16.781
+        },
+        {
+          "w": "surface",
+          "start": 16.821,
+          "end": 17.363
+        },
+        {
+          "w": "augmente",
+          "start": 17.404,
+          "end": 18.024
+        },
+        {
+          "w": "plus",
+          "start": 18.064,
+          "end": 18.374
+        },
+        {
+          "w": "le",
+          "start": 18.415,
+          "end": 18.569
+        },
+        {
+          "w": "prix",
+          "start": 18.61,
+          "end": 18.92
+        },
+        {
+          "w": "monte",
+          "start": 18.96,
+          "end": 19.348
+        },
+        {
+          "w": "La",
+          "start": 19.388,
+          "end": 19.543
+        },
+        {
+          "w": "droite",
+          "start": 19.584,
+          "end": 20.048
+        },
+        {
+          "w": "de",
+          "start": 20.089,
+          "end": 20.244
+        },
+        {
+          "w": "meilleure",
+          "start": 20.284,
+          "end": 20.981
+        },
+        {
+          "w": "adéquation",
+          "start": 21.022,
+          "end": 21.796
+        },
+        {
+          "w": "résume",
+          "start": 21.837,
+          "end": 22.301
+        },
+        {
+          "w": "cette",
+          "start": 22.342,
+          "end": 22.729
+        },
+        {
+          "w": "tendance",
+          "start": 22.77,
+          "end": 23.389
+        },
+        {
+          "w": "et",
+          "start": 23.43,
+          "end": 23.585
+        },
+        {
+          "w": "minimise",
+          "start": 23.625,
+          "end": 24.245
+        },
+        {
+          "w": "l'écart",
+          "start": 24.285,
+          "end": 24.828
+        },
+        {
+          "w": "avec",
+          "start": 24.868,
+          "end": 25.178
+        },
+        {
+          "w": "les",
+          "start": 25.218,
+          "end": 25.451
+        },
+        {
+          "w": "points",
+          "start": 25.491,
+          "end": 25.956
+        },
+        {
+          "w": "observés",
+          "start": 25.997,
+          "end": 26.616
+        },
+        {
+          "w": "Sa",
+          "start": 26.657,
+          "end": 26.812
+        },
+        {
+          "w": "pente",
+          "start": 26.852,
+          "end": 27.239
+        },
+        {
+          "w": "représente",
+          "start": 27.28,
+          "end": 28.054
+        },
+        {
+          "w": "le",
+          "start": 28.095,
+          "end": 28.25
+        },
+        {
+          "w": "prix",
+          "start": 28.29,
+          "end": 28.6
+        },
+        {
+          "w": "par",
+          "start": 28.641,
+          "end": 28.873
+        },
+        {
+          "w": "mètre",
+          "start": 28.914,
+          "end": 29.301
+        },
+        {
+          "w": "carré",
+          "start": 29.341,
+          "end": 29.729
+        },
+        {
+          "w": "supplémentaire",
+          "start": 29.769,
+          "end": 30.853
+        },
+        {
+          "w": "Pour",
+          "start": 30.894,
+          "end": 31.204
+        },
+        {
+          "w": "une",
+          "start": 31.244,
+          "end": 31.477
+        },
+        {
+          "w": "nouvelle",
+          "start": 31.517,
+          "end": 32.137
+        },
+        {
+          "w": "maison",
+          "start": 32.177,
+          "end": 32.642
+        },
+        {
+          "w": "de",
+          "start": 32.683,
+          "end": 32.837
+        },
+        {
+          "w": "105",
+          "start": 32.878,
+          "end": 33.11
+        },
+        {
+          "w": "m²",
+          "start": 33.151,
+          "end": 33.306
+        },
+        {
+          "w": "on",
+          "start": 33.346,
+          "end": 33.501
+        },
+        {
+          "w": "lit",
+          "start": 33.542,
+          "end": 33.774
+        },
+        {
+          "w": "sur",
+          "start": 33.815,
+          "end": 34.047
+        },
+        {
+          "w": "la",
+          "start": 34.088,
+          "end": 34.242
+        },
+        {
+          "w": "droite",
+          "start": 34.283,
+          "end": 34.748
+        },
+        {
+          "w": "environ",
+          "start": 34.788,
+          "end": 35.33
+        },
+        {
+          "w": "288",
+          "start": 35.371,
+          "end": 35.603
+        },
+        {
+          "w": "000",
+          "start": 35.644,
+          "end": 35.876
+        },
+        {
+          "w": "euros",
+          "start": 35.917,
+          "end": 36.304
+        },
+        {
+          "w": "La",
+          "start": 36.345,
+          "end": 36.499
+        },
+        {
+          "w": "sortie",
+          "start": 36.54,
+          "end": 37.005
+        },
+        {
+          "w": "est",
+          "start": 37.045,
+          "end": 37.278
+        },
+        {
+          "w": "un",
+          "start": 37.318,
+          "end": 37.473
+        },
+        {
+          "w": "nombre",
+          "start": 37.514,
+          "end": 37.978
+        },
+        {
+          "w": "pas",
+          "start": 38.019,
+          "end": 38.251
+        },
+        {
+          "w": "une",
+          "start": 38.292,
+          "end": 38.524
+        },
+        {
+          "w": "classe",
+          "start": 38.565,
+          "end": 39.029
+        },
+        {
+          "w": "voilà",
+          "start": 39.07,
+          "end": 39.457
+        },
+        {
+          "w": "la",
+          "start": 39.498,
+          "end": 39.652
+        },
+        {
+          "w": "différence",
+          "start": 39.693,
+          "end": 40.467
+        },
+        {
+          "w": "avec",
+          "start": 40.508,
+          "end": 40.818
+        },
+        {
+          "w": "la",
+          "start": 40.858,
+          "end": 41.013
+        },
+        {
+          "w": "classification",
+          "start": 41.054,
+          "end": 42.138
+        }
+      ],
+      "wordsCount": 103
+    },
+    {
+      "sceneId": "S08",
+      "type": "concept",
+      "text": "L'apprentissage non-supervisé, c'est l'exploration sans carte. Au départ, des points sans étiquette. L'algorithme, K-means, DBSCAN ou clustering hiérarchique, découvre seul des regroupements naturels : des clusters. Ces groupes révèlent une structure que personne n'avait fournie. C'est utile pour segmenter des clients, repérer des anomalies ou compresser des images, et pour préparer un modèle supervisé. Un cluster n'est pas une vérité imposée : c'est un regroupement que les données suggèrent. Deux algorithmes différents peuvent d'ailleurs proposer des découpages légèrement différents sur les mêmes points.",
+      "textFile": "voice/S08.txt",
+      "audioFile": "voice/S08.mp3",
+      "textHash": "dc69dde94a82",
+      "durationSeconds": 39.12,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'apprentissage",
+          "start": 0.75,
+          "end": 1.738
+        },
+        {
+          "w": "non-supervisé",
+          "start": 1.785,
+          "end": 2.641
+        },
+        {
+          "w": "c'est",
+          "start": 2.688,
+          "end": 3.018
+        },
+        {
+          "w": "l'exploration",
+          "start": 3.065,
+          "end": 3.921
+        },
+        {
+          "w": "sans",
+          "start": 3.968,
+          "end": 4.232
+        },
+        {
+          "w": "carte",
+          "start": 4.279,
+          "end": 4.608
+        },
+        {
+          "w": "Au",
+          "start": 4.655,
+          "end": 4.787
+        },
+        {
+          "w": "départ",
+          "start": 4.834,
+          "end": 5.229
+        },
+        {
+          "w": "des",
+          "start": 5.276,
+          "end": 5.474
+        },
+        {
+          "w": "points",
+          "start": 5.521,
+          "end": 5.916
+        },
+        {
+          "w": "sans",
+          "start": 5.963,
+          "end": 6.226
+        },
+        {
+          "w": "étiquette",
+          "start": 6.274,
+          "end": 6.866
+        },
+        {
+          "w": "L'algorithme",
+          "start": 6.913,
+          "end": 7.704
+        },
+        {
+          "w": "K-means",
+          "start": 7.751,
+          "end": 8.212
+        },
+        {
+          "w": "DBSCAN",
+          "start": 8.259,
+          "end": 8.654
+        },
+        {
+          "w": "ou",
+          "start": 8.701,
+          "end": 8.833
+        },
+        {
+          "w": "clustering",
+          "start": 8.88,
+          "end": 9.539
+        },
+        {
+          "w": "hiérarchique",
+          "start": 9.586,
+          "end": 10.376
+        },
+        {
+          "w": "découvre",
+          "start": 10.423,
+          "end": 10.95
+        },
+        {
+          "w": "seul",
+          "start": 10.997,
+          "end": 11.261
+        },
+        {
+          "w": "des",
+          "start": 11.308,
+          "end": 11.505
+        },
+        {
+          "w": "regroupements",
+          "start": 11.552,
+          "end": 12.409
+        },
+        {
+          "w": "naturels",
+          "start": 12.456,
+          "end": 12.983
+        },
+        {
+          "w": "des",
+          "start": 13.03,
+          "end": 13.227
+        },
+        {
+          "w": "clusters",
+          "start": 13.274,
+          "end": 13.801
+        },
+        {
+          "w": "Ces",
+          "start": 13.848,
+          "end": 14.046
+        },
+        {
+          "w": "groupes",
+          "start": 14.093,
+          "end": 14.554
+        },
+        {
+          "w": "révèlent",
+          "start": 14.601,
+          "end": 15.128
+        },
+        {
+          "w": "une",
+          "start": 15.175,
+          "end": 15.373
+        },
+        {
+          "w": "structure",
+          "start": 15.42,
+          "end": 16.013
+        },
+        {
+          "w": "que",
+          "start": 16.06,
+          "end": 16.257
+        },
+        {
+          "w": "personne",
+          "start": 16.304,
+          "end": 16.831
+        },
+        {
+          "w": "n'avait",
+          "start": 16.878,
+          "end": 17.339
+        },
+        {
+          "w": "fournie",
+          "start": 17.386,
+          "end": 17.848
+        },
+        {
+          "w": "C'est",
+          "start": 17.895,
+          "end": 18.224
+        },
+        {
+          "w": "utile",
+          "start": 18.271,
+          "end": 18.6
+        },
+        {
+          "w": "pour",
+          "start": 18.647,
+          "end": 18.911
+        },
+        {
+          "w": "segmenter",
+          "start": 18.958,
+          "end": 19.551
+        },
+        {
+          "w": "des",
+          "start": 19.598,
+          "end": 19.795
+        },
+        {
+          "w": "clients",
+          "start": 19.842,
+          "end": 20.303
+        },
+        {
+          "w": "repérer",
+          "start": 20.35,
+          "end": 20.812
+        },
+        {
+          "w": "des",
+          "start": 20.859,
+          "end": 21.056
+        },
+        {
+          "w": "anomalies",
+          "start": 21.103,
+          "end": 21.696
+        },
+        {
+          "w": "ou",
+          "start": 21.743,
+          "end": 21.875
+        },
+        {
+          "w": "compresser",
+          "start": 21.922,
+          "end": 22.581
+        },
+        {
+          "w": "des",
+          "start": 22.628,
+          "end": 22.825
+        },
+        {
+          "w": "images",
+          "start": 22.872,
+          "end": 23.267
+        },
+        {
+          "w": "et",
+          "start": 23.314,
+          "end": 23.446
+        },
+        {
+          "w": "pour",
+          "start": 23.493,
+          "end": 23.757
+        },
+        {
+          "w": "préparer",
+          "start": 23.804,
+          "end": 24.331
+        },
+        {
+          "w": "un",
+          "start": 24.378,
+          "end": 24.51
+        },
+        {
+          "w": "modèle",
+          "start": 24.557,
+          "end": 24.952
+        },
+        {
+          "w": "supervisé",
+          "start": 24.999,
+          "end": 25.592
+        },
+        {
+          "w": "Un",
+          "start": 25.639,
+          "end": 25.77
+        },
+        {
+          "w": "cluster",
+          "start": 25.817,
+          "end": 26.279
+        },
+        {
+          "w": "n'est",
+          "start": 26.326,
+          "end": 26.655
+        },
+        {
+          "w": "pas",
+          "start": 26.702,
+          "end": 26.9
+        },
+        {
+          "w": "une",
+          "start": 26.947,
+          "end": 27.144
+        },
+        {
+          "w": "vérité",
+          "start": 27.191,
+          "end": 27.586
+        },
+        {
+          "w": "imposée",
+          "start": 27.633,
+          "end": 28.095
+        },
+        {
+          "w": "c'est",
+          "start": 28.142,
+          "end": 28.471
+        },
+        {
+          "w": "un",
+          "start": 28.518,
+          "end": 28.65
+        },
+        {
+          "w": "regroupement",
+          "start": 28.697,
+          "end": 29.487
+        },
+        {
+          "w": "que",
+          "start": 29.534,
+          "end": 29.732
+        },
+        {
+          "w": "les",
+          "start": 29.779,
+          "end": 29.976
+        },
+        {
+          "w": "données",
+          "start": 30.024,
+          "end": 30.485
+        },
+        {
+          "w": "suggèrent",
+          "start": 30.532,
+          "end": 31.124
+        },
+        {
+          "w": "Deux",
+          "start": 31.172,
+          "end": 31.435
+        },
+        {
+          "w": "algorithmes",
+          "start": 31.482,
+          "end": 32.207
+        },
+        {
+          "w": "différents",
+          "start": 32.254,
+          "end": 32.912
+        },
+        {
+          "w": "peuvent",
+          "start": 32.959,
+          "end": 33.42
+        },
+        {
+          "w": "d'ailleurs",
+          "start": 33.468,
+          "end": 34.126
+        },
+        {
+          "w": "proposer",
+          "start": 34.173,
+          "end": 34.7
+        },
+        {
+          "w": "des",
+          "start": 34.747,
+          "end": 34.945
+        },
+        {
+          "w": "découpages",
+          "start": 34.992,
+          "end": 35.651
+        },
+        {
+          "w": "légèrement",
+          "start": 35.698,
+          "end": 36.356
+        },
+        {
+          "w": "différents",
+          "start": 36.403,
+          "end": 37.062
+        },
+        {
+          "w": "sur",
+          "start": 37.109,
+          "end": 37.307
+        },
+        {
+          "w": "les",
+          "start": 37.354,
+          "end": 37.551
+        },
+        {
+          "w": "mêmes",
+          "start": 37.598,
+          "end": 37.928
+        },
+        {
+          "w": "points",
+          "start": 37.975,
+          "end": 38.37
+        }
+      ],
+      "wordsCount": 81
+    },
+    {
+      "sceneId": "S09",
+      "type": "diagram",
+      "text": "Comparons les deux visuels. À gauche, la classification supervisée : les deux features, taille et poids, des chats et des chiens, et une frontière explicite qui sépare leurs régions. À droite, le non-supervisé : mêmes axes, mêmes points sans couleur de classe, mais des clusters qui émergent de la densité. Les questions diffèrent : quelle classe pour ce point, ou quels groupes naturels existent dans ces données ? Savoir lire les deux représentations, avec des axes nommés, une frontière explicite ou des clusters implicites, te servira pour toute la série. Avant de coder, sache quelle question ton graphique doit répondre.",
+      "textFile": "voice/S09.txt",
+      "audioFile": "voice/S09.mp3",
+      "textHash": "47485e89a295",
+      "durationSeconds": 39.89,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Comparons",
+          "start": 0.75,
+          "end": 1.362
+        },
+        {
+          "w": "les",
+          "start": 1.403,
+          "end": 1.607
+        },
+        {
+          "w": "deux",
+          "start": 1.647,
+          "end": 1.919
+        },
+        {
+          "w": "visuels",
+          "start": 1.959,
+          "end": 2.435
+        },
+        {
+          "w": "À",
+          "start": 2.476,
+          "end": 2.612
+        },
+        {
+          "w": "gauche",
+          "start": 2.652,
+          "end": 3.06
+        },
+        {
+          "w": "la",
+          "start": 3.101,
+          "end": 3.237
+        },
+        {
+          "w": "classification",
+          "start": 3.277,
+          "end": 4.229
+        },
+        {
+          "w": "supervisée",
+          "start": 4.27,
+          "end": 4.95
+        },
+        {
+          "w": "les",
+          "start": 4.99,
+          "end": 5.194
+        },
+        {
+          "w": "deux",
+          "start": 5.235,
+          "end": 5.507
+        },
+        {
+          "w": "features",
+          "start": 5.547,
+          "end": 6.091
+        },
+        {
+          "w": "taille",
+          "start": 6.132,
+          "end": 6.54
+        },
+        {
+          "w": "et",
+          "start": 6.58,
+          "end": 6.716
+        },
+        {
+          "w": "poids",
+          "start": 6.757,
+          "end": 7.097
+        },
+        {
+          "w": "des",
+          "start": 7.137,
+          "end": 7.341
+        },
+        {
+          "w": "chats",
+          "start": 7.381,
+          "end": 7.721
+        },
+        {
+          "w": "et",
+          "start": 7.762,
+          "end": 7.898
+        },
+        {
+          "w": "des",
+          "start": 7.938,
+          "end": 8.142
+        },
+        {
+          "w": "chiens",
+          "start": 8.183,
+          "end": 8.591
+        },
+        {
+          "w": "et",
+          "start": 8.631,
+          "end": 8.767
+        },
+        {
+          "w": "une",
+          "start": 8.808,
+          "end": 9.012
+        },
+        {
+          "w": "frontière",
+          "start": 9.052,
+          "end": 9.664
+        },
+        {
+          "w": "explicite",
+          "start": 9.705,
+          "end": 10.317
+        },
+        {
+          "w": "qui",
+          "start": 10.357,
+          "end": 10.561
+        },
+        {
+          "w": "sépare",
+          "start": 10.602,
+          "end": 11.01
+        },
+        {
+          "w": "leurs",
+          "start": 11.05,
+          "end": 11.39
+        },
+        {
+          "w": "régions",
+          "start": 11.43,
+          "end": 11.907
+        },
+        {
+          "w": "À",
+          "start": 11.947,
+          "end": 12.083
+        },
+        {
+          "w": "droite",
+          "start": 12.123,
+          "end": 12.531
+        },
+        {
+          "w": "le",
+          "start": 12.572,
+          "end": 12.708
+        },
+        {
+          "w": "non-supervisé",
+          "start": 12.748,
+          "end": 13.632
+        },
+        {
+          "w": "mêmes",
+          "start": 13.673,
+          "end": 14.013
+        },
+        {
+          "w": "axes",
+          "start": 14.053,
+          "end": 14.325
+        },
+        {
+          "w": "mêmes",
+          "start": 14.366,
+          "end": 14.706
+        },
+        {
+          "w": "points",
+          "start": 14.746,
+          "end": 15.154
+        },
+        {
+          "w": "sans",
+          "start": 15.195,
+          "end": 15.467
+        },
+        {
+          "w": "couleur",
+          "start": 15.507,
+          "end": 15.983
+        },
+        {
+          "w": "de",
+          "start": 16.024,
+          "end": 16.16
+        },
+        {
+          "w": "classe",
+          "start": 16.2,
+          "end": 16.608
+        },
+        {
+          "w": "mais",
+          "start": 16.648,
+          "end": 16.921
+        },
+        {
+          "w": "des",
+          "start": 16.961,
+          "end": 17.165
+        },
+        {
+          "w": "clusters",
+          "start": 17.205,
+          "end": 17.749
+        },
+        {
+          "w": "qui",
+          "start": 17.79,
+          "end": 17.994
+        },
+        {
+          "w": "émergent",
+          "start": 18.034,
+          "end": 18.578
+        },
+        {
+          "w": "de",
+          "start": 18.619,
+          "end": 18.755
+        },
+        {
+          "w": "la",
+          "start": 18.795,
+          "end": 18.931
+        },
+        {
+          "w": "densité",
+          "start": 18.972,
+          "end": 19.448
+        },
+        {
+          "w": "Les",
+          "start": 19.488,
+          "end": 19.692
+        },
+        {
+          "w": "questions",
+          "start": 19.733,
+          "end": 20.345
+        },
+        {
+          "w": "diffèrent",
+          "start": 20.385,
+          "end": 20.997
+        },
+        {
+          "w": "quelle",
+          "start": 21.038,
+          "end": 21.446
+        },
+        {
+          "w": "classe",
+          "start": 21.486,
+          "end": 21.894
+        },
+        {
+          "w": "pour",
+          "start": 21.935,
+          "end": 22.207
+        },
+        {
+          "w": "ce",
+          "start": 22.247,
+          "end": 22.383
+        },
+        {
+          "w": "point",
+          "start": 22.423,
+          "end": 22.763
+        },
+        {
+          "w": "ou",
+          "start": 22.804,
+          "end": 22.94
+        },
+        {
+          "w": "quels",
+          "start": 22.98,
+          "end": 23.32
+        },
+        {
+          "w": "groupes",
+          "start": 23.361,
+          "end": 23.837
+        },
+        {
+          "w": "naturels",
+          "start": 23.877,
+          "end": 24.421
+        },
+        {
+          "w": "existent",
+          "start": 24.462,
+          "end": 25.006
+        },
+        {
+          "w": "dans",
+          "start": 25.046,
+          "end": 25.318
+        },
+        {
+          "w": "ces",
+          "start": 25.359,
+          "end": 25.563
+        },
+        {
+          "w": "données",
+          "start": 25.603,
+          "end": 26.079
+        },
+        {
+          "w": "Savoir",
+          "start": 26.12,
+          "end": 26.528
+        },
+        {
+          "w": "lire",
+          "start": 26.568,
+          "end": 26.84
+        },
+        {
+          "w": "les",
+          "start": 26.88,
+          "end": 27.085
+        },
+        {
+          "w": "deux",
+          "start": 27.125,
+          "end": 27.397
+        },
+        {
+          "w": "représentations",
+          "start": 27.437,
+          "end": 28.458
+        },
+        {
+          "w": "avec",
+          "start": 28.498,
+          "end": 28.77
+        },
+        {
+          "w": "des",
+          "start": 28.81,
+          "end": 29.014
+        },
+        {
+          "w": "axes",
+          "start": 29.055,
+          "end": 29.327
+        },
+        {
+          "w": "nommés",
+          "start": 29.367,
+          "end": 29.775
+        },
+        {
+          "w": "une",
+          "start": 29.816,
+          "end": 30.02
+        },
+        {
+          "w": "frontière",
+          "start": 30.06,
+          "end": 30.672
+        },
+        {
+          "w": "explicite",
+          "start": 30.713,
+          "end": 31.325
+        },
+        {
+          "w": "ou",
+          "start": 31.365,
+          "end": 31.501
+        },
+        {
+          "w": "des",
+          "start": 31.542,
+          "end": 31.746
+        },
+        {
+          "w": "clusters",
+          "start": 31.786,
+          "end": 32.33
+        },
+        {
+          "w": "implicites",
+          "start": 32.371,
+          "end": 33.051
+        },
+        {
+          "w": "te",
+          "start": 33.091,
+          "end": 33.227
+        },
+        {
+          "w": "servira",
+          "start": 33.267,
+          "end": 33.744
+        },
+        {
+          "w": "pour",
+          "start": 33.784,
+          "end": 34.056
+        },
+        {
+          "w": "toute",
+          "start": 34.096,
+          "end": 34.436
+        },
+        {
+          "w": "la",
+          "start": 34.477,
+          "end": 34.613
+        },
+        {
+          "w": "série",
+          "start": 34.653,
+          "end": 34.993
+        },
+        {
+          "w": "Avant",
+          "start": 35.034,
+          "end": 35.374
+        },
+        {
+          "w": "de",
+          "start": 35.414,
+          "end": 35.55
+        },
+        {
+          "w": "coder",
+          "start": 35.591,
+          "end": 35.931
+        },
+        {
+          "w": "sache",
+          "start": 35.971,
+          "end": 36.311
+        },
+        {
+          "w": "quelle",
+          "start": 36.352,
+          "end": 36.76
+        },
+        {
+          "w": "question",
+          "start": 36.8,
+          "end": 37.344
+        },
+        {
+          "w": "ton",
+          "start": 37.385,
+          "end": 37.589
+        },
+        {
+          "w": "graphique",
+          "start": 37.629,
+          "end": 38.241
+        },
+        {
+          "w": "doit",
+          "start": 38.281,
+          "end": 38.554
+        },
+        {
+          "w": "répondre",
+          "start": 38.594,
+          "end": 39.138
+        }
+      ],
+      "wordsCount": 96
+    },
+    {
+      "sceneId": "S10",
+      "type": "process",
+      "text": "L'apprentissage par renforcement repose sur une boucle à cinq éléments. L'agent est celui qui décide. L'environnement est le monde avec lequel il interagit. À chaque instant, l'agent perçoit un état, par exemple sa position dans un labyrinthe. Il choisit alors une action : avancer, tourner à gauche, tourner à droite. L'environnement réagit, met à jour l'état et renvoie une récompense : plus un si l'action rapproche du but, moins un sinon. L'agent recommence et ajuste ses choix selon les conséquences de ses actions. C'est l'apprentissage par essais et erreurs : personne ne lui fournit la bonne action, il la découvre.",
+      "textFile": "voice/S10.txt",
+      "audioFile": "voice/S10.mp3",
+      "textHash": "cbefc0cf7d0f",
+      "durationSeconds": 40.92,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'apprentissage",
+          "start": 0.75,
+          "end": 1.791
+        },
+        {
+          "w": "par",
+          "start": 1.832,
+          "end": 2.041
+        },
+        {
+          "w": "renforcement",
+          "start": 2.082,
+          "end": 2.915
+        },
+        {
+          "w": "repose",
+          "start": 2.956,
+          "end": 3.373
+        },
+        {
+          "w": "sur",
+          "start": 3.414,
+          "end": 3.622
+        },
+        {
+          "w": "une",
+          "start": 3.663,
+          "end": 3.871
+        },
+        {
+          "w": "boucle",
+          "start": 3.912,
+          "end": 4.329
+        },
+        {
+          "w": "à",
+          "start": 4.37,
+          "end": 4.509
+        },
+        {
+          "w": "cinq",
+          "start": 4.55,
+          "end": 4.828
+        },
+        {
+          "w": "éléments",
+          "start": 4.869,
+          "end": 5.424
+        },
+        {
+          "w": "L'agent",
+          "start": 5.465,
+          "end": 5.951
+        },
+        {
+          "w": "est",
+          "start": 5.992,
+          "end": 6.201
+        },
+        {
+          "w": "celui",
+          "start": 6.242,
+          "end": 6.589
+        },
+        {
+          "w": "qui",
+          "start": 6.63,
+          "end": 6.838
+        },
+        {
+          "w": "décide",
+          "start": 6.879,
+          "end": 7.296
+        },
+        {
+          "w": "L'environnement",
+          "start": 7.337,
+          "end": 8.378
+        },
+        {
+          "w": "est",
+          "start": 8.419,
+          "end": 8.628
+        },
+        {
+          "w": "le",
+          "start": 8.669,
+          "end": 8.807
+        },
+        {
+          "w": "monde",
+          "start": 8.849,
+          "end": 9.196
+        },
+        {
+          "w": "avec",
+          "start": 9.237,
+          "end": 9.514
+        },
+        {
+          "w": "lequel",
+          "start": 9.556,
+          "end": 9.972
+        },
+        {
+          "w": "il",
+          "start": 10.013,
+          "end": 10.152
+        },
+        {
+          "w": "interagit",
+          "start": 10.193,
+          "end": 10.818
+        },
+        {
+          "w": "À",
+          "start": 10.859,
+          "end": 10.998
+        },
+        {
+          "w": "chaque",
+          "start": 11.039,
+          "end": 11.456
+        },
+        {
+          "w": "instant",
+          "start": 11.497,
+          "end": 11.983
+        },
+        {
+          "w": "l'agent",
+          "start": 12.024,
+          "end": 12.51
+        },
+        {
+          "w": "perçoit",
+          "start": 12.551,
+          "end": 13.037
+        },
+        {
+          "w": "un",
+          "start": 13.078,
+          "end": 13.217
+        },
+        {
+          "w": "état",
+          "start": 13.258,
+          "end": 13.535
+        },
+        {
+          "w": "par",
+          "start": 13.576,
+          "end": 13.785
+        },
+        {
+          "w": "exemple",
+          "start": 13.826,
+          "end": 14.312
+        },
+        {
+          "w": "sa",
+          "start": 14.353,
+          "end": 14.492
+        },
+        {
+          "w": "position",
+          "start": 14.533,
+          "end": 15.088
+        },
+        {
+          "w": "dans",
+          "start": 15.129,
+          "end": 15.407
+        },
+        {
+          "w": "un",
+          "start": 15.448,
+          "end": 15.587
+        },
+        {
+          "w": "labyrinthe",
+          "start": 15.628,
+          "end": 16.322
+        },
+        {
+          "w": "Il",
+          "start": 16.363,
+          "end": 16.502
+        },
+        {
+          "w": "choisit",
+          "start": 16.543,
+          "end": 17.029
+        },
+        {
+          "w": "alors",
+          "start": 17.07,
+          "end": 17.417
+        },
+        {
+          "w": "une",
+          "start": 17.459,
+          "end": 17.667
+        },
+        {
+          "w": "action",
+          "start": 17.708,
+          "end": 18.124
+        },
+        {
+          "w": "avancer",
+          "start": 18.165,
+          "end": 18.651
+        },
+        {
+          "w": "tourner",
+          "start": 18.693,
+          "end": 19.179
+        },
+        {
+          "w": "à",
+          "start": 19.22,
+          "end": 19.358
+        },
+        {
+          "w": "gauche",
+          "start": 19.4,
+          "end": 19.816
+        },
+        {
+          "w": "tourner",
+          "start": 19.857,
+          "end": 20.343
+        },
+        {
+          "w": "à",
+          "start": 20.384,
+          "end": 20.523
+        },
+        {
+          "w": "droite",
+          "start": 20.564,
+          "end": 20.981
+        },
+        {
+          "w": "L'environnement",
+          "start": 21.022,
+          "end": 22.063
+        },
+        {
+          "w": "réagit",
+          "start": 22.104,
+          "end": 22.521
+        },
+        {
+          "w": "met",
+          "start": 22.562,
+          "end": 22.77
+        },
+        {
+          "w": "à",
+          "start": 22.811,
+          "end": 22.95
+        },
+        {
+          "w": "jour",
+          "start": 22.991,
+          "end": 23.269
+        },
+        {
+          "w": "l'état",
+          "start": 23.31,
+          "end": 23.727
+        },
+        {
+          "w": "et",
+          "start": 23.768,
+          "end": 23.906
+        },
+        {
+          "w": "renvoie",
+          "start": 23.948,
+          "end": 24.434
+        },
+        {
+          "w": "une",
+          "start": 24.475,
+          "end": 24.683
+        },
+        {
+          "w": "récompense",
+          "start": 24.724,
+          "end": 25.418
+        },
+        {
+          "w": "plus",
+          "start": 25.459,
+          "end": 25.737
+        },
+        {
+          "w": "un",
+          "start": 25.778,
+          "end": 25.917
+        },
+        {
+          "w": "si",
+          "start": 25.958,
+          "end": 26.097
+        },
+        {
+          "w": "l'action",
+          "start": 26.138,
+          "end": 26.693
+        },
+        {
+          "w": "rapproche",
+          "start": 26.734,
+          "end": 27.359
+        },
+        {
+          "w": "du",
+          "start": 27.4,
+          "end": 27.539
+        },
+        {
+          "w": "but",
+          "start": 27.58,
+          "end": 27.788
+        },
+        {
+          "w": "moins",
+          "start": 27.83,
+          "end": 28.177
+        },
+        {
+          "w": "un",
+          "start": 28.218,
+          "end": 28.357
+        },
+        {
+          "w": "sinon",
+          "start": 28.398,
+          "end": 28.745
+        },
+        {
+          "w": "L'agent",
+          "start": 28.786,
+          "end": 29.272
+        },
+        {
+          "w": "recommence",
+          "start": 29.313,
+          "end": 30.007
+        },
+        {
+          "w": "et",
+          "start": 30.048,
+          "end": 30.187
+        },
+        {
+          "w": "ajuste",
+          "start": 30.228,
+          "end": 30.645
+        },
+        {
+          "w": "ses",
+          "start": 30.686,
+          "end": 30.894
+        },
+        {
+          "w": "choix",
+          "start": 30.935,
+          "end": 31.282
+        },
+        {
+          "w": "selon",
+          "start": 31.323,
+          "end": 31.671
+        },
+        {
+          "w": "les",
+          "start": 31.712,
+          "end": 31.92
+        },
+        {
+          "w": "conséquences",
+          "start": 31.961,
+          "end": 32.794
+        },
+        {
+          "w": "de",
+          "start": 32.835,
+          "end": 32.974
+        },
+        {
+          "w": "ses",
+          "start": 33.015,
+          "end": 33.223
+        },
+        {
+          "w": "actions",
+          "start": 33.264,
+          "end": 33.75
+        },
+        {
+          "w": "C'est",
+          "start": 33.791,
+          "end": 34.139
+        },
+        {
+          "w": "l'apprentissage",
+          "start": 34.18,
+          "end": 35.221
+        },
+        {
+          "w": "par",
+          "start": 35.262,
+          "end": 35.47
+        },
+        {
+          "w": "essais",
+          "start": 35.512,
+          "end": 35.928
+        },
+        {
+          "w": "et",
+          "start": 35.969,
+          "end": 36.108
+        },
+        {
+          "w": "erreurs",
+          "start": 36.149,
+          "end": 36.635
+        },
+        {
+          "w": "personne",
+          "start": 36.676,
+          "end": 37.232
+        },
+        {
+          "w": "ne",
+          "start": 37.273,
+          "end": 37.412
+        },
+        {
+          "w": "lui",
+          "start": 37.453,
+          "end": 37.661
+        },
+        {
+          "w": "fournit",
+          "start": 37.702,
+          "end": 38.188
+        },
+        {
+          "w": "la",
+          "start": 38.229,
+          "end": 38.368
+        },
+        {
+          "w": "bonne",
+          "start": 38.409,
+          "end": 38.756
+        },
+        {
+          "w": "action",
+          "start": 38.797,
+          "end": 39.214
+        },
+        {
+          "w": "il",
+          "start": 39.255,
+          "end": 39.394
+        },
+        {
+          "w": "la",
+          "start": 39.435,
+          "end": 39.574
+        },
+        {
+          "w": "découvre",
+          "start": 39.615,
+          "end": 40.17
+        }
+      ],
+      "wordsCount": 97
+    },
+    {
+      "sceneId": "S11",
+      "type": "quiz",
+      "text": "Petit test. Un modèle prédit le prix d'une maison selon sa surface : quel type d'apprentissage ? Classification, régression ou renforcement ? Réfléchis. Trois, deux, un. C'est la régression : le prix est un nombre continu, pas une classe. En classification, on prédit une étiquette discrète. En renforcement, il y a interaction avec un environnement et récompense. Ce réflexe, regarder la nature de la sortie attendue, est le premier geste à acquérir : classe, valeur continue, ou décisions successives récompensées.",
+      "textFile": "voice/S11.txt",
+      "audioFile": "voice/S11.mp3",
+      "textHash": "dcf10ff210cd",
+      "durationSeconds": 38.88,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Petit",
+          "start": 0.75,
+          "end": 1.152
+        },
+        {
+          "w": "test",
+          "start": 1.203,
+          "end": 1.525
+        },
+        {
+          "w": "Un",
+          "start": 1.575,
+          "end": 1.736
+        },
+        {
+          "w": "modèle",
+          "start": 1.787,
+          "end": 2.27
+        },
+        {
+          "w": "prédit",
+          "start": 2.32,
+          "end": 2.803
+        },
+        {
+          "w": "le",
+          "start": 2.854,
+          "end": 3.015
+        },
+        {
+          "w": "prix",
+          "start": 3.065,
+          "end": 3.387
+        },
+        {
+          "w": "d'une",
+          "start": 3.438,
+          "end": 3.84
+        },
+        {
+          "w": "maison",
+          "start": 3.891,
+          "end": 4.373
+        },
+        {
+          "w": "selon",
+          "start": 4.424,
+          "end": 4.826
+        },
+        {
+          "w": "sa",
+          "start": 4.877,
+          "end": 5.038
+        },
+        {
+          "w": "surface",
+          "start": 5.088,
+          "end": 5.652
+        },
+        {
+          "w": "quel",
+          "start": 5.702,
+          "end": 6.024
+        },
+        {
+          "w": "type",
+          "start": 6.075,
+          "end": 6.397
+        },
+        {
+          "w": "d'apprentissage",
+          "start": 6.447,
+          "end": 7.654
+        },
+        {
+          "w": "Classification",
+          "start": 7.705,
+          "end": 8.832
+        },
+        {
+          "w": "régression",
+          "start": 8.882,
+          "end": 9.687
+        },
+        {
+          "w": "ou",
+          "start": 9.738,
+          "end": 9.899
+        },
+        {
+          "w": "renforcement",
+          "start": 9.949,
+          "end": 10.915
+        },
+        {
+          "w": "Réfléchis",
+          "start": 10.965,
+          "end": 11.69
+        },
+        {
+          "w": "Trois",
+          "start": 11.74,
+          "end": 12.143
+        },
+        {
+          "w": "deux",
+          "start": 12.193,
+          "end": 12.515
+        },
+        {
+          "w": "un",
+          "start": 12.566,
+          "end": 12.727
+        },
+        {
+          "w": "C'est",
+          "start": 12.777,
+          "end": 13.179
+        },
+        {
+          "w": "la",
+          "start": 13.23,
+          "end": 13.391
+        },
+        {
+          "w": "régression",
+          "start": 13.441,
+          "end": 14.246
+        },
+        {
+          "w": "le",
+          "start": 14.297,
+          "end": 14.458
+        },
+        {
+          "w": "prix",
+          "start": 14.508,
+          "end": 14.83
+        },
+        {
+          "w": "est",
+          "start": 14.881,
+          "end": 15.122
+        },
+        {
+          "w": "un",
+          "start": 15.173,
+          "end": 15.334
+        },
+        {
+          "w": "nombre",
+          "start": 15.384,
+          "end": 15.867
+        },
+        {
+          "w": "continu",
+          "start": 15.918,
+          "end": 16.481
+        },
+        {
+          "w": "pas",
+          "start": 16.531,
+          "end": 16.773
+        },
+        {
+          "w": "une",
+          "start": 16.823,
+          "end": 17.065
+        },
+        {
+          "w": "classe",
+          "start": 17.115,
+          "end": 17.598
+        },
+        {
+          "w": "En",
+          "start": 17.649,
+          "end": 17.81
+        },
+        {
+          "w": "classification",
+          "start": 17.86,
+          "end": 18.987
+        },
+        {
+          "w": "on",
+          "start": 19.038,
+          "end": 19.199
+        },
+        {
+          "w": "prédit",
+          "start": 19.249,
+          "end": 19.732
+        },
+        {
+          "w": "une",
+          "start": 19.782,
+          "end": 20.024
+        },
+        {
+          "w": "étiquette",
+          "start": 20.074,
+          "end": 20.799
+        },
+        {
+          "w": "discrète",
+          "start": 20.849,
+          "end": 21.493
+        },
+        {
+          "w": "En",
+          "start": 21.544,
+          "end": 21.705
+        },
+        {
+          "w": "renforcement",
+          "start": 21.755,
+          "end": 22.721
+        },
+        {
+          "w": "il",
+          "start": 22.771,
+          "end": 22.932
+        },
+        {
+          "w": "y",
+          "start": 22.983,
+          "end": 23.144
+        },
+        {
+          "w": "a",
+          "start": 23.194,
+          "end": 23.355
+        },
+        {
+          "w": "interaction",
+          "start": 23.406,
+          "end": 24.291
+        },
+        {
+          "w": "avec",
+          "start": 24.342,
+          "end": 24.664
+        },
+        {
+          "w": "un",
+          "start": 24.714,
+          "end": 24.875
+        },
+        {
+          "w": "environnement",
+          "start": 24.926,
+          "end": 25.972
+        },
+        {
+          "w": "et",
+          "start": 26.022,
+          "end": 26.183
+        },
+        {
+          "w": "récompense",
+          "start": 26.234,
+          "end": 27.039
+        },
+        {
+          "w": "Ce",
+          "start": 27.089,
+          "end": 27.25
+        },
+        {
+          "w": "réflexe",
+          "start": 27.301,
+          "end": 27.864
+        },
+        {
+          "w": "regarder",
+          "start": 27.915,
+          "end": 28.559
+        },
+        {
+          "w": "la",
+          "start": 28.609,
+          "end": 28.77
+        },
+        {
+          "w": "nature",
+          "start": 28.821,
+          "end": 29.303
+        },
+        {
+          "w": "de",
+          "start": 29.354,
+          "end": 29.515
+        },
+        {
+          "w": "la",
+          "start": 29.565,
+          "end": 29.726
+        },
+        {
+          "w": "sortie",
+          "start": 29.777,
+          "end": 30.26
+        },
+        {
+          "w": "attendue",
+          "start": 30.31,
+          "end": 30.954
+        },
+        {
+          "w": "est",
+          "start": 31.005,
+          "end": 31.246
+        },
+        {
+          "w": "le",
+          "start": 31.297,
+          "end": 31.458
+        },
+        {
+          "w": "premier",
+          "start": 31.508,
+          "end": 32.072
+        },
+        {
+          "w": "geste",
+          "start": 32.122,
+          "end": 32.524
+        },
+        {
+          "w": "à",
+          "start": 32.575,
+          "end": 32.736
+        },
+        {
+          "w": "acquérir",
+          "start": 32.786,
+          "end": 33.43
+        },
+        {
+          "w": "classe",
+          "start": 33.481,
+          "end": 33.964
+        },
+        {
+          "w": "valeur",
+          "start": 34.014,
+          "end": 34.497
+        },
+        {
+          "w": "continue",
+          "start": 34.548,
+          "end": 35.192
+        },
+        {
+          "w": "ou",
+          "start": 35.242,
+          "end": 35.403
+        },
+        {
+          "w": "décisions",
+          "start": 35.454,
+          "end": 36.178
+        },
+        {
+          "w": "successives",
+          "start": 36.228,
+          "end": 37.114
+        },
+        {
+          "w": "récompensées",
+          "start": 37.164,
+          "end": 38.13
+        }
+      ],
+      "wordsCount": 75
+    },
+    {
+      "sceneId": "S12",
+      "type": "summary",
+      "text": "Récapitulons. Supervisé : des features comme la taille et le poids, des labels, et une sortie qui peut être une classe, chien ou chat, ou un prix. Non-supervisé : seulement des features, et des clusters découverts sans étiquettes. Renforcement : un agent et un environnement qui échangent état, action et récompense jusqu'à la bonne stratégie. Trois approches, trois types de données, trois usages, un même cœur : tirer des régularités des données pour généraliser. La suite aborde les algorithmes concrets : régression, classification, clustering et réseaux de neurones profonds.",
+      "textFile": "voice/S12.txt",
+      "audioFile": "voice/S12.mp3",
+      "textHash": "2e45149e26b4",
+      "durationSeconds": 38.54,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Récapitulons",
+          "start": 0.75,
+          "end": 1.601
+        },
+        {
+          "w": "Supervisé",
+          "start": 1.646,
+          "end": 2.284
+        },
+        {
+          "w": "des",
+          "start": 2.329,
+          "end": 2.542
+        },
+        {
+          "w": "features",
+          "start": 2.586,
+          "end": 3.154
+        },
+        {
+          "w": "comme",
+          "start": 3.198,
+          "end": 3.553
+        },
+        {
+          "w": "la",
+          "start": 3.598,
+          "end": 3.74
+        },
+        {
+          "w": "taille",
+          "start": 3.784,
+          "end": 4.21
+        },
+        {
+          "w": "et",
+          "start": 4.255,
+          "end": 4.396
+        },
+        {
+          "w": "le",
+          "start": 4.441,
+          "end": 4.583
+        },
+        {
+          "w": "poids",
+          "start": 4.628,
+          "end": 4.982
+        },
+        {
+          "w": "des",
+          "start": 5.027,
+          "end": 5.24
+        },
+        {
+          "w": "labels",
+          "start": 5.284,
+          "end": 5.71
+        },
+        {
+          "w": "et",
+          "start": 5.755,
+          "end": 5.896
+        },
+        {
+          "w": "une",
+          "start": 5.941,
+          "end": 6.154
+        },
+        {
+          "w": "sortie",
+          "start": 6.198,
+          "end": 6.624
+        },
+        {
+          "w": "qui",
+          "start": 6.669,
+          "end": 6.881
+        },
+        {
+          "w": "peut",
+          "start": 6.926,
+          "end": 7.21
+        },
+        {
+          "w": "être",
+          "start": 7.254,
+          "end": 7.538
+        },
+        {
+          "w": "une",
+          "start": 7.583,
+          "end": 7.796
+        },
+        {
+          "w": "classe",
+          "start": 7.84,
+          "end": 8.266
+        },
+        {
+          "w": "chien",
+          "start": 8.311,
+          "end": 8.665
+        },
+        {
+          "w": "ou",
+          "start": 8.71,
+          "end": 8.852
+        },
+        {
+          "w": "chat",
+          "start": 8.896,
+          "end": 9.18
+        },
+        {
+          "w": "ou",
+          "start": 9.225,
+          "end": 9.367
+        },
+        {
+          "w": "un",
+          "start": 9.411,
+          "end": 9.553
+        },
+        {
+          "w": "prix",
+          "start": 9.598,
+          "end": 9.881
+        },
+        {
+          "w": "Non-supervisé",
+          "start": 9.926,
+          "end": 10.848
+        },
+        {
+          "w": "seulement",
+          "start": 10.893,
+          "end": 11.531
+        },
+        {
+          "w": "des",
+          "start": 11.576,
+          "end": 11.789
+        },
+        {
+          "w": "features",
+          "start": 11.833,
+          "end": 12.401
+        },
+        {
+          "w": "et",
+          "start": 12.445,
+          "end": 12.587
+        },
+        {
+          "w": "des",
+          "start": 12.632,
+          "end": 12.845
+        },
+        {
+          "w": "clusters",
+          "start": 12.889,
+          "end": 13.457
+        },
+        {
+          "w": "découverts",
+          "start": 13.502,
+          "end": 14.211
+        },
+        {
+          "w": "sans",
+          "start": 14.256,
+          "end": 14.539
+        },
+        {
+          "w": "étiquettes",
+          "start": 14.584,
+          "end": 15.293
+        },
+        {
+          "w": "Renforcement",
+          "start": 15.338,
+          "end": 16.189
+        },
+        {
+          "w": "un",
+          "start": 16.234,
+          "end": 16.376
+        },
+        {
+          "w": "agent",
+          "start": 16.42,
+          "end": 16.775
+        },
+        {
+          "w": "et",
+          "start": 16.82,
+          "end": 16.961
+        },
+        {
+          "w": "un",
+          "start": 17.006,
+          "end": 17.148
+        },
+        {
+          "w": "environnement",
+          "start": 17.193,
+          "end": 18.115
+        },
+        {
+          "w": "qui",
+          "start": 18.159,
+          "end": 18.372
+        },
+        {
+          "w": "échangent",
+          "start": 18.417,
+          "end": 19.055
+        },
+        {
+          "w": "état",
+          "start": 19.1,
+          "end": 19.384
+        },
+        {
+          "w": "action",
+          "start": 19.428,
+          "end": 19.854
+        },
+        {
+          "w": "et",
+          "start": 19.898,
+          "end": 20.04
+        },
+        {
+          "w": "récompense",
+          "start": 20.085,
+          "end": 20.794
+        },
+        {
+          "w": "jusqu'à",
+          "start": 20.839,
+          "end": 21.335
+        },
+        {
+          "w": "la",
+          "start": 21.38,
+          "end": 21.522
+        },
+        {
+          "w": "bonne",
+          "start": 21.567,
+          "end": 21.921
+        },
+        {
+          "w": "stratégie",
+          "start": 21.966,
+          "end": 22.604
+        },
+        {
+          "w": "Trois",
+          "start": 22.649,
+          "end": 23.004
+        },
+        {
+          "w": "approches",
+          "start": 23.048,
+          "end": 23.687
+        },
+        {
+          "w": "trois",
+          "start": 23.731,
+          "end": 24.086
+        },
+        {
+          "w": "types",
+          "start": 24.131,
+          "end": 24.485
+        },
+        {
+          "w": "de",
+          "start": 24.53,
+          "end": 24.672
+        },
+        {
+          "w": "données",
+          "start": 24.716,
+          "end": 25.213
+        },
+        {
+          "w": "trois",
+          "start": 25.258,
+          "end": 25.612
+        },
+        {
+          "w": "usages",
+          "start": 25.657,
+          "end": 26.083
+        },
+        {
+          "w": "un",
+          "start": 26.127,
+          "end": 26.269
+        },
+        {
+          "w": "même",
+          "start": 26.314,
+          "end": 26.597
+        },
+        {
+          "w": "cœur",
+          "start": 26.642,
+          "end": 26.926
+        },
+        {
+          "w": "tirer",
+          "start": 26.97,
+          "end": 27.325
+        },
+        {
+          "w": "des",
+          "start": 27.37,
+          "end": 27.583
+        },
+        {
+          "w": "régularités",
+          "start": 27.627,
+          "end": 28.407
+        },
+        {
+          "w": "des",
+          "start": 28.452,
+          "end": 28.665
+        },
+        {
+          "w": "données",
+          "start": 28.71,
+          "end": 29.206
+        },
+        {
+          "w": "pour",
+          "start": 29.251,
+          "end": 29.534
+        },
+        {
+          "w": "généraliser",
+          "start": 29.579,
+          "end": 30.359
+        },
+        {
+          "w": "La",
+          "start": 30.404,
+          "end": 30.546
+        },
+        {
+          "w": "suite",
+          "start": 30.591,
+          "end": 30.945
+        },
+        {
+          "w": "aborde",
+          "start": 30.99,
+          "end": 31.415
+        },
+        {
+          "w": "les",
+          "start": 31.46,
+          "end": 31.673
+        },
+        {
+          "w": "algorithmes",
+          "start": 31.717,
+          "end": 32.498
+        },
+        {
+          "w": "concrets",
+          "start": 32.542,
+          "end": 33.11
+        },
+        {
+          "w": "régression",
+          "start": 33.155,
+          "end": 33.864
+        },
+        {
+          "w": "classification",
+          "start": 33.909,
+          "end": 34.902
+        },
+        {
+          "w": "clustering",
+          "start": 34.946,
+          "end": 35.656
+        },
+        {
+          "w": "et",
+          "start": 35.7,
+          "end": 35.842
+        },
+        {
+          "w": "réseaux",
+          "start": 35.887,
+          "end": 36.383
+        },
+        {
+          "w": "de",
+          "start": 36.428,
+          "end": 36.57
+        },
+        {
+          "w": "neurones",
+          "start": 36.614,
+          "end": 37.182
+        },
+        {
+          "w": "profonds",
+          "start": 37.227,
+          "end": 37.794
+        }
+      ],
+      "wordsCount": 84
+    },
+    {
+      "sceneId": "S13",
+      "type": "outro",
+      "text": "C'est la fin de ce premier module. Abonne-toi à EDUAI Learning et partage la vidéo avec ta section. La suite aborde les algorithmes concrets : régression, classification, clustering, réseaux de neurones. Garde une question en tête : face à un nouvel exemple, de quel côté de la frontière le modèle va-t-il le placer ?",
+      "textFile": "voice/S13.txt",
+      "audioFile": "voice/S13.mp3",
+      "textHash": "a4b9ab286cd2",
+      "durationSeconds": 21.84,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "C'est",
+          "start": 0.75,
+          "end": 1.108
+        },
+        {
+          "w": "la",
+          "start": 1.148,
+          "end": 1.291
+        },
+        {
+          "w": "fin",
+          "start": 1.332,
+          "end": 1.546
+        },
+        {
+          "w": "de",
+          "start": 1.587,
+          "end": 1.73
+        },
+        {
+          "w": "ce",
+          "start": 1.771,
+          "end": 1.914
+        },
+        {
+          "w": "premier",
+          "start": 1.955,
+          "end": 2.455
+        },
+        {
+          "w": "module",
+          "start": 2.496,
+          "end": 2.925
+        },
+        {
+          "w": "Abonne-toi",
+          "start": 2.965,
+          "end": 3.681
+        },
+        {
+          "w": "à",
+          "start": 3.721,
+          "end": 3.864
+        },
+        {
+          "w": "EDUAI",
+          "start": 3.905,
+          "end": 4.262
+        },
+        {
+          "w": "Learning",
+          "start": 4.303,
+          "end": 4.875
+        },
+        {
+          "w": "et",
+          "start": 4.916,
+          "end": 5.059
+        },
+        {
+          "w": "partage",
+          "start": 5.1,
+          "end": 5.6
+        },
+        {
+          "w": "la",
+          "start": 5.641,
+          "end": 5.784
+        },
+        {
+          "w": "vidéo",
+          "start": 5.825,
+          "end": 6.182
+        },
+        {
+          "w": "avec",
+          "start": 6.223,
+          "end": 6.509
+        },
+        {
+          "w": "ta",
+          "start": 6.549,
+          "end": 6.692
+        },
+        {
+          "w": "section",
+          "start": 6.733,
+          "end": 7.234
+        },
+        {
+          "w": "La",
+          "start": 7.274,
+          "end": 7.417
+        },
+        {
+          "w": "suite",
+          "start": 7.458,
+          "end": 7.816
+        },
+        {
+          "w": "aborde",
+          "start": 7.856,
+          "end": 8.285
+        },
+        {
+          "w": "les",
+          "start": 8.326,
+          "end": 8.541
+        },
+        {
+          "w": "algorithmes",
+          "start": 8.581,
+          "end": 9.368
+        },
+        {
+          "w": "concrets",
+          "start": 9.408,
+          "end": 9.981
+        },
+        {
+          "w": "régression",
+          "start": 10.021,
+          "end": 10.736
+        },
+        {
+          "w": "classification",
+          "start": 10.777,
+          "end": 11.778
+        },
+        {
+          "w": "clustering",
+          "start": 11.819,
+          "end": 12.534
+        },
+        {
+          "w": "réseaux",
+          "start": 12.575,
+          "end": 13.075
+        },
+        {
+          "w": "de",
+          "start": 13.116,
+          "end": 13.259
+        },
+        {
+          "w": "neurones",
+          "start": 13.299,
+          "end": 13.872
+        },
+        {
+          "w": "Garde",
+          "start": 13.912,
+          "end": 14.27
+        },
+        {
+          "w": "une",
+          "start": 14.31,
+          "end": 14.525
+        },
+        {
+          "w": "question",
+          "start": 14.566,
+          "end": 15.138
+        },
+        {
+          "w": "en",
+          "start": 15.178,
+          "end": 15.321
+        },
+        {
+          "w": "tête",
+          "start": 15.362,
+          "end": 15.648
+        },
+        {
+          "w": "face",
+          "start": 15.689,
+          "end": 15.975
+        },
+        {
+          "w": "à",
+          "start": 16.015,
+          "end": 16.159
+        },
+        {
+          "w": "un",
+          "start": 16.199,
+          "end": 16.342
+        },
+        {
+          "w": "nouvel",
+          "start": 16.383,
+          "end": 16.812
+        },
+        {
+          "w": "exemple",
+          "start": 16.853,
+          "end": 17.353
+        },
+        {
+          "w": "de",
+          "start": 17.394,
+          "end": 17.537
+        },
+        {
+          "w": "quel",
+          "start": 17.578,
+          "end": 17.864
+        },
+        {
+          "w": "côté",
+          "start": 17.904,
+          "end": 18.19
+        },
+        {
+          "w": "de",
+          "start": 18.231,
+          "end": 18.374
+        },
+        {
+          "w": "la",
+          "start": 18.415,
+          "end": 18.558
+        },
+        {
+          "w": "frontière",
+          "start": 18.598,
+          "end": 19.242
+        },
+        {
+          "w": "le",
+          "start": 19.283,
+          "end": 19.426
+        },
+        {
+          "w": "modèle",
+          "start": 19.466,
+          "end": 19.895
+        },
+        {
+          "w": "va-t-il",
+          "start": 19.936,
+          "end": 20.437
+        },
+        {
+          "w": "le",
+          "start": 20.477,
+          "end": 20.62
+        },
+        {
+          "w": "placer",
+          "start": 20.661,
+          "end": 21.09
+        }
+      ],
+      "wordsCount": 51
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 13,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

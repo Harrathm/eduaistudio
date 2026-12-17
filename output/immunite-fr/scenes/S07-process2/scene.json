@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S07",
+  "lessonSlug": "immunite-fr",
+  "engine": "manim",
+  "title": "طور الإدراك والانتقاء الاستنساخي",
+  "durationSeconds": 31.0,
+  "durationFrames": 930,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S07-process2/scene.py S07ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S07-process2/scene.py S07ProcessScene",
+  "output": "render/scenes/S07.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "آلية إدراك متسلسلة (بلع، عرض، تعرف مزدوج، انتقاء استنساخي) بدقة علمية → Manim حصراً؛ F06 (ملايين الاستنساخات)",
+  "engineSpecific": {
+    "sceneClass": "S07ProcessScene"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "المستضد والجسم المضاد",
+  "durationSeconds": 26.0,
+  "durationFrames": 780,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S04_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S04-diagram ../../output/immunite-soi-non-soi/scenes/S04-diagram/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S04-diagram ../../output/immunite-soi-non-soi/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [
+    "atom"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "DiagramLabel",
+    "KineticText",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "مخطط جزيئي بتسميات موصولة → Remotion؛ الترميز المزدوج يسهّل حفظ المصطلحات. KineticText يعمل بتوقيتات تقديرية حتى توليد voice/voice.json (Unit 3). معرّف التركيبة = immunite-S04-diagram.",
+  "engineSpecific": {
+    "compositionId": "immunite-S04-diagram"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S07",
+  "lessonSlug": "la-mitose",
+  "engine": "manim",
+  "title": "Anaphase et télophase",
+  "durationSeconds": 44.5,
+  "durationFrames": 1335,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/la-mitose/render/media output/la-mitose/scenes/S07-process2/scene.py S07ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/la-mitose/render/media output/la-mitose/scenes/S07-process2/scene.py S07ProcessScene",
+  "output": "render/scenes/S07.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py"
+  ],
+  "status": "draft",
+  "notes": "Mouvement directionnel précis des chromatides : la cinétique exacte relève de Manim.",
+  "engineSpecific": {
+    "sceneClass": "S07ProcessScene"
+  }
+}

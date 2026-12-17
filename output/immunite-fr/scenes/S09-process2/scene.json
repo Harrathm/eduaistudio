@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "immunite-fr",
+  "engine": "manim",
+  "title": "Induction : présentation et coopération",
+  "durationSeconds": 26.5,
+  "durationFrames": 795,
+  "entryFile": "scene.py",
+  "previewCommand": "engines/manim/.venv/Scripts/manim.exe -ql --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S09-process2/scene.py S09ProcessScene",
+  "renderCommand": "engines/manim/.venv/Scripts/manim.exe -qh --format=mp4 --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S09-process2/scene.py S09ProcessScene",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [
+    "cell",
+    "activity"
+  ],
+  "componentsUsed": [],
+  "status": "previewed",
+  "notes": "Mécanisme séquentiel précis (présentation, double signal, interleukines) : Manim est le moteur adapté à la précision scientifique.",
+  "engineSpecific": {
+    "sceneClass": "S09ProcessScene"
+  }
+}

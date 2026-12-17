@@ -1,0 +1,30 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "reflexe-myotatique",
+  "engine": "remotion",
+  "title": "سؤال تقييمي",
+  "durationSeconds": 25.5,
+  "durationFrames": 765,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/reflexe-myotatique/S10_quiz.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S10_quiz ../../output/reflexe-myotatique/render/scenes/S10.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S10_quiz ../../output/reflexe-myotatique/render/scenes/S10.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [
+    "check-circle",
+    "zap"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "QuizCard",
+    "CalloutBadge",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "سؤال Vrai/Faux حول الخطأ الشائع (المنعكس يصعد إلى الدماغ) مع كشف عند الإطار 360 وتعليل قصير؛ QuizCard بخصائص dir/letters/badge اللاتينية.",
+  "engineSpecific": {
+    "compositionId": "S10_quiz"
+  }
+}

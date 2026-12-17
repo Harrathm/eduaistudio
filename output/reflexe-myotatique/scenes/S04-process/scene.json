@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "reflexe-myotatique",
+  "engine": "remotion",
+  "title": "التحويل في المغزل العصبي العضلي",
+  "durationSeconds": 42.5,
+  "durationFrames": 1275,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/reflexe-myotatique/S04_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04_process ../../output/reflexe-myotatique/render/scenes/S04.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04_process ../../output/reflexe-myotatique/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [
+    "spindle"
+  ],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SmartArrow",
+    "CounterStat"
+  ],
+  "status": "draft",
+  "notes": "تسلسل التحويل الميكانيكي-الكهربائي يناسب المخطط التتابعي في Remotion",
+  "engineSpecific": {
+    "compositionId": "S04_process"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/mastering.schema.json",
+  "lessonSlug": "evolution-biologique",
+  "profile": "burned-ar",
+  "profileDescription": "نسخة بترجمة محروقة للفيسبوك (تشغيل صامت في التايم لاين) — بلغة الدرس أياً كانت (الاسم تاريخي من v2؛ v2.4: ar أو fr أو en تلقائياً)",
+  "audioMaster": "master\\audio-master.wav",
+  "loudnessTargetLufs": -16,
+  "outputs": [
+    {
+      "file": "master\\evolution-biologique_facebook-burned.mp4",
+      "resolution": "1280x720",
+      "crf": 20
+    }
+  ],
+  "subtitles": {
+    "mode": "burn-ass",
+    "burn": true,
+    "style": "rtl-bottom-cairo"
+  },
+  "brandMusic": {
+    "intro": "assets/music/brand-intro-sting.mp3",
+    "outro": "assets/music/brand-outro-sting.mp3"
+  },
+  "durationSeconds": 109.0,
+  "status": "mastered"
+}

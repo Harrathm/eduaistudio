@@ -1,0 +1,727 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "structure-cellule-fr-1min",
+  "language": "fr-FR",
+  "languageKey": "fr",
+  "provider": "edge-tts",
+  "voiceId": "fr-FR-HenriNeural",
+  "rate": "+30%",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "La plupart des cellules échappent à l’œil nu. Au microscope, elles révèlent une organisation étonnante et précise. Quelles structures allons-nous découvrir ? Découvrons les trois éléments principaux.",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "durationSeconds": 9.77,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "La",
+          "start": 0.75,
+          "end": 0.838
+        },
+        {
+          "w": "plupart",
+          "start": 0.871,
+          "end": 1.179
+        },
+        {
+          "w": "des",
+          "start": 1.212,
+          "end": 1.345
+        },
+        {
+          "w": "cellules",
+          "start": 1.378,
+          "end": 1.73
+        },
+        {
+          "w": "échappent",
+          "start": 1.763,
+          "end": 2.159
+        },
+        {
+          "w": "à",
+          "start": 2.192,
+          "end": 2.28
+        },
+        {
+          "w": "l’œil",
+          "start": 2.313,
+          "end": 2.534
+        },
+        {
+          "w": "nu",
+          "start": 2.567,
+          "end": 2.655
+        },
+        {
+          "w": "Au",
+          "start": 2.688,
+          "end": 2.776
+        },
+        {
+          "w": "microscope",
+          "start": 2.809,
+          "end": 3.249
+        },
+        {
+          "w": "elles",
+          "start": 3.282,
+          "end": 3.502
+        },
+        {
+          "w": "révèlent",
+          "start": 3.535,
+          "end": 3.888
+        },
+        {
+          "w": "une",
+          "start": 3.921,
+          "end": 4.053
+        },
+        {
+          "w": "organisation",
+          "start": 4.086,
+          "end": 4.614
+        },
+        {
+          "w": "étonnante",
+          "start": 4.647,
+          "end": 5.044
+        },
+        {
+          "w": "et",
+          "start": 5.077,
+          "end": 5.165
+        },
+        {
+          "w": "précise",
+          "start": 5.198,
+          "end": 5.506
+        },
+        {
+          "w": "Quelles",
+          "start": 5.539,
+          "end": 5.847
+        },
+        {
+          "w": "structures",
+          "start": 5.88,
+          "end": 6.321
+        },
+        {
+          "w": "allons-nous",
+          "start": 6.354,
+          "end": 6.838
+        },
+        {
+          "w": "découvrir",
+          "start": 6.871,
+          "end": 7.268
+        },
+        {
+          "w": "Découvrons",
+          "start": 7.301,
+          "end": 7.741
+        },
+        {
+          "w": "les",
+          "start": 7.774,
+          "end": 7.906
+        },
+        {
+          "w": "trois",
+          "start": 7.939,
+          "end": 8.159
+        },
+        {
+          "w": "éléments",
+          "start": 8.192,
+          "end": 8.545
+        },
+        {
+          "w": "principaux",
+          "start": 8.578,
+          "end": 9.018
+        }
+      ],
+      "wordsCount": 26
+    },
+    {
+      "sceneId": "S02",
+      "type": "diagram",
+      "text": "Les cellules animales et végétales sont délimitées par une membrane plasmique. Leur cytoplasme contient des organites, et leur noyau porte l’information génétique. Ces trois éléments sont communs aux deux types de cellule.",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "durationSeconds": 10.15,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Les",
+          "start": 0.75,
+          "end": 0.875
+        },
+        {
+          "w": "cellules",
+          "start": 0.903,
+          "end": 1.236
+        },
+        {
+          "w": "animales",
+          "start": 1.264,
+          "end": 1.597
+        },
+        {
+          "w": "et",
+          "start": 1.625,
+          "end": 1.708
+        },
+        {
+          "w": "végétales",
+          "start": 1.736,
+          "end": 2.111
+        },
+        {
+          "w": "sont",
+          "start": 2.139,
+          "end": 2.305
+        },
+        {
+          "w": "délimitées",
+          "start": 2.333,
+          "end": 2.75
+        },
+        {
+          "w": "par",
+          "start": 2.778,
+          "end": 2.902
+        },
+        {
+          "w": "une",
+          "start": 2.93,
+          "end": 3.055
+        },
+        {
+          "w": "membrane",
+          "start": 3.083,
+          "end": 3.416
+        },
+        {
+          "w": "plasmique",
+          "start": 3.444,
+          "end": 3.819
+        },
+        {
+          "w": "Leur",
+          "start": 3.847,
+          "end": 4.013
+        },
+        {
+          "w": "cytoplasme",
+          "start": 4.041,
+          "end": 4.458
+        },
+        {
+          "w": "contient",
+          "start": 4.486,
+          "end": 4.819
+        },
+        {
+          "w": "des",
+          "start": 4.847,
+          "end": 4.972
+        },
+        {
+          "w": "organites",
+          "start": 5.0,
+          "end": 5.374
+        },
+        {
+          "w": "et",
+          "start": 5.402,
+          "end": 5.486
+        },
+        {
+          "w": "leur",
+          "start": 5.513,
+          "end": 5.68
+        },
+        {
+          "w": "noyau",
+          "start": 5.708,
+          "end": 5.916
+        },
+        {
+          "w": "porte",
+          "start": 5.944,
+          "end": 6.152
+        },
+        {
+          "w": "l’information",
+          "start": 6.18,
+          "end": 6.721
+        },
+        {
+          "w": "génétique",
+          "start": 6.749,
+          "end": 7.124
+        },
+        {
+          "w": "Ces",
+          "start": 7.152,
+          "end": 7.277
+        },
+        {
+          "w": "trois",
+          "start": 7.305,
+          "end": 7.513
+        },
+        {
+          "w": "éléments",
+          "start": 7.541,
+          "end": 7.874
+        },
+        {
+          "w": "sont",
+          "start": 7.902,
+          "end": 8.069
+        },
+        {
+          "w": "communs",
+          "start": 8.097,
+          "end": 8.388
+        },
+        {
+          "w": "aux",
+          "start": 8.416,
+          "end": 8.541
+        },
+        {
+          "w": "deux",
+          "start": 8.569,
+          "end": 8.735
+        },
+        {
+          "w": "types",
+          "start": 8.763,
+          "end": 8.971
+        },
+        {
+          "w": "de",
+          "start": 8.999,
+          "end": 9.083
+        },
+        {
+          "w": "cellule",
+          "start": 9.111,
+          "end": 9.402
+        }
+      ],
+      "wordsCount": 32
+    },
+    {
+      "sceneId": "S03",
+      "type": "comparison",
+      "text": "Cellule végétale : paroi, grande vacuole; les cellules chlorophylliennes ont des chloroplastes. Les cellules animales n’ont ni paroi ni chloroplastes.",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "durationSeconds": 7.44,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Cellule",
+          "start": 0.75,
+          "end": 1.047
+        },
+        {
+          "w": "végétale",
+          "start": 1.08,
+          "end": 1.419
+        },
+        {
+          "w": "paroi",
+          "start": 1.452,
+          "end": 1.665
+        },
+        {
+          "w": "grande",
+          "start": 1.698,
+          "end": 1.952
+        },
+        {
+          "w": "vacuole",
+          "start": 1.985,
+          "end": 2.282
+        },
+        {
+          "w": "les",
+          "start": 2.315,
+          "end": 2.442
+        },
+        {
+          "w": "cellules",
+          "start": 2.475,
+          "end": 2.815
+        },
+        {
+          "w": "chlorophylliennes",
+          "start": 2.848,
+          "end": 3.569
+        },
+        {
+          "w": "ont",
+          "start": 3.602,
+          "end": 3.729
+        },
+        {
+          "w": "des",
+          "start": 3.762,
+          "end": 3.89
+        },
+        {
+          "w": "chloroplastes",
+          "start": 3.923,
+          "end": 4.474
+        },
+        {
+          "w": "Les",
+          "start": 4.507,
+          "end": 4.635
+        },
+        {
+          "w": "cellules",
+          "start": 4.668,
+          "end": 5.007
+        },
+        {
+          "w": "animales",
+          "start": 5.04,
+          "end": 5.379
+        },
+        {
+          "w": "n’ont",
+          "start": 5.412,
+          "end": 5.625
+        },
+        {
+          "w": "ni",
+          "start": 5.658,
+          "end": 5.742
+        },
+        {
+          "w": "paroi",
+          "start": 5.775,
+          "end": 5.988
+        },
+        {
+          "w": "ni",
+          "start": 6.021,
+          "end": 6.105
+        },
+        {
+          "w": "chloroplastes",
+          "start": 6.138,
+          "end": 6.69
+        }
+      ],
+      "wordsCount": 19
+    },
+    {
+      "sceneId": "S04",
+      "type": "concept",
+      "text": "La plupart des cellules mesurent entre 10 et 100 micromètres. Elles restent invisibles sans microscope optique. Certains êtres vivants sont unicellulaires: leur organisme ne comprend qu’une cellule.",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "durationSeconds": 9.41,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "La",
+          "start": 0.75,
+          "end": 0.835
+        },
+        {
+          "w": "plupart",
+          "start": 0.865,
+          "end": 1.162
+        },
+        {
+          "w": "des",
+          "start": 1.192,
+          "end": 1.319
+        },
+        {
+          "w": "cellules",
+          "start": 1.35,
+          "end": 1.689
+        },
+        {
+          "w": "mesurent",
+          "start": 1.719,
+          "end": 2.058
+        },
+        {
+          "w": "entre",
+          "start": 2.088,
+          "end": 2.3
+        },
+        {
+          "w": "10",
+          "start": 2.331,
+          "end": 2.415
+        },
+        {
+          "w": "et",
+          "start": 2.446,
+          "end": 2.53
+        },
+        {
+          "w": "100",
+          "start": 2.561,
+          "end": 2.688
+        },
+        {
+          "w": "micromètres",
+          "start": 2.718,
+          "end": 3.184
+        },
+        {
+          "w": "Elles",
+          "start": 3.215,
+          "end": 3.427
+        },
+        {
+          "w": "restent",
+          "start": 3.457,
+          "end": 3.754
+        },
+        {
+          "w": "invisibles",
+          "start": 3.784,
+          "end": 4.208
+        },
+        {
+          "w": "sans",
+          "start": 4.238,
+          "end": 4.407
+        },
+        {
+          "w": "microscope",
+          "start": 4.438,
+          "end": 4.862
+        },
+        {
+          "w": "optique",
+          "start": 4.892,
+          "end": 5.188
+        },
+        {
+          "w": "Certains",
+          "start": 5.219,
+          "end": 5.558
+        },
+        {
+          "w": "êtres",
+          "start": 5.588,
+          "end": 5.8
+        },
+        {
+          "w": "vivants",
+          "start": 5.83,
+          "end": 6.127
+        },
+        {
+          "w": "sont",
+          "start": 6.157,
+          "end": 6.327
+        },
+        {
+          "w": "unicellulaires",
+          "start": 6.357,
+          "end": 6.95
+        },
+        {
+          "w": "leur",
+          "start": 6.981,
+          "end": 7.15
+        },
+        {
+          "w": "organisme",
+          "start": 7.181,
+          "end": 7.562
+        },
+        {
+          "w": "ne",
+          "start": 7.592,
+          "end": 7.677
+        },
+        {
+          "w": "comprend",
+          "start": 7.708,
+          "end": 8.046
+        },
+        {
+          "w": "qu’une",
+          "start": 8.077,
+          "end": 8.331
+        },
+        {
+          "w": "cellule",
+          "start": 8.361,
+          "end": 8.658
+        }
+      ],
+      "wordsCount": 27
+    },
+    {
+      "sceneId": "S05",
+      "type": "outro",
+      "text": "Retenons l’essentiel : membrane plasmique, cytoplasme et noyau composent les deux types de cellule. La paroi, la vacuole et les chloroplastes distinguent certaines cellules végétales. À bientôt !",
+      "textFile": "voice/S05.txt",
+      "audioFile": "voice/S05.mp3",
+      "durationSeconds": 9.72,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Retenons",
+          "start": 0.75,
+          "end": 1.113
+        },
+        {
+          "w": "l’essentiel",
+          "start": 1.146,
+          "end": 1.645
+        },
+        {
+          "w": "membrane",
+          "start": 1.678,
+          "end": 2.041
+        },
+        {
+          "w": "plasmique",
+          "start": 2.074,
+          "end": 2.483
+        },
+        {
+          "w": "cytoplasme",
+          "start": 2.515,
+          "end": 2.969
+        },
+        {
+          "w": "et",
+          "start": 3.002,
+          "end": 3.093
+        },
+        {
+          "w": "noyau",
+          "start": 3.126,
+          "end": 3.353
+        },
+        {
+          "w": "composent",
+          "start": 3.386,
+          "end": 3.794
+        },
+        {
+          "w": "les",
+          "start": 3.827,
+          "end": 3.963
+        },
+        {
+          "w": "deux",
+          "start": 3.996,
+          "end": 4.178
+        },
+        {
+          "w": "types",
+          "start": 4.21,
+          "end": 4.437
+        },
+        {
+          "w": "de",
+          "start": 4.47,
+          "end": 4.561
+        },
+        {
+          "w": "cellule",
+          "start": 4.594,
+          "end": 4.912
+        },
+        {
+          "w": "La",
+          "start": 4.945,
+          "end": 5.035
+        },
+        {
+          "w": "paroi",
+          "start": 5.068,
+          "end": 5.295
+        },
+        {
+          "w": "la",
+          "start": 5.328,
+          "end": 5.419
+        },
+        {
+          "w": "vacuole",
+          "start": 5.452,
+          "end": 5.769
+        },
+        {
+          "w": "et",
+          "start": 5.802,
+          "end": 5.893
+        },
+        {
+          "w": "les",
+          "start": 5.926,
+          "end": 6.062
+        },
+        {
+          "w": "chloroplastes",
+          "start": 6.095,
+          "end": 6.685
+        },
+        {
+          "w": "distinguent",
+          "start": 6.718,
+          "end": 7.217
+        },
+        {
+          "w": "certaines",
+          "start": 7.25,
+          "end": 7.658
+        },
+        {
+          "w": "cellules",
+          "start": 7.691,
+          "end": 8.054
+        },
+        {
+          "w": "végétales",
+          "start": 8.087,
+          "end": 8.496
+        },
+        {
+          "w": "À",
+          "start": 8.529,
+          "end": 8.619
+        },
+        {
+          "w": "bientôt",
+          "start": 8.652,
+          "end": 8.97
+        }
+      ],
+      "wordsCount": 26
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 5,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

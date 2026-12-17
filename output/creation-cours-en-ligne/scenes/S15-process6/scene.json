@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S15",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Évaluation formative pendant le cours",
+  "durationSeconds": 5.0,
+  "durationFrames": 150,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S15_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s15-process6 ../../output/creation-cours-en-ligne/scenes/S15-process6/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s15-process6 ../../output/creation-cours-en-ligne/render/scenes/S15.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S15.mp4",
+  "assetsUsed": [
+    "assets/icons/check-circle.svg"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "LowerThird",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Process évaluation formative : LowerThird côté gauche (LTR) titre + sous-titre, icône check-circle (check absente, écart), panneau opaque, fondu enchaîné 8 frames, sortie fondu. Surlignage « pendant » non porté par LowerThird.",
+  "inputHash": "b069927ae9d962b0",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s15-process6"
+  }
+}

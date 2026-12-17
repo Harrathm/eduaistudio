@@ -1,0 +1,33 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "la-mitose",
+  "engine": "remotion",
+  "title": "Carte mentale du résumé",
+  "durationSeconds": 37.0,
+  "durationFrames": 1110,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-mitose/S13_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S13-summary ../../output/la-mitose/render/scenes/S13.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S13-summary ../../output/la-mitose/render/scenes/S13.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [
+    "dna",
+    "cell",
+    "layers",
+    "target",
+    "clock",
+    "chromosome",
+    "sprout"
+  ],
+  "componentsUsed": [
+    "SummaryMap",
+    "AnimatedTitle",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "final",
+  "notes": "Carte à six branches ancre le lesson dans la mémoire visuelle et prépare les exercices du chapitre.",
+  "engineSpecific": {
+    "compositionId": "S13-summary"
+  }
+}

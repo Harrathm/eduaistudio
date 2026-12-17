@@ -1,0 +1,465 @@
+{
+  "name": "EDUAI Learning — Langage visuel du storyboard de marque (design v2 · affiches de référence · anti-slop v3.8)",
+  "version": "3.8.0",
+  "file": "config/storyboard.design.json",
+  "inspiredBy": "Deux affiches de référence de la chaîne EDUAI Learning (déc. 2026) : (1) l'affiche de chaîne SVT « Programme Officiel Tunisien » — triptyque biologie/géologie autour d'une colonne centrale, enseignante voilée et élève, tablette de bord notée, badge programme au fanion, rangée de puces, pastille CTA orange, bandeau de pied calligraphié ; (2) le storyboard de parcours utilisateur en 6 étapes numérotées « 01 — » — grille 2×3 de panneaux arrondis, maquettes UI (générateur de quiz, quiz mobile, carte de résultats au trophée, tableau de bord enseignant, carte d'abonnement), mascotte robot, flèches de flux. Leur langage visuel est adopté ; leurs teintes hors charte (teal, vert, or, rouge terracotta, sauge) sont traduites dans la charte 2026 — voir colorAdaptation. Aucune couleur des affiches n'entre dans le studio : seuls les motifs, cadrages et compositions deviennent des règles.",
+  "readers": [
+    "engines/scene-generator/generate.py — injecte la recette design de chaque plan dans preview.md et les stubs Remotion",
+    "templates/storyboard.preview.md — mise en page du document humain (bandeaux + grille 01—06)",
+    "config/eduai.theme.json:storyboardDesign — jetons de synthèse lus par les moteurs",
+    "config/video.properties.json:storyboardFormats.brand-standard.plans[].visual — les recettes y sont résumées"
+  ],
+  "principle": "« La structure des affiches, les couleurs de la charte. » Les affiches apportent : bibliothèque de motifs scientifiques tunisiens, personnages humains accessibles, maquettes UI crédibles, présentation numérotée des 6 plans. La charte 2026 garde : navy + gamme orange + crème, Cormorant Garamond/DM Sans (Cairo/Tajawal en arabe), le nœud orange = le déclic, ease-out-expo sans rebond. Chaque motif ci-dessous est exprimé exclusivement en jetons de la charte.",
+  "colorAdaptation": {
+    "rule": "Chaque teinte des affiches de référence reçoit un jeton de la charte 2026. Le fanion tunisien est le seul emblème autorisé hors palette (image officielle, jamais une couleur d'interface). Toute autre teinte hors charte reste interdite — la traduction est obligatoire, pas indicative.",
+    "mapping": [
+      {
+        "reference": "Teal / cyan des accents et soulignés (affiches)",
+        "chartToken": "brand.primary #FF6B2B",
+        "note": "l'accent unique fort — le déclic"
+      },
+      {
+        "reference": "Lueur teal-vert de l'ambiance gauche (affiche 1)",
+        "chartToken": "aucun — pas de traduction",
+        "note": "v3.8 anti-slop : les lueurs d'ambiance des affiches ne deviennent RIEN — fond Navy 100 à plat, la profondeur vient de la hiérarchie des surfaces navy et des filets, jamais d'un halo"
+      },
+      {
+        "reference": "Vert « succès » (coches, encadrés validés)",
+        "chartToken": "state.success #FF6B2B",
+        "note": "règle v3.2 : le succès est orange"
+      },
+      {
+        "reference": "Or des trophées et récompenses",
+        "chartToken": "brand.secondary #FF8C42 ou Orange 60 #FFB347 sur navy",
+        "note": "trophée et score en Orange 60 (9,8:1 sur navy)"
+      },
+      {
+        "reference": "Rouge terracotta (vêtements, bordures chaudes)",
+        "chartToken": "brand.primaryDeep #FF8C42 ou Navy 65 #2C4A6E",
+        "note": "le rouge n'existe pas dans la charte — l'orange chaud le remplace"
+      },
+      {
+        "reference": "Panneaux sauge / vert d'eau (alternance claire)",
+        "chartToken": "orange.o10 #FFF0E6",
+        "note": "l'alternance des panneaux clairs se fait Crème ↔ Orange 10"
+      },
+      {
+        "reference": "Fond crème chaud des pages",
+        "chartToken": "neutral.creme #FFF8F0 / creme2 #F5EDE4",
+        "note": "identique — déjà dans la charte"
+      },
+      {
+        "reference": "Navy ardoise des bandeaux et strokes",
+        "chartToken": "bg.deep #0D1B2A (fond) et bg.raised #2C4A6E (traits)",
+        "note": "les traits fins des panneaux sont Navy 65"
+      },
+      {
+        "reference": "Corps du robot mascotte (blanc cassé + teal)",
+        "chartToken": "text.primary #FFFFFF + accents brand.primaryDeep #FF8C42",
+        "note": "mascotte blanc + orange, antenne à pastille orange"
+      },
+      {
+        "reference": "Fanion tunisien (rouge au disque blanc)",
+        "chartToken": "emblème officiel uniquement (asset PNG, jamais reconstruit)",
+        "note": "≤ 2 % de la surface, jamais une couleur d'UI ni de décoration"
+      }
+    ]
+  },
+  "ambient": {
+    "background": "Navy 100 #0D1B2A à plat, toujours — jamais de page claire dans la vidéo, dégradé de fond uniquement via token SURFACES.gradientNavy (v3.9)",
+    "halos": "Halo radial marque ≤16 % uniquement via token SURFACES.haloBrand (v3.9) — l'ancienne règle des deux halos radiaux est retirée : le regard se guide par le point focal et les filets, pas par des lueurs",
+    "pattern": "deux trames de fond autorisées, jamais superposées au-delà de 15 % de la surface : (a) le circuit (identité primaire, angles à 90°) ; (b) la trame hexagonale moléculaire (affiche 1 — hexagones à 6-10 % d'opacité, filets blancs, pour les ouvertures et transitions de générique)"
+  },
+  "motifs": [
+    {
+      "id": "circuit",
+      "name": "Circuit et nœud orange",
+      "description": "Motif primaire de l'identité : tracé à angles droits, nœud Orange 100 Ø 8-18 px. Un nœud = une idée.",
+      "usage": [
+        "plan1",
+        "transitions",
+        "arrière-plans discrets"
+      ],
+      "tokens": {
+        "line": "blanc 30 %",
+        "node": "brand.primary #FF6B2B"
+      }
+    },
+    {
+      "id": "hexLattice",
+      "name": "Trame hexagonale moléculaire",
+      "description": "Réseau d'hexagones à filets fins évoquant les mailles moléculaires de l'affiche 1 (coins de l'affiche). Discret : ≤ 15 % de la surface, opacité 6-10 %, s'estompe dès que le contenu commence.",
+      "usage": [
+        "plan1",
+        "fond d'ouverture de chapitre"
+      ],
+      "tokens": {
+        "stroke": "blanc 8 %",
+        "fill": "aucune (contour seul)"
+      }
+    },
+    {
+      "id": "dnaHelix",
+      "name": "Double hélice d'ADN",
+      "description": "Deux rubans croisés en aplats crème et Orange 30, échelons reliés par des nœuds Orange 100 pleins — reprend l'ADN de l'affiche 1 en gamme charte. Rotation lente ≤ 110 % de zoom, jamais en élastique.",
+      "usage": [
+        "plan1 (option génétique)",
+        "plan3 domaine genetics",
+        "couvertures"
+      ],
+      "tokens": {
+        "strands": "crème #FFF8F0 / Orange 30 #FFCF8D (aplats pleins)",
+        "nodes": "Orange 100 #FF6B2B (disques pleins, sans lueur — v3.8)"
+      }
+    },
+    {
+      "id": "isometricCutaway",
+      "name": "Coupe géologique isométrique",
+      "description": "Bloc isométrique en coupe (affiche 1, cluster droite) : strates horizontales étagées, surface crème, profondeur orange ; la strate active porte un nœud Orange 100. Les étiquettes s'y attachent par leader lines.",
+      "usage": [
+        "plan3/plan4 domaine geology",
+        "coupes, érosion, strates, risques"
+      ],
+      "tokens": {
+        "surface": "Crème #FFF8F0",
+        "strates": "Orange 10 → Orange 60 selon profondeur",
+        "trait": "Navy 65 #2C4A6E",
+        "nœud": "Orange 100"
+      }
+    },
+    {
+      "id": "vignetteInset",
+      "name": "Médaillon d'écosystème",
+      "description": "Encart circulaire (affiche 1, oasis tunisienne) cadrant un écosystème réel : palmiers, eau, dunes — stylisés plats en jetons charte. Il ancre la science dans le territoire tunisien. Un seul médaillon par plan.",
+      "usage": [
+        "plan3 (contexte réel)",
+        "accroches terrain"
+      ],
+      "tokens": {
+        "dunes": "Orange 10 #FFF0E6",
+        "palmiers": "Orange 80 #FF8C42 sur Crème",
+        "eau": "Navy 65 #2C4A6E",
+        "cercle": "filet Orange 100 3 px + halo"
+      }
+    },
+    {
+      "id": "microscope",
+      "name": "Microscope et loupe",
+      "description": "Microscope stylisé (affiche 1) pour les observations : la loupe se pose sur le détail observé et révèle le grossissement (×400). Contours fins Navy 65, corps crème, plateforme orange.",
+      "usage": [
+        "plan3/plan4 (observation, documents)",
+        "activités expérimentales"
+      ],
+      "tokens": {
+        "corps": "Crème",
+        "platine": "Orange 80",
+        "trait": "Navy 65"
+      }
+    },
+    {
+      "id": "characters",
+      "name": "Duo enseignante-élève",
+      "description": "Personnages de l'affiche 1 : enseignante voilée (voile Orange 100, lunettes, blazer navy, tablette en main) et élève (t-shirt Navy 65, cahier). Style vecteur plat aux formes arrondies, traits fins, 3/4 maximum de réalisme — jamais photo-réaliste. Ils humanisent l'accroche et la conclusion.",
+      "usage": [
+        "plan2 (problématique vécue)",
+        "plan6 (CTA)"
+      ],
+      "tokens": {
+        "voile": "Orange 100 #FF6B2B",
+        "blazer": "Navy 85 #1A2E4A",
+        "peau": "Orange 10 #FFF0E6",
+        "t-shirt": "Navy 65 #2C4A6E",
+        "trait": "Navy 100, 2 px"
+      }
+    },
+    {
+      "id": "mascot",
+      "name": "Robot tuteur IA",
+      "description": "Mascotte de l'affiche 2 : petit robot blanc à antenne, visage circulaire amical, une seule main levée. Il commente, encourage, corrige — jamais plus de 15 % de l'écran. Corps blanc, antenne et joues Orange 80.",
+      "usage": [
+        "plan2 (bulle de question)",
+        "plan5 (encouragement)",
+        "exercices accompagnants"
+      ],
+      "tokens": {
+        "corps": "#FFFFFF",
+        "antenne": "Orange 80 #FF8C42",
+        "trait": "Navy 100"
+      }
+    },
+    {
+      "id": "tabletDashboard",
+      "name": "Tablette de bord notée",
+      "description": "Tablette (affiche 1) affichant un tableau de bord : cartes de statistiques, mini-graphiques (barres orange/crème), et une note du type 16/20 en Orange 60 sur navy. Crédibilise la promesse « quiz IA corrigés ».",
+      "usage": [
+        "plan6 (preuve de valeur)",
+        "supports marketing"
+      ],
+      "tokens": {
+        "cadre": "Navy 85 + filet Navy 65",
+        "écran": "Navy 100",
+        "note": "Orange 60 #FFB347",
+        "barres": "Orange 100 / Crème"
+      }
+    },
+    {
+      "id": "quizChips",
+      "name": "Puces de quiz A/B/C/D",
+      "description": "Rangée d'options arrondies (affiche 2) : A B C D en pastilles, l'option sélectionnée pleine Orange 100 à texte Navy 100, les autres Navy 85 à texte crème. Réservées à l'exercice accompagnant — pas dans la vidéo brand-standard (quizScenes désactivés).",
+      "usage": [
+        "exercice accompagnant",
+        "supports social"
+      ],
+      "tokens": {
+        "selected": "fond Orange 100, texte Navy 100",
+        "idle": "fond Navy 85, texte Crème"
+      }
+    },
+    {
+      "id": "scoreCard",
+      "name": "Carte de résultats",
+      "description": "Carte blanche à coins arrondis (affiche 2, étape 4) : trophée Orange 60, score en très grand, feedback personnalisé, recommandations pédagogiques à l'icône ampoule. Sert de gabarit à la synthèse du plan 5.",
+      "usage": [
+        "plan5 (gabarit récapitulatif)",
+        "exercice accompagnant"
+      ],
+      "tokens": {
+        "carte": "#FFFFFF à texte Navy 100",
+        "trophée": "Orange 60 #FFB347",
+        "puces": "Orange 100 à texte Navy 100"
+      }
+    },
+    {
+      "id": "chatBubbles",
+      "name": "Bulles de dialogue IA",
+      "description": "Deux bulles arrondies (affiche 1) : celle de l'élève (Navy 85, texte crème, coins côté élève) et celle du tuteur IA (bordure Orange 100 2 px, fond navy, texte blanc). Une question + une réponse par apparition.",
+      "usage": [
+        "plan2 (mise en situation)",
+        "plan6 (disponibilité 24/7)"
+      ],
+      "tokens": {
+        "élève": "Navy 85 / Crème",
+        "IA": "Navy 100 + bord Orange 100 / Blanc"
+      }
+    },
+    {
+      "id": "leaderLine",
+      "name": "Étiquettes à filet",
+      "description": "Annotations des schémas (affiche 1, roches « George ») : filet fin blanc 30 % à un coude à 90° maximum, point d'ancrage = pastille Orange 100 Ø 6 px, étiquette DM Sans 30 px crème. Le vocabulaire scientifique s'étiquette toujours ainsi.",
+      "usage": [
+        "plan3/plan4 (schémas annotés)"
+      ],
+      "tokens": {
+        "filet": "blanc 30 %",
+        "ancre": "Orange 100",
+        "texte": "Crème"
+      }
+    },
+    {
+      "id": "flowArrow",
+      "name": "Flèches de flux",
+      "description": "Flèches courbes (affiche 1) reliant les étapes d'un mécanisme : trait 3 px Orange 100, pointe pleine, elles se tracent au rythme de la voix (400 ms). Dans les documents, elles deviennent des flèches droites Navy dans les gouttières.",
+      "usage": [
+        "plan4 (cause→effet)",
+        "documents storyboard (entre panneaux)"
+      ],
+      "tokens": {
+        "vidéo": "Orange 100, tracée ease-out-expo",
+        "document": "Navy 100, 2,5 px"
+      }
+    },
+    {
+      "id": "badgePanel",
+      "name": "Badge « Programme Officiel »",
+      "description": "Encadré d'autorité (affiche 1) : panneau Navy 85 à filet Orange 30, texte blanc « PROGRAMME OFFICIEL TUNISIEN », fanion tunisien officiel en pastille à gauche. Garantit l'ancrage curriculum dans les 5 premières secondes du contenu.",
+      "usage": [
+        "plan2 (crédibilité)",
+        "couvertures"
+      ],
+      "tokens": {
+        "panneau": "Navy 85 + filet Orange 30",
+        "fanion": "emblème officiel ≤ 2 % de l'écran"
+      }
+    },
+    {
+      "id": "chipRow",
+      "name": "Rangée de puces",
+      "description": "4 pastilles maximum en une ligne (affiche 1 : Cours · Résumés · Quiz · Tuteur IA) : fond Navy 85, texte crème DM Sans 26 px, icône linéaire Orange 60 devant chaque libellé. La ligne s'affiche en stagger 6 images.",
+      "usage": [
+        "plan2 (annonce du contenu)",
+        "plan6 (rappel des formats)"
+      ],
+      "tokens": {
+        "puce": "Navy 85 / Crème",
+        "icône": "Orange 60"
+      }
+    },
+    {
+      "id": "ctaPill",
+      "name": "Pastille CTA",
+      "description": "Bouton d'action (affiches 1 et 2) : pastille pleine Orange 100, texte Navy 100 DM Sans 800, éventuelle icône cloche. Une seule par vidéo — au plan 6. Aucun contour, aucune ombre portée.",
+      "usage": [
+        "plan6"
+      ],
+      "tokens": {
+        "fond": "Orange 100 #FF6B2B",
+        "texte": "Navy 100 #0D1B2A"
+      }
+    },
+    {
+      "id": "footerBand",
+      "name": "Bandeau de pied calligraphié",
+      "description": "Bandeau plein écran Navy 100 (affiche 1) : logo blanc mini à gauche, calligraphie arabe علوم الحياة والأرض au centre (Cairo), icônes de plateforme (YouTube, mobile, PDF) en traits fins crème à droite, URL eduai.learning. Hauteur ≤ 12 % de l'écran.",
+      "usage": [
+        "plan6 (écran de fin)"
+      ],
+      "tokens": {
+        "bande": "Navy 100",
+        "calligraphie": "Crème",
+        "icônes": "traits Crème 2 px"
+      }
+    }
+  ],
+  "framing": {
+    "panel": "Panneau arrondi (affiche 2) : rayon 10-16 px, fond Navy 85 sur fond vidéo navy, filet Navy 65 1,5-2 px ; sur document clair : alternance Crème ↔ Orange 10. Le contenu respire à 24 px du bord.",
+    "vignette": "Médaillon circulaire : clip circulaire + filet Orange 100 3 px — sans halo derrière (v3.8 ; halo tokenisé v3.9 ailleurs).",
+    "card": "Carte claire sur navy (maquettes UI, résultats) : fond blanc, texte Navy 100, rayon 16 px — seule surface claire autorisée dans la vidéo.",
+    "chip": "Pastille pill 999 px, hauteur 48-64 px vidéo.",
+    "lowerThird": "Bandeau d'identification Navy 85 à filet Orange 100 3 px — entrée glissement 300 ms.",
+    "noShadow": "Plat, ombres douces et halo contrôlés uniquement via tokens SHADOWS/SURFACES (v3.9) ; la profondeur vient de la hiérarchie des surfaces navy (100 → 85 → 65) et des filets, jamais d'un drop-shadow ni d'une lueur."
+  },
+  "composition": {
+    "zones": "Trois zones maximum par écran (affiche 1) : cluster gauche (contexte/entrée), colonne centrale vertébrale (titre → question → puces — la hiérarchie s'y lit de haut en bas), cluster droite (preuve/schéma). En RTL l'ordre miroir s'inverse.",
+    "focal": "Un point focal unique et évident — le nœud, le chiffre ou la question ; tout le reste s'atténue (opacité, taille).",
+    "flow": "Le regard suit les flèches de flux gauche → centre → droite (LTR) ; chaque plan hérite de la position du plan précédent quand c'est possible (le fond ne change pas radicalement).",
+    "grid": "Dans les documents : grille 2×3 à gouttières régulières, panneaux strictement alignés (affiche 2) — jamais de tuiles décalées."
+  },
+  "illustrationStyle": {
+    "style": "Vecteur plat, ombrage doux en aplat (pas de dégradé hors tokens SURFACES), contours fins Navy 100 2 px, formes arrondies amicales — le sérieux par la géométrie, la chaleur par l'orange.",
+    "enseignante": "Voile Orange 100, lunettes, blazer Navy 85, tablette crème en main — posture accueillante 3/4.",
+    "eleve": "T-shirt Navy 65, pantalon crème, cahier ou téléphone — curieux, jamais passif.",
+    "mascotte": "Robot blanc à antenne orange, visage circulaire, une expression à la fois.",
+    "interdit": [
+      "photoréalisme",
+      "manga",
+      "contours épais > 3 px",
+      "ombres portées",
+      "personnages sans fonction pédagogique"
+    ]
+  },
+  "uiMockups": {
+    "quiz": "Écran blanc, en-tête navy, question DM Sans 600, options A/B/C/D en puces quizChips, barre de progression Orange 100 sur rail Crème.",
+    "result": "Carte scoreCard : trophée Orange 60, score 16/20 Orange 60, deux lignes de feedback, recommandations à l'ampoule.",
+    "dashboard": "Barre latérale navy, cartes de stats blanches, donut orange/crème, barres Orange 100/Crème, liste d'élèves à pastilles d'état (réussi = Orange 100, à revoir = Orange 60).",
+    "subscription": "Carte blanche, coche pleine Orange 100, libellé de plan, pastille de paiement.",
+    "note": "Ces maquettes n'apparaissent dans la vidéo brand-standard qu'aux plans 5-6 (preuve de valeur) — le quiz complet vit dans l'exercice accompagnant."
+  },
+  "plans6Recipes": {
+    "comment": "Recette design de chaque plan du format brand-standard — complémente les fenêtres/durées de config/video.properties.json:storyboardFormats.brand-standard.plans",
+    "plan1": {
+      "name": "Générique d'ouverture",
+      "motifs": [
+        "circuit",
+        "hexLattice",
+        "dnaHelix (option génétique)"
+      ],
+      "recette": "Navy 100 à plat + trame hexagonale 8 % qui s'estompe ; le circuit s'allume nœud par nœud vers le mortier ; EDUAI Learning posé sans halo ni pulsation (AI en Cormorant Garamond Italic Orange 100). ≤ 90 images, rien d'autre."
+    },
+    "plan2": {
+      "name": "Accroche & Problématique",
+      "motifs": [
+        "badgePanel",
+        "characters",
+        "chatBubbles",
+        "chipRow"
+      ],
+      "recette": "Colonne centrale : badge Programme Officiel (fanion) → question de l'élève en très grand blanc soulignée Orange 100 → chiffre clé Orange 60. Duo enseignante-élève en cluster latéral, bulle du tuteur IA en réponse. Rangée de puces annonçant le contenu, stagger 6 images."
+    },
+    "plan3": {
+      "name": "Chapitre 1 — Contexte & Vocabulaire",
+      "motifs": [
+        "vignetteInset",
+        "leaderLine",
+        "lowerThird",
+        "chipRow (vocabulaire)"
+      ],
+      "recette": "Lower third Navy 85 à filet orange, puis médaillon d'écosystème tunisien (oasis) ou document réel cadré ; le schéma principal s'annote par étiquettes à filet — chaque nouveau terme = une ancre Orange 100 + puce de vocabulaire. Le contexte s'ancre en Tunisie."
+    },
+    "plan4": {
+      "name": "Chapitre 2 — Mécanisme",
+      "motifs": [
+        "flowArrow",
+        "isometricCutaway (géologie)",
+        "microscope",
+        "dnaHelix (génétique)"
+      ],
+      "recette": "Le mécanisme se déroule en 3-5 étapes reliées par flèches courbes tracées à la voix ; chaque étape = un nœud Orange 100 numéroté ; la coupe isométrique ou la loupe révèle l'échelle du phénomène. Coupes toutes les 3-5 s, zoom ≤ 110 %. Le plan 3D (si présent) vit ici — un seul Blender max."
+    },
+    "plan5": {
+      "name": "Synthèse",
+      "motifs": [
+        "scoreCard (gabarit)"
+      ],
+      "recette": "Carte récapitulative claire sur navy : 2-3 points essentiels, chacun précédé d'une pastille Orange 100 à texte navy, chiffres clés en Orange 60. Apparition posée, une puce à la fois — le calme avant le CTA."
+    },
+    "plan6": {
+      "name": "Conclusion & CTA",
+      "motifs": [
+        "ctaPill",
+        "characters|mascot",
+        "tabletDashboard",
+        "footerBand"
+      ],
+      "recette": "Retour sobre : logo blanc complet + rappel chapitre/niveau ; la preuve de valeur (tablette notée ou mascotte) en appui discret ; l'unique pastille CTA Orange 100 « Abonne-toi » à texte navy ; bandeau de pied calligraphié علوم الحياة والأرض + icônes plateforme + URL. Fondu propre, arrêt net."
+    }
+  },
+  "documentLayout": {
+    "usage": "Tout document storyboard destiné à un humain (storyboard.preview.md, références, validations) suit la mise en page de l'affiche 2.",
+    "headerBand": "Bandeau navy pleine largeur (~10 % hauteur) : logo blanc mini + « STORYBOARD — {titre} » en blanc DM Sans 800 + sous-ligne « SVT · 4ème Sciences Exp · Tunisie » en Crème + fanion officiel à droite.",
+    "numbering": "Chaque plan s'annonce « 01 — », « 02 — » … en DM Sans 800 avant le titre du plan — le numéro est typographique, jamais dans une pastille (affiche 2).",
+    "grid": "6 plans en 2 rangées × 3 colonnes (écran/paysage) ou en pile verticale (Markdown) ; panneaux strictement alignés, gouttières régulières, flèches droites navy dans les gouttières pour le flux.",
+    "panelFill": "Alternance Crème ↔ Orange 10 pour les panneaux sur document clair ; strokes Navy 65 1,5-2 px ; coins 14-18 px.",
+    "footerBand": "Bandeau navy (~5 % hauteur) : « EDUAI Learning — Storyboard de marque · Charte 2026 · www.eduai.learning · Tunisie » centré blanc."
+  },
+  "usage": {
+    "priorite": "Quand une recette motif et une contrainte charte entrent en conflit, la charte gagne (couleurs, contraste, mouvement) — le motif s'adapte, jamais l'inverse.",
+    "unSeulAccent": "Un seul accent Orange 100 fort par écran — si le plan prévoit nœud + CTA + flèches, seul le point focal est Orange 100, le reste passe Orange 60/30.",
+    "fanion": "Le fanion tunisien : emblème officiel ≤ 2 % de l'écran, uniquement dans badgePanel/headerBand — jamais recoloré, jamais agrandi, jamais seul.",
+    "personnages": "Les personnages et la mascotte n'apparaissent qu'aux plans 2 et 6 (+ exercices) — la science occupe les plans 3-5.",
+    "verification": "scripts/brand_check.py garde les couleurs ; la présence de ce fichier et sa cohérence avec theme.storyboardDesign sont vérifiées à chaque génération."
+  },
+  "motionPrimitives": {
+    "version": "3.9",
+    "rule": "Chaque effet porte une information synchronisée à la voix off (onset = round((débutMot − 0,5) × fps), présence à mot+0,3 s, absence à mot−2 s). Aucun effet décoratif gratuit (anti-slop v3.8 : pas de halo/dégradé hors tokens SURFACES, pas de rebond ni boucle).",
+    "maxHoldSeconds": 2.5,
+    "holdRule": "Aucun maintien statique > 2,5 s sans mouvement secondaire (progression, révélation, micro-zoom ≤110 %).",
+    "primitives": {
+      "TracePath": "Trajet qui se dessine (Remotion) — voies, flux, frontières.",
+      "NodeFlow": "Stations numérotées activées aux mots (Remotion ; pattern S10 Manim généralisé).",
+      "ChapterRail": "Rail de chapitres persistant en tête des scènes de contenu.",
+      "KineticTitle": "Titre de section construit mot à mot + filet tracé.",
+      "ThresholdGauge": "Jauge de seuil/mesure animée (température, pH, volumes).",
+      "ComparisonSplit": "Comparaison binaire — props delayB + dir depuis v3.9.",
+      "ChipRow": "Pastilles recalées par délais absolus (prop delays depuis v3.9).",
+      "TransitionStack": "fade in/out + wipe/zoom/slide — out relatif à la fin de scène (correctif 15/12), compatible <Sequence> et plein écran.",
+      "MicroCamera": "Zoom lent ≤110 % ou push-in sur le mot-clé (Ken Burns).",
+      "InsetVignette": "Vignette d'appui pour les zooms (microscope, détail 3D) au lieu d'un changement de scène."
+    },
+    "perEngine": {
+      "remotion": "Primitives en librairie indexée (library.json, catégorie motion).",
+      "manim": "Stations numérotées + point qui trace sa trajectoire (template process), zones sûres communes avec Remotion.",
+      "blender": "Sujet ≥40 % du cadre, fond navy, dolly-in lent, stills de revue ≥960 px, étiquettes en surimpression Remotion (pas de texte 3D)."
+    },
+    "modernSurface": {
+      "version": "3.9 (amendement utilisateur du 15/12)",
+      "rule": "Autorisations CONTRÔLÉES uniquement via tokens du thème (SURFACES, SHADOWS, GLASS_CARD dans src/theme.ts) : fond navy dégradé, halo radial marque ≤16 %, cartes verre dépoli pour le contenu, ombres douces. Hors ces tokens, l'anti-slop v3.8 reste en vigueur (aplats, panneaux opaques, aucun effet gratuit).",
+      "tokens": [
+        "SURFACES.gradientNavy (fond : surface → deep → deepest)",
+        "SURFACES.haloBrand (halo radial orange ≤16 %)",
+        "GLASS_CARD (verre dépoli : fond alpha blanc 6 %, bord 14 %, blur 14px, ombre douce, reflet supérieur)",
+        "SHADOWS.softCard / SHADOWS.insetTop"
+      ],
+      "limits": "Le verre dépoli ne s'applique jamais aux fonds de scène ni aux blocs de texte longs ; le halo reste ≤16 % ; les ombres restent diffuses (blur ≥30px), jamais de glow."
+    }
+  }
+}

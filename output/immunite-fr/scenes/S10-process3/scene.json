@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "immunite-fr",
+  "engine": "manim",
+  "title": "Sélection et multiplication clonale",
+  "durationSeconds": 26.5,
+  "durationFrames": 795,
+  "entryFile": "scene.py",
+  "previewCommand": "engines/manim/.venv/Scripts/manim.exe -ql --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S10-process3/scene.py S10ProcessScene",
+  "renderCommand": "engines/manim/.venv/Scripts/manim.exe -qh --format=mp4 --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S10-process3/scene.py S10ProcessScene",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [
+    "cell",
+    "layers"
+  ],
+  "componentsUsed": [],
+  "status": "previewed",
+  "notes": "Le tri parmi des millions de clones est intrinsèquement séquentiel et quantitatif : Manim l'exprime mieux qu'une carte statique.",
+  "engineSpecific": {
+    "sceneClass": "S10ProcessScene"
+  }
+}

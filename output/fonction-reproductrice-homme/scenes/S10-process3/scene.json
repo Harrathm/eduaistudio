@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "fonction-reproductrice-homme",
+  "engine": "manim",
+  "title": "المحور الهرموني والرجع السلبي",
+  "durationSeconds": 45.0,
+  "durationFrames": 1350,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/fonction-reproductrice-homme/render/media output/fonction-reproductrice-homme/scenes/S10-process3/scene.py S10ProcessScene",
+  "renderCommand": "Manim render",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [
+    "hormone",
+    "brain",
+    "testis"
+  ],
+  "componentsUsed": [
+    "engines/manim/templates/diagram_scene.py",
+    "SceneShell"
+  ],
+  "status": "final",
+  "notes": "محور متعدد الأسهم والرجع الصاعد المتعرج — نمط Manim المخصص في مشهد واحد | Integrated into final video 238s | Rendered",
+  "engineSpecific": {
+    "sceneClass": "S10ProcessScene"
+  }
+}

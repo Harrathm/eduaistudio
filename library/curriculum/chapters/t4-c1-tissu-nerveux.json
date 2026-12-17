@@ -1,0 +1,331 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t4-c1-tissu-nerveux",
+  "lessonId": "SVT4SE-TISSU-NERVEUX",
+  "slug": "tissu-nerveux",
+  "theme": {
+    "id": "t4",
+    "title": {
+      "fr": "Neurophysiologie",
+      "ar": "الفيزيولوجيا العصبية"
+    }
+  },
+  "chapter": {
+    "number": 1,
+    "pages": {
+      "start": 162,
+      "end": 173
+    }
+  },
+  "title": {
+    "fr": "Le tissu nerveux",
+    "ar": "النسيج العصبي"
+  },
+  "durationTargetSec": 390,
+  "objectives": [
+    "Indiquer les éléments constitutifs du tissu nerveux",
+    "Décrire la structure de la cellule nerveuse",
+    "Préciser l'organisation du tissu nerveux"
+  ],
+  "questions": [
+    "من ماذا يتكون النسيج العصبي؟",
+    "كيف تبدو الخلية العصبية وما أقسامها؟",
+    "كيف ينتج كمون العمل وكيف ينتقل؟"
+  ],
+  "prerequisites": [
+    "الخلية وغشاؤها الهيولي",
+    "بنية الجهاز العصبي المركزي والمحيطي (من السنوات السابقة)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "العصبون",
+      "fr": "Neurone",
+      "definition": "الخلية العصبية: جسم خلوي بتغصنات يستقبل + محوار ينقل الرسالة + نهايات مشبكية"
+    },
+    {
+      "ar": "المشبك",
+      "fr": "Synapse",
+      "definition": "منطقة اتصال بين عصبون وآخر أو خلية قابلة للاستثارة: نهاية قبلية، شق، غشاء بعدي بمستقبلات"
+    },
+    {
+      "ar": "كمون الراحة",
+      "fr": "Potentiel de repos",
+      "definition": "الفرق الكهربائي عبر غشاء العصبون غير المثار: نحو −70 mV بفضل تدرّج أيوني تحافظ عليه مضخة Na⁺/K⁺"
+    },
+    {
+      "ar": "كمون العمل",
+      "fr": "Potentiel d'action",
+      "definition": "انعكاس مؤقت لاستقطاب الغشاء عند بلوغ العتبة: صعود بدخول Na⁺ (نحو +30 mV) ثم هبوط بخروج K⁺"
+    },
+    {
+      "ar": "العتبة",
+      "fr": "Seuil d'excitabilité",
+      "definition": "القيمة (نحو −50 mV) التي إذا بلغها كمون محلي انطلق كمون عمل كامل — قانون الكل أو لا شيء"
+    },
+    {
+      "ar": "غمد الميالين",
+      "fr": "Myéline",
+      "definition": "غلاف عازل بأحياز بينية عند العصبونات المُميلينة: يسرّع الانتقال بالمجان قافزاً"
+    },
+    {
+      "ar": "الناقل العصبي",
+      "fr": "Neurotransmetteur",
+      "definition": "جزيء يُحرَّر بالإفراز الخلوي في الشق المشبكي ويثبت على مستقبلاته فيغيّر نشاط الخلية البعدية"
+    },
+    {
+      "ar": "الدبق العصبي",
+      "fr": "Névroglie",
+      "definition": "خلايا داعمة للنسيج العصبي: تغذية وعزل ومحافظة على الوسط (خلايا شوان تفرز الميالين)"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "بنية العصبون",
+      "type": "structure",
+      "visualMetaphor": "عصبون ثلاثي الأبعاد: جسم بتغصنات شجرية، محوار مُميليني بأحياز، نهايات متفرعة",
+      "engineSuggestion": "blender",
+      "domain": "neuro",
+      "assets": [
+        "svt-nerveux-neurone"
+      ]
+    },
+    {
+      "name": "المشبك الكيميائي",
+      "type": "mechanism",
+      "visualMetaphor": "أربع حالات متعاقبة: حويصلات بعيدة ← اقتراب ← إفراغ في الشق ← تثبيت على مستقبلات متوهجة",
+      "engineSuggestion": "blender",
+      "domain": "neuro",
+      "assets": [
+        "svt-nerveux-synapse"
+      ]
+    },
+    {
+      "name": "كمون العمل",
+      "type": "data",
+      "visualMetaphor": "منحنى mV/ms بأربع مناطق ملونة: نزع استقطاب، إعادة، فرط استقطاب، عودة — بقيم الكتاب",
+      "engineSuggestion": "remotion",
+      "domain": "neuro",
+      "assets": [
+        "svt-nerveux-potentiel-action"
+      ]
+    },
+    {
+      "name": "قانون الكل أو لا شيء والتردد",
+      "type": "reasoning",
+      "visualMetaphor": "دون العتبة لا رسالة؛ فوقها كمون كامل — الشدة تُرمَّز بتردد الكمونات لا بسعتها",
+      "engineSuggestion": "remotion",
+      "domain": "neuro",
+      "assets": [
+        "svt-nerveux-potentiel-action"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "−70",
+      "unit": "mV",
+      "statementAr": "كمون الراحة عند العصبون نحو −70 mV",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "−50",
+      "unit": "mV",
+      "statementAr": "عتبة الانطلاق نحو −50 mV: دونها لا كمون عمل، وببلوغها كمون كامل",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "+30",
+      "unit": "mV",
+      "statementAr": "ذروة كمون العمل نحو +30 mV",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "تمنع الفترة اللاجمة (quelques ms) انطلاق كمون جديد فوراً — أصل الترميز الترددي",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": null,
+      "unit": null,
+      "statementAr": "ينقل المحوار المُميليني الرسالة قفزاً من حيّز لحيّز — أسرع بكثير من الانتشار المتصل",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "عناصر النسيج العصبي",
+      "summary": "العصبونات (استقبال وإنتاج ونقل) والخلايا الدبقية (دعم وعزل وتغذية) — النسيج المركزي والمحيطي",
+      "relatedConcepts": [
+        "بنية العصبون"
+      ]
+    },
+    {
+      "heading": "بنية العصبون",
+      "summary": "جسم خلوي + تغصنات + محوار بغمد مياليني ونهايات؛ نقاط الاصطناع العصبي-العصبي",
+      "relatedConcepts": [
+        "بنية العصبون"
+      ]
+    },
+    {
+      "heading": "كمون الراحة وكمون العمل",
+      "summary": "تدرّج أيوني محفوظ بمضخة Na⁺/K⁺؛ عند العتبة: دخول Na⁺ (صعود) ثم خروج K⁺ (هبوط) — قانون الكل أو لا شيء",
+      "relatedConcepts": [
+        "كمون العمل"
+      ]
+    },
+    {
+      "heading": "الانتقال المشبكي",
+      "summary": "وصول الكمون ← دخول Ca²⁺ ← إفراغ الحويصلات ← تثبيت الناقل على المستقبلات ← كمون بعدي",
+      "relatedConcepts": [
+        "المشبك الكيميائي"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: شبكة 86 مليار خلية",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "شبكة عصبية تتوهج نبضاتها كمدن ليلية — مقدمة النسيج العصبي",
+      "animationNotes": "جسيمات وامضة؛ CounterStat 86 مليار",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "بنية العصبون",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 60,
+      "visualDescription": "عصبون عملاق: تغصنات تستقبل، جسم خلوي، محوار بغمد مياليني بأحياز، نهايات مشبكية",
+      "animationNotes": "دوران بطيء؛ توهج كل قسم عند تسميته",
+      "assets": [
+        "svt-nerveux-neurone"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "كمون الراحة: بطارية الغشاء",
+      "type": "mechanism",
+      "engine": "remotion",
+      "durationSec": 40,
+      "visualDescription": "غشاء بمضخة Na⁺/K⁺ يبقي الداخل سالباً (−70 mV): تدرّج أيوني مرسوم",
+      "animationNotes": "مخطط أيونات بمضخة دوارة؛ فولتميتر يشير إلى −70",
+      "assets": []
+    },
+    {
+      "id": "S04",
+      "title": "كمون العمل: انفجار كهربائي",
+      "type": "data",
+      "engine": "remotion",
+      "durationSec": 75,
+      "visualDescription": "منحنى كمون العمل بأربع مراحل ملونة: نزع استقطاب بدخول Na⁺ ← إعادة بخروج K⁺ ← فرط ← عودة",
+      "animationNotes": "LineChart تدريجي مع قنوات تفتح وتغلق بمزامنة المنحنى",
+      "assets": [
+        "svt-nerveux-potentiel-action"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "قانون الكل أو لا شيء",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 40,
+      "visualDescription": "منبه دون العتبة: لا شيء؛ عند العتبة: كمون كامل؛ أقوى: نفس السعة بتردد أعلى",
+      "animationNotes": "ثلاث محفزات وشاشة رصد؛ الترميز الترددي",
+      "assets": [
+        "svt-nerveux-potentiel-action"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "المشبك: من كهرباء إلى كيمياء",
+      "type": "mechanism",
+      "engine": "blender",
+      "durationSec": 70,
+      "visualDescription": "نهاية قبلية: حويصلات تنجذب ← تفرغ في الشق ← جزيئات ناقلة تعبر ← مستقبلات تتوهج",
+      "animationNotes": "تبديل --stage في أربع لقطات؛ جزيئات NT كهرمانية",
+      "assets": [
+        "svt-nerveux-synapse"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "خلاصة الفصل",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "سلسلة: استقبال (تغصنات) ← إنتاج (جسم) ← نقل (محوار) ← مرور (مشبك)",
+      "animationNotes": "KineticText؛ شاشة ختام",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "يعود كمون الراحة أساساً إلى:",
+      "options": [
+        "خروج الكلور فجأة",
+        "تدرّج أيوني يحفظه مضخة Na⁺/K⁺",
+        "دخول الصوديوم",
+        "غياب الأيونات"
+      ],
+      "answer": 1,
+      "explanation": "المضخة تُبقي Na⁺ خارجياً وK⁺ داخلياً: داخل سالب نحو −70 mV."
+    },
+    {
+      "question": "مرحلة نزع الاستقطاب في كمون العمل سببها:",
+      "options": [
+        "خروج K⁺",
+        "دخول واسع وسريع لـ Na⁺",
+        "دخول Cl⁻",
+        "توقف المضخة"
+      ],
+      "answer": 1,
+      "explanation": "قنوات Na⁺ جهديّة تفتح فيدخل الصوديوم: داخل يصبح موجباً نحو +30 mV."
+    },
+    {
+      "question": "إذا وصل منبّه دون العتبة فإن العصبون:",
+      "options": [
+        "ينتج كموناً صغيراً متناسباً",
+        "لا ينتج كمون عمل",
+        "ينتج كمونين",
+        "يفقد كمون الراحة"
+      ],
+      "answer": 1,
+      "explanation": "قانون الكل أو لا شيء: دون −50 mV لا انطلاق؛ الشدة تُرمَّز بالتردد لا بالسعة."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-nerveux-neurone",
+      "svt-nerveux-synapse",
+      "svt-nerveux-potentiel-action"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن الإشارة العصبية 'تيار كهربائي سلكي'",
+      "correct": "بل كمونات غشائية ومواد كيميائية"
+    },
+    {
+      "wrong": "الظن أن الشدة تُرمَّز بسعة الكمون",
+      "correct": "بل بتردده"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

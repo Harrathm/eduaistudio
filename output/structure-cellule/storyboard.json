@@ -1,0 +1,125 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "lsn-structure-cellule-7b",
+  "slug": "structure-cellule",
+  "title": "بنية الخلية — الوحدة البنائية للكائنات الحية",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "totalDuration": 31.0,
+  "voiceoverLanguage": "ar",
+  "voiceoverWordsTotal": 50,
+  "chapters": [],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0.0,
+      "duration": 8.5,
+      "chapter": null,
+      "title": "افتتاحية — عالم خفي",
+      "visualDescription": "عنوان متحرك AnimatedTitle فوق خلفية قطرة ماء تنكشف تدريجياً إلى شبكة خلايا مجهرية تتنفس بنفسجي EDUAI؛ تكبير بطيئ من القطرة إلى الخلايا، وسهم ذكي يشير من القطرة نحو الخلية (تسلسل القراءة العربية يشير إلى اليسار)؛ عداد صغير أسفل العنوان يعرض «أقل من 100 µm»",
+      "animationNotes": "zoom-in من القطرة خلال أول 3 ثوان ثم ظهور العنوان بحركة pop؛ نبض خفيف للخلايا في الخلفية بإيقاع ثابت؛ إيقاع بصري يترك تنفساً نصف ثانية بعد السؤال قبل كشف العدد",
+      "onScreenText": {
+        "ar": "عالم خفي — أبعاده لا تتجاوز 100 µm",
+        "terms": ["Cellule", "Microscope"]
+      },
+      "voiceover": {
+        "ar": "ماذا تخفي قطرة الماء هذه؟ عالم من الخلايا (Cellule)، أبعادها لا تتجاوز 100 ميكرومتر",
+        "words": 14
+      },
+      "assets": [
+        { "type": "component", "ref": "AnimatedTitle" },
+        { "type": "component", "ref": "SmartArrow" },
+        { "type": "component", "ref": "CounterStat" }
+      ],
+      "transitions": { "in": "fade", "out": "slide" },
+      "factsUsed": ["F01"],
+      "reviewStatus": "approved",
+      "rationale": "Hook تشويقي بعنوان متحرك — Remotion الأسرع إنتاجاً؛ لا آلية علمية دقيقة تستدعي Manim ولا مجسم Blender في عرض قصير 30 ثانية"
+    },
+    {
+      "id": "S02",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 8.5,
+      "duration": 6.5,
+      "chapter": null,
+      "title": "المكونات المشتركة للخلية",
+      "visualDescription": "مخطط تشريحي للخلية الحيوانية وسط الشاشة: جسم بيضاوي بنفسجي، الغشاء البلازمي حدّ خارجي مضيء، السيتوبلازم تعبئة فاتحة، النواة قرص مركزي غامق؛ ثلاث تسميات DiagramLabel على الجانب الأيمن وأسهمها SmartArrow تشير نحو اليسار إلى العضية المقصودة، وتدخل تباعاً",
+      "animationNotes": "ظهور الخلية بتكبير خفيف ثم كل تسمية pop بعد 0.8 ثانية من سابقتها مع نبضة إضاءة على العضية المقابلة وقت دخول تسميتها؛ شريط التقدم أسفل الشاشة يتحرك ببطء",
+      "onScreenText": {
+        "ar": "غشاء بلازمي + سيتوبلازم + نواة — مشتركة في كل الخلايا",
+        "terms": ["Membrane plasmique", "Cytoplasme", "Noyau"]
+      },
+      "voiceover": {
+        "ar": "كل خلية تتركب من غشاء بلازمي وسيتوبلازم ونواة تدير نشاطها كله",
+        "words": 11
+      },
+      "assets": [
+        { "type": "component", "ref": "SceneShell" },
+        { "type": "component", "ref": "DiagramLabel" },
+        { "type": "component", "ref": "SmartArrow" },
+        { "type": "component", "ref": "Icon" }
+      ],
+      "transitions": { "in": "slide", "out": "fade" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "تخطيط تشريحي بتسميات وأسهم — مصفوفة المحركات توجّه Remotion مع SmartArrow وDiagramLabel الجاهزين في مكتبة v2"
+    },
+    {
+      "id": "S03",
+      "type": "comparison",
+      "engine": "remotion",
+      "start": 15.0,
+      "duration": 7.5,
+      "chapter": null,
+      "title": "نباتية مقابل حيوانية",
+      "visualDescription": "شاشة مقسومة عمودياً بمكوّن ComparisonSplit: يمين الشاشة (أول القراءة العربية) الخلية النباتية بجدار خلوي سميك وبلاستيدات خضراء وفجوة عصارية كبيرة، ويسارها الخلية الحيوانية سلسة بلا جدار؛ شارة CalloutBadge صغيرة فوق كل فرق مميز تدخل تباعاً، والفرق الأخضر ينبض عند ذكره",
+      "animationNotes": "قسمة الشاشة من المنتصف بحركة slide جانبية؛ النقاط المميزة الثلاث تظهر كل 0.6 ثانية؛ نبضة خضراء على البلاستيدات وقت ذكرها في التعليق؛ من دون أي حركة معقدة تبطئ التصدير",
+      "onScreenText": {
+        "ar": "النباتية وحدها: جدار خلوي، بلاستيدات خضراء، فجوة",
+        "terms": ["Paroi cellulaire", "Plastes chlorophylliens", "Vacuole"]
+      },
+      "voiceover": {
+        "ar": "الخلية النباتية وحدها تحمل جداراً خلويّاً وبلاستيدات خضراء وفجوة عصارية كبيرة",
+        "words": 11
+      },
+      "assets": [
+        { "type": "component", "ref": "ComparisonSplit" },
+        { "type": "component", "ref": "CalloutBadge" }
+      ],
+      "transitions": { "in": "fade", "out": "slide" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مقارنة بنيتين جنباً إلى جنب — ComparisonSplit جاهز في مكتبة U2 ويُستهلك كما هو وفق قاعدة أعد الاستخدام قبل الإنشاء"
+    },
+    {
+      "id": "S04",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 22.5,
+      "duration": 8.5,
+      "chapter": null,
+      "title": "الخاتمة — الخلية وحدة الحياة",
+      "visualDescription": "بطاقة ختامية EndCard: ثلاث أيقونات (خلية، ورقة نبات، فأر) تتجمع في دائرة واحدة ثم يظهر شعار EDUAI الحقيقي مع عبارة الاشتراك، وشريط سفلي LowerThird يذكر عنوان الدرس بلغة عربية RTL",
+      "animationNotes": "الأيقونات الثلاث تنجذب إلى المركز بتخامد elastic خلال ثانيتين ثم يظهر الشعار بحركة glow خفيفة؛ عبارة الاشتراك ثابتة في آخر ثانيتين بلا حركة",
+      "onScreenText": {
+        "ar": "الخلية وحدة بناء الكائنات الحية كلها",
+        "terms": ["Cellule"]
+      },
+      "voiceover": {
+        "ar": "تذكر: الخلية وحدة بناء الكائنات الحية كلها. اشترك في EDUAI Learning لمزيد من الدروس",
+        "words": 14
+      },
+      "assets": [
+        { "type": "component", "ref": "EndCard" },
+        { "type": "component", "ref": "LowerThird" }
+      ],
+      "transitions": { "in": "slide", "out": "none" },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خاتمة وCTA بمكوّن EndCard الرسمي للهوية؛ من دون مشهد Blender إطلاقاً — عرض قصير لا يبرر كلفة المعالجة ثلاثية الأبعاد"
+    }
+  ]
+}

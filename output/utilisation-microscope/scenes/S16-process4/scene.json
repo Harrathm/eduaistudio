@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S16",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "الخطوة 2: النزول بحذر",
+  "durationSeconds": 13.0,
+  "durationFrames": 390,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S16-process.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S16-process ../../output/utilisation-microscope/previews/utilisation-microscope-S16-process.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S16-process ../../output/utilisation-microscope/render/scenes/S16.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S16.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SmartArrow",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "خطأ شائع ثالث في lesson.json يُعالج بصرياً هنا قبل أن يعود في Quiz.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S16-process"
+  }
+}

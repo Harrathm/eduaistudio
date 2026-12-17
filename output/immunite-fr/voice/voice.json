@@ -1,0 +1,4967 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "immunite-fr",
+  "language": "fr-FR",
+  "languageKey": "fr",
+  "provider": "edge-tts",
+  "voiceId": "fr-FR-DeniseNeural",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "Chaque seconde, vos plasmocytes peuvent produire cinq mille anticorps. Une armée moléculaire sur mesure. Comment votre corps sait-il exactement qui détruire et qui épargner ?",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "durationSeconds": 11.86,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Chaque",
+          "start": 0.75,
+          "end": 1.133
+        },
+        {
+          "w": "seconde",
+          "start": 1.178,
+          "end": 1.625
+        },
+        {
+          "w": "vos",
+          "start": 1.67,
+          "end": 1.861
+        },
+        {
+          "w": "plasmocytes",
+          "start": 1.906,
+          "end": 2.609
+        },
+        {
+          "w": "peuvent",
+          "start": 2.654,
+          "end": 3.101
+        },
+        {
+          "w": "produire",
+          "start": 3.146,
+          "end": 3.656
+        },
+        {
+          "w": "cinq",
+          "start": 3.701,
+          "end": 3.957
+        },
+        {
+          "w": "mille",
+          "start": 4.002,
+          "end": 4.321
+        },
+        {
+          "w": "anticorps",
+          "start": 4.366,
+          "end": 4.941
+        },
+        {
+          "w": "Une",
+          "start": 4.986,
+          "end": 5.177
+        },
+        {
+          "w": "armée",
+          "start": 5.222,
+          "end": 5.541
+        },
+        {
+          "w": "moléculaire",
+          "start": 5.586,
+          "end": 6.289
+        },
+        {
+          "w": "sur",
+          "start": 6.334,
+          "end": 6.525
+        },
+        {
+          "w": "mesure",
+          "start": 6.57,
+          "end": 6.953
+        },
+        {
+          "w": "Comment",
+          "start": 6.998,
+          "end": 7.445
+        },
+        {
+          "w": "votre",
+          "start": 7.49,
+          "end": 7.809
+        },
+        {
+          "w": "corps",
+          "start": 7.854,
+          "end": 8.173
+        },
+        {
+          "w": "sait-il",
+          "start": 8.218,
+          "end": 8.665
+        },
+        {
+          "w": "exactement",
+          "start": 8.71,
+          "end": 9.349
+        },
+        {
+          "w": "qui",
+          "start": 9.394,
+          "end": 9.585
+        },
+        {
+          "w": "détruire",
+          "start": 9.63,
+          "end": 10.141
+        },
+        {
+          "w": "et",
+          "start": 10.186,
+          "end": 10.314
+        },
+        {
+          "w": "qui",
+          "start": 10.359,
+          "end": 10.55
+        },
+        {
+          "w": "épargner",
+          "start": 10.595,
+          "end": 11.106
+        }
+      ],
+      "wordsCount": 24
+    },
+    {
+      "sceneId": "S02",
+      "type": "objectives",
+      "text": "Au programme : identifier les marqueurs du soi, de l'ABO aux molécules HLA ; distinguer immunité humorale et immunité cellulaire ; dérouler la réponse immunitaire spécifique, étape par étape ; et enfin comprendre allergies et SIDA.",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "durationSeconds": 14.47,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Au",
+          "start": 0.75,
+          "end": 0.874
+        },
+        {
+          "w": "programme",
+          "start": 0.915,
+          "end": 1.471
+        },
+        {
+          "w": "identifier",
+          "start": 1.513,
+          "end": 2.131
+        },
+        {
+          "w": "les",
+          "start": 2.173,
+          "end": 2.358
+        },
+        {
+          "w": "marqueurs",
+          "start": 2.4,
+          "end": 2.956
+        },
+        {
+          "w": "du",
+          "start": 2.998,
+          "end": 3.121
+        },
+        {
+          "w": "soi",
+          "start": 3.163,
+          "end": 3.348
+        },
+        {
+          "w": "de",
+          "start": 3.39,
+          "end": 3.514
+        },
+        {
+          "w": "l'ABO",
+          "start": 3.556,
+          "end": 3.864
+        },
+        {
+          "w": "aux",
+          "start": 3.906,
+          "end": 4.092
+        },
+        {
+          "w": "molécules",
+          "start": 4.133,
+          "end": 4.689
+        },
+        {
+          "w": "HLA",
+          "start": 4.731,
+          "end": 4.917
+        },
+        {
+          "w": "distinguer",
+          "start": 4.958,
+          "end": 5.576
+        },
+        {
+          "w": "immunité",
+          "start": 5.618,
+          "end": 6.112
+        },
+        {
+          "w": "humorale",
+          "start": 6.154,
+          "end": 6.648
+        },
+        {
+          "w": "et",
+          "start": 6.69,
+          "end": 6.814
+        },
+        {
+          "w": "immunité",
+          "start": 6.855,
+          "end": 7.35
+        },
+        {
+          "w": "cellulaire",
+          "start": 7.391,
+          "end": 8.009
+        },
+        {
+          "w": "dérouler",
+          "start": 8.051,
+          "end": 8.545
+        },
+        {
+          "w": "la",
+          "start": 8.587,
+          "end": 8.711
+        },
+        {
+          "w": "réponse",
+          "start": 8.752,
+          "end": 9.185
+        },
+        {
+          "w": "immunitaire",
+          "start": 9.227,
+          "end": 9.906
+        },
+        {
+          "w": "spécifique",
+          "start": 9.948,
+          "end": 10.566
+        },
+        {
+          "w": "étape",
+          "start": 10.608,
+          "end": 10.916
+        },
+        {
+          "w": "par",
+          "start": 10.958,
+          "end": 11.144
+        },
+        {
+          "w": "étape",
+          "start": 11.185,
+          "end": 11.494
+        },
+        {
+          "w": "et",
+          "start": 11.536,
+          "end": 11.66
+        },
+        {
+          "w": "enfin",
+          "start": 11.701,
+          "end": 12.01
+        },
+        {
+          "w": "comprendre",
+          "start": 12.052,
+          "end": 12.67
+        },
+        {
+          "w": "allergies",
+          "start": 12.712,
+          "end": 13.268
+        },
+        {
+          "w": "et",
+          "start": 13.31,
+          "end": 13.433
+        },
+        {
+          "w": "SIDA",
+          "start": 13.475,
+          "end": 13.722
+        }
+      ],
+      "wordsCount": 32
+    },
+    {
+      "sceneId": "S03",
+      "type": "concept",
+      "text": "Commençons par un paradoxe médical : la peau greffée est acceptée sur une brûlure du même patient, mais rejetée sur un autre. L'organisme tolère le soi et refuse le non soi. Un antigène est toute molécule étrangère capable de déclencher une réponse immunitaire : microbe, toxine, pollen ou cellule d'allogreffe. Sa signature précise, l'épitope, oriente toute la défense.",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "durationSeconds": 25.94,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Commençons",
+          "start": 0.75,
+          "end": 1.478
+        },
+        {
+          "w": "par",
+          "start": 1.523,
+          "end": 1.741
+        },
+        {
+          "w": "un",
+          "start": 1.786,
+          "end": 1.932
+        },
+        {
+          "w": "paradoxe",
+          "start": 1.976,
+          "end": 2.559
+        },
+        {
+          "w": "médical",
+          "start": 2.603,
+          "end": 3.113
+        },
+        {
+          "w": "la",
+          "start": 3.158,
+          "end": 3.303
+        },
+        {
+          "w": "peau",
+          "start": 3.348,
+          "end": 3.639
+        },
+        {
+          "w": "greffée",
+          "start": 3.684,
+          "end": 4.193
+        },
+        {
+          "w": "est",
+          "start": 4.238,
+          "end": 4.456
+        },
+        {
+          "w": "acceptée",
+          "start": 4.501,
+          "end": 5.084
+        },
+        {
+          "w": "sur",
+          "start": 5.128,
+          "end": 5.347
+        },
+        {
+          "w": "une",
+          "start": 5.391,
+          "end": 5.61
+        },
+        {
+          "w": "brûlure",
+          "start": 5.654,
+          "end": 6.164
+        },
+        {
+          "w": "du",
+          "start": 6.208,
+          "end": 6.354
+        },
+        {
+          "w": "même",
+          "start": 6.399,
+          "end": 6.69
+        },
+        {
+          "w": "patient",
+          "start": 6.734,
+          "end": 7.244
+        },
+        {
+          "w": "mais",
+          "start": 7.289,
+          "end": 7.58
+        },
+        {
+          "w": "rejetée",
+          "start": 7.625,
+          "end": 8.135
+        },
+        {
+          "w": "sur",
+          "start": 8.179,
+          "end": 8.398
+        },
+        {
+          "w": "un",
+          "start": 8.442,
+          "end": 8.588
+        },
+        {
+          "w": "autre",
+          "start": 8.632,
+          "end": 8.996
+        },
+        {
+          "w": "L'organisme",
+          "start": 9.041,
+          "end": 9.842
+        },
+        {
+          "w": "tolère",
+          "start": 9.887,
+          "end": 10.324
+        },
+        {
+          "w": "le",
+          "start": 10.368,
+          "end": 10.514
+        },
+        {
+          "w": "soi",
+          "start": 10.558,
+          "end": 10.777
+        },
+        {
+          "w": "et",
+          "start": 10.821,
+          "end": 10.967
+        },
+        {
+          "w": "refuse",
+          "start": 11.011,
+          "end": 11.448
+        },
+        {
+          "w": "le",
+          "start": 11.493,
+          "end": 11.639
+        },
+        {
+          "w": "non",
+          "start": 11.683,
+          "end": 11.902
+        },
+        {
+          "w": "soi",
+          "start": 11.946,
+          "end": 12.165
+        },
+        {
+          "w": "Un",
+          "start": 12.209,
+          "end": 12.355
+        },
+        {
+          "w": "antigène",
+          "start": 12.399,
+          "end": 12.982
+        },
+        {
+          "w": "est",
+          "start": 13.026,
+          "end": 13.245
+        },
+        {
+          "w": "toute",
+          "start": 13.289,
+          "end": 13.654
+        },
+        {
+          "w": "molécule",
+          "start": 13.698,
+          "end": 14.281
+        },
+        {
+          "w": "étrangère",
+          "start": 14.325,
+          "end": 14.981
+        },
+        {
+          "w": "capable",
+          "start": 15.025,
+          "end": 15.535
+        },
+        {
+          "w": "de",
+          "start": 15.58,
+          "end": 15.725
+        },
+        {
+          "w": "déclencher",
+          "start": 15.77,
+          "end": 16.498
+        },
+        {
+          "w": "une",
+          "start": 16.543,
+          "end": 16.761
+        },
+        {
+          "w": "réponse",
+          "start": 16.806,
+          "end": 17.316
+        },
+        {
+          "w": "immunitaire",
+          "start": 17.36,
+          "end": 18.161
+        },
+        {
+          "w": "microbe",
+          "start": 18.206,
+          "end": 18.716
+        },
+        {
+          "w": "toxine",
+          "start": 18.76,
+          "end": 19.197
+        },
+        {
+          "w": "pollen",
+          "start": 19.242,
+          "end": 19.679
+        },
+        {
+          "w": "ou",
+          "start": 19.723,
+          "end": 19.869
+        },
+        {
+          "w": "cellule",
+          "start": 19.913,
+          "end": 20.423
+        },
+        {
+          "w": "d'allogreffe",
+          "start": 20.468,
+          "end": 21.342
+        },
+        {
+          "w": "Sa",
+          "start": 21.386,
+          "end": 21.532
+        },
+        {
+          "w": "signature",
+          "start": 21.576,
+          "end": 22.232
+        },
+        {
+          "w": "précise",
+          "start": 22.276,
+          "end": 22.786
+        },
+        {
+          "w": "l'épitope",
+          "start": 22.831,
+          "end": 23.486
+        },
+        {
+          "w": "oriente",
+          "start": 23.531,
+          "end": 24.041
+        },
+        {
+          "w": "toute",
+          "start": 24.085,
+          "end": 24.449
+        },
+        {
+          "w": "la",
+          "start": 24.494,
+          "end": 24.64
+        },
+        {
+          "w": "défense",
+          "start": 24.684,
+          "end": 25.194
+        }
+      ],
+      "wordsCount": 56
+    },
+    {
+      "sceneId": "S04",
+      "type": "comparison",
+      "text": "Sur les hématies se trouvent des glycoprotéines, les agglutinogènes A et B ; dans le plasma circulent des anticorps, les agglutinines anti-A et anti-B. Une règle d'or : un agglutinogène et son agglutinine ne coexistent jamais dans le même sang, sinon l'agglutination bloque la circulation. C'est la règle des transfusions. Autre marqueur : le facteur Rhésus, présent chez 85 % des sujets ; il explique la maladie hémolytique du nouveau-né, évitée par une injection d'anticorps anti-D dans les 72 heures qui suivent l'accouchement.",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "durationSeconds": 33.79,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Sur",
+          "start": 0.75,
+          "end": 0.95
+        },
+        {
+          "w": "les",
+          "start": 0.992,
+          "end": 1.192
+        },
+        {
+          "w": "hématies",
+          "start": 1.234,
+          "end": 1.767
+        },
+        {
+          "w": "se",
+          "start": 1.809,
+          "end": 1.942
+        },
+        {
+          "w": "trouvent",
+          "start": 1.984,
+          "end": 2.518
+        },
+        {
+          "w": "des",
+          "start": 2.559,
+          "end": 2.759
+        },
+        {
+          "w": "glycoprotéines",
+          "start": 2.801,
+          "end": 3.735
+        },
+        {
+          "w": "les",
+          "start": 3.777,
+          "end": 3.977
+        },
+        {
+          "w": "agglutinogènes",
+          "start": 4.018,
+          "end": 4.952
+        },
+        {
+          "w": "A",
+          "start": 4.994,
+          "end": 5.127
+        },
+        {
+          "w": "et",
+          "start": 5.169,
+          "end": 5.302
+        },
+        {
+          "w": "B",
+          "start": 5.344,
+          "end": 5.477
+        },
+        {
+          "w": "dans",
+          "start": 5.519,
+          "end": 5.786
+        },
+        {
+          "w": "le",
+          "start": 5.828,
+          "end": 5.961
+        },
+        {
+          "w": "plasma",
+          "start": 6.003,
+          "end": 6.403
+        },
+        {
+          "w": "circulent",
+          "start": 6.445,
+          "end": 7.045
+        },
+        {
+          "w": "des",
+          "start": 7.087,
+          "end": 7.287
+        },
+        {
+          "w": "anticorps",
+          "start": 7.329,
+          "end": 7.929
+        },
+        {
+          "w": "les",
+          "start": 7.971,
+          "end": 8.171
+        },
+        {
+          "w": "agglutinines",
+          "start": 8.213,
+          "end": 9.012
+        },
+        {
+          "w": "anti-A",
+          "start": 9.054,
+          "end": 9.454
+        },
+        {
+          "w": "et",
+          "start": 9.496,
+          "end": 9.63
+        },
+        {
+          "w": "anti-B",
+          "start": 9.672,
+          "end": 10.072
+        },
+        {
+          "w": "Une",
+          "start": 10.113,
+          "end": 10.313
+        },
+        {
+          "w": "règle",
+          "start": 10.355,
+          "end": 10.689
+        },
+        {
+          "w": "d'or",
+          "start": 10.731,
+          "end": 10.997
+        },
+        {
+          "w": "un",
+          "start": 11.039,
+          "end": 11.172
+        },
+        {
+          "w": "agglutinogène",
+          "start": 11.214,
+          "end": 12.081
+        },
+        {
+          "w": "et",
+          "start": 12.123,
+          "end": 12.256
+        },
+        {
+          "w": "son",
+          "start": 12.298,
+          "end": 12.498
+        },
+        {
+          "w": "agglutinine",
+          "start": 12.54,
+          "end": 13.273
+        },
+        {
+          "w": "ne",
+          "start": 13.315,
+          "end": 13.449
+        },
+        {
+          "w": "coexistent",
+          "start": 13.49,
+          "end": 14.157
+        },
+        {
+          "w": "jamais",
+          "start": 14.199,
+          "end": 14.599
+        },
+        {
+          "w": "dans",
+          "start": 14.641,
+          "end": 14.908
+        },
+        {
+          "w": "le",
+          "start": 14.949,
+          "end": 15.083
+        },
+        {
+          "w": "même",
+          "start": 15.125,
+          "end": 15.391
+        },
+        {
+          "w": "sang",
+          "start": 15.433,
+          "end": 15.7
+        },
+        {
+          "w": "sinon",
+          "start": 15.742,
+          "end": 16.075
+        },
+        {
+          "w": "l'agglutination",
+          "start": 16.117,
+          "end": 17.117
+        },
+        {
+          "w": "bloque",
+          "start": 17.159,
+          "end": 17.559
+        },
+        {
+          "w": "la",
+          "start": 17.601,
+          "end": 17.734
+        },
+        {
+          "w": "circulation",
+          "start": 17.776,
+          "end": 18.509
+        },
+        {
+          "w": "C'est",
+          "start": 18.551,
+          "end": 18.884
+        },
+        {
+          "w": "la",
+          "start": 18.926,
+          "end": 19.06
+        },
+        {
+          "w": "règle",
+          "start": 19.102,
+          "end": 19.435
+        },
+        {
+          "w": "des",
+          "start": 19.477,
+          "end": 19.677
+        },
+        {
+          "w": "transfusions",
+          "start": 19.719,
+          "end": 20.519
+        },
+        {
+          "w": "Autre",
+          "start": 20.561,
+          "end": 20.894
+        },
+        {
+          "w": "marqueur",
+          "start": 20.936,
+          "end": 21.469
+        },
+        {
+          "w": "le",
+          "start": 21.511,
+          "end": 21.644
+        },
+        {
+          "w": "facteur",
+          "start": 21.686,
+          "end": 22.153
+        },
+        {
+          "w": "Rhésus",
+          "start": 22.195,
+          "end": 22.595
+        },
+        {
+          "w": "présent",
+          "start": 22.637,
+          "end": 23.103
+        },
+        {
+          "w": "chez",
+          "start": 23.145,
+          "end": 23.412
+        },
+        {
+          "w": "85",
+          "start": 23.454,
+          "end": 23.587
+        },
+        {
+          "w": "des",
+          "start": 23.629,
+          "end": 23.829
+        },
+        {
+          "w": "sujets",
+          "start": 23.871,
+          "end": 24.271
+        },
+        {
+          "w": "il",
+          "start": 24.313,
+          "end": 24.446
+        },
+        {
+          "w": "explique",
+          "start": 24.488,
+          "end": 25.021
+        },
+        {
+          "w": "la",
+          "start": 25.063,
+          "end": 25.197
+        },
+        {
+          "w": "maladie",
+          "start": 25.239,
+          "end": 25.705
+        },
+        {
+          "w": "hémolytique",
+          "start": 25.747,
+          "end": 26.48
+        },
+        {
+          "w": "du",
+          "start": 26.522,
+          "end": 26.656
+        },
+        {
+          "w": "nouveau-né",
+          "start": 26.698,
+          "end": 27.364
+        },
+        {
+          "w": "évitée",
+          "start": 27.406,
+          "end": 27.806
+        },
+        {
+          "w": "par",
+          "start": 27.848,
+          "end": 28.048
+        },
+        {
+          "w": "une",
+          "start": 28.09,
+          "end": 28.29
+        },
+        {
+          "w": "injection",
+          "start": 28.332,
+          "end": 28.932
+        },
+        {
+          "w": "d'anticorps",
+          "start": 28.974,
+          "end": 29.707
+        },
+        {
+          "w": "anti-D",
+          "start": 29.749,
+          "end": 30.149
+        },
+        {
+          "w": "dans",
+          "start": 30.191,
+          "end": 30.457
+        },
+        {
+          "w": "les",
+          "start": 30.499,
+          "end": 30.699
+        },
+        {
+          "w": "72",
+          "start": 30.741,
+          "end": 30.875
+        },
+        {
+          "w": "heures",
+          "start": 30.916,
+          "end": 31.316
+        },
+        {
+          "w": "qui",
+          "start": 31.358,
+          "end": 31.558
+        },
+        {
+          "w": "suivent",
+          "start": 31.6,
+          "end": 32.067
+        },
+        {
+          "w": "l'accouchement",
+          "start": 32.109,
+          "end": 33.042
+        }
+      ],
+      "wordsCount": 78
+    },
+    {
+      "sceneId": "S05",
+      "type": "concept",
+      "text": "Pour les greffes, la statistique est nette : greffons acceptés entre vrais jumeaux, rejetés entre personnes non apparentées. La réussite augmente avec le degré de parenté. En cause : les marqueurs HLA, découverts par Jean Dausset en 1956. Ces glycoprotéines recouvrent toute cellule nucléée ; identiques, c'est l'histocompatibilité ; différentes, le greffon est rejeté en douze jours, puis en quatre jours lors d'une seconde greffe.",
+      "textFile": "voice/S05.txt",
+      "audioFile": "voice/S05.mp3",
+      "durationSeconds": 29.16,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Pour",
+          "start": 0.75,
+          "end": 1.031
+        },
+        {
+          "w": "les",
+          "start": 1.077,
+          "end": 1.288
+        },
+        {
+          "w": "greffes",
+          "start": 1.334,
+          "end": 1.827
+        },
+        {
+          "w": "la",
+          "start": 1.873,
+          "end": 2.013
+        },
+        {
+          "w": "statistique",
+          "start": 2.06,
+          "end": 2.833
+        },
+        {
+          "w": "est",
+          "start": 2.879,
+          "end": 3.09
+        },
+        {
+          "w": "nette",
+          "start": 3.136,
+          "end": 3.488
+        },
+        {
+          "w": "greffons",
+          "start": 3.534,
+          "end": 4.097
+        },
+        {
+          "w": "acceptés",
+          "start": 4.143,
+          "end": 4.705
+        },
+        {
+          "w": "entre",
+          "start": 4.751,
+          "end": 5.103
+        },
+        {
+          "w": "vrais",
+          "start": 5.149,
+          "end": 5.501
+        },
+        {
+          "w": "jumeaux",
+          "start": 5.547,
+          "end": 6.039
+        },
+        {
+          "w": "rejetés",
+          "start": 6.085,
+          "end": 6.577
+        },
+        {
+          "w": "entre",
+          "start": 6.623,
+          "end": 6.975
+        },
+        {
+          "w": "personnes",
+          "start": 7.021,
+          "end": 7.654
+        },
+        {
+          "w": "non",
+          "start": 7.7,
+          "end": 7.911
+        },
+        {
+          "w": "apparentées",
+          "start": 7.957,
+          "end": 8.731
+        },
+        {
+          "w": "La",
+          "start": 8.777,
+          "end": 8.918
+        },
+        {
+          "w": "réussite",
+          "start": 8.964,
+          "end": 9.526
+        },
+        {
+          "w": "augmente",
+          "start": 9.572,
+          "end": 10.135
+        },
+        {
+          "w": "avec",
+          "start": 10.181,
+          "end": 10.462
+        },
+        {
+          "w": "le",
+          "start": 10.508,
+          "end": 10.649
+        },
+        {
+          "w": "degré",
+          "start": 10.695,
+          "end": 11.047
+        },
+        {
+          "w": "de",
+          "start": 11.093,
+          "end": 11.233
+        },
+        {
+          "w": "parenté",
+          "start": 11.28,
+          "end": 11.772
+        },
+        {
+          "w": "En",
+          "start": 11.818,
+          "end": 11.959
+        },
+        {
+          "w": "cause",
+          "start": 12.005,
+          "end": 12.356
+        },
+        {
+          "w": "les",
+          "start": 12.402,
+          "end": 12.613
+        },
+        {
+          "w": "marqueurs",
+          "start": 12.659,
+          "end": 13.292
+        },
+        {
+          "w": "HLA",
+          "start": 13.338,
+          "end": 13.549
+        },
+        {
+          "w": "découverts",
+          "start": 13.595,
+          "end": 14.299
+        },
+        {
+          "w": "par",
+          "start": 14.345,
+          "end": 14.556
+        },
+        {
+          "w": "Jean",
+          "start": 14.602,
+          "end": 14.883
+        },
+        {
+          "w": "Dausset",
+          "start": 14.929,
+          "end": 15.422
+        },
+        {
+          "w": "en",
+          "start": 15.468,
+          "end": 15.608
+        },
+        {
+          "w": "1956",
+          "start": 15.654,
+          "end": 15.936
+        },
+        {
+          "w": "Ces",
+          "start": 15.982,
+          "end": 16.193
+        },
+        {
+          "w": "glycoprotéines",
+          "start": 16.239,
+          "end": 17.223
+        },
+        {
+          "w": "recouvrent",
+          "start": 17.269,
+          "end": 17.973
+        },
+        {
+          "w": "toute",
+          "start": 18.019,
+          "end": 18.37
+        },
+        {
+          "w": "cellule",
+          "start": 18.416,
+          "end": 18.909
+        },
+        {
+          "w": "nucléée",
+          "start": 18.955,
+          "end": 19.447
+        },
+        {
+          "w": "identiques",
+          "start": 19.493,
+          "end": 20.196
+        },
+        {
+          "w": "c'est",
+          "start": 20.242,
+          "end": 20.594
+        },
+        {
+          "w": "l'histocompatibilité",
+          "start": 20.64,
+          "end": 22.047
+        },
+        {
+          "w": "différentes",
+          "start": 22.093,
+          "end": 22.866
+        },
+        {
+          "w": "le",
+          "start": 22.912,
+          "end": 23.053
+        },
+        {
+          "w": "greffon",
+          "start": 23.099,
+          "end": 23.591
+        },
+        {
+          "w": "est",
+          "start": 23.637,
+          "end": 23.848
+        },
+        {
+          "w": "rejeté",
+          "start": 23.895,
+          "end": 24.316
+        },
+        {
+          "w": "en",
+          "start": 24.363,
+          "end": 24.503
+        },
+        {
+          "w": "douze",
+          "start": 24.549,
+          "end": 24.901
+        },
+        {
+          "w": "jours",
+          "start": 24.947,
+          "end": 25.299
+        },
+        {
+          "w": "puis",
+          "start": 25.345,
+          "end": 25.626
+        },
+        {
+          "w": "en",
+          "start": 25.672,
+          "end": 25.813
+        },
+        {
+          "w": "quatre",
+          "start": 25.859,
+          "end": 26.281
+        },
+        {
+          "w": "jours",
+          "start": 26.327,
+          "end": 26.679
+        },
+        {
+          "w": "lors",
+          "start": 26.725,
+          "end": 27.006
+        },
+        {
+          "w": "d'une",
+          "start": 27.052,
+          "end": 27.404
+        },
+        {
+          "w": "seconde",
+          "start": 27.45,
+          "end": 27.942
+        },
+        {
+          "w": "greffe",
+          "start": 27.988,
+          "end": 28.41
+        }
+      ],
+      "wordsCount": 61
+    },
+    {
+      "sceneId": "S06",
+      "type": "concept",
+      "text": "Passons aux acteurs. L'immunité spécifique possède quatre propriétés : spécificité, mémoire immunologique, diversité et transférabilité. Les expériences de transfert le montrent : le sérum d'un animal immunisé protège contre la diphtérie, mais pas contre la tuberculose ; les lymphocytes vivants font l'inverse. Deux réponses coexistent donc : la RIMH, à médiation humorale par anticorps, et la RIMC, à médiation cellulaire par lymphocytes.",
+      "textFile": "voice/S06.txt",
+      "audioFile": "voice/S06.mp3",
+      "durationSeconds": 30.74,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Passons",
+          "start": 0.75,
+          "end": 1.252
+        },
+        {
+          "w": "aux",
+          "start": 1.303,
+          "end": 1.518
+        },
+        {
+          "w": "acteurs",
+          "start": 1.57,
+          "end": 2.072
+        },
+        {
+          "w": "L'immunité",
+          "start": 2.123,
+          "end": 2.84
+        },
+        {
+          "w": "spécifique",
+          "start": 2.892,
+          "end": 3.609
+        },
+        {
+          "w": "possède",
+          "start": 3.66,
+          "end": 4.162
+        },
+        {
+          "w": "quatre",
+          "start": 4.213,
+          "end": 4.644
+        },
+        {
+          "w": "propriétés",
+          "start": 4.695,
+          "end": 5.412
+        },
+        {
+          "w": "spécificité",
+          "start": 5.463,
+          "end": 6.252
+        },
+        {
+          "w": "mémoire",
+          "start": 6.304,
+          "end": 6.806
+        },
+        {
+          "w": "immunologique",
+          "start": 6.857,
+          "end": 7.789
+        },
+        {
+          "w": "diversité",
+          "start": 7.84,
+          "end": 8.486
+        },
+        {
+          "w": "et",
+          "start": 8.537,
+          "end": 8.681
+        },
+        {
+          "w": "transférabilité",
+          "start": 8.732,
+          "end": 9.808
+        },
+        {
+          "w": "Les",
+          "start": 9.859,
+          "end": 10.074
+        },
+        {
+          "w": "expériences",
+          "start": 10.125,
+          "end": 10.914
+        },
+        {
+          "w": "de",
+          "start": 10.966,
+          "end": 11.109
+        },
+        {
+          "w": "transfert",
+          "start": 11.16,
+          "end": 11.806
+        },
+        {
+          "w": "le",
+          "start": 11.857,
+          "end": 12.001
+        },
+        {
+          "w": "montrent",
+          "start": 12.052,
+          "end": 12.626
+        },
+        {
+          "w": "le",
+          "start": 12.677,
+          "end": 12.82
+        },
+        {
+          "w": "sérum",
+          "start": 12.872,
+          "end": 13.23
+        },
+        {
+          "w": "d'un",
+          "start": 13.281,
+          "end": 13.568
+        },
+        {
+          "w": "animal",
+          "start": 13.62,
+          "end": 14.05
+        },
+        {
+          "w": "immunisé",
+          "start": 14.101,
+          "end": 14.675
+        },
+        {
+          "w": "protège",
+          "start": 14.726,
+          "end": 15.228
+        },
+        {
+          "w": "contre",
+          "start": 15.28,
+          "end": 15.71
+        },
+        {
+          "w": "la",
+          "start": 15.761,
+          "end": 15.905
+        },
+        {
+          "w": "diphtérie",
+          "start": 15.956,
+          "end": 16.601
+        },
+        {
+          "w": "mais",
+          "start": 16.653,
+          "end": 16.94
+        },
+        {
+          "w": "pas",
+          "start": 16.991,
+          "end": 17.206
+        },
+        {
+          "w": "contre",
+          "start": 17.257,
+          "end": 17.688
+        },
+        {
+          "w": "la",
+          "start": 17.739,
+          "end": 17.882
+        },
+        {
+          "w": "tuberculose",
+          "start": 17.934,
+          "end": 18.722
+        },
+        {
+          "w": "les",
+          "start": 18.774,
+          "end": 18.989
+        },
+        {
+          "w": "lymphocytes",
+          "start": 19.04,
+          "end": 19.829
+        },
+        {
+          "w": "vivants",
+          "start": 19.88,
+          "end": 20.382
+        },
+        {
+          "w": "font",
+          "start": 20.434,
+          "end": 20.721
+        },
+        {
+          "w": "l'inverse",
+          "start": 20.772,
+          "end": 21.417
+        },
+        {
+          "w": "Deux",
+          "start": 21.469,
+          "end": 21.756
+        },
+        {
+          "w": "réponses",
+          "start": 21.807,
+          "end": 22.381
+        },
+        {
+          "w": "coexistent",
+          "start": 22.432,
+          "end": 23.149
+        },
+        {
+          "w": "donc",
+          "start": 23.2,
+          "end": 23.487
+        },
+        {
+          "w": "la",
+          "start": 23.538,
+          "end": 23.682
+        },
+        {
+          "w": "RIMH",
+          "start": 23.733,
+          "end": 24.02
+        },
+        {
+          "w": "à",
+          "start": 24.071,
+          "end": 24.215
+        },
+        {
+          "w": "médiation",
+          "start": 24.266,
+          "end": 24.912
+        },
+        {
+          "w": "humorale",
+          "start": 24.963,
+          "end": 25.537
+        },
+        {
+          "w": "par",
+          "start": 25.588,
+          "end": 25.803
+        },
+        {
+          "w": "anticorps",
+          "start": 25.854,
+          "end": 26.5
+        },
+        {
+          "w": "et",
+          "start": 26.551,
+          "end": 26.695
+        },
+        {
+          "w": "la",
+          "start": 26.746,
+          "end": 26.889
+        },
+        {
+          "w": "RIMC",
+          "start": 26.941,
+          "end": 27.227
+        },
+        {
+          "w": "à",
+          "start": 27.279,
+          "end": 27.422
+        },
+        {
+          "w": "médiation",
+          "start": 27.473,
+          "end": 28.119
+        },
+        {
+          "w": "cellulaire",
+          "start": 28.17,
+          "end": 28.887
+        },
+        {
+          "w": "par",
+          "start": 28.939,
+          "end": 29.154
+        },
+        {
+          "w": "lymphocytes",
+          "start": 29.205,
+          "end": 29.994
+        }
+      ],
+      "wordsCount": 58
+    },
+    {
+      "sceneId": "S07",
+      "type": "process",
+      "text": "Tous les lymphocytes naissent dans la moelle osseuse rouge, à partir de cellules souches. Une partie y achève sa maturation : les LB, armés d'immunoglobulines de surface en forme de Y. Les autres migrent vers le thymus et acquièrent le récepteur TCR : ce sont les LT. La preuve expérimentale ? La souris nude, sans thymus, vit trois mois à peine et accepte des greffes d'espèces voisines.",
+      "textFile": "voice/S07.txt",
+      "audioFile": "voice/S07.mp3",
+      "durationSeconds": 26.93,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Tous",
+          "start": 0.75,
+          "end": 1.041
+        },
+        {
+          "w": "les",
+          "start": 1.081,
+          "end": 1.299
+        },
+        {
+          "w": "lymphocytes",
+          "start": 1.339,
+          "end": 2.138
+        },
+        {
+          "w": "naissent",
+          "start": 2.179,
+          "end": 2.76
+        },
+        {
+          "w": "dans",
+          "start": 2.8,
+          "end": 3.091
+        },
+        {
+          "w": "la",
+          "start": 3.131,
+          "end": 3.277
+        },
+        {
+          "w": "moelle",
+          "start": 3.317,
+          "end": 3.753
+        },
+        {
+          "w": "osseuse",
+          "start": 3.793,
+          "end": 4.302
+        },
+        {
+          "w": "rouge",
+          "start": 4.342,
+          "end": 4.705
+        },
+        {
+          "w": "à",
+          "start": 4.746,
+          "end": 4.891
+        },
+        {
+          "w": "partir",
+          "start": 4.931,
+          "end": 5.367
+        },
+        {
+          "w": "de",
+          "start": 5.408,
+          "end": 5.553
+        },
+        {
+          "w": "cellules",
+          "start": 5.593,
+          "end": 6.175
+        },
+        {
+          "w": "souches",
+          "start": 6.215,
+          "end": 6.724
+        },
+        {
+          "w": "Une",
+          "start": 6.764,
+          "end": 6.982
+        },
+        {
+          "w": "partie",
+          "start": 7.022,
+          "end": 7.458
+        },
+        {
+          "w": "y",
+          "start": 7.499,
+          "end": 7.644
+        },
+        {
+          "w": "achève",
+          "start": 7.684,
+          "end": 8.12
+        },
+        {
+          "w": "sa",
+          "start": 8.16,
+          "end": 8.306
+        },
+        {
+          "w": "maturation",
+          "start": 8.346,
+          "end": 9.073
+        },
+        {
+          "w": "les",
+          "start": 9.113,
+          "end": 9.331
+        },
+        {
+          "w": "LB",
+          "start": 9.371,
+          "end": 9.517
+        },
+        {
+          "w": "armés",
+          "start": 9.557,
+          "end": 9.92
+        },
+        {
+          "w": "d'immunoglobulines",
+          "start": 9.961,
+          "end": 11.268
+        },
+        {
+          "w": "de",
+          "start": 11.309,
+          "end": 11.454
+        },
+        {
+          "w": "surface",
+          "start": 11.494,
+          "end": 12.003
+        },
+        {
+          "w": "en",
+          "start": 12.043,
+          "end": 12.189
+        },
+        {
+          "w": "forme",
+          "start": 12.229,
+          "end": 12.592
+        },
+        {
+          "w": "de",
+          "start": 12.633,
+          "end": 12.778
+        },
+        {
+          "w": "Y",
+          "start": 12.818,
+          "end": 12.964
+        },
+        {
+          "w": "Les",
+          "start": 13.004,
+          "end": 13.222
+        },
+        {
+          "w": "autres",
+          "start": 13.262,
+          "end": 13.698
+        },
+        {
+          "w": "migrent",
+          "start": 13.738,
+          "end": 14.247
+        },
+        {
+          "w": "vers",
+          "start": 14.287,
+          "end": 14.578
+        },
+        {
+          "w": "le",
+          "start": 14.618,
+          "end": 14.764
+        },
+        {
+          "w": "thymus",
+          "start": 14.804,
+          "end": 15.24
+        },
+        {
+          "w": "et",
+          "start": 15.28,
+          "end": 15.426
+        },
+        {
+          "w": "acquièrent",
+          "start": 15.466,
+          "end": 16.192
+        },
+        {
+          "w": "le",
+          "start": 16.233,
+          "end": 16.378
+        },
+        {
+          "w": "récepteur",
+          "start": 16.418,
+          "end": 17.072
+        },
+        {
+          "w": "TCR",
+          "start": 17.113,
+          "end": 17.331
+        },
+        {
+          "w": "ce",
+          "start": 17.371,
+          "end": 17.516
+        },
+        {
+          "w": "sont",
+          "start": 17.557,
+          "end": 17.847
+        },
+        {
+          "w": "les",
+          "start": 17.888,
+          "end": 18.106
+        },
+        {
+          "w": "LT",
+          "start": 18.146,
+          "end": 18.291
+        },
+        {
+          "w": "La",
+          "start": 18.332,
+          "end": 18.477
+        },
+        {
+          "w": "preuve",
+          "start": 18.517,
+          "end": 18.953
+        },
+        {
+          "w": "expérimentale",
+          "start": 18.994,
+          "end": 19.938
+        },
+        {
+          "w": "La",
+          "start": 19.978,
+          "end": 20.124
+        },
+        {
+          "w": "souris",
+          "start": 20.164,
+          "end": 20.6
+        },
+        {
+          "w": "nude",
+          "start": 20.64,
+          "end": 20.931
+        },
+        {
+          "w": "sans",
+          "start": 20.971,
+          "end": 21.262
+        },
+        {
+          "w": "thymus",
+          "start": 21.302,
+          "end": 21.738
+        },
+        {
+          "w": "vit",
+          "start": 21.779,
+          "end": 21.997
+        },
+        {
+          "w": "trois",
+          "start": 22.037,
+          "end": 22.4
+        },
+        {
+          "w": "mois",
+          "start": 22.44,
+          "end": 22.731
+        },
+        {
+          "w": "à",
+          "start": 22.771,
+          "end": 22.917
+        },
+        {
+          "w": "peine",
+          "start": 22.957,
+          "end": 23.32
+        },
+        {
+          "w": "et",
+          "start": 23.361,
+          "end": 23.506
+        },
+        {
+          "w": "accepte",
+          "start": 23.546,
+          "end": 24.055
+        },
+        {
+          "w": "des",
+          "start": 24.095,
+          "end": 24.313
+        },
+        {
+          "w": "greffes",
+          "start": 24.354,
+          "end": 24.862
+        },
+        {
+          "w": "d'espèces",
+          "start": 24.903,
+          "end": 25.556
+        },
+        {
+          "w": "voisines",
+          "start": 25.597,
+          "end": 26.178
+        }
+      ],
+      "wordsCount": 64
+    },
+    {
+      "sceneId": "S08",
+      "type": "concept",
+      "text": "Zoom sur l'effecteur de la RIMH : l'anticorps, une immunoglobuline. Sa forme en Y assemble quatre chaînes, deux lourdes et deux légères, reliées par des ponts disulfures. Les extrémités variables forment le site de reconnaissance d'un épitope précis ; le fragment constant Fc, la queue, assure la fonction effectrice : se poser sur un phagocyte.",
+      "textFile": "voice/S08.txt",
+      "audioFile": "voice/S08.mp3",
+      "durationSeconds": 23.35,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Zoom",
+          "start": 0.75,
+          "end": 1.03
+        },
+        {
+          "w": "sur",
+          "start": 1.073,
+          "end": 1.283
+        },
+        {
+          "w": "l'effecteur",
+          "start": 1.326,
+          "end": 2.095
+        },
+        {
+          "w": "de",
+          "start": 2.138,
+          "end": 2.278
+        },
+        {
+          "w": "la",
+          "start": 2.321,
+          "end": 2.461
+        },
+        {
+          "w": "RIMH",
+          "start": 2.504,
+          "end": 2.784
+        },
+        {
+          "w": "l'anticorps",
+          "start": 2.827,
+          "end": 3.597
+        },
+        {
+          "w": "une",
+          "start": 3.64,
+          "end": 3.849
+        },
+        {
+          "w": "immunoglobuline",
+          "start": 3.892,
+          "end": 4.942
+        },
+        {
+          "w": "Sa",
+          "start": 4.985,
+          "end": 5.125
+        },
+        {
+          "w": "forme",
+          "start": 5.168,
+          "end": 5.518
+        },
+        {
+          "w": "en",
+          "start": 5.561,
+          "end": 5.701
+        },
+        {
+          "w": "Y",
+          "start": 5.743,
+          "end": 5.883
+        },
+        {
+          "w": "assemble",
+          "start": 5.926,
+          "end": 6.486
+        },
+        {
+          "w": "quatre",
+          "start": 6.529,
+          "end": 6.949
+        },
+        {
+          "w": "chaînes",
+          "start": 6.992,
+          "end": 7.482
+        },
+        {
+          "w": "deux",
+          "start": 7.525,
+          "end": 7.805
+        },
+        {
+          "w": "lourdes",
+          "start": 7.847,
+          "end": 8.337
+        },
+        {
+          "w": "et",
+          "start": 8.38,
+          "end": 8.52
+        },
+        {
+          "w": "deux",
+          "start": 8.563,
+          "end": 8.843
+        },
+        {
+          "w": "légères",
+          "start": 8.886,
+          "end": 9.376
+        },
+        {
+          "w": "reliées",
+          "start": 9.419,
+          "end": 9.908
+        },
+        {
+          "w": "par",
+          "start": 9.951,
+          "end": 10.161
+        },
+        {
+          "w": "des",
+          "start": 10.204,
+          "end": 10.414
+        },
+        {
+          "w": "ponts",
+          "start": 10.457,
+          "end": 10.807
+        },
+        {
+          "w": "disulfures",
+          "start": 10.85,
+          "end": 11.55
+        },
+        {
+          "w": "Les",
+          "start": 11.592,
+          "end": 11.802
+        },
+        {
+          "w": "extrémités",
+          "start": 11.845,
+          "end": 12.545
+        },
+        {
+          "w": "variables",
+          "start": 12.588,
+          "end": 13.218
+        },
+        {
+          "w": "forment",
+          "start": 13.261,
+          "end": 13.751
+        },
+        {
+          "w": "le",
+          "start": 13.793,
+          "end": 13.933
+        },
+        {
+          "w": "site",
+          "start": 13.976,
+          "end": 14.256
+        },
+        {
+          "w": "de",
+          "start": 14.299,
+          "end": 14.439
+        },
+        {
+          "w": "reconnaissance",
+          "start": 14.482,
+          "end": 15.462
+        },
+        {
+          "w": "d'un",
+          "start": 15.505,
+          "end": 15.785
+        },
+        {
+          "w": "épitope",
+          "start": 15.827,
+          "end": 16.317
+        },
+        {
+          "w": "précis",
+          "start": 16.36,
+          "end": 16.78
+        },
+        {
+          "w": "le",
+          "start": 16.823,
+          "end": 16.963
+        },
+        {
+          "w": "fragment",
+          "start": 17.006,
+          "end": 17.566
+        },
+        {
+          "w": "constant",
+          "start": 17.609,
+          "end": 18.168
+        },
+        {
+          "w": "Fc",
+          "start": 18.211,
+          "end": 18.351
+        },
+        {
+          "w": "la",
+          "start": 18.394,
+          "end": 18.534
+        },
+        {
+          "w": "queue",
+          "start": 18.577,
+          "end": 18.927
+        },
+        {
+          "w": "assure",
+          "start": 18.97,
+          "end": 19.39
+        },
+        {
+          "w": "la",
+          "start": 19.433,
+          "end": 19.573
+        },
+        {
+          "w": "fonction",
+          "start": 19.615,
+          "end": 20.175
+        },
+        {
+          "w": "effectrice",
+          "start": 20.218,
+          "end": 20.918
+        },
+        {
+          "w": "se",
+          "start": 20.961,
+          "end": 21.101
+        },
+        {
+          "w": "poser",
+          "start": 21.144,
+          "end": 21.494
+        },
+        {
+          "w": "sur",
+          "start": 21.536,
+          "end": 21.746
+        },
+        {
+          "w": "un",
+          "start": 21.789,
+          "end": 21.929
+        },
+        {
+          "w": "phagocyte",
+          "start": 21.972,
+          "end": 22.602
+        }
+      ],
+      "wordsCount": 52
+    },
+    {
+      "sceneId": "S09",
+      "type": "process",
+      "text": "L'infection franchit les barrières naturelles : la réponse spécifique s'installe dans les organes lymphoïdes secondaires, rate et ganglions. Le macrophage ingère l'antigène et présente ses peptides associés au HLA de classe II : c'est la cellule présentatrice. Les LT4 complémentaires sont sélectionnés, puis activés par l'interleukine 1. Ils libèrent l'interleukine 2, qui amplifie tous les lymphocytes spécifiques : LB, LT4 et LT8.",
+      "textFile": "voice/S09.txt",
+      "audioFile": "voice/S09.mp3",
+      "durationSeconds": 29.3,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'infection",
+          "start": 0.75,
+          "end": 1.508
+        },
+        {
+          "w": "franchit",
+          "start": 1.556,
+          "end": 2.108
+        },
+        {
+          "w": "les",
+          "start": 2.156,
+          "end": 2.362
+        },
+        {
+          "w": "barrières",
+          "start": 2.41,
+          "end": 3.031
+        },
+        {
+          "w": "naturelles",
+          "start": 3.079,
+          "end": 3.768
+        },
+        {
+          "w": "la",
+          "start": 3.816,
+          "end": 3.954
+        },
+        {
+          "w": "réponse",
+          "start": 4.002,
+          "end": 4.484
+        },
+        {
+          "w": "spécifique",
+          "start": 4.532,
+          "end": 5.222
+        },
+        {
+          "w": "s'installe",
+          "start": 5.27,
+          "end": 5.959
+        },
+        {
+          "w": "dans",
+          "start": 6.007,
+          "end": 6.283
+        },
+        {
+          "w": "les",
+          "start": 6.331,
+          "end": 6.537
+        },
+        {
+          "w": "organes",
+          "start": 6.585,
+          "end": 7.068
+        },
+        {
+          "w": "lymphoïdes",
+          "start": 7.116,
+          "end": 7.805
+        },
+        {
+          "w": "secondaires",
+          "start": 7.853,
+          "end": 8.611
+        },
+        {
+          "w": "rate",
+          "start": 8.659,
+          "end": 8.935
+        },
+        {
+          "w": "et",
+          "start": 8.983,
+          "end": 9.121
+        },
+        {
+          "w": "ganglions",
+          "start": 9.169,
+          "end": 9.789
+        },
+        {
+          "w": "Le",
+          "start": 9.837,
+          "end": 9.975
+        },
+        {
+          "w": "macrophage",
+          "start": 10.023,
+          "end": 10.712
+        },
+        {
+          "w": "ingère",
+          "start": 10.76,
+          "end": 11.174
+        },
+        {
+          "w": "l'antigène",
+          "start": 11.222,
+          "end": 11.911
+        },
+        {
+          "w": "et",
+          "start": 11.959,
+          "end": 12.097
+        },
+        {
+          "w": "présente",
+          "start": 12.145,
+          "end": 12.696
+        },
+        {
+          "w": "ses",
+          "start": 12.744,
+          "end": 12.951
+        },
+        {
+          "w": "peptides",
+          "start": 12.999,
+          "end": 13.551
+        },
+        {
+          "w": "associés",
+          "start": 13.599,
+          "end": 14.15
+        },
+        {
+          "w": "au",
+          "start": 14.198,
+          "end": 14.336
+        },
+        {
+          "w": "HLA",
+          "start": 14.384,
+          "end": 14.591
+        },
+        {
+          "w": "de",
+          "start": 14.639,
+          "end": 14.776
+        },
+        {
+          "w": "classe",
+          "start": 14.824,
+          "end": 15.238
+        },
+        {
+          "w": "II",
+          "start": 15.286,
+          "end": 15.424
+        },
+        {
+          "w": "c'est",
+          "start": 15.472,
+          "end": 15.816
+        },
+        {
+          "w": "la",
+          "start": 15.864,
+          "end": 16.002
+        },
+        {
+          "w": "cellule",
+          "start": 16.05,
+          "end": 16.533
+        },
+        {
+          "w": "présentatrice",
+          "start": 16.581,
+          "end": 17.477
+        },
+        {
+          "w": "Les",
+          "start": 17.525,
+          "end": 17.732
+        },
+        {
+          "w": "LT4",
+          "start": 17.779,
+          "end": 17.986
+        },
+        {
+          "w": "complémentaires",
+          "start": 18.034,
+          "end": 19.068
+        },
+        {
+          "w": "sont",
+          "start": 19.116,
+          "end": 19.392
+        },
+        {
+          "w": "sélectionnés",
+          "start": 19.44,
+          "end": 20.267
+        },
+        {
+          "w": "puis",
+          "start": 20.315,
+          "end": 20.591
+        },
+        {
+          "w": "activés",
+          "start": 20.639,
+          "end": 21.121
+        },
+        {
+          "w": "par",
+          "start": 21.169,
+          "end": 21.376
+        },
+        {
+          "w": "l'interleukine",
+          "start": 21.424,
+          "end": 22.389
+        },
+        {
+          "w": "1",
+          "start": 22.437,
+          "end": 22.575
+        },
+        {
+          "w": "Ils",
+          "start": 22.623,
+          "end": 22.83
+        },
+        {
+          "w": "libèrent",
+          "start": 22.878,
+          "end": 23.429
+        },
+        {
+          "w": "l'interleukine",
+          "start": 23.477,
+          "end": 24.442
+        },
+        {
+          "w": "2",
+          "start": 24.49,
+          "end": 24.628
+        },
+        {
+          "w": "qui",
+          "start": 24.676,
+          "end": 24.883
+        },
+        {
+          "w": "amplifie",
+          "start": 24.931,
+          "end": 25.482
+        },
+        {
+          "w": "tous",
+          "start": 25.53,
+          "end": 25.806
+        },
+        {
+          "w": "les",
+          "start": 25.854,
+          "end": 26.06
+        },
+        {
+          "w": "lymphocytes",
+          "start": 26.108,
+          "end": 26.867
+        },
+        {
+          "w": "spécifiques",
+          "start": 26.915,
+          "end": 27.673
+        },
+        {
+          "w": "LB",
+          "start": 27.721,
+          "end": 27.859
+        },
+        {
+          "w": "LT4",
+          "start": 27.907,
+          "end": 28.113
+        },
+        {
+          "w": "et",
+          "start": 28.161,
+          "end": 28.299
+        },
+        {
+          "w": "LT8",
+          "start": 28.347,
+          "end": 28.554
+        }
+      ],
+      "wordsCount": 59
+    },
+    {
+      "sceneId": "S10",
+      "type": "process",
+      "text": "L'antigène joue alors au tri sévère : parmi des millions de clones préexistants, seuls ceux dont les récepteurs correspondent à ses épitopes sont retenus. C'est la sélection clonale. Le clone sélectionné se multiplie par mitoses successives, puis se différencie : plasmocytes du côté de la RIMH, LT cytotoxiques du côté de la RIMC ; une partie devient cellules mémoire, à très longue vie.",
+      "textFile": "voice/S10.txt",
+      "audioFile": "voice/S10.mp3",
+      "durationSeconds": 24.91,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'antigène",
+          "start": 0.75,
+          "end": 1.413
+        },
+        {
+          "w": "joue",
+          "start": 1.452,
+          "end": 1.717
+        },
+        {
+          "w": "alors",
+          "start": 1.757,
+          "end": 2.088
+        },
+        {
+          "w": "au",
+          "start": 2.128,
+          "end": 2.261
+        },
+        {
+          "w": "tri",
+          "start": 2.3,
+          "end": 2.499
+        },
+        {
+          "w": "sévère",
+          "start": 2.539,
+          "end": 2.936
+        },
+        {
+          "w": "parmi",
+          "start": 2.976,
+          "end": 3.307
+        },
+        {
+          "w": "des",
+          "start": 3.347,
+          "end": 3.546
+        },
+        {
+          "w": "millions",
+          "start": 3.585,
+          "end": 4.115
+        },
+        {
+          "w": "de",
+          "start": 4.155,
+          "end": 4.288
+        },
+        {
+          "w": "clones",
+          "start": 4.327,
+          "end": 4.725
+        },
+        {
+          "w": "préexistants",
+          "start": 4.765,
+          "end": 5.56
+        },
+        {
+          "w": "seuls",
+          "start": 5.599,
+          "end": 5.931
+        },
+        {
+          "w": "ceux",
+          "start": 5.97,
+          "end": 6.235
+        },
+        {
+          "w": "dont",
+          "start": 6.275,
+          "end": 6.54
+        },
+        {
+          "w": "les",
+          "start": 6.58,
+          "end": 6.779
+        },
+        {
+          "w": "récepteurs",
+          "start": 6.818,
+          "end": 7.481
+        },
+        {
+          "w": "correspondent",
+          "start": 7.521,
+          "end": 8.382
+        },
+        {
+          "w": "à",
+          "start": 8.422,
+          "end": 8.554
+        },
+        {
+          "w": "ses",
+          "start": 8.594,
+          "end": 8.793
+        },
+        {
+          "w": "épitopes",
+          "start": 8.832,
+          "end": 9.362
+        },
+        {
+          "w": "sont",
+          "start": 9.402,
+          "end": 9.667
+        },
+        {
+          "w": "retenus",
+          "start": 9.707,
+          "end": 10.171
+        },
+        {
+          "w": "C'est",
+          "start": 10.21,
+          "end": 10.542
+        },
+        {
+          "w": "la",
+          "start": 10.581,
+          "end": 10.714
+        },
+        {
+          "w": "sélection",
+          "start": 10.753,
+          "end": 11.35
+        },
+        {
+          "w": "clonale",
+          "start": 11.389,
+          "end": 11.853
+        },
+        {
+          "w": "Le",
+          "start": 11.893,
+          "end": 12.025
+        },
+        {
+          "w": "clone",
+          "start": 12.065,
+          "end": 12.396
+        },
+        {
+          "w": "sélectionné",
+          "start": 12.436,
+          "end": 13.165
+        },
+        {
+          "w": "se",
+          "start": 13.205,
+          "end": 13.337
+        },
+        {
+          "w": "multiplie",
+          "start": 13.377,
+          "end": 13.973
+        },
+        {
+          "w": "par",
+          "start": 14.013,
+          "end": 14.212
+        },
+        {
+          "w": "mitoses",
+          "start": 14.251,
+          "end": 14.715
+        },
+        {
+          "w": "successives",
+          "start": 14.755,
+          "end": 15.484
+        },
+        {
+          "w": "puis",
+          "start": 15.523,
+          "end": 15.788
+        },
+        {
+          "w": "se",
+          "start": 15.828,
+          "end": 15.961
+        },
+        {
+          "w": "différencie",
+          "start": 16.0,
+          "end": 16.729
+        },
+        {
+          "w": "plasmocytes",
+          "start": 16.769,
+          "end": 17.498
+        },
+        {
+          "w": "du",
+          "start": 17.537,
+          "end": 17.67
+        },
+        {
+          "w": "côté",
+          "start": 17.71,
+          "end": 17.975
+        },
+        {
+          "w": "de",
+          "start": 18.014,
+          "end": 18.147
+        },
+        {
+          "w": "la",
+          "start": 18.187,
+          "end": 18.319
+        },
+        {
+          "w": "RIMH",
+          "start": 18.359,
+          "end": 18.624
+        },
+        {
+          "w": "LT",
+          "start": 18.664,
+          "end": 18.796
+        },
+        {
+          "w": "cytotoxiques",
+          "start": 18.836,
+          "end": 19.631
+        },
+        {
+          "w": "du",
+          "start": 19.671,
+          "end": 19.803
+        },
+        {
+          "w": "côté",
+          "start": 19.843,
+          "end": 20.108
+        },
+        {
+          "w": "de",
+          "start": 20.147,
+          "end": 20.28
+        },
+        {
+          "w": "la",
+          "start": 20.32,
+          "end": 20.452
+        },
+        {
+          "w": "RIMC",
+          "start": 20.492,
+          "end": 20.757
+        },
+        {
+          "w": "une",
+          "start": 20.797,
+          "end": 20.995
+        },
+        {
+          "w": "partie",
+          "start": 21.035,
+          "end": 21.433
+        },
+        {
+          "w": "devient",
+          "start": 21.472,
+          "end": 21.936
+        },
+        {
+          "w": "cellules",
+          "start": 21.976,
+          "end": 22.506
+        },
+        {
+          "w": "mémoire",
+          "start": 22.546,
+          "end": 23.009
+        },
+        {
+          "w": "à",
+          "start": 23.049,
+          "end": 23.182
+        },
+        {
+          "w": "très",
+          "start": 23.221,
+          "end": 23.486
+        },
+        {
+          "w": "longue",
+          "start": 23.526,
+          "end": 23.924
+        },
+        {
+          "w": "vie",
+          "start": 23.963,
+          "end": 24.162
+        }
+      ],
+      "wordsCount": 60
+    },
+    {
+      "sceneId": "S11",
+      "type": "process",
+      "text": "Première riposte, la phase effectrice humorale. Un plasmocyte produit jusqu'à cinq mille anticorps par seconde. Fixés sur l'antigène, ils forment le complexe immun qui neutralise le microbe. Le complément, activé par ces complexes, perce la membrane bactérienne de pores mortels. Enfin, l'opsonisation : les anticorps posent le microbe sur les récepteurs des macrophages, et la phagocytose s'accélère.",
+      "textFile": "voice/S11.txt",
+      "audioFile": "voice/S11.mp3",
+      "durationSeconds": 28.56,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Première",
+          "start": 0.75,
+          "end": 1.335
+        },
+        {
+          "w": "riposte",
+          "start": 1.384,
+          "end": 1.896
+        },
+        {
+          "w": "la",
+          "start": 1.945,
+          "end": 2.092
+        },
+        {
+          "w": "phase",
+          "start": 2.141,
+          "end": 2.507
+        },
+        {
+          "w": "effectrice",
+          "start": 2.556,
+          "end": 3.287
+        },
+        {
+          "w": "humorale",
+          "start": 3.336,
+          "end": 3.921
+        },
+        {
+          "w": "Un",
+          "start": 3.971,
+          "end": 4.117
+        },
+        {
+          "w": "plasmocyte",
+          "start": 4.166,
+          "end": 4.897
+        },
+        {
+          "w": "produit",
+          "start": 4.947,
+          "end": 5.459
+        },
+        {
+          "w": "jusqu'à",
+          "start": 5.508,
+          "end": 6.02
+        },
+        {
+          "w": "cinq",
+          "start": 6.069,
+          "end": 6.361
+        },
+        {
+          "w": "mille",
+          "start": 6.411,
+          "end": 6.776
+        },
+        {
+          "w": "anticorps",
+          "start": 6.826,
+          "end": 7.484
+        },
+        {
+          "w": "par",
+          "start": 7.533,
+          "end": 7.752
+        },
+        {
+          "w": "seconde",
+          "start": 7.802,
+          "end": 8.314
+        },
+        {
+          "w": "Fixés",
+          "start": 8.363,
+          "end": 8.728
+        },
+        {
+          "w": "sur",
+          "start": 8.778,
+          "end": 8.997
+        },
+        {
+          "w": "l'antigène",
+          "start": 9.046,
+          "end": 9.778
+        },
+        {
+          "w": "ils",
+          "start": 9.827,
+          "end": 10.046
+        },
+        {
+          "w": "forment",
+          "start": 10.095,
+          "end": 10.607
+        },
+        {
+          "w": "le",
+          "start": 10.656,
+          "end": 10.803
+        },
+        {
+          "w": "complexe",
+          "start": 10.852,
+          "end": 11.437
+        },
+        {
+          "w": "immun",
+          "start": 11.486,
+          "end": 11.852
+        },
+        {
+          "w": "qui",
+          "start": 11.901,
+          "end": 12.121
+        },
+        {
+          "w": "neutralise",
+          "start": 12.17,
+          "end": 12.901
+        },
+        {
+          "w": "le",
+          "start": 12.95,
+          "end": 13.097
+        },
+        {
+          "w": "microbe",
+          "start": 13.146,
+          "end": 13.658
+        },
+        {
+          "w": "Le",
+          "start": 13.707,
+          "end": 13.853
+        },
+        {
+          "w": "complément",
+          "start": 13.902,
+          "end": 14.634
+        },
+        {
+          "w": "activé",
+          "start": 14.683,
+          "end": 15.122
+        },
+        {
+          "w": "par",
+          "start": 15.171,
+          "end": 15.39
+        },
+        {
+          "w": "ces",
+          "start": 15.44,
+          "end": 15.659
+        },
+        {
+          "w": "complexes",
+          "start": 15.708,
+          "end": 16.366
+        },
+        {
+          "w": "perce",
+          "start": 16.416,
+          "end": 16.781
+        },
+        {
+          "w": "la",
+          "start": 16.83,
+          "end": 16.977
+        },
+        {
+          "w": "membrane",
+          "start": 17.026,
+          "end": 17.611
+        },
+        {
+          "w": "bactérienne",
+          "start": 17.66,
+          "end": 18.465
+        },
+        {
+          "w": "de",
+          "start": 18.514,
+          "end": 18.66
+        },
+        {
+          "w": "pores",
+          "start": 18.709,
+          "end": 19.075
+        },
+        {
+          "w": "mortels",
+          "start": 19.124,
+          "end": 19.636
+        },
+        {
+          "w": "Enfin",
+          "start": 19.685,
+          "end": 20.051
+        },
+        {
+          "w": "l'opsonisation",
+          "start": 20.1,
+          "end": 21.124
+        },
+        {
+          "w": "les",
+          "start": 21.173,
+          "end": 21.393
+        },
+        {
+          "w": "anticorps",
+          "start": 21.442,
+          "end": 22.1
+        },
+        {
+          "w": "posent",
+          "start": 22.149,
+          "end": 22.588
+        },
+        {
+          "w": "le",
+          "start": 22.637,
+          "end": 22.784
+        },
+        {
+          "w": "microbe",
+          "start": 22.833,
+          "end": 23.345
+        },
+        {
+          "w": "sur",
+          "start": 23.394,
+          "end": 23.613
+        },
+        {
+          "w": "les",
+          "start": 23.663,
+          "end": 23.882
+        },
+        {
+          "w": "récepteurs",
+          "start": 23.931,
+          "end": 24.663
+        },
+        {
+          "w": "des",
+          "start": 24.712,
+          "end": 24.931
+        },
+        {
+          "w": "macrophages",
+          "start": 24.98,
+          "end": 25.785
+        },
+        {
+          "w": "et",
+          "start": 25.834,
+          "end": 25.98
+        },
+        {
+          "w": "la",
+          "start": 26.029,
+          "end": 26.176
+        },
+        {
+          "w": "phagocytose",
+          "start": 26.225,
+          "end": 27.029
+        },
+        {
+          "w": "s'accélère",
+          "start": 27.079,
+          "end": 27.81
+        }
+      ],
+      "wordsCount": 56
+    },
+    {
+      "sceneId": "S12",
+      "type": "process",
+      "text": "Face à une cellule infectée, la RIMC déploie ses unités d'élite. Le LT cytotoxique reconnaît le peptide viral associé au HLA de classe I, puis s'y colle. Il libère la perforine qui polymérise et perce la membrane de canaux. L'eau et les enzymes protéolytiques s'engouffrent : la cellule cible se lyse.",
+      "textFile": "voice/S12.txt",
+      "audioFile": "voice/S12.mp3",
+      "durationSeconds": 21.12,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Face",
+          "start": 0.75,
+          "end": 1.037
+        },
+        {
+          "w": "à",
+          "start": 1.077,
+          "end": 1.221
+        },
+        {
+          "w": "une",
+          "start": 1.261,
+          "end": 1.476
+        },
+        {
+          "w": "cellule",
+          "start": 1.516,
+          "end": 2.019
+        },
+        {
+          "w": "infectée",
+          "start": 2.059,
+          "end": 2.633
+        },
+        {
+          "w": "la",
+          "start": 2.673,
+          "end": 2.816
+        },
+        {
+          "w": "RIMC",
+          "start": 2.857,
+          "end": 3.144
+        },
+        {
+          "w": "déploie",
+          "start": 3.184,
+          "end": 3.686
+        },
+        {
+          "w": "ses",
+          "start": 3.726,
+          "end": 3.942
+        },
+        {
+          "w": "unités",
+          "start": 3.982,
+          "end": 4.412
+        },
+        {
+          "w": "d'élite",
+          "start": 4.452,
+          "end": 4.955
+        },
+        {
+          "w": "Le",
+          "start": 4.995,
+          "end": 5.138
+        },
+        {
+          "w": "LT",
+          "start": 5.178,
+          "end": 5.322
+        },
+        {
+          "w": "cytotoxique",
+          "start": 5.362,
+          "end": 6.152
+        },
+        {
+          "w": "reconnaît",
+          "start": 6.192,
+          "end": 6.838
+        },
+        {
+          "w": "le",
+          "start": 6.878,
+          "end": 7.021
+        },
+        {
+          "w": "peptide",
+          "start": 7.061,
+          "end": 7.564
+        },
+        {
+          "w": "viral",
+          "start": 7.604,
+          "end": 7.963
+        },
+        {
+          "w": "associé",
+          "start": 8.003,
+          "end": 8.505
+        },
+        {
+          "w": "au",
+          "start": 8.545,
+          "end": 8.689
+        },
+        {
+          "w": "HLA",
+          "start": 8.729,
+          "end": 8.944
+        },
+        {
+          "w": "de",
+          "start": 8.984,
+          "end": 9.128
+        },
+        {
+          "w": "classe",
+          "start": 9.168,
+          "end": 9.599
+        },
+        {
+          "w": "I",
+          "start": 9.639,
+          "end": 9.782
+        },
+        {
+          "w": "puis",
+          "start": 9.822,
+          "end": 10.109
+        },
+        {
+          "w": "s'y",
+          "start": 10.149,
+          "end": 10.365
+        },
+        {
+          "w": "colle",
+          "start": 10.405,
+          "end": 10.764
+        },
+        {
+          "w": "Il",
+          "start": 10.804,
+          "end": 10.947
+        },
+        {
+          "w": "libère",
+          "start": 10.987,
+          "end": 11.418
+        },
+        {
+          "w": "la",
+          "start": 11.458,
+          "end": 11.602
+        },
+        {
+          "w": "perforine",
+          "start": 11.642,
+          "end": 12.288
+        },
+        {
+          "w": "qui",
+          "start": 12.328,
+          "end": 12.543
+        },
+        {
+          "w": "polymérise",
+          "start": 12.583,
+          "end": 13.301
+        },
+        {
+          "w": "et",
+          "start": 13.341,
+          "end": 13.484
+        },
+        {
+          "w": "perce",
+          "start": 13.524,
+          "end": 13.883
+        },
+        {
+          "w": "la",
+          "start": 13.923,
+          "end": 14.067
+        },
+        {
+          "w": "membrane",
+          "start": 14.107,
+          "end": 14.681
+        },
+        {
+          "w": "de",
+          "start": 14.721,
+          "end": 14.865
+        },
+        {
+          "w": "canaux",
+          "start": 14.905,
+          "end": 15.336
+        },
+        {
+          "w": "L'eau",
+          "start": 15.376,
+          "end": 15.735
+        },
+        {
+          "w": "et",
+          "start": 15.775,
+          "end": 15.918
+        },
+        {
+          "w": "les",
+          "start": 15.958,
+          "end": 16.174
+        },
+        {
+          "w": "enzymes",
+          "start": 16.214,
+          "end": 16.716
+        },
+        {
+          "w": "protéolytiques",
+          "start": 16.756,
+          "end": 17.761
+        },
+        {
+          "w": "s'engouffrent",
+          "start": 17.801,
+          "end": 18.734
+        },
+        {
+          "w": "la",
+          "start": 18.774,
+          "end": 18.918
+        },
+        {
+          "w": "cellule",
+          "start": 18.958,
+          "end": 19.46
+        },
+        {
+          "w": "cible",
+          "start": 19.5,
+          "end": 19.859
+        },
+        {
+          "w": "se",
+          "start": 19.899,
+          "end": 20.043
+        },
+        {
+          "w": "lyse",
+          "start": 20.083,
+          "end": 20.37
+        }
+      ],
+      "wordsCount": 50
+    },
+    {
+      "sceneId": "S13",
+      "type": "diagram",
+      "text": "Retenez cette courbe : après une seconde injection du même antigène, la production d'anticorps devient plus rapide, plus intense, plus durable qu'à la première rencontre. Les cellules mémoire, stockées depuis le premier contact, en sont responsables. C'est la mémoire immunologique, fondement du rappel vaccinal.",
+      "textFile": "voice/S13.txt",
+      "audioFile": "voice/S13.mp3",
+      "durationSeconds": 20.57,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Retenez",
+          "start": 0.75,
+          "end": 1.214
+        },
+        {
+          "w": "cette",
+          "start": 1.259,
+          "end": 1.591
+        },
+        {
+          "w": "courbe",
+          "start": 1.636,
+          "end": 2.033
+        },
+        {
+          "w": "après",
+          "start": 2.079,
+          "end": 2.41
+        },
+        {
+          "w": "une",
+          "start": 2.456,
+          "end": 2.654
+        },
+        {
+          "w": "seconde",
+          "start": 2.7,
+          "end": 3.164
+        },
+        {
+          "w": "injection",
+          "start": 3.209,
+          "end": 3.805
+        },
+        {
+          "w": "du",
+          "start": 3.851,
+          "end": 3.983
+        },
+        {
+          "w": "même",
+          "start": 4.029,
+          "end": 4.294
+        },
+        {
+          "w": "antigène",
+          "start": 4.339,
+          "end": 4.869
+        },
+        {
+          "w": "la",
+          "start": 4.915,
+          "end": 5.047
+        },
+        {
+          "w": "production",
+          "start": 5.092,
+          "end": 5.755
+        },
+        {
+          "w": "d'anticorps",
+          "start": 5.8,
+          "end": 6.529
+        },
+        {
+          "w": "devient",
+          "start": 6.575,
+          "end": 7.039
+        },
+        {
+          "w": "plus",
+          "start": 7.084,
+          "end": 7.349
+        },
+        {
+          "w": "rapide",
+          "start": 7.394,
+          "end": 7.792
+        },
+        {
+          "w": "plus",
+          "start": 7.837,
+          "end": 8.102
+        },
+        {
+          "w": "intense",
+          "start": 8.148,
+          "end": 8.612
+        },
+        {
+          "w": "plus",
+          "start": 8.657,
+          "end": 8.922
+        },
+        {
+          "w": "durable",
+          "start": 8.967,
+          "end": 9.431
+        },
+        {
+          "w": "qu'à",
+          "start": 9.477,
+          "end": 9.742
+        },
+        {
+          "w": "la",
+          "start": 9.787,
+          "end": 9.92
+        },
+        {
+          "w": "première",
+          "start": 9.965,
+          "end": 10.495
+        },
+        {
+          "w": "rencontre",
+          "start": 10.54,
+          "end": 11.137
+        },
+        {
+          "w": "Les",
+          "start": 11.182,
+          "end": 11.381
+        },
+        {
+          "w": "cellules",
+          "start": 11.426,
+          "end": 11.956
+        },
+        {
+          "w": "mémoire",
+          "start": 12.002,
+          "end": 12.466
+        },
+        {
+          "w": "stockées",
+          "start": 12.511,
+          "end": 13.041
+        },
+        {
+          "w": "depuis",
+          "start": 13.087,
+          "end": 13.484
+        },
+        {
+          "w": "le",
+          "start": 13.529,
+          "end": 13.662
+        },
+        {
+          "w": "premier",
+          "start": 13.707,
+          "end": 14.171
+        },
+        {
+          "w": "contact",
+          "start": 14.217,
+          "end": 14.68
+        },
+        {
+          "w": "en",
+          "start": 14.726,
+          "end": 14.858
+        },
+        {
+          "w": "sont",
+          "start": 14.904,
+          "end": 15.169
+        },
+        {
+          "w": "responsables",
+          "start": 15.214,
+          "end": 16.009
+        },
+        {
+          "w": "C'est",
+          "start": 16.055,
+          "end": 16.386
+        },
+        {
+          "w": "la",
+          "start": 16.431,
+          "end": 16.564
+        },
+        {
+          "w": "mémoire",
+          "start": 16.609,
+          "end": 17.073
+        },
+        {
+          "w": "immunologique",
+          "start": 17.119,
+          "end": 17.98
+        },
+        {
+          "w": "fondement",
+          "start": 18.025,
+          "end": 18.622
+        },
+        {
+          "w": "du",
+          "start": 18.667,
+          "end": 18.8
+        },
+        {
+          "w": "rappel",
+          "start": 18.845,
+          "end": 19.243
+        },
+        {
+          "w": "vaccinal",
+          "start": 19.288,
+          "end": 19.818
+        }
+      ],
+      "wordsCount": 43
+    },
+    {
+      "sceneId": "S14",
+      "type": "process",
+      "text": "Et quand la défense tourne à l'excès ? Un allergène, pollen, médicament ou poussière, pourtant inoffensif, déclenche des IgE qui viennent sensibiliser les mastocytes de la peau et des muqueuses. Au second contact, la liaison allergène-IgE libère brutalement l'histamine : vasodilatation, sécrétion de mucus, contraction des muscles lisses. Rougeurs, asthme, voire choc anaphylactique : c'est l'allergie.",
+      "textFile": "voice/S14.txt",
+      "audioFile": "voice/S14.mp3",
+      "durationSeconds": 28.42,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Et",
+          "start": 0.75,
+          "end": 0.895
+        },
+        {
+          "w": "quand",
+          "start": 0.947,
+          "end": 1.309
+        },
+        {
+          "w": "la",
+          "start": 1.361,
+          "end": 1.506
+        },
+        {
+          "w": "défense",
+          "start": 1.558,
+          "end": 2.066
+        },
+        {
+          "w": "tourne",
+          "start": 2.117,
+          "end": 2.553
+        },
+        {
+          "w": "à",
+          "start": 2.604,
+          "end": 2.749
+        },
+        {
+          "w": "l'excès",
+          "start": 2.801,
+          "end": 3.309
+        },
+        {
+          "w": "Un",
+          "start": 3.361,
+          "end": 3.506
+        },
+        {
+          "w": "allergène",
+          "start": 3.558,
+          "end": 4.21
+        },
+        {
+          "w": "pollen",
+          "start": 4.262,
+          "end": 4.697
+        },
+        {
+          "w": "médicament",
+          "start": 4.749,
+          "end": 5.474
+        },
+        {
+          "w": "ou",
+          "start": 5.526,
+          "end": 5.671
+        },
+        {
+          "w": "poussière",
+          "start": 5.723,
+          "end": 6.376
+        },
+        {
+          "w": "pourtant",
+          "start": 6.427,
+          "end": 7.008
+        },
+        {
+          "w": "inoffensif",
+          "start": 7.059,
+          "end": 7.785
+        },
+        {
+          "w": "déclenche",
+          "start": 7.836,
+          "end": 8.489
+        },
+        {
+          "w": "des",
+          "start": 8.541,
+          "end": 8.758
+        },
+        {
+          "w": "IgE",
+          "start": 8.81,
+          "end": 9.028
+        },
+        {
+          "w": "qui",
+          "start": 9.08,
+          "end": 9.297
+        },
+        {
+          "w": "viennent",
+          "start": 9.349,
+          "end": 9.929
+        },
+        {
+          "w": "sensibiliser",
+          "start": 9.981,
+          "end": 10.851
+        },
+        {
+          "w": "les",
+          "start": 10.903,
+          "end": 11.121
+        },
+        {
+          "w": "mastocytes",
+          "start": 11.172,
+          "end": 11.898
+        },
+        {
+          "w": "de",
+          "start": 11.949,
+          "end": 12.094
+        },
+        {
+          "w": "la",
+          "start": 12.146,
+          "end": 12.291
+        },
+        {
+          "w": "peau",
+          "start": 12.343,
+          "end": 12.633
+        },
+        {
+          "w": "et",
+          "start": 12.685,
+          "end": 12.83
+        },
+        {
+          "w": "des",
+          "start": 12.882,
+          "end": 13.099
+        },
+        {
+          "w": "muqueuses",
+          "start": 13.151,
+          "end": 13.804
+        },
+        {
+          "w": "Au",
+          "start": 13.856,
+          "end": 14.001
+        },
+        {
+          "w": "second",
+          "start": 14.052,
+          "end": 14.488
+        },
+        {
+          "w": "contact",
+          "start": 14.539,
+          "end": 15.047
+        },
+        {
+          "w": "la",
+          "start": 15.099,
+          "end": 15.244
+        },
+        {
+          "w": "liaison",
+          "start": 15.296,
+          "end": 15.803
+        },
+        {
+          "w": "allergène-IgE",
+          "start": 15.855,
+          "end": 16.798
+        },
+        {
+          "w": "libère",
+          "start": 16.85,
+          "end": 17.285
+        },
+        {
+          "w": "brutalement",
+          "start": 17.337,
+          "end": 18.134
+        },
+        {
+          "w": "l'histamine",
+          "start": 18.186,
+          "end": 18.984
+        },
+        {
+          "w": "vasodilatation",
+          "start": 19.036,
+          "end": 20.051
+        },
+        {
+          "w": "sécrétion",
+          "start": 20.103,
+          "end": 20.756
+        },
+        {
+          "w": "de",
+          "start": 20.807,
+          "end": 20.952
+        },
+        {
+          "w": "mucus",
+          "start": 21.004,
+          "end": 21.367
+        },
+        {
+          "w": "contraction",
+          "start": 21.419,
+          "end": 22.216
+        },
+        {
+          "w": "des",
+          "start": 22.268,
+          "end": 22.486
+        },
+        {
+          "w": "muscles",
+          "start": 22.538,
+          "end": 23.045
+        },
+        {
+          "w": "lisses",
+          "start": 23.097,
+          "end": 23.532
+        },
+        {
+          "w": "Rougeurs",
+          "start": 23.584,
+          "end": 24.164
+        },
+        {
+          "w": "asthme",
+          "start": 24.216,
+          "end": 24.651
+        },
+        {
+          "w": "voire",
+          "start": 24.703,
+          "end": 25.066
+        },
+        {
+          "w": "choc",
+          "start": 25.117,
+          "end": 25.407
+        },
+        {
+          "w": "anaphylactique",
+          "start": 25.459,
+          "end": 26.475
+        },
+        {
+          "w": "c'est",
+          "start": 26.526,
+          "end": 26.889
+        },
+        {
+          "w": "l'allergie",
+          "start": 26.941,
+          "end": 27.666
+        }
+      ],
+      "wordsCount": 53
+    },
+    {
+      "sceneId": "S15",
+      "type": "process",
+      "text": "Dernier cas, le plus grave : le SIDA, causé par le VIH, identifié en 1983. Ce rétrovirus porte deux ARN et une transcriptase reverse. Il se fixe sur les récepteurs CD4 des LT4 et des macrophages. L'ARN viral est transcrit en ADN, puis le provirus s'intègre au chromosome du LT4. Les LT4 détruits, l'orchestration entière s'effondre : maladies opportunistes, phase SIDA déclarée.",
+      "textFile": "voice/S15.txt",
+      "audioFile": "voice/S15.mp3",
+      "durationSeconds": 30.84,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Dernier",
+          "start": 0.75,
+          "end": 1.358
+        },
+        {
+          "w": "cas",
+          "start": 1.408,
+          "end": 1.668
+        },
+        {
+          "w": "le",
+          "start": 1.718,
+          "end": 1.892
+        },
+        {
+          "w": "plus",
+          "start": 1.942,
+          "end": 2.289
+        },
+        {
+          "w": "grave",
+          "start": 2.339,
+          "end": 2.773
+        },
+        {
+          "w": "le",
+          "start": 2.823,
+          "end": 2.996
+        },
+        {
+          "w": "SIDA",
+          "start": 3.046,
+          "end": 3.394
+        },
+        {
+          "w": "causé",
+          "start": 3.443,
+          "end": 3.878
+        },
+        {
+          "w": "par",
+          "start": 3.927,
+          "end": 4.188
+        },
+        {
+          "w": "le",
+          "start": 4.238,
+          "end": 4.411
+        },
+        {
+          "w": "VIH",
+          "start": 4.461,
+          "end": 4.722
+        },
+        {
+          "w": "identifié",
+          "start": 4.771,
+          "end": 5.553
+        },
+        {
+          "w": "en",
+          "start": 5.603,
+          "end": 5.777
+        },
+        {
+          "w": "1983",
+          "start": 5.826,
+          "end": 6.174
+        },
+        {
+          "w": "Ce",
+          "start": 6.224,
+          "end": 6.397
+        },
+        {
+          "w": "rétrovirus",
+          "start": 6.447,
+          "end": 7.316
+        },
+        {
+          "w": "porte",
+          "start": 7.365,
+          "end": 7.8
+        },
+        {
+          "w": "deux",
+          "start": 7.849,
+          "end": 8.197
+        },
+        {
+          "w": "ARN",
+          "start": 8.247,
+          "end": 8.507
+        },
+        {
+          "w": "et",
+          "start": 8.557,
+          "end": 8.731
+        },
+        {
+          "w": "une",
+          "start": 8.78,
+          "end": 9.041
+        },
+        {
+          "w": "transcriptase",
+          "start": 9.091,
+          "end": 10.22
+        },
+        {
+          "w": "reverse",
+          "start": 10.27,
+          "end": 10.878
+        },
+        {
+          "w": "Il",
+          "start": 10.927,
+          "end": 11.101
+        },
+        {
+          "w": "se",
+          "start": 11.151,
+          "end": 11.325
+        },
+        {
+          "w": "fixe",
+          "start": 11.374,
+          "end": 11.722
+        },
+        {
+          "w": "sur",
+          "start": 11.771,
+          "end": 12.032
+        },
+        {
+          "w": "les",
+          "start": 12.082,
+          "end": 12.342
+        },
+        {
+          "w": "récepteurs",
+          "start": 12.392,
+          "end": 13.261
+        },
+        {
+          "w": "CD4",
+          "start": 13.31,
+          "end": 13.571
+        },
+        {
+          "w": "des",
+          "start": 13.621,
+          "end": 13.881
+        },
+        {
+          "w": "LT4",
+          "start": 13.931,
+          "end": 14.192
+        },
+        {
+          "w": "et",
+          "start": 14.241,
+          "end": 14.415
+        },
+        {
+          "w": "des",
+          "start": 14.465,
+          "end": 14.725
+        },
+        {
+          "w": "macrophages",
+          "start": 14.775,
+          "end": 15.731
+        },
+        {
+          "w": "L'ARN",
+          "start": 15.78,
+          "end": 16.215
+        },
+        {
+          "w": "viral",
+          "start": 16.264,
+          "end": 16.699
+        },
+        {
+          "w": "est",
+          "start": 16.748,
+          "end": 17.009
+        },
+        {
+          "w": "transcrit",
+          "start": 17.059,
+          "end": 17.841
+        },
+        {
+          "w": "en",
+          "start": 17.89,
+          "end": 18.064
+        },
+        {
+          "w": "ADN",
+          "start": 18.114,
+          "end": 18.374
+        },
+        {
+          "w": "puis",
+          "start": 18.424,
+          "end": 18.771
+        },
+        {
+          "w": "le",
+          "start": 18.821,
+          "end": 18.995
+        },
+        {
+          "w": "provirus",
+          "start": 19.045,
+          "end": 19.74
+        },
+        {
+          "w": "s'intègre",
+          "start": 19.789,
+          "end": 20.571
+        },
+        {
+          "w": "au",
+          "start": 20.621,
+          "end": 20.794
+        },
+        {
+          "w": "chromosome",
+          "start": 20.844,
+          "end": 21.713
+        },
+        {
+          "w": "du",
+          "start": 21.763,
+          "end": 21.936
+        },
+        {
+          "w": "LT4",
+          "start": 21.986,
+          "end": 22.247
+        },
+        {
+          "w": "Les",
+          "start": 22.296,
+          "end": 22.557
+        },
+        {
+          "w": "LT4",
+          "start": 22.607,
+          "end": 22.867
+        },
+        {
+          "w": "détruits",
+          "start": 22.917,
+          "end": 23.612
+        },
+        {
+          "w": "l'orchestration",
+          "start": 23.662,
+          "end": 24.964
+        },
+        {
+          "w": "entière",
+          "start": 25.014,
+          "end": 25.622
+        },
+        {
+          "w": "s'effondre",
+          "start": 25.672,
+          "end": 26.541
+        },
+        {
+          "w": "maladies",
+          "start": 26.59,
+          "end": 27.285
+        },
+        {
+          "w": "opportunistes",
+          "start": 27.335,
+          "end": 28.464
+        },
+        {
+          "w": "phase",
+          "start": 28.514,
+          "end": 28.948
+        },
+        {
+          "w": "SIDA",
+          "start": 28.998,
+          "end": 29.345
+        },
+        {
+          "w": "déclarée",
+          "start": 29.395,
+          "end": 30.09
+        }
+      ],
+      "wordsCount": 60
+    },
+    {
+      "sceneId": "S16",
+      "type": "quiz",
+      "text": "Petit test. Lors d'une transfusion, pourquoi les hématies du donneur peuvent-elles s'agglutiner chez le receveur ? Prenez le temps de réfléchir. Oui : les agglutinines du receveur rencontrent les agglutinogènes du donneur, jamais l'inverse. Les anticorps du donneur, dilués dans le plasma, ne comptent pas. Voilà le piège classique du bac.",
+      "textFile": "voice/S16.txt",
+      "audioFile": "voice/S16.mp3",
+      "durationSeconds": 24.26,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Petit",
+          "start": 0.75,
+          "end": 1.118
+        },
+        {
+          "w": "test",
+          "start": 1.166,
+          "end": 1.461
+        },
+        {
+          "w": "Lors",
+          "start": 1.508,
+          "end": 1.803
+        },
+        {
+          "w": "d'une",
+          "start": 1.85,
+          "end": 2.219
+        },
+        {
+          "w": "transfusion",
+          "start": 2.266,
+          "end": 3.077
+        },
+        {
+          "w": "pourquoi",
+          "start": 3.124,
+          "end": 3.714
+        },
+        {
+          "w": "les",
+          "start": 3.761,
+          "end": 3.982
+        },
+        {
+          "w": "hématies",
+          "start": 4.03,
+          "end": 4.619
+        },
+        {
+          "w": "du",
+          "start": 4.667,
+          "end": 4.814
+        },
+        {
+          "w": "donneur",
+          "start": 4.862,
+          "end": 5.378
+        },
+        {
+          "w": "peuvent-elles",
+          "start": 5.425,
+          "end": 6.383
+        },
+        {
+          "w": "s'agglutiner",
+          "start": 6.43,
+          "end": 7.315
+        },
+        {
+          "w": "chez",
+          "start": 7.362,
+          "end": 7.657
+        },
+        {
+          "w": "le",
+          "start": 7.704,
+          "end": 7.852
+        },
+        {
+          "w": "receveur",
+          "start": 7.899,
+          "end": 8.489
+        },
+        {
+          "w": "Prenez",
+          "start": 8.536,
+          "end": 8.978
+        },
+        {
+          "w": "le",
+          "start": 9.026,
+          "end": 9.173
+        },
+        {
+          "w": "temps",
+          "start": 9.221,
+          "end": 9.589
+        },
+        {
+          "w": "de",
+          "start": 9.637,
+          "end": 9.784
+        },
+        {
+          "w": "réfléchir",
+          "start": 9.831,
+          "end": 10.495
+        },
+        {
+          "w": "Oui",
+          "start": 10.542,
+          "end": 10.763
+        },
+        {
+          "w": "les",
+          "start": 10.811,
+          "end": 11.032
+        },
+        {
+          "w": "agglutinines",
+          "start": 11.079,
+          "end": 11.963
+        },
+        {
+          "w": "du",
+          "start": 12.011,
+          "end": 12.158
+        },
+        {
+          "w": "receveur",
+          "start": 12.206,
+          "end": 12.795
+        },
+        {
+          "w": "rencontrent",
+          "start": 12.843,
+          "end": 13.653
+        },
+        {
+          "w": "les",
+          "start": 13.701,
+          "end": 13.922
+        },
+        {
+          "w": "agglutinogènes",
+          "start": 13.969,
+          "end": 15.001
+        },
+        {
+          "w": "du",
+          "start": 15.048,
+          "end": 15.196
+        },
+        {
+          "w": "donneur",
+          "start": 15.243,
+          "end": 15.759
+        },
+        {
+          "w": "jamais",
+          "start": 15.807,
+          "end": 16.249
+        },
+        {
+          "w": "l'inverse",
+          "start": 16.296,
+          "end": 16.959
+        },
+        {
+          "w": "Les",
+          "start": 17.007,
+          "end": 17.228
+        },
+        {
+          "w": "anticorps",
+          "start": 17.275,
+          "end": 17.939
+        },
+        {
+          "w": "du",
+          "start": 17.986,
+          "end": 18.133
+        },
+        {
+          "w": "donneur",
+          "start": 18.181,
+          "end": 18.697
+        },
+        {
+          "w": "dilués",
+          "start": 18.744,
+          "end": 19.186
+        },
+        {
+          "w": "dans",
+          "start": 19.234,
+          "end": 19.529
+        },
+        {
+          "w": "le",
+          "start": 19.576,
+          "end": 19.723
+        },
+        {
+          "w": "plasma",
+          "start": 19.771,
+          "end": 20.213
+        },
+        {
+          "w": "ne",
+          "start": 20.26,
+          "end": 20.408
+        },
+        {
+          "w": "comptent",
+          "start": 20.455,
+          "end": 21.045
+        },
+        {
+          "w": "pas",
+          "start": 21.092,
+          "end": 21.313
+        },
+        {
+          "w": "Voilà",
+          "start": 21.361,
+          "end": 21.729
+        },
+        {
+          "w": "le",
+          "start": 21.777,
+          "end": 21.924
+        },
+        {
+          "w": "piège",
+          "start": 21.971,
+          "end": 22.34
+        },
+        {
+          "w": "classique",
+          "start": 22.387,
+          "end": 23.051
+        },
+        {
+          "w": "du",
+          "start": 23.098,
+          "end": 23.245
+        },
+        {
+          "w": "bac",
+          "start": 23.293,
+          "end": 23.514
+        }
+      ],
+      "wordsCount": 49
+    },
+    {
+      "sceneId": "S17",
+      "type": "summary",
+      "text": "Résumons. Le soi se distingue du non soi grâce aux marqueurs ABO, Rhésus et HLA. L'immunité spécifique déploie une RIMH par anticorps et une RIMC par LT cytotoxiques, sous l'effet de la coopération cellulaire et des interleukines. Trois idées à graver : la reconnaissance du non soi dans le contexte du soi, la coopération indispensable entre acteurs, et la mémoire qui protège longtemps. Ces schémas-là reviennent souvent au bac.",
+      "textFile": "voice/S17.txt",
+      "audioFile": "voice/S17.mp3",
+      "durationSeconds": 29.14,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Résumons",
+          "start": 0.75,
+          "end": 1.314
+        },
+        {
+          "w": "Le",
+          "start": 1.355,
+          "end": 1.496
+        },
+        {
+          "w": "soi",
+          "start": 1.537,
+          "end": 1.748
+        },
+        {
+          "w": "se",
+          "start": 1.79,
+          "end": 1.931
+        },
+        {
+          "w": "distingue",
+          "start": 1.972,
+          "end": 2.606
+        },
+        {
+          "w": "du",
+          "start": 2.647,
+          "end": 2.788
+        },
+        {
+          "w": "non",
+          "start": 2.829,
+          "end": 3.041
+        },
+        {
+          "w": "soi",
+          "start": 3.082,
+          "end": 3.293
+        },
+        {
+          "w": "grâce",
+          "start": 3.335,
+          "end": 3.687
+        },
+        {
+          "w": "aux",
+          "start": 3.728,
+          "end": 3.94
+        },
+        {
+          "w": "marqueurs",
+          "start": 3.981,
+          "end": 4.615
+        },
+        {
+          "w": "ABO",
+          "start": 4.656,
+          "end": 4.868
+        },
+        {
+          "w": "Rhésus",
+          "start": 4.909,
+          "end": 5.332
+        },
+        {
+          "w": "et",
+          "start": 5.373,
+          "end": 5.514
+        },
+        {
+          "w": "HLA",
+          "start": 5.555,
+          "end": 5.766
+        },
+        {
+          "w": "L'immunité",
+          "start": 5.808,
+          "end": 6.512
+        },
+        {
+          "w": "spécifique",
+          "start": 6.554,
+          "end": 7.258
+        },
+        {
+          "w": "déploie",
+          "start": 7.299,
+          "end": 7.793
+        },
+        {
+          "w": "une",
+          "start": 7.834,
+          "end": 8.045
+        },
+        {
+          "w": "RIMH",
+          "start": 8.086,
+          "end": 8.368
+        },
+        {
+          "w": "par",
+          "start": 8.41,
+          "end": 8.621
+        },
+        {
+          "w": "anticorps",
+          "start": 8.662,
+          "end": 9.296
+        },
+        {
+          "w": "et",
+          "start": 9.338,
+          "end": 9.479
+        },
+        {
+          "w": "une",
+          "start": 9.52,
+          "end": 9.731
+        },
+        {
+          "w": "RIMC",
+          "start": 9.772,
+          "end": 10.054
+        },
+        {
+          "w": "par",
+          "start": 10.095,
+          "end": 10.307
+        },
+        {
+          "w": "LT",
+          "start": 10.348,
+          "end": 10.489
+        },
+        {
+          "w": "cytotoxiques",
+          "start": 10.53,
+          "end": 11.376
+        },
+        {
+          "w": "sous",
+          "start": 11.417,
+          "end": 11.699
+        },
+        {
+          "w": "l'effet",
+          "start": 11.74,
+          "end": 12.233
+        },
+        {
+          "w": "de",
+          "start": 12.275,
+          "end": 12.416
+        },
+        {
+          "w": "la",
+          "start": 12.457,
+          "end": 12.598
+        },
+        {
+          "w": "coopération",
+          "start": 12.639,
+          "end": 13.414
+        },
+        {
+          "w": "cellulaire",
+          "start": 13.455,
+          "end": 14.16
+        },
+        {
+          "w": "et",
+          "start": 14.201,
+          "end": 14.342
+        },
+        {
+          "w": "des",
+          "start": 14.383,
+          "end": 14.595
+        },
+        {
+          "w": "interleukines",
+          "start": 14.636,
+          "end": 15.552
+        },
+        {
+          "w": "Trois",
+          "start": 15.593,
+          "end": 15.945
+        },
+        {
+          "w": "idées",
+          "start": 15.987,
+          "end": 16.339
+        },
+        {
+          "w": "à",
+          "start": 16.38,
+          "end": 16.521
+        },
+        {
+          "w": "graver",
+          "start": 16.562,
+          "end": 16.985
+        },
+        {
+          "w": "la",
+          "start": 17.026,
+          "end": 17.167
+        },
+        {
+          "w": "reconnaissance",
+          "start": 17.209,
+          "end": 18.195
+        },
+        {
+          "w": "du",
+          "start": 18.236,
+          "end": 18.377
+        },
+        {
+          "w": "non",
+          "start": 18.418,
+          "end": 18.63
+        },
+        {
+          "w": "soi",
+          "start": 18.671,
+          "end": 18.882
+        },
+        {
+          "w": "dans",
+          "start": 18.924,
+          "end": 19.206
+        },
+        {
+          "w": "le",
+          "start": 19.247,
+          "end": 19.388
+        },
+        {
+          "w": "contexte",
+          "start": 19.429,
+          "end": 19.993
+        },
+        {
+          "w": "du",
+          "start": 20.034,
+          "end": 20.175
+        },
+        {
+          "w": "soi",
+          "start": 20.216,
+          "end": 20.427
+        },
+        {
+          "w": "la",
+          "start": 20.469,
+          "end": 20.61
+        },
+        {
+          "w": "coopération",
+          "start": 20.651,
+          "end": 21.426
+        },
+        {
+          "w": "indispensable",
+          "start": 21.467,
+          "end": 22.383
+        },
+        {
+          "w": "entre",
+          "start": 22.424,
+          "end": 22.777
+        },
+        {
+          "w": "acteurs",
+          "start": 22.818,
+          "end": 23.311
+        },
+        {
+          "w": "et",
+          "start": 23.352,
+          "end": 23.493
+        },
+        {
+          "w": "la",
+          "start": 23.535,
+          "end": 23.675
+        },
+        {
+          "w": "mémoire",
+          "start": 23.717,
+          "end": 24.21
+        },
+        {
+          "w": "qui",
+          "start": 24.251,
+          "end": 24.463
+        },
+        {
+          "w": "protège",
+          "start": 24.504,
+          "end": 24.997
+        },
+        {
+          "w": "longtemps",
+          "start": 25.038,
+          "end": 25.672
+        },
+        {
+          "w": "Ces",
+          "start": 25.714,
+          "end": 25.925
+        },
+        {
+          "w": "schémas-là",
+          "start": 25.966,
+          "end": 26.671
+        },
+        {
+          "w": "reviennent",
+          "start": 26.712,
+          "end": 27.417
+        },
+        {
+          "w": "souvent",
+          "start": 27.458,
+          "end": 27.951
+        },
+        {
+          "w": "au",
+          "start": 27.992,
+          "end": 28.133
+        },
+        {
+          "w": "bac",
+          "start": 28.175,
+          "end": 28.386
+        }
+      ],
+      "wordsCount": 68
+    },
+    {
+      "sceneId": "S18",
+      "type": "outro",
+      "text": "Il ne vous reste plus qu'à réviser les schémas de synthèse. Abonnez-vous pour la suite : nous détaillerons chaque chapitre. Bon courage pour le bac !",
+      "textFile": "voice/S18.txt",
+      "audioFile": "voice/S18.mp3",
+      "durationSeconds": 10.22,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Il",
+          "start": 0.75,
+          "end": 0.881
+        },
+        {
+          "w": "ne",
+          "start": 0.919,
+          "end": 1.05
+        },
+        {
+          "w": "vous",
+          "start": 1.088,
+          "end": 1.349
+        },
+        {
+          "w": "reste",
+          "start": 1.387,
+          "end": 1.714
+        },
+        {
+          "w": "plus",
+          "start": 1.752,
+          "end": 2.014
+        },
+        {
+          "w": "qu'à",
+          "start": 2.052,
+          "end": 2.314
+        },
+        {
+          "w": "réviser",
+          "start": 2.352,
+          "end": 2.81
+        },
+        {
+          "w": "les",
+          "start": 2.848,
+          "end": 3.044
+        },
+        {
+          "w": "schémas",
+          "start": 3.082,
+          "end": 3.54
+        },
+        {
+          "w": "de",
+          "start": 3.578,
+          "end": 3.709
+        },
+        {
+          "w": "synthèse",
+          "start": 3.747,
+          "end": 4.27
+        },
+        {
+          "w": "Abonnez-vous",
+          "start": 4.308,
+          "end": 5.093
+        },
+        {
+          "w": "pour",
+          "start": 5.131,
+          "end": 5.393
+        },
+        {
+          "w": "la",
+          "start": 5.431,
+          "end": 5.561
+        },
+        {
+          "w": "suite",
+          "start": 5.599,
+          "end": 5.927
+        },
+        {
+          "w": "nous",
+          "start": 5.964,
+          "end": 6.226
+        },
+        {
+          "w": "détaillerons",
+          "start": 6.264,
+          "end": 7.049
+        },
+        {
+          "w": "chaque",
+          "start": 7.087,
+          "end": 7.48
+        },
+        {
+          "w": "chapitre",
+          "start": 7.518,
+          "end": 8.041
+        },
+        {
+          "w": "Bon",
+          "start": 8.079,
+          "end": 8.275
+        },
+        {
+          "w": "courage",
+          "start": 8.313,
+          "end": 8.771
+        },
+        {
+          "w": "pour",
+          "start": 8.809,
+          "end": 9.071
+        },
+        {
+          "w": "le",
+          "start": 9.109,
+          "end": 9.24
+        },
+        {
+          "w": "bac",
+          "start": 9.278,
+          "end": 9.474
+        }
+      ],
+      "wordsCount": 24
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 18,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

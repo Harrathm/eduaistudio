@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "remotion",
+  "title": "Ouverture — Les fondations du machine learning",
+  "durationSeconds": 14.5,
+  "durationFrames": 435,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/les-fondations-du-machine-learning/S01_intro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S01-intro ../../output/les-fondations-du-machine-learning/render/scenes/S01.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S01-intro ../../output/les-fondations-du-machine-learning/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "EndCard"
+  ],
+  "status": "previewed",
+  "notes": "Générique d'ouverture avec titre et badge de série — Remotion AnimatedTitle, sous 90 frames animées",
+  "inputHash": "04c028d8737d84c9",
+  "engineSpecific": {
+    "compositionId": "S01-intro"
+  }
+}

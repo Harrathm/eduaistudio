@@ -1,0 +1,211 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "INFO4SE-IAM-01",
+  "slug": "identify-and-access-management",
+  "language": "en",
+  "title": "Identity and Access Management (IAM): Authentication, Authorization and Access Control",
+  "titleFr": "Gestion des identités et des accès (IAM) : authentification, autorisation et contrôle d'accès",
+  "subject": "computer_science",
+  "level": "4ème année secondaire — Sciences expérimentales (module informatique / classe d'ingénierie)",
+  "country": "Tunisia",
+  "durationTarget": { "min": 360, "max": 480 },
+  "objectives": [
+    "Define identity and access management (IAM) and distinguish authentication (who you are) from authorization (what you may do).",
+    "Describe the main authentication factors — knowledge, possession and inherence — and explain how multi-factor authentication (MFA) strengthens account security.",
+    "Compare access control models (RBAC, least privilege) and explain the role of an identity provider (IdP) in single sign-on (SSO).",
+    "Identify common IAM risks (weak or stolen credentials, excessive privileges) and basic mitigations (MFA, access reviews, principle of least privilege)."
+  ],
+  "prerequisites": [
+    "Basic use of a user account and password (username/password login)",
+    "Understanding of what a computer network and an application or service are"
+  ],
+  "keyTerms": [
+    {
+      "ar": "التعرف على الهوية",
+      "fr": "Identification",
+      "en": "Identification",
+      "definition": "The act of claiming an identity in a system, typically by entering a username or user ID. It is the first step before authentication."
+    },
+    {
+      "ar": "المصادقة",
+      "fr": "Authentification",
+      "en": "Authentication",
+      "definition": "Verifying that a claimed identity is genuine, using evidence such as a password, a security token or biometric data. It answers the question: who are you?"
+    },
+    {
+      "ar": "التفويض",
+      "fr": "Autorisation",
+      "en": "Authorization",
+      "definition": "Deciding what an authenticated user is allowed to access or do within a system. It answers the question: what are you permitted to do?"
+    },
+    {
+      "ar": "الهوية الرقمية",
+      "fr": "Identité numérique",
+      "en": "Digital identity",
+      "definition": "A set of attributes and credentials that uniquely represent a user, device or service in an information system."
+    },
+    {
+      "ar": "موفر الهوية",
+      "fr": "Fournisseur d'identités (IdP)",
+      "en": "Identity provider (IdP)",
+      "definition": "A trusted service that authenticates users and issues tokens or assertions that other applications rely on to grant access."
+    },
+    {
+      "ar": "الدخول الموحد",
+      "fr": "Authentification unique (SSO)",
+      "en": "Single sign-on (SSO)",
+      "definition": "An authentication scheme allowing a user to log in once at an identity provider and access multiple related services without re-entering credentials."
+    },
+    {
+      "ar": "المصادقة متعددة العوامل",
+      "fr": "Authentification multifactorielle (MFA)",
+      "en": "Multi-factor authentication (MFA)",
+      "definition": "An authentication method requiring two or more independent factors: something you know, something you have or something you are."
+    },
+    {
+      "ar": "التحكم في الوصول المعتمد على الأدوار",
+      "fr": "Contrôle d'accès basé sur les rôles (RBAC)",
+      "en": "Role-based access control (RBAC)",
+      "definition": "An access model in which permissions are assigned to roles, and users receive permissions through the roles they hold rather than individually."
+    },
+    {
+      "ar": "مبدأ أقل الامتيازات",
+      "fr": "Principe du moindre privilège",
+      "en": "Principle of least privilege",
+      "definition": "A security principle granting each user or process only the minimum access needed to perform its legitimate tasks, and nothing more."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Authentication vs. Authorization",
+      "type": "comparison",
+      "visualMetaphor": "Split screen: left side an ID badge checked at a gate (authentication), right side a keycard opening only specific doors (authorization).",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "Authentication factors and MFA",
+      "type": "process",
+      "visualMetaphor": "Three stacked badges labeled know / have / are that light up in sequence, plus a one-time code appearing on a phone screen.",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "Identity provider and SSO flow",
+      "type": "process",
+      "visualMetaphor": "A user logs in once at a central IdP, receives a token, and that same token opens the doors of several connected service apps.",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "RBAC and least privilege",
+      "type": "regulation",
+      "visualMetaphor": "A role-based keyring (admin, teacher, student) with a slider that removes unnecessary keys until only the minimum set remains.",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "Authentication verifies identity (who); authorization verifies permissions (what)",
+      "unit": "NIST SP 800-63 distinction",
+      "statementEn": "Authentication confirms that a user is who they claim to be; authorization determines what that authenticated user may access or do.",
+      "source": "NIST SP 800-63-3 — Digital Identity Guidelines (NIST, USA)",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "At least two independent factors (knowledge, possession, inherence)",
+      "unit": "MFA factors",
+      "statementEn": "Multi-factor authentication requires evidence from two or more categories: something you know, something you have, or something you are.",
+      "source": "NIST SP 800-63B; CISA — Multi-Factor Authentication guidance",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "Minimum access necessary to perform a legitimate task",
+      "unit": "Least-privilege principle",
+      "statementEn": "Each user or process should receive only the minimum access required for its legitimate tasks, reducing the impact of mistakes or compromised accounts.",
+      "source": "NIST SP 800-53 control AC-6 (least privilege); CISA guidance",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "Compromised credentials are among the leading causes of data breaches (human element involved in most breaches)",
+      "unit": "Verizon DBIR finding",
+      "statementEn": "Stolen, weak or leaked credentials are consistently among the top root causes of data breaches, with the human element involved in most incidents.",
+      "source": "Verizon Data Breach Investigations Report (DBIR)",
+      "confidence": "low"
+    },
+    {
+      "id": "F05",
+      "value": "One login at a trusted IdP grants access to multiple services",
+      "unit": "SSO concept",
+      "statementEn": "Single sign-on lets a user authenticate once with an identity provider and then access several connected services without signing in again.",
+      "source": "NIST SP 800-63; OIDC / SAML federation standards",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Foundations: identity, authentication, authorization",
+      "summary": "IAM basics: claiming an identity (identification), proving it (authentication) and checking permitted actions (authorization), with the distinction between the two core steps.",
+      "relatedConcepts": ["Authentication vs. Authorization"]
+    },
+    {
+      "heading": "Authentication factors and multi-factor authentication (MFA)",
+      "summary": "The three factor categories (knowledge, possession, inherence), how passwords alone are weak, and how adding independent factors via MFA reduces account-takeover risk.",
+      "relatedConcepts": ["Authentication factors and MFA"]
+    },
+    {
+      "heading": "Authorization models: RBAC and least privilege",
+      "summary": "Role-based access control where permissions travel with roles, and the least-privilege principle granting only the minimum access needed for a task.",
+      "relatedConcepts": ["RBAC and least privilege"]
+    },
+    {
+      "heading": "Identity providers, SSO and federation",
+      "summary": "How a trusted identity provider authenticates users once and issues tokens assertions, enabling single sign-on across multiple services.",
+      "relatedConcepts": ["Identity provider and SSO flow"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Authentication and authorization are the same step.",
+      "correct": "Authentication proves who you are; authorization decides what you may do. They are separate and sequential steps in IAM."
+    },
+    {
+      "wrong": "A strong, complex password alone is enough to protect an account.",
+      "correct": "Passwords can be phished, leaked or guessed; MFA adds an independent second factor and greatly reduces account-takeover risk."
+    },
+    {
+      "wrong": "Single sign-on is less secure because one password unlocks everything.",
+      "correct": "SSO centralizes authentication at a trusted IdP and, combined with MFA and conditional access, often improves security and reduces password reuse."
+    },
+    {
+      "wrong": "Giving all users administrator rights makes work easier and causes no harm.",
+      "correct": "Excessive privileges amplify mistakes and compromised-account damage; least privilege grants only what is needed for each role."
+    }
+  ],
+  "references": [
+    {
+      "title": "NIST SP 800-63-3 — Digital Identity Guidelines",
+      "source": "National Institute of Standards and Technology (NIST), USA",
+      "url": "https://doi.org/10.6028/NIST.SP.800-63-3"
+    },
+    {
+      "title": "CISA — Multi-Factor Authentication (MFA)",
+      "source": "Cybersecurity and Infrastructure Security Agency (CISA), USA",
+      "url": "https://www.cisa.gov/multi-factor-authentication"
+    },
+    {
+      "title": "NIST SP 800-53 — Security and Privacy Controls (AC-6 Least Privilege)",
+      "source": "National Institute of Standards and Technology (NIST), USA"
+    },
+    {
+      "title": "Verizon Data Breach Investigations Report (DBIR)",
+      "source": "Verizon Business",
+      "url": "https://www.verizon.com/business/resources/reports/dbir/"
+    }
+  ]
+}

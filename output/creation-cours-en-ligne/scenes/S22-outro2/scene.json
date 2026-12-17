@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S22",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Écran de fin et abonnement",
+  "durationSeconds": 5.0,
+  "durationFrames": 150,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S22_outro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s22-outro2 ../../output/creation-cours-en-ligne/scenes/S22-outro2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s22-outro2 ../../output/creation-cours-en-ligne/render/scenes/S22.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S22.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "EndCard",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Écran de fin et abonnement — titre Playfair 72 blanc centré, EndCard CTA orange #FF6B2B, icône abonnement, fondu croisé 8 frames ease-out-expo, sortie fondu.",
+  "inputHash": "fdbb8e21217275dc",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s22-outro2"
+  }
+}

@@ -1,0 +1,798 @@
+{
+  "chapter": "t2-c1-brassage-information-genetique",
+  "count": 44,
+  "images": [
+    {
+      "id": "p081-0356-schema",
+      "file": "images/p081-0356-schema.jpg",
+      "page": 81,
+      "pages": [
+        81
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Étapes de segmentation et blastogenèse d'un œuf",
+        "ar": "مراحل التجزئة والإنجاب للبيضة"
+      },
+      "size": [
+        551,
+        290
+      ]
+    },
+    {
+      "id": "p081-0360-schema",
+      "file": "images/p081-0360-schema.jpg",
+      "page": 81,
+      "pages": [
+        81
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de l'absorption intestinale et transport des nutriments",
+        "ar": "مخطط امتصاص الأمعاء ونقل العناصر الغذائية"
+      },
+      "size": [
+        504,
+        369
+      ]
+    },
+    {
+      "id": "p081-0361-photo",
+      "file": "images/p081-0361-photo.jpg",
+      "page": 81,
+      "pages": [
+        81
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Jumeaux monozygotes bébés en noir et blanc",
+        "ar": "توأم مونوزيغوتي (أمثال) بالأبيض والأسود"
+      },
+      "size": [
+        507,
+        219
+      ]
+    },
+    {
+      "id": "p081-0366-photo",
+      "file": "images/p081-0366-photo.jpg",
+      "page": 81,
+      "pages": [
+        81
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Mère et sa fille démontrant la ressemblance familiale",
+        "ar": "أم وابنتها تظهران التشابه العائلي"
+      },
+      "size": [
+        273,
+        364
+      ]
+    },
+    {
+      "id": "p081-0367-photo",
+      "file": "images/p081-0367-photo.jpg",
+      "page": 81,
+      "pages": [
+        81
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Femme écrivant au bureau",
+        "ar": "امرأة تكتب في المكتب"
+      },
+      "size": [
+        301,
+        495
+      ]
+    },
+    {
+      "id": "p081-0368-photo",
+      "file": "images/p081-0368-photo.jpg",
+      "page": 81,
+      "pages": [
+        81
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Variabilité phénotypique des coquilles de Littorina",
+        "ar": "الاختلاف الظاهري لصدفة قوقع Littorina"
+      },
+      "size": [
+        445,
+        442
+      ]
+    },
+    {
+      "id": "p081-0369-photo",
+      "file": "images/p081-0369-photo.jpg",
+      "page": 81,
+      "pages": [
+        81
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Portrait de Mendel, fondateur de la génétique",
+        "ar": "صورة غريغور مندل، مؤسس علم الوراثة"
+      },
+      "size": [
+        135,
+        163
+      ]
+    },
+    {
+      "id": "p081-0370-photo",
+      "file": "images/p081-0370-photo.jpg",
+      "page": 81,
+      "pages": [
+        81
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Fleurs variées illustrant la diversité phénotypique",
+        "ar": "أزهار متنوعة تظهر الاختلاف الظاهري"
+      },
+      "size": [
+        399,
+        368
+      ]
+    },
+    {
+      "id": "p083-0377-photo",
+      "file": "images/p083-0377-photo.jpg",
+      "page": 83,
+      "pages": [
+        83
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Foule multiethnique illustrant la diversité humaine",
+        "ar": "جمهور متعدد الأعراق يظهر التنوع البشري"
+      },
+      "size": [
+        536,
+        438
+      ]
+    },
+    {
+      "id": "p084-0381-photo",
+      "file": "images/p084-0381-photo.jpg",
+      "page": 84,
+      "pages": [
+        84
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Bovins dans un élevage illustrant la sélection animale",
+        "ar": "مواشي في مزرعة تختار الحيوانات"
+      },
+      "size": [
+        208,
+        147
+      ]
+    },
+    {
+      "id": "p084-0382-photo",
+      "file": "images/p084-0382-photo.jpg",
+      "page": 84,
+      "pages": [
+        84
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Drosophile (Drosophila melanogaster) vue dorsale",
+        "ar": "ذبابة الفاكهة (Drosophila melanogaster) من الظهر"
+      },
+      "size": [
+        88,
+        148
+      ]
+    },
+    {
+      "id": "p084-0383-photo",
+      "file": "images/p084-0383-photo.jpg",
+      "page": 84,
+      "pages": [
+        84
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Drosophile avec yeux rouges, mutation étudiée",
+        "ar": "ذبابة الفاكهة بعيون حمراء، طفرة مُدرَسة"
+      },
+      "size": [
+        147,
+        84
+      ]
+    },
+    {
+      "id": "p084-0384-photo",
+      "file": "images/p084-0384-photo.jpg",
+      "page": 84,
+      "pages": [
+        84
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Épis de maïs multicolores, variation génétique",
+        "ar": "سنابل ذرة متعددة الألوان، اختلاف وراثي"
+      },
+      "size": [
+        145,
+        219
+      ]
+    },
+    {
+      "id": "p084-0385-photo",
+      "file": "images/p084-0385-photo.jpg",
+      "page": 84,
+      "pages": [
+        84
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Drosophile aux ailes vestigiales, mutation récessive",
+        "ar": "ذبابة الفاكهة بجناحيات متخلفة، طفرة متنحية"
+      },
+      "size": [
+        147,
+        88
+      ]
+    },
+    {
+      "id": "p084-0393-photo",
+      "file": "images/p084-0393-photo.jpg",
+      "page": 84,
+      "pages": [
+        84
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Portrait d'un scientifique au microscope",
+        "ar": "صورة عالم تحت المجهر"
+      },
+      "size": [
+        287,
+        305
+      ]
+    },
+    {
+      "id": "p085-0386-schema",
+      "file": "images/p085-0386-schema.jpg",
+      "page": 85,
+      "pages": [
+        85
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique d'une lignée humaine",
+        "ar": "شجرة عائلية لسلالة بشرية"
+      },
+      "size": [
+        942,
+        1179
+      ]
+    },
+    {
+      "id": "p085-0390-photo",
+      "file": "images/p085-0390-photo.jpg",
+      "page": 85,
+      "pages": [
+        85
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Moutons de races différentes côte à côte",
+        "ar": "خرفان من سلالات مختلفة بجانب بعضهما"
+      },
+      "size": [
+        450,
+        233
+      ]
+    },
+    {
+      "id": "p085-0391-photo",
+      "file": "images/p085-0391-photo.jpg",
+      "page": 85,
+      "pages": [
+        85
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Brebis et agneau dans un pâturage",
+        "ar": "نعجة وولد خروف في مرعى"
+      },
+      "size": [
+        319,
+        245
+      ]
+    },
+    {
+      "id": "p085-0392-photo",
+      "file": "images/p085-0392-photo.jpg",
+      "page": 85,
+      "pages": [
+        85
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Roses de couleurs variées montrant la diversité",
+        "ar": "ورد بألوان متنوعة تظهر التنوع"
+      },
+      "size": [
+        425,
+        198
+      ]
+    },
+    {
+      "id": "p087-1464-schema",
+      "file": "images/p087-1464-schema.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Structure d'une cellule végétale",
+        "ar": "بنية خلية نباتية"
+      },
+      "size": [
+        172,
+        183
+      ]
+    },
+    {
+      "id": "p087-0408-schema",
+      "file": "images/p087-0408-schema.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma des étapes de la méiose",
+        "ar": "مخطط مراحل الانقسام الاختزالي"
+      },
+      "size": [
+        802,
+        287
+      ]
+    },
+    {
+      "id": "p087-1406-micrographie",
+      "file": "images/p087-1406-micrographie.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellules observées au microscope électronique",
+        "ar": "خلايا مرصودة بالمجهر الإلكتروني"
+      },
+      "size": [
+        470,
+        285
+      ]
+    },
+    {
+      "id": "p087-0400-micrographie",
+      "file": "images/p087-0400-micrographie.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en prophase mitotique, chromosomes visibles",
+        "ar": "خلية في طور الميتوز المبدئي، صبغيات مرئية"
+      },
+      "size": [
+        108,
+        110
+      ]
+    },
+    {
+      "id": "p087-0401-micrographie",
+      "file": "images/p087-0401-micrographie.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en anaphase de mitose",
+        "ar": "خلية في طور الميتوز الانفصالي"
+      },
+      "size": [
+        94,
+        110
+      ]
+    },
+    {
+      "id": "p087-0402-micrographie",
+      "file": "images/p087-0402-micrographie.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en métaphase de mitose",
+        "ar": "خلية في طور الميتوز الوسيط"
+      },
+      "size": [
+        91,
+        111
+      ]
+    },
+    {
+      "id": "p087-0403-micrographie",
+      "file": "images/p087-0403-micrographie.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en anaphase, chromatides migrantes",
+        "ar": "خلية في طور الانفصال، كروماتيدات مهاجرة"
+      },
+      "size": [
+        93,
+        111
+      ]
+    },
+    {
+      "id": "p087-0404-micrographie",
+      "file": "images/p087-0404-micrographie.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en prophase de mitose",
+        "ar": "خلية في طور الميتوز المبدئي"
+      },
+      "size": [
+        102,
+        110
+      ]
+    },
+    {
+      "id": "p087-0405-micrographie",
+      "file": "images/p087-0405-micrographie.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en métaphase, chromosomes alignés",
+        "ar": "خلية في طور الميتوز الوسيط، صبغيات مصفوفة"
+      },
+      "size": [
+        107,
+        110
+      ]
+    },
+    {
+      "id": "p087-0406-micrographie",
+      "file": "images/p087-0406-micrographie.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en anaphase de mitose",
+        "ar": "خلية في طور الميتوز الانفصالي"
+      },
+      "size": [
+        110,
+        110
+      ]
+    },
+    {
+      "id": "p087-0407-micrographie",
+      "file": "images/p087-0407-micrographie.jpg",
+      "page": 87,
+      "pages": [
+        87
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule en télophase, deux noyaux fils",
+        "ar": "خلية في طور الميتوز النهائي، نواتان ابنتان"
+      },
+      "size": [
+        116,
+        107
+      ]
+    },
+    {
+      "id": "p088-0413-schema",
+      "file": "images/p088-0413-schema.jpg",
+      "page": 88,
+      "pages": [
+        88
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Chromosomes homologues et crossing-over",
+        "ar": "صبغيات متجانسة والتبادل الصبغي العابر"
+      },
+      "size": [
+        595,
+        208
+      ]
+    },
+    {
+      "id": "p088-0414-schema",
+      "file": "images/p088-0414-schema.jpg",
+      "page": 88,
+      "pages": [
+        88
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Drosophiles et leurs chromosomes sexuels",
+        "ar": "ذباب الفاكهة وصبغياتها الجنسية"
+      },
+      "size": [
+        934,
+        257
+      ]
+    },
+    {
+      "id": "p088-0412-micrographie",
+      "file": "images/p088-0412-micrographie.jpg",
+      "page": 88,
+      "pages": [
+        88
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Chromosomes en prophase de méiose, bivalents",
+        "ar": "صبغيات في طور الانقسام الاختزالي المبدئي، ثنائيات"
+      },
+      "size": [
+        275,
+        237
+      ]
+    },
+    {
+      "id": "p089-0422-schema",
+      "file": "images/p089-0422-schema.jpg",
+      "page": 89,
+      "pages": [
+        89
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Croisement entre plants de maïs",
+        "ar": "تهجين بين نباتات الذرة"
+      },
+      "size": [
+        286,
+        353
+      ]
+    },
+    {
+      "id": "p089-0419-photo",
+      "file": "images/p089-0419-photo.jpg",
+      "page": 89,
+      "pages": [
+        89
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Souris illustration pour génétique mendélienne",
+        "ar": "صورة الفأر للاستخدام في الوراثة المندلية"
+      },
+      "size": [
+        438,
+        225
+      ]
+    },
+    {
+      "id": "p089-0420-photo",
+      "file": "images/p089-0420-photo.jpg",
+      "page": 89,
+      "pages": [
+        89
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Fleurs montrant variation phénotypique",
+        "ar": "أزهار تظهر الاختلاف الظاهري"
+      },
+      "size": [
+        317,
+        321
+      ]
+    },
+    {
+      "id": "p089-0421-photo",
+      "file": "images/p089-0421-photo.jpg",
+      "page": 89,
+      "pages": [
+        89
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Graines lisses et ridées de Pisum sativum",
+        "ar": "بذور ناعمة ومتجعدة Pisum sativum"
+      },
+      "size": [
+        428,
+        241
+      ]
+    },
+    {
+      "id": "p089-0418-objet",
+      "file": "images/p089-0418-objet.jpg",
+      "page": 89,
+      "pages": [
+        89
+      ],
+      "type": "objet",
+      "typeAr": "جسم/أداة",
+      "desc": {
+        "fr": "Illustration d'une souris comme organisme modèle",
+        "ar": "صورة توضيحية للفأر ككائن نموذجي"
+      },
+      "size": [
+        654,
+        330
+      ]
+    },
+    {
+      "id": "p090-0426-objet",
+      "file": "images/p090-0426-objet.jpg",
+      "page": 90,
+      "pages": [
+        90
+      ],
+      "type": "objet",
+      "typeAr": "جسم/أداة",
+      "desc": {
+        "fr": "Flacon de culture de drosophiles",
+        "ar": "قارورة لزراعة ذباب الفاكهة"
+      },
+      "size": [
+        126,
+        249
+      ]
+    },
+    {
+      "id": "p095-0442-schema",
+      "file": "images/p095-0442-schema.jpg",
+      "page": 95,
+      "pages": [
+        95
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Drosophiles de phénotypes variés",
+        "ar": "ذباب الفاكهة بطرزات ظاهرية متنوعة"
+      },
+      "size": [
+        736,
+        656
+      ]
+    },
+    {
+      "id": "p097-0449-schema",
+      "file": "images/p097-0449-schema.jpg",
+      "page": 97,
+      "pages": [
+        97
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Méiose et chromosomes drosophile",
+        "ar": "الانقسام الاختزالي وصبغيات ذبابة الفاكهة"
+      },
+      "size": [
+        818,
+        290
+      ]
+    },
+    {
+      "id": "p101-0463-schema",
+      "file": "images/p101-0463-schema.jpg",
+      "page": 101,
+      "pages": [
+        101
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Crossing-over entre chromatides",
+        "ar": "تبادل صبغي عابر بين الكروماتيدات"
+      },
+      "size": [
+        285,
+        362
+      ]
+    },
+    {
+      "id": "p102-0476-graphique",
+      "file": "images/p102-0476-graphique.jpg",
+      "page": 102,
+      "pages": [
+        102
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Diagramme en barres de résultats",
+        "ar": "مخطط عمودي للنتائج"
+      },
+      "size": [
+        704,
+        542
+      ]
+    },
+    {
+      "id": "p107-0484-schema",
+      "file": "images/p107-0484-schema.jpg",
+      "page": 107,
+      "pages": [
+        107
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Crossing-over entre chromosomes homologues",
+        "ar": "تبادل صبغي بين صبغيات متجانسة"
+      },
+      "size": [
+        624,
+        361
+      ]
+    }
+  ]
+}

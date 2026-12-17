@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "الإعداد 1: الاقتران",
+  "durationSeconds": 11.0,
+  "durationFrames": 330,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S12-process.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S12-process ../../output/utilisation-microscope/previews/utilisation-microscope-S12-process.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S12-process ../../output/utilisation-microscope/render/scenes/S12.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel",
+    "Icon"
+  ],
+  "status": "draft",
+  "notes": "الخطوة الأولى من الوثيقة حرفياً — فعل الدوران المرئي أقوى من وصفه.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S12-process"
+  }
+}

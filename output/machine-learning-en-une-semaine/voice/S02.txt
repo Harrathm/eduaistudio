@@ -1,0 +1,1 @@
+Dans cette vidéo, vous distinguerez le machine learning de l'intelligence artificielle et de la programmation classique. Vous différencierez régression, classification et clustering. Vous comprendrez le deep learning et l'IA générative. Sept jours pour passer de débutant à autonome.

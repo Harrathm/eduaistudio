@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "reflexe-myotatique",
+  "engine": "remotion",
+  "title": "Arc réflexe myotatique spinal",
+  "durationSeconds": 31.5,
+  "durationFrames": 945,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/reflexe-myotatique/S05_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S05_process ../../output/reflexe-myotatique/render/scenes/S05.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S05_process ../../output/reflexe-myotatique/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "AnimatedTitle"
+  ],
+  "status": "draft",
+  "notes": "Schéma simplifié du réflexe spinal — rendu Remotion (schéma)",
+  "engineSpecific": {
+    "compositionId": "S05-process"
+  }
+}

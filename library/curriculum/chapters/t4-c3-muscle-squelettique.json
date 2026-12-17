@@ -1,0 +1,314 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t4-c3-muscle-squelettique",
+  "lessonId": "SVT4SE-MUSCLE",
+  "slug": "muscle-squelettique",
+  "theme": {
+    "id": "t4",
+    "title": {
+      "fr": "Neurophysiologie",
+      "ar": "الفيزيولوجيا العصبية"
+    }
+  },
+  "chapter": {
+    "number": 3,
+    "pages": {
+      "start": 208,
+      "end": 226
+    }
+  },
+  "title": {
+    "fr": "Le fonctionnement du muscle squelettique",
+    "ar": "عمل العضلة الهيكلية"
+  },
+  "durationTargetSec": 420,
+  "objectives": [
+    "Décrire la structure et l'ultrastructure du muscle squelettique",
+    "Expliquer la transmission du message nerveux de la fibre nerveuse à la fibre musculaire",
+    "Expliquer le mécanisme de la contraction musculaire (énergie chimique → énergie mécanique)"
+  ],
+  "questions": [
+    "كيف تنتقل الرسالة من العصبون إلى الليف العضلي؟",
+    "ما الذي ينزلق فوق ماذا داخل القسيم العضلي؟",
+    "من أين تأتي طاقة التقلص وكيف تُحوَّل؟"
+  ],
+  "prerequisites": [
+    "المشبك الكيميائي (الفصل الأول) والمنعكس العضلي (الفصل الثاني)",
+    "الخلية ومتقدراتها والـATP"
+  ],
+  "keyTerms": [
+    {
+      "ar": "المفصل العصبي العضلي",
+      "fr": "Jonction neuromusculaire",
+      "definition": "مشبك متخصص: نهاية محركة متفرعة فوق الليف العضلي، أستيل كولين، وأثنات تحت عصبية غنية بالمستقبلات"
+    },
+    {
+      "ar": "الليف العضلي",
+      "fr": "Fibre musculaire",
+      "definition": "خلية عضلية عملاقة متعددة الأنوية بجهاز T وسرقة شبكية ومتقدرات وألياف قسيمية"
+    },
+    {
+      "ar": "القسيم العضلي",
+      "fr": "Sarcomère",
+      "definition": "الوحدة التعاقبية بين خطّي Z: خيوط أكتين رقيقة وخيوط ميوسين سميكة برؤوس مُحلِّلة للـATP"
+    },
+    {
+      "ar": "نظرية الانزلاق",
+      "fr": "Théorie du glissement",
+      "definition": "التقلص = انزلاق الأكتين فوق الميوسين (تقارب خطّي Z) دون تقصّر الخيوط نفسها"
+    },
+    {
+      "ar": "الاقتران إثارة-تقلص",
+      "fr": "Couplage excitation-contraction",
+      "definition": "كمون عمل الليف ← أنابيب T ← إطلاق Ca²⁺ من السرقة الشبكية ← ارتباط التروبونين ← انزلاق"
+    },
+    {
+      "ar": "ATP",
+      "fr": "ATP (adénosine triphosphate)",
+      "definition": "عملة الطاقة الخلوية: تحللها (نحو 30 kJ/مول) لدى رؤوس الميوسين يموّن انزلاق الخيوط"
+    },
+    {
+      "ar": "التترانية والرعشة",
+      "fr": "Tétanos / secousse",
+      "definition": "تقلص واحد = رعشة؛ ترددات عالية تتراكم التقلصات = تترانية (كزاز) قصوى"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "البنية المتداخلة للعضلة",
+      "type": "structure",
+      "visualMetaphor": "تداخل هرمي: عضلة ← حزم ← ألياف ← ليفي عضلي ← قسيم عضلي بخطوط Z",
+      "engineSuggestion": "hybrid",
+      "domain": "muscle",
+      "assets": [
+        "svt-nerveux-sarcomere"
+      ]
+    },
+    {
+      "name": "المفصل العصبي العضلي",
+      "type": "mechanism",
+      "visualMetaphor": "نهاية محركة ببصلات فوق ليف عضلي بأثنات: ACh يُفرغ ويثبت على مستقبلاته فينبعث كمون الليف",
+      "engineSuggestion": "blender",
+      "domain": "neuro",
+      "assets": [
+        "svt-nerveux-jonction-neuromusculaire"
+      ]
+    },
+    {
+      "name": "انزلاق الخيوط",
+      "type": "mechanism",
+      "visualMetaphor": "وضعيتا القسيم (راحة/انقباض): خطّا Z يقتربان والأكتين ينزلق فوق الميوسين — animate_contract",
+      "engineSuggestion": "blender",
+      "domain": "muscle",
+      "assets": [
+        "svt-nerveux-sarcomere"
+      ]
+    },
+    {
+      "name": "تحويل الطاقة",
+      "type": "mechanism",
+      "visualMetaphor": "ATP ← رؤوس الميوسين ← عمل ميكانيكي + حرارة: موارد (هوائي، لا هوائي) لتجديد ATP",
+      "engineSuggestion": "remotion",
+      "domain": "muscle",
+      "assets": []
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "≈30",
+      "unit": "kJ/mol",
+      "statementAr": "تحلل جزيء ATP يُحرر نحو 30 كيلوجول لتشغيل رؤوس الميوسين",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "التقلص انزلاق لا تقصير: أطوال الأكتين والميوسين ثابتة، ويتغير طول القسيم فقط",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "يطلق Ca²⁺ من السرقة الشبكية شرط انزلاق الخيوط — الوسيط بين الكهرباء والميكانيكا",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "مصادر الطاقة: ATP الجاهز (قليل) ثم الفسفرة بالكرياتين ثم التنفس الخلوي (هوائي/لا هوائي)",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "بنية العضلة وفوق بنيتها",
+      "summary": "من العضلة إلى القسيم: حزم، ألياف بجهاز T وسرقة شبكية، قسيم بخطوط Z وخيوط أكتين وميوسين",
+      "relatedConcepts": [
+        "البنية المتداخلة للعضلة"
+      ]
+    },
+    {
+      "heading": "المفصل العصبي العضلي",
+      "summary": "نهاية محركة، حويصلات ACh، شق، أثنات تحت عصبية: تحويل الرسالة العصبية إلى كمون عضلي",
+      "relatedConcepts": [
+        "المفصل العصبي العضلي"
+      ]
+    },
+    {
+      "heading": "آلية التقلص",
+      "summary": "اقتران إثارة-تقلص: كمون ← Ca²⁺ ← انزلاق الأكتين/الميوسين بدورات رؤوس ممولة بـATP",
+      "relatedConcepts": [
+        "انزلاق الخيوط"
+      ]
+    },
+    {
+      "heading": "تدبير الطاقة",
+      "summary": "رعشة وتترانية؛ مصادر تجديد ATP وراحة قسرية عند النفاد",
+      "relatedConcepts": [
+        "تحويل الطاقة"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: ميكرو-محرّك حي",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "ذراع رياضي ينقبض ثم تكبير خيالي حتى القسيم العضلي — رحلة من المتر إلى النانومتر",
+      "animationNotes": "زوم متدرج بمقياس ملوّن (m → µm → nm)",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "هرم بنية العضلة",
+      "type": "structure",
+      "engine": "hybrid",
+      "durationSec": 55,
+      "visualDescription": "عضلة ← حزمة ← ليف (خلية عملاقة) ← ليفي ← قسيم بخطّي Z: تداخل متعاقب",
+      "animationNotes": "مقاطع متتالية بتسميات مبررة؛ مقارنة بالخلية المألوفة",
+      "assets": [
+        "svt-nerveux-sarcomere"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "المفصل العصبي العضلي",
+      "type": "mechanism",
+      "engine": "blender",
+      "durationSec": 65,
+      "visualDescription": "نهاية محركة بثلاث بصلات فوق ليف: حويصلات ACh تفرغ، جزيئات تعبر الشق، مستقبلات في الأثنات تتوهج",
+      "animationNotes": "مورفينغ من الفصل الأول (نفس منطق المشبك)؛ بثق الأثنات",
+      "assets": [
+        "svt-nerveux-jonction-neuromusculaire"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "اقتران إثارة-تقلص",
+      "type": "mechanism",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "كمون الليف يدخل أنابيب T ← Ca²⁺ ينطلق من السرقة الشبكية ← التروبونين يكشف موقع الارتباط",
+      "animationNotes": "مخطط تدفق كهربائي → كيميائي → ميكانيكي",
+      "assets": []
+    },
+    {
+      "id": "S05",
+      "title": "انزلاق الخيوط",
+      "type": "mechanism",
+      "engine": "blender",
+      "durationSec": 75,
+      "visualDescription": "القسيم في وضعيتين: راحة (خطا Z متباعدان) وانقباض (اقتراب + انزلاق أكتين فوق ميوسين برؤوس تعمل)",
+      "animationNotes": "تبديل --stage؛ animate_contract يبني التدرج؛ رؤوس كهرمانية تدور",
+      "assets": [
+        "svt-nerveux-sarcomere"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "ATP: وقود الرؤوس",
+      "type": "data",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "دورة رأس الميوسين: يرتبط، يُحرر طاقة ATP فيسحب، ينفصل بـATP جديد — و30 kJ لكل جزيء",
+      "animationNotes": "دورة دوّارة مع عدّاد طاقة؛ مصادر التجديد الثلاثة",
+      "assets": []
+    },
+    {
+      "id": "S07",
+      "title": "خلاصة الفصل",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "سلسلة كاملة: رسالة عصبية ← مفصل ← Ca²⁺ ← انزلاق ← حركة + حرارة",
+      "animationNotes": "KineticText متسلسل؛ شاشة ختام",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "أثناء التقلص العضلي:",
+      "options": [
+        "تقصر خيوط الأكتين والميوسين",
+        "ينزلق الأكتين فوق الميوسين ويقصر القسيم فقط",
+        "يتولد Ca²⁺ من الميتوكندريا",
+        "يختفي خط Z"
+      ],
+      "answer": 1,
+      "explanation": "أطوال الخيوط ثابتة؛ الذي يتغير هو تراكبها فيقصر القسيم (نظرية الانزلاق)."
+    },
+    {
+      "question": "دور Ca²⁺ في التقلص هو:",
+      "options": [
+        "تفكيك ATP",
+        "الارتباط بالتروبونين لكشف مواقع الارتباط على الأكتين",
+        "توليد كمون العمل",
+        "تثبيت الأستيل كولين"
+      ],
+      "answer": 1,
+      "explanation": "الكالسيوم يرتبط بالمركب التروبوني فيزاح التروبوميوسين: مواقع الارتباط تنكشف للرؤوس."
+    },
+    {
+      "question": "يُفرز الناقل في المفصل العصبي العضلي وهو:",
+      "options": [
+        "الأدرينالين",
+        "الأستيل كولين",
+        "السيروتونين",
+        "الغابا"
+      ],
+      "answer": 1,
+      "explanation": "المفصل العصبي العضلي مشبك كوليني: ACh يُفرغ ويفتح قنوات صوديوم في الأثنات فينبعث كمون الليف."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-nerveux-sarcomere",
+      "svt-nerveux-jonction-neuromusculaire",
+      "svt-nerveux-synapse"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن العضلة 'تقصر خيوطها'",
+      "correct": "بل تنزلق"
+    },
+    {
+      "wrong": "الظن أن ATP يُخزَّن بكميات كبيرة",
+      "correct": "تجديده مستمر من ثلاثة مصادر"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

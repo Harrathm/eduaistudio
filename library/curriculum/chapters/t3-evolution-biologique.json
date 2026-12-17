@@ -1,0 +1,291 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t3-evolution-biologique",
+  "lessonId": "SVT4SE-EVOLUTION",
+  "slug": "evolution-biologique",
+  "theme": {
+    "id": "t3",
+    "title": {
+      "fr": "L'évolution biologique",
+      "ar": "التطور الحيوي"
+    }
+  },
+  "chapter": {
+    "number": 0,
+    "pages": {
+      "start": 141,
+      "end": 160
+    }
+  },
+  "title": {
+    "fr": "L'évolution biologique — phylogénie et spéciation",
+    "ar": "التطور الحيوي — التطور النوعي والتنوع النوعي"
+  },
+  "durationTargetSec": 420,
+  "objectives": [
+    "Argumenter l'idée de l'évolution par les données de l'anatomie comparée, de l'embryologie et de la biologie moléculaire",
+    "Établir des phylogénies",
+    "Expliquer les mécanismes de l'évolution et de la spéciation"
+  ],
+  "questions": [
+    "ما الذي يثبت أن الأنواع الحالية تنحدر من سلف مشترك؟",
+    "كيف نبني شجرة تطورية من صفات متماثلة؟",
+    "كيف ينتج الانتقاء الطبيعي نوعاً جديداً؟"
+  ],
+  "prerequisites": [
+    "الانتقاء الطبيعي (من السنة السابقة)",
+    "مفهوم الصفة المتماثلة (homologie)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الشجرة التطورية",
+      "fr": "Arbre phylogénétique",
+      "definition": "تمثيل متفرع للقرابة بين أنواع (حالية وأحفورية) انطلاقاً من سلف مشترك"
+    },
+    {
+      "ar": "التماثل",
+      "fr": "Homologie",
+      "definition": "بنية نفس الأصل والتخطيط بوظائد مختلفة: ساعد أمامي لإنسان/جَناح طائر/زعنفة — دليل سلف مشترك"
+    },
+    {
+      "ar": "السلف المشترك",
+      "fr": "Ancêtre commun",
+      "definition": "النقطة الجذرية للشجرة: نوع انحدرت منه مجموعات بالتفرع المتعاقب"
+    },
+    {
+      "ar": "التنوع النوعي",
+      "fr": "Spéciation",
+      "definition": "نشوء نوع جديد بالعزل (جغرافي غالباً) وت积累 فرقات وراثية حتى التعذر التزاوجي"
+    },
+    {
+      "ar": "الانتقاء الطبيعي",
+      "fr": "Sélection naturelle",
+      "definition": "تفضيل البيئة للأفراد الأكثر ملاءمة: تكرار تكاثري يغيّر ترددات الحليلات في الجمهرة"
+    },
+    {
+      "ar": "التنوع الوراثي",
+      "fr": "Polymorphisme",
+      "definition": "تعدد الحليلات في جمهرة: المادة الخام التي يعمل عليها الانتقاء"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "حجج التطور",
+      "type": "reasoning",
+      "visualMetaphor": "ثلاث لوحات متجاورة: تشريح مقارن (ساعد أمامي)، أجنة متقاربة، جزيئات (سلاسل بروتينية متشابهة)",
+      "engineSuggestion": "remotion",
+      "domain": "evolution",
+      "assets": [
+        "svt-evolution-phylogenie"
+      ]
+    },
+    {
+      "name": "بناء الشجرة التطورية",
+      "type": "reasoning",
+      "visualMetaphor": "سلف مشترك في اليمين يتفرع: كل عقدة صفة مبتكرة، الأطراف أنواع حالية",
+      "engineSuggestion": "remotion",
+      "domain": "evolution",
+      "assets": [
+        "svt-evolution-phylogenie"
+      ]
+    },
+    {
+      "name": "آلية التنوع النوعي",
+      "type": "process",
+      "visualMetaphor": "جمهرة تُقسّمها حاجز جغرافي؛ فرقتان تتراكلان فرقات حتى تعجزا عن التزاوج: نوعان",
+      "engineSuggestion": "hybrid",
+      "domain": "evolution",
+      "assets": [
+        "svt-evolution-phylogenie"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": null,
+      "unit": null,
+      "statementAr": "الساعد الأمامي للفقاريات الأرضية بنية متماثلة: عظم واحد ثم عظمان ثم مجموعة — أصل مشترك رغم اختلاف الوظيفة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "تشابه المراحل الجنينية المبكرة للفقاريات (شرائط وخياشيم) دليل قرابة تطورية",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "مقارنة تسلسل الجزيئات (كالسيتوكروم) تعكس القرابة: كلما تشابه التسلسل قرب النوعان",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "العزل الجغرافي أشيع بدايات التنوع النوعي: جمهرتان منفصلتان تتجاوزان عتبة التعذر التزاوجي",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "حجج التطور",
+      "summary": "التشريح المقارن، علم الأجنة، الجزيئات الحيوية: كلها تشير إلى سلف مشترك وتفرعات متعاقبة",
+      "relatedConcepts": [
+        "حجج التطور"
+      ]
+    },
+    {
+      "heading": "قراءة وبناء الشجرة",
+      "summary": "الصفات المبتكرة عقد، والأنواع أطراف؛ بناء شجرة من جدول صفات",
+      "relatedConcepts": [
+        "بناء الشجرة التطورية"
+      ]
+    },
+    {
+      "heading": "آليات التطور والتنوع",
+      "summary": "التنوع الوراثي (طفرات وخزم) + الانتقاء الطبيعي + العزل = تنوّع نوعي متعاقب",
+      "relatedConcepts": [
+        "آلية التنوع النوعي"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: هل كانت الحياة دائماً هكذا؟",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "مشهد طبيعي تتقادم ألوانه إلى أحفوريات — الزمن العميق يفتح المحور الثالث",
+      "animationNotes": "تدرج زمني؛ عنوان ينبثق",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "التماثل: بنية واحدة وظائف عديدة",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 60,
+      "visualDescription": "أربعة أطراف أمامية (إنسان/خفاش/طائر/دلفين) تتكشف عن نفس العظام بألوان متطابقة",
+      "animationNotes": "RevealIt متزامن للعظام الملونة؛ بطاقة homologie",
+      "assets": []
+    },
+    {
+      "id": "S03",
+      "title": "حجة الجنين والجزيء",
+      "type": "data",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "أجنة فقاريات متتابعة متشابهة؛ ثم شريطا حمض أميني يتطابقان إلا نقاط قليلة",
+      "animationNotes": "شريطا تسلسل ينزلقان؛ نقاط الاختلاف تومض",
+      "assets": []
+    },
+    {
+      "id": "S04",
+      "title": "بناء الشجرة التطورية",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 75,
+      "visualDescription": "سلف مشترك يتفرع: عمود فقري ← أطراف ← بيض بسلّة ← ريش، وأسماك وبرمائيات وزواحف وطيور وثدييات أطرافاً",
+      "animationNotes": "تفرّع حي عقدة عقدة؛ كل صفة مبتكرة تُعلَّق على عقدتها",
+      "assets": [
+        "svt-evolution-phylogenie"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "الانتقاء الطبيعي",
+      "type": "process",
+      "engine": "remotion",
+      "durationSec": 55,
+      "visualDescription": "جمهرة فراشات متعددة الألوان: تغيّر بيئي يفضل لوناً فتتغير النسب عبر الأجيال",
+      "animationNotes": "BarChart لألوان الجمهرة جيلاً بعد جيل",
+      "assets": []
+    },
+    {
+      "id": "S06",
+      "title": "التنوع النوعي بالعزل",
+      "type": "process",
+      "engine": "hybrid",
+      "durationSec": 60,
+      "visualDescription": "حاجز جبل يشق جمهرة؛ فرقتان تتراكلان فرقات (طفرات وانتقاء) حتى يتعذر التزاوج عند زوال الحاجز",
+      "animationNotes": "خريطة تنشق؛ عدّاد اختلافات وراثية؛ تجربة تزاوج تفشل",
+      "assets": [
+        "svt-evolution-phylogenie"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "خلاصة: شجرة الحياة المستمرة",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "الشجرة كاملة تتلألأ: التنوع نتيجة مستمرة لا حدثاً منتهياً",
+      "animationNotes": "KineticText؛ دعوة للمحور الرابع",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "بنية الساعد الأمامي عند الإنسان والطائر تمثل:",
+      "options": [
+        "تشابها (analogie) وظيفياً",
+        "تماثلاً (homologie) أصلياً",
+        "طفرة عكسية",
+        "تطوراً متقارباً"
+      ],
+      "answer": 1,
+      "explanation": "نفس العظام بنفس التخطيط رغم اختلاف الوظيفة: تماثل أصلي يثبت سلفاً مشتركاً."
+    },
+    {
+      "question": "تُمثَّل الصفة المبتكرة في الشجرة التطورية:",
+      "options": [
+        "على طرف الفرع",
+        "على العقدة (نقطة التفرع)",
+        "على الجذر دائماً",
+        "خارج الشجرة"
+      ],
+      "answer": 1,
+      "explanation": "كل عقدة حدث تطوري: صفة جديدة مشتركة لكل ما بعدها من أنسال."
+    },
+    {
+      "question": "يبدأ التنوع النوعي عادة بـ:",
+      "options": [
+        "انقراض مفاجئ",
+        "عزل جغرافي بين شطرَي جمهرة",
+        "زيادة عدد الصبغيات عند الفرد",
+        "تهجين تجريبي"
+      ],
+      "answer": 1,
+      "explanation": "العزل الجغرافي يفصل جينات الشطرين فيتراكلان فرقات مستقلة حتى التعذر التزاوجي."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-evolution-phylogenie",
+      "svt-cellule-meiose"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن التطور سلم نحو الكمال",
+      "correct": "بل شجرة متفرعة بلا اتجاه مسبق"
+    },
+    {
+      "wrong": "الظن أن الفرد يتطور",
+      "correct": "بل الجمهرة عبر الأجيال"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-lymphocyte-t",
+  "title": {
+    "fr": "Lymphocyte T — récepteurs TCR et marqueurs CD",
+    "ar": "اللمفاوية T — مستقبلات TCR ومحددات CD"
+  },
+  "domain": "svt",
+  "chapter": "reponse-immunitaire",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La réponse immunitaire",
+  "tags": [
+    "lymphocyte-t",
+    "tcr",
+    "cd4",
+    "immunite-cellulaire"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/immunity.py",
+    "function": "build_lymphocyte_t",
+    "params": {
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "lymphocyte-t.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "reponse-immunitaire-specifique",
+      "roles": [
+        "acteur principal de l'immunité cellulaire"
+      ]
+    },
+    {
+      "video": "vihsida",
+      "roles": [
+        "cible du VIH : le récepteur CD4 mis en surbrillance"
+      ]
+    },
+    {
+      "video": "immunite-cellulaire",
+      "roles": [
+        "présentation du LT cytotoxique et de ses récepteurs"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, §21.3 The Adaptive Immune Response: T Lymphocytes and Their Functional Types",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types",
+      "publisher": "OpenStax"
+    },
+    {
+      "title": "OpenStax — Biology 2e, §42.2 Adaptive Immune Response",
+      "url": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "reponse-immunitaire",
+    "harvested": "2026-12-01"
+  },
+  "notes": "الجسم أزرق ثلجي (immunity) للتمييز عن اللمفاوية B الخضراء — مستقبلات TCR مخاريط كهرمانية ومحددات CD أقراص سماوية."
+}

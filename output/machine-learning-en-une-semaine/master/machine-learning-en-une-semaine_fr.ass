@@ -1,0 +1,176 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EDUAI,Cairo,54,&H00FFFFFF,&H00F23CA6,&H00260213,&H80000000,-1,0,0,0,100,100,0,0,1,2.4,1.2,2,90,90,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.75,0:00:03.09,EDUAI,,0,0,0,,Et si vous pouviez maîtriser le machine
+Dialogue: 0,0:00:03.12,0:00:05.37,EDUAI,,0,0,0,,learning en sept jours Sept chapitres
+Dialogue: 0,0:00:05.40,0:00:07.75,EDUAI,,0,0,0,,un par jour et tout commence maintenant
+Dialogue: 0,0:00:10.75,0:00:12.55,EDUAI,,0,0,0,,Dans cette vidéo vous distinguerez
+Dialogue: 0,0:00:12.58,0:00:14.55,EDUAI,,0,0,0,,le machine learning de l'intelligence
+Dialogue: 0,0:00:14.59,0:00:16.44,EDUAI,,0,0,0,,artificielle et de la programmation
+Dialogue: 0,0:00:16.48,0:00:18.62,EDUAI,,0,0,0,,classique Vous différencierez régression
+Dialogue: 0,0:00:18.66,0:00:20.42,EDUAI,,0,0,0,,classification et clustering Vous
+Dialogue: 0,0:00:20.46,0:00:22.36,EDUAI,,0,0,0,,comprendrez le deep learning et l'IA
+Dialogue: 0,0:00:22.40,0:00:24.14,EDUAI,,0,0,0,,générative Sept jours pour passer
+Dialogue: 0,0:00:24.18,0:00:25.39,EDUAI,,0,0,0,,de débutant à autonome
+Dialogue: 0,0:00:27.25,0:00:29.25,EDUAI,,0,0,0,,Le machine learning est une branche
+Dialogue: 0,0:00:29.29,0:00:31.68,EDUAI,,0,0,0,,de l'intelligence artificielle qui permet
+Dialogue: 0,0:00:31.72,0:00:33.78,EDUAI,,0,0,0,,à une machine d'apprendre à partir
+Dialogue: 0,0:00:33.82,0:00:36.37,EDUAI,,0,0,0,,des données sans être programmée instruction
+Dialogue: 0,0:00:36.41,0:00:38.11,EDUAI,,0,0,0,,par instruction Contrairement
+Dialogue: 0,0:00:38.15,0:00:40.62,EDUAI,,0,0,0,,à la programmation classique où l'on écrit
+Dialogue: 0,0:00:40.66,0:00:42.66,EDUAI,,0,0,0,,chaque règle ici le modèle découvre
+Dialogue: 0,0:00:42.70,0:00:44.77,EDUAI,,0,0,0,,lui-même les motifs dans les données
+Dialogue: 0,0:00:44.81,0:00:46.91,EDUAI,,0,0,0,,En 1959 Arthur Samuel créa le premier
+Dialogue: 0,0:00:46.95,0:00:49.16,EDUAI,,0,0,0,,programme de dames capable d'apprendre
+Dialogue: 0,0:00:49.19,0:00:51.28,EDUAI,,0,0,0,,sans stratégie programmée Cette date
+Dialogue: 0,0:00:51.32,0:00:53.53,EDUAI,,0,0,0,,marque la naissance de l'apprentissage
+Dialogue: 0,0:00:53.57,0:00:55.31,EDUAI,,0,0,0,,automatique moderne bien avant
+Dialogue: 0,0:00:55.35,0:00:57.84,EDUAI,,0,0,0,,les ordinateurs actuels Le livre s'organise
+Dialogue: 0,0:00:57.88,0:01:00.42,EDUAI,,0,0,0,,en sept chapitres un par jour sur une semaine
+Dialogue: 0,0:01:03.25,0:01:05.23,EDUAI,,0,0,0,,Il existe trois grandes méthodes
+Dialogue: 0,0:01:05.28,0:01:07.49,EDUAI,,0,0,0,,d'apprentissage en machine learning
+Dialogue: 0,0:01:07.53,0:01:09.15,EDUAI,,0,0,0,,supervisé non supervisé et
+Dialogue: 0,0:01:09.19,0:01:11.81,EDUAI,,0,0,0,,par renforcement Le supervisé apprend avec
+Dialogue: 0,0:01:11.85,0:01:14.57,EDUAI,,0,0,0,,des exemples déjà étiquetés Le non supervisé
+Dialogue: 0,0:01:14.61,0:01:16.56,EDUAI,,0,0,0,,regroupe des données similaires
+Dialogue: 0,0:01:16.60,0:01:18.59,EDUAI,,0,0,0,,sans étiquette de vérité terrain
+Dialogue: 0,0:01:18.63,0:01:21.42,EDUAI,,0,0,0,,Le renforcement apprend par essais et erreurs
+Dialogue: 0,0:01:21.46,0:01:24.05,EDUAI,,0,0,0,,guidé par des récompenses Aucune ne domine
+Dialogue: 0,0:01:24.09,0:01:26.69,EDUAI,,0,0,0,,chacune excelle selon la donnée à traiter
+Dialogue: 0,0:01:26.73,0:01:28.69,EDUAI,,0,0,0,,Chaque méthode répond à un type
+Dialogue: 0,0:01:28.73,0:01:31.33,EDUAI,,0,0,0,,de problème différent du prix d'une maison
+Dialogue: 0,0:01:31.37,0:01:33.87,EDUAI,,0,0,0,,à la détection d'une fraude Plus de cent
+Dialogue: 0,0:01:33.91,0:01:36.03,EDUAI,,0,0,0,,cinquante mille abonnés suivent la
+Dialogue: 0,0:01:36.07,0:01:37.46,EDUAI,,0,0,0,,chaîne Machine Learnia
+Dialogue: 0,0:01:39.75,0:01:42.57,EDUAI,,0,0,0,,La régression prédit une quantité continue
+Dialogue: 0,0:01:42.61,0:01:45.09,EDUAI,,0,0,0,,comme le prix d'une maison ou la durée
+Dialogue: 0,0:01:45.13,0:01:47.97,EDUAI,,0,0,0,,d'un trajet Le modèle s'écrit f x wx b où
+Dialogue: 0,0:01:48.00,0:01:50.55,EDUAI,,0,0,0,,w est l'inclinaison de la droite et b
+Dialogue: 0,0:01:50.59,0:01:53.74,EDUAI,,0,0,0,,son ordonnée à l'origine L'entrée s'appelle X
+Dialogue: 0,0:01:53.78,0:01:56.04,EDUAI,,0,0,0,,la caractéristique et la sortie y
+Dialogue: 0,0:01:56.08,0:01:58.44,EDUAI,,0,0,0,,l'étiquette à prédire w et b sont
+Dialogue: 0,0:01:58.48,0:02:01.20,EDUAI,,0,0,0,,les paramètres que l'entraînement ajuste
+Dialogue: 0,0:02:01.24,0:02:03.93,EDUAI,,0,0,0,,pour coller à la réalité Le modèle relie
+Dialogue: 0,0:02:03.97,0:02:06.52,EDUAI,,0,0,0,,les données d'entrée X à la sortie y
+Dialogue: 0,0:02:06.56,0:02:09.06,EDUAI,,0,0,0,,par une relation mathématique apprise
+Dialogue: 0,0:02:12.75,0:02:15.14,EDUAI,,0,0,0,,La fonction coût ou Loss mesure l'erreur
+Dialogue: 0,0:02:15.17,0:02:17.34,EDUAI,,0,0,0,,moyenne au carré entre la prédiction
+Dialogue: 0,0:02:17.37,0:02:20.16,EDUAI,,0,0,0,,et la valeur attendue sur m points La descente
+Dialogue: 0,0:02:20.19,0:02:22.19,EDUAI,,0,0,0,,de gradient minimise cette erreur
+Dialogue: 0,0:02:22.23,0:02:24.33,EDUAI,,0,0,0,,en avançant pas à pas dans la pente
+Dialogue: 0,0:02:24.37,0:02:26.82,EDUAI,,0,0,0,,descendante Chaque pas réduit légèrement
+Dialogue: 0,0:02:26.85,0:02:28.92,EDUAI,,0,0,0,,l'erreur jusqu'à atteindre le fond
+Dialogue: 0,0:02:28.95,0:02:31.74,EDUAI,,0,0,0,,de la courbe Dans l'exemple du livre la vitesse
+Dialogue: 0,0:02:31.77,0:02:33.71,EDUAI,,0,0,0,,d'apprentissage η vaut 1 C'est
+Dialogue: 0,0:02:33.74,0:02:36.39,EDUAI,,0,0,0,,un randonneur dans le brouillard qui rejoint
+Dialogue: 0,0:02:36.43,0:02:37.60,EDUAI,,0,0,0,,le fond de la vallée
+Dialogue: 0,0:02:42.75,0:02:45.04,EDUAI,,0,0,0,,La classification prédit une classe
+Dialogue: 0,0:02:45.08,0:02:47.79,EDUAI,,0,0,0,,discrète par exemple spam ou non-spam chat
+Dialogue: 0,0:02:47.83,0:02:50.24,EDUAI,,0,0,0,,ou chien malade ou sain Le plus proche
+Dialogue: 0,0:02:50.28,0:02:52.41,EDUAI,,0,0,0,,voisin regarde les k voisins les
+Dialogue: 0,0:02:52.45,0:02:55.44,EDUAI,,0,0,0,,plus proches d'un nouveau point Dans l'exemple
+Dialogue: 0,0:02:55.48,0:02:57.89,EDUAI,,0,0,0,,du livre k vaut 3 voisins pour voter
+Dialogue: 0,0:02:57.93,0:03:00.54,EDUAI,,0,0,0,,la classe majoritaire Le modèle attribue
+Dialogue: 0,0:03:00.58,0:03:03.26,EDUAI,,0,0,0,,au point la classe la plus fréquente parmi
+Dialogue: 0,0:03:03.30,0:03:05.74,EDUAI,,0,0,0,,ses voisins Le vote des voisins décide
+Dialogue: 0,0:03:05.78,0:03:08.05,EDUAI,,0,0,0,,de la classe sans équation complexe
+Dialogue: 0,0:03:08.08,0:03:10.87,EDUAI,,0,0,0,,à résoudre C'est simple visuel et efficace
+Dialogue: 0,0:03:10.91,0:03:13.38,EDUAI,,0,0,0,,pour reconnaître des images ou filtrer
+Dialogue: 0,0:03:13.42,0:03:15.01,EDUAI,,0,0,0,,des e-mails indésirables
+Dialogue: 0,0:03:17.75,0:03:19.79,EDUAI,,0,0,0,,Le clustering regroupe des données
+Dialogue: 0,0:03:19.83,0:03:21.83,EDUAI,,0,0,0,,similaires sans classe prédéfinie
+Dialogue: 0,0:03:21.87,0:03:24.59,EDUAI,,0,0,0,,sans étiquette de vérité terrain L'algorithme
+Dialogue: 0,0:03:24.62,0:03:27.08,EDUAI,,0,0,0,,K-Means place des centroïdes qui attirent
+Dialogue: 0,0:03:27.12,0:03:29.26,EDUAI,,0,0,0,,les points voisins puis se déplacent
+Dialogue: 0,0:03:29.30,0:03:31.36,EDUAI,,0,0,0,,au centre de leur groupe jusqu'à se
+Dialogue: 0,0:03:31.39,0:03:33.92,EDUAI,,0,0,0,,stabiliser Chaque centre attire ses points
+Dialogue: 0,0:03:33.95,0:03:35.85,EDUAI,,0,0,0,,comme un aimant puis se recentre
+Dialogue: 0,0:03:35.88,0:03:38.45,EDUAI,,0,0,0,,sur la moyenne du groupe La méthode du coude
+Dialogue: 0,0:03:38.49,0:03:40.70,EDUAI,,0,0,0,,choisit le nombre optimal de clusters
+Dialogue: 0,0:03:40.73,0:03:43.27,EDUAI,,0,0,0,,Dans l'exemple du livre la méthode du coude
+Dialogue: 0,0:03:43.30,0:03:45.74,EDUAI,,0,0,0,,identifie K égal à 4 clusters optimaux
+Dialogue: 0,0:03:45.78,0:03:47.06,EDUAI,,0,0,0,,pour le jeu de données
+Dialogue: 0,0:03:51.75,0:03:54.22,EDUAI,,0,0,0,,La détection d'anomalies repère les points
+Dialogue: 0,0:03:54.26,0:03:56.02,EDUAI,,0,0,0,,très différents de la majorité
+Dialogue: 0,0:03:56.05,0:03:58.50,EDUAI,,0,0,0,,comme une fraude bancaire ou une bouteille
+Dialogue: 0,0:03:58.54,0:04:00.89,EDUAI,,0,0,0,,défectueuse sur une chaîne de production
+Dialogue: 0,0:04:00.93,0:04:03.18,EDUAI,,0,0,0,,C'est de l'apprentissage non supervisé
+Dialogue: 0,0:04:03.22,0:04:05.93,EDUAI,,0,0,0,,car il n'y a pas d'étiquette de vérité terrain
+Dialogue: 0,0:04:05.97,0:04:08.17,EDUAI,,0,0,0,,La méthode Local Outlier Factor ou LOF
+Dialogue: 0,0:04:08.21,0:04:10.21,EDUAI,,0,0,0,,mesure l'isolement de chaque point
+Dialogue: 0,0:04:10.25,0:04:12.60,EDUAI,,0,0,0,,Un score d'isolement élevé indique qu'un
+Dialogue: 0,0:04:12.64,0:04:15.03,EDUAI,,0,0,0,,point ne ressemble à aucun voisin proche
+Dialogue: 0,0:04:15.06,0:04:17.30,EDUAI,,0,0,0,,Un point isolé loin du nuage de données
+Dialogue: 0,0:04:17.34,0:04:19.50,EDUAI,,0,0,0,,est signalé comme anomalie utile pour
+Dialogue: 0,0:04:19.54,0:04:22.21,EDUAI,,0,0,0,,détecter la fraude ou le défaut de fabrication
+Dialogue: 0,0:04:27.25,0:04:29.52,EDUAI,,0,0,0,,L'agent apprend par essais et erreurs
+Dialogue: 0,0:04:29.56,0:04:32.45,EDUAI,,0,0,0,,dans un environnement guidé par des récompenses
+Dialogue: 0,0:04:32.49,0:04:34.53,EDUAI,,0,0,0,,positives ou négatives plutôt que
+Dialogue: 0,0:04:34.57,0:04:37.10,EDUAI,,0,0,0,,par des exemples étiquetés Dans l'exemple
+Dialogue: 0,0:04:37.14,0:04:39.70,EDUAI,,0,0,0,,Q-learning un vaisseau spatial s'entraîne
+Dialogue: 0,0:04:39.74,0:04:42.24,EDUAI,,0,0,0,,sur mille épisodes chacun limité à mille
+Dialogue: 0,0:04:42.28,0:04:44.92,EDUAI,,0,0,0,,pas maximum Le facteur de dévalorisation γ
+Dialogue: 0,0:04:44.95,0:04:47.37,EDUAI,,0,0,0,,vaut 0 99 et le taux d'apprentissage α
+Dialogue: 0,0:04:47.41,0:04:49.85,EDUAI,,0,0,0,,vaut 0 1 L'agent reçoit une récompense
+Dialogue: 0,0:04:49.89,0:04:51.73,EDUAI,,0,0,0,,positive quand il se rapproche
+Dialogue: 0,0:04:51.77,0:04:54.57,EDUAI,,0,0,0,,de la sortie et négative à chaque déplacement
+Dialogue: 0,0:04:54.61,0:04:56.99,EDUAI,,0,0,0,,apprenant ainsi le chemin le plus court
+Dialogue: 0,0:04:57.03,0:04:59.47,EDUAI,,0,0,0,,vers la sortie du labyrinthe Le vaisseau
+Dialogue: 0,0:04:59.51,0:05:01.48,EDUAI,,0,0,0,,explore échoue réussit et affine
+Dialogue: 0,0:05:01.52,0:05:03.79,EDUAI,,0,0,0,,sa stratégie à chaque nouvel épisode
+Dialogue: 0,0:05:06.25,0:05:08.41,EDUAI,,0,0,0,,Le deep learning repose sur les réseaux
+Dialogue: 0,0:05:08.44,0:05:10.36,EDUAI,,0,0,0,,de neurones artificiels formés par
+Dialogue: 0,0:05:10.39,0:05:12.93,EDUAI,,0,0,0,,la rétropropagation qui ajuste les paramètres
+Dialogue: 0,0:05:12.97,0:05:15.06,EDUAI,,0,0,0,,couche après couche Plusieurs couches
+Dialogue: 0,0:05:15.09,0:05:16.97,EDUAI,,0,0,0,,de neurones transforment l'entrée
+Dialogue: 0,0:05:17.00,0:05:19.08,EDUAI,,0,0,0,,en une prédiction de plus en plus fine
+Dialogue: 0,0:05:19.12,0:05:21.50,EDUAI,,0,0,0,,L'architecture transformer a été inventée
+Dialogue: 0,0:05:21.54,0:05:23.43,EDUAI,,0,0,0,,en 2017 par Google Elle transforme
+Dialogue: 0,0:05:23.47,0:05:25.96,EDUAI,,0,0,0,,une phrase en vecteurs de sens et reconstruit
+Dialogue: 0,0:05:25.99,0:05:28.25,EDUAI,,0,0,0,,le texte mot après mot grâce au mécanisme
+Dialogue: 0,0:05:28.29,0:05:30.45,EDUAI,,0,0,0,,d'attention qui met en lumière les mots
+Dialogue: 0,0:05:30.48,0:05:31.08,EDUAI,,0,0,0,,importants
+Dialogue: 0,0:05:35.75,0:05:38.03,EDUAI,,0,0,0,,Les grands modèles de langage ou LLM
+Dialogue: 0,0:05:38.07,0:05:40.80,EDUAI,,0,0,0,,produisent du langage naturel en prédisant
+Dialogue: 0,0:05:40.83,0:05:42.88,EDUAI,,0,0,0,,le mot suivant ChatGPT est sorti
+Dialogue: 0,0:05:42.92,0:05:45.30,EDUAI,,0,0,0,,en novembre 2022 marquant un tournant
+Dialogue: 0,0:05:45.34,0:05:48.10,EDUAI,,0,0,0,,pour l'IA générative La série deep learning
+Dialogue: 0,0:05:48.14,0:05:50.74,EDUAI,,0,0,0,,de l'auteur a dépassé le million de vues
+Dialogue: 0,0:05:50.78,0:05:53.44,EDUAI,,0,0,0,,Ces modèles écrivent traduisent et codent
+Dialogue: 0,0:05:53.47,0:05:56.17,EDUAI,,0,0,0,,mais ils calculent des probabilités ils ne
+Dialogue: 0,0:05:56.21,0:05:58.81,EDUAI,,0,0,0,,comprennent pas comme un humain Un LLM ne
+Dialogue: 0,0:05:58.85,0:06:00.92,EDUAI,,0,0,0,,raisonne pas vraiment il choisit
+Dialogue: 0,0:06:00.96,0:06:03.48,EDUAI,,0,0,0,,statistiquement le mot le plus probable
+Dialogue: 0,0:06:06.25,0:06:08.76,EDUAI,,0,0,0,,Question rapide quel algorithme regroupe
+Dialogue: 0,0:06:08.81,0:06:11.13,EDUAI,,0,0,0,,des données similaires sans étiquette
+Dialogue: 0,0:06:11.17,0:06:13.78,EDUAI,,0,0,0,,de vérité terrain A K-Means B Régression
+Dialogue: 0,0:06:13.82,0:06:16.25,EDUAI,,0,0,0,,linéaire C Q-learning La bonne réponse
+Dialogue: 0,0:06:16.30,0:06:18.90,EDUAI,,0,0,0,,est A K-Means le clustering non supervisé
+Dialogue: 0,0:06:20.75,0:06:22.83,EDUAI,,0,0,0,,Récapitulons cette semaine Jour
+Dialogue: 0,0:06:22.88,0:06:25.65,EDUAI,,0,0,0,,un fondations et trois branches du machine
+Dialogue: 0,0:06:25.70,0:06:28.25,EDUAI,,0,0,0,,learning Jour deux régression linéaire
+Dialogue: 0,0:06:28.29,0:06:30.53,EDUAI,,0,0,0,,et descente de gradient Jour trois
+Dialogue: 0,0:06:30.58,0:06:33.17,EDUAI,,0,0,0,,classification et le plus proche voisin
+Dialogue: 0,0:06:33.21,0:06:35.23,EDUAI,,0,0,0,,Jour quatre clustering K-Means
+Dialogue: 0,0:06:35.28,0:06:38.03,EDUAI,,0,0,0,,et la méthode du coude Jour cinq détection
+Dialogue: 0,0:06:38.07,0:06:39.99,EDUAI,,0,0,0,,d'anomalies avec LOF Jour six
+Dialogue: 0,0:06:40.03,0:06:42.08,EDUAI,,0,0,0,,apprentissage par renforcement
+Dialogue: 0,0:06:42.12,0:06:45.11,EDUAI,,0,0,0,,et Q-learning Jour sept deep learning réseaux
+Dialogue: 0,0:06:45.15,0:06:47.97,EDUAI,,0,0,0,,de neurones et IA générative Chaque jour a
+Dialogue: 0,0:06:48.01,0:06:50.72,EDUAI,,0,0,0,,son outil et vous savez maintenant lequel
+Dialogue: 0,0:06:50.76,0:06:53.08,EDUAI,,0,0,0,,choisir selon le problème Vous avez
+Dialogue: 0,0:06:53.12,0:06:55.39,EDUAI,,0,0,0,,maintenant les clés pour commencer
+Dialogue: 0,0:06:57.25,0:06:59.81,EDUAI,,0,0,0,,Merci d'avoir suivi ce cours d'une semaine
+Dialogue: 0,0:06:59.85,0:07:02.44,EDUAI,,0,0,0,,Abonnez-vous likez et partagez cette vidéo
+Dialogue: 0,0:07:02.48,0:07:05.05,EDUAI,,0,0,0,,avec celles et ceux qui veulent comprendre
+Dialogue: 0,0:07:05.09,0:07:06.93,EDUAI,,0,0,0,,le machine learning À bientôt

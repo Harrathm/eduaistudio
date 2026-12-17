@@ -1,0 +1,274 @@
+{
+  "name": "EDUAI Learning — Navy & Orange (Charte graphique 2026 · storyboard type + langage visuel design v2 · anti-slop v3.8)",
+  "version": "3.8.0",
+  "inspiredBy": "Charte graphique EDUAI Learning — Édition 2026 · v1.0 · Tunisie : navy #0D1B2A + gamme orange #FF6B2B + crème #FFF8F0, Cormorant Garamond & DM Sans, motif circuit. Extraite du logo officiel de la chaîne et du dossier de présentation eduai_learning.html (déc. 2026). v3.2.0 : purge complète des couleurs du premier thème (vert, ambre, rose, corail, saumon, bleus glacier, cyan, brun) — tout le codage scientifique et les états passent dans la charte. v3.5.0 : adoption du langage visuel des deux affiches de référence de la chaîne (motifs scientifiques tunisiens, duo enseignante-élève, mascotte IA, maquettes UI, présentation numérotée 01—06) — détail complet dans config/storyboard.design.json, jetons de synthèse dans storyboardDesign ci-dessous. v3.8.0 : purge « anti-AI-slop » — aucun halo, aucune lueur, aucun dégradé décoratif, aucune transparence de panneau, aucune vignette, aucune ombre lumineuse ni portée : la profondeur vient de la hiérarchie des surfaces navy et des filets, jamais d'un effet. Objectif : des vidéos qui ressemblent à une production éditoriale humaine, pas à un rendu d'IA.",
+  "colors": {
+    "bg": {
+      "deep": "#0D1B2A",
+      "deepest": "#081120",
+      "surface": "#1A2E4A",
+      "raised": "#2C4A6E",
+      "grid": "rgba(255,255,255,0.05)"
+    },
+    "brand": {
+      "primary": "#FF6B2B",
+      "primaryDeep": "#FF8C42",
+      "secondary": "#FF8C42",
+      "tertiary": "#FFCF8D"
+    },
+    "state": {
+      "success": "#FF6B2B",
+      "warning": "#FFB347",
+      "danger": "#FF8C42",
+      "info": "#FFCF8D"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#FFF8F0",
+      "muted": "#C4B5A5",
+      "onBrand": "#0D1B2A"
+    },
+    "domain": {
+      "biology": "#FF6B2B",
+      "geology": "#FFB347",
+      "hormone": "#FFCF8D",
+      "genetics": "#FF8C42",
+      "anatomy": "#C4B5A5"
+    },
+    "orange": {
+      "o100": "#FF6B2B",
+      "o80": "#FF8C42",
+      "o60": "#FFB347",
+      "o30": "#FFCF8D",
+      "o10": "#FFF0E6"
+    },
+    "neutral": {
+      "creme": "#FFF8F0",
+      "creme2": "#F5EDE4",
+      "gclair": "#C4B5A5",
+      "gris": "#8A7A6E",
+      "blanc": "#FFFFFF"
+    },
+    "panel": {
+      "fill": "#1A2E4A",
+      "border": "#2C4A6E",
+      "policy": "v3.9 : panneaux opaques par défaut (PANEL) ; carte verre dépoli autorisée uniquement via token GLASS_CARD (cartes de contenu, jamais les fonds de scène ni les textes) ; ombres douces via SHADOWS uniquement."
+    }
+  },
+  "logo": {
+    "official": "PNG officiels de la chaîne — aucun logo reconstruit par script (v3.0.1)",
+    "files": [
+      "assets/brand/logo-full.png",
+      "assets/brand/logo-white.png",
+      "assets/brand/logo-mark.png"
+    ],
+    "monochrome": {
+      "onDark": "assets/brand/logo-white.png",
+      "onLight": "assets/brand/logo-black.png"
+    },
+    "watermark": "assets/brand/logo-watermark.png",
+    "pipeline": [
+      "python scripts/eduai_brand_assets.py key <logo_officiel.png> --slot full",
+      "python scripts/eduai_brand_assets.py key <variante_blanche.png> --slot white",
+      "python scripts/eduai_brand_assets.py key <icone.png> --slot mark",
+      "python scripts/eduai_brand_assets.py variants"
+    ]
+  },
+  "gradients": {
+    "policy": "v3.9 modern (amendement utilisateur du 15/12) : dégradés autorisés UNIQUEMENT via tokens SURFACES (fond navy surface→deep→deepest, halo radial marque ≤16 %) ; aplats charte partout ailleurs. Texte blanc ou crème pleins. Barres/boutons/filets : couleur pleine. Le dégradé du « AI » du logotype officiel (PNG) reste intouchable.",
+    "allowed": []
+  },
+  "typography": {
+    "heading": {
+      "family": "Cormorant Garamond",
+      "weights": [
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "letterSpacingEm": -0.005
+    },
+    "body": {
+      "family": "DM Sans",
+      "weights": [
+        300,
+        400,
+        500,
+        600,
+        700
+      ]
+    },
+    "direction": "rtl",
+    "directionNote": "La direction suit la langue du cours (RTL arabe / LTR fr-en) — charte 2026, typographie latine Cormorant Garamond + DM Sans avec repli arabe Tajawal",
+    "sizes": {
+      "hero": 96,
+      "title": 72,
+      "subtitle": 44,
+      "label": 38,
+      "caption": 30,
+      "chip": 26
+    }
+  },
+  "spacing": {
+    "xs": 8,
+    "s": 16,
+    "m": 24,
+    "l": 40,
+    "xl": 64,
+    "xxl": 96
+  },
+  "radius": {
+    "s": 6,
+    "m": 10,
+    "l": 16,
+    "pill": 999
+  },
+  "shadow": {
+    "policy": "v3.9 : ombres douces autorisées via token SHADOWS.softCard (cartes uniquement) ; aucune ombre lumineuse (glow/0 0 Xpx) ; un panneau plat se détache par son aplat Navy 85 et son filet Navy 65.",
+    "card": "none",
+    "softCard": "0 30px 80px rgba(0,0,0,0.45)"
+  },
+  "motion": {
+    "easingName": "ease-out-expo",
+    "easing": "cubic-bezier(0.19, 1, 0.22, 1)",
+    "easingComment": "approximation CSS canonique de easeOutExpo — départ très rapide, arrivée posée ; l'ancienne valeur (0.22, 1, 0.36, 1) était easeOutQuint, corrigée en v3.1.0",
+    "durationsFrames": {
+      "micro": 8,
+      "short": 9,
+      "medium": 12,
+      "long": 24,
+      "reveal": 27
+    },
+    "staggerFrames": 6,
+    "zoomMax": 1.1,
+    "zoomComment": "tout zoom progressif (Ken Burns, mise en valeur de schéma) plafonne à 110 % — v3.1.0 storyboard type",
+    "cutCadenceSeconds": {
+      "min": 3,
+      "max": 5
+    },
+    "cutCadenceComment": "coupes dynamiques toutes les 3 à 5 s, au rythme de la voix — v3.1.0 storyboard type",
+    "genericMaxFrames": 90,
+    "genericMaxSeconds": 3,
+    "genericComment": "générique d'ouverture ≤ 90 images (3 s à 30 fps) — on entre vite dans le cours",
+    "spring": {
+      "damping": 240,
+      "stiffness": 100,
+      "mass": 0.9
+    },
+    "noPulse": "v3.8 anti-slop : aucune pulsation, aucun battement, aucune boucle d'attention — un élément se pose une fois puis reste stable ; le logo ne respire pas, les nœuds ne clignotent pas",
+    "personality": "courbe unique ease-out-expo — départ rapide, arrivée posée ; aucun rebond ni élasticité ; stagger 6 images ; zooms ≤ 110 % ; coupes toutes les 3 à 5 s ; aucune pulsation ni lueur (charte 2026 · storyboard type v3.1.0 · anti-slop v3.8.0)"
+  },
+  "storyboardType": {
+    "plans": [
+      {
+        "plan": 1,
+        "name": "Générique d'ouverture",
+        "role": "brand",
+        "maxSeconds": 3
+      },
+      {
+        "plan": 2,
+        "name": "Accroche & Problématique",
+        "role": "hook"
+      },
+      {
+        "plan": 3,
+        "name": "Chapitre 1 — Mise en contexte & Vocabulaire",
+        "role": "context"
+      },
+      {
+        "plan": 4,
+        "name": "Chapitre 2 — Mécanisme / Démonstration",
+        "role": "mechanism"
+      },
+      {
+        "plan": 5,
+        "name": "Synthèse — Ce qu'il faut retenir",
+        "role": "summary"
+      },
+      {
+        "plan": 6,
+        "name": "Conclusion & Appel à l'action",
+        "role": "cta"
+      }
+    ],
+    "reference": "6 plans ≈ 2 min — config/video.properties.json: storyboardFormats.brand-standard (v3.1.0)"
+  },
+  "storyboardDesign": {
+    "version": "3.8.0",
+    "source": "config/storyboard.design.json",
+    "comment": "Langage visuel du storyboard de marque — adopté des affiches de référence de la chaîne (déc. 2026) : bibliothèque de motifs scientifiques tunisiens + maquettes UI + présentation numérotée des 6 plans. Toutes les teintes des affiches sont traduites en jetons charte (colorAdaptation) — aucune couleur hors charte n'entre dans le studio.",
+    "motifIds": [
+      "circuit",
+      "hexLattice",
+      "dnaHelix",
+      "isometricCutaway",
+      "vignetteInset",
+      "microscope",
+      "characters",
+      "mascot",
+      "tabletDashboard",
+      "quizChips",
+      "scoreCard",
+      "chatBubbles",
+      "leaderLine",
+      "flowArrow",
+      "badgePanel",
+      "chipRow",
+      "ctaPill",
+      "footerBand"
+    ],
+    "planRecipes": {
+      "plan1": [
+        "circuit",
+        "hexLattice",
+        "dnaHelix?"
+      ],
+      "plan2": [
+        "badgePanel",
+        "characters",
+        "chatBubbles",
+        "chipRow"
+      ],
+      "plan3": [
+        "vignetteInset",
+        "leaderLine",
+        "lowerThird"
+      ],
+      "plan4": [
+        "flowArrow",
+        "isometricCutaway|microscope|dnaHelix"
+      ],
+      "plan5": [
+        "scoreCard"
+      ],
+      "plan6": [
+        "ctaPill",
+        "characters|mascot",
+        "tabletDashboard",
+        "footerBand"
+      ]
+    },
+    "documentNumbering": "01 — 06 (typographique, jamais en pastille)",
+    "rules": {
+      "unSeulAccent": "un seul accent Orange 100 fort par écran — nœud OU CTA OU flèche, jamais les trois",
+      "fanion": "emblème officiel ≤ 2 % de l'écran, uniquement badgePanel/headerBand",
+      "personnages": "duo enseignante-élève et mascotte aux plans 2 et 6 (+ exercices) — plans 3-5 : la science",
+      "flat": "vecteur plat sans ombre portée ni halo — la profondeur vient de la hiérarchie des surfaces (Navy 100 → 85 → 65) et des filets, jamais d'un effet (v3.8 anti-slop)"
+    }
+  },
+  "iconStyle": {
+    "canvas": "24x24",
+    "stroke": "currentColor",
+    "strokeWidth": 2,
+    "lineCap": "round",
+    "lineJoin": "round"
+  },
+  "usage": {
+    "colorDistribution": "62 % navy profond · 20 % crème · 8 % blanc · 10 % gamme orange (charte 2026)",
+    "accentRule": "l'Orange 100 #FF6B2B est réservé à l'essentiel : nœuds, badges de chapitre, CTA — un seul accent fort par écran ; jamais de texte orange sur fond clair (2,7:1)",
+    "contrastRule": "tout texte ≥ 4,5:1 — blanc sur Navy 100 : 17,4:1 (AAA) ; Orange 60 #FFB347 sur navy pour chiffres et surtitres : 9,8:1 (AAA)"
+  }
+}

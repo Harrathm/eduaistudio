@@ -1,0 +1,169 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "schemas/scene_instructions.schema.json",
+  "title": "Scene Instructions — instructions d'animation par scène",
+  "description": "Pont structuré entre le storyboard (quoi) et le build (comment). Chaque scène partage le même scene_id avec storyboard.json. Aucune information scientifique n'apparaît ici sans correspondance dans scientific_knowledge_base.md ou lesson.json → facts.",
+  "type": "object",
+  "required": [
+    "$schema", "scene_id", "lesson_slug", "learning_objective",
+    "scientific_concepts", "prerequisites", "incoming_context",
+    "narration", "visual_elements", "animation_instructions",
+    "transition_in", "transition_out", "outgoing_context",
+    "duration", "continuity_constraints", "engine", "voiceover_sync"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/scene_instructions.schema.json" },
+    "scene_id": { "type": "string", "pattern": "^S[0-9]{2}$", "description": "Identifiant de scène, identique à storyboard.json scenes[].id" },
+    "lesson_slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "learning_objective": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Objectif d'apprentissage précis de cette scène (une compétence du programme)"
+    },
+    "scientific_concepts": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 3 },
+      "description": "Concepts scientifiques mobilisés (IDs ou noms depuis lesson.json → concepts / facts)"
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^S[0-9]{2}$" },
+      "description": "IDs des scènes dont cette scène dépend (graphe de dépendances du Continuity Engine)"
+    },
+    "incoming_context": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Ce que cette scène reçoit de la scène précédente (concepts, notions, état visuel)"
+    },
+    "narration": {
+      "type": "object",
+      "required": ["text", "essential_message", "language"],
+      "properties": {
+        "text": { "type": "string", "minLength": 10, "description": "Texte de narration orale pour cette scène" },
+        "essential_message": { "type": "string", "minLength": 5, "description": "Message essentiel à retenir par l'élève" },
+        "language": { "type": "string", "enum": ["ar", "fr", "en"] },
+        "word_count": { "type": "integer", "minimum": 0 },
+        "estimated_duration": { "type": "number", "minimum": 0 }
+      }
+    },
+    "visual_elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["element_id", "type", "role", "visual_identity"],
+        "properties": {
+          "element_id": { "type": "string", "minLength": 2 },
+          "type": { "type": "string", "enum": ["diagram", "label", "arrow", "character", "mascot", "chart", "model_3d", "text", "badge", "transition"] },
+          "role": { "type": "string", "minLength": 3, "description": "Rôle pédagogique de cet élément visuel" },
+          "visual_identity": {
+            "type": "object",
+            "required": ["color", "size", "position"],
+            "properties": {
+              "color": { "type": "string", "description": "Couleur depuis la charte 2026 (navy/orange/crème)" },
+              "size": { "type": "string", "description": "Taille relative ou absolue" },
+              "position": { "type": "string", "description": "Position à l'écran (zone, ancrage)" }
+            }
+          },
+          "continuity": {
+            "type": "object",
+            "properties": {
+              "same_as_scene": { "type": "string", "pattern": "^S[0-9]{2}$", "description": "ID de scène où cet élément apparaît pour la première fois" },
+              "evolution": { "type": "string", "description": "Comment l'élément évolue par rapport à sa première apparition" }
+            }
+          }
+        }
+      }
+    },
+    "animation_instructions": {
+      "type": "object",
+      "required": ["engine_specific", "sync_with_voiceover"],
+      "properties": {
+        "engine_specific": {
+          "type": "object",
+          "properties": {
+            "remotion": { "type": "object", "description": "Instructions Remotion (composants, motifs, easing, stagger)" },
+            "manim": { "type": "object", "description": "Instructions Manim (classes, run_time, wait, précision du mouvement)" },
+            "blender": { "type": "object", "description": "Instructions Blender (caméra, éclairage, objets, durée frames)" }
+          }
+        },
+        "sync_with_voiceover": {
+          "type": "object",
+          "description": "Correspondance mot-à-mot entre narration et animation (depuis voice.json)",
+          "properties": {
+            "word_timings": { "type": "array", "items": { "type": "object" } },
+            "visual_events": { "type": "array", "items": { "type": "object" } }
+          }
+        },
+        "motion_primitive": {
+          "type": "string",
+          "enum": ["TracePath", "NodeFlow", "ChapterRail", "KineticTitle", "ThresholdGauge", "ComparisonSplit", "ChipRow", "TransitionStack", "MicroCamera", "InsetVignette", "none"],
+          "description": "Primitive de mouvement v3.9 utilisée (config/storyboard.design.json → motionPrimitives)"
+        }
+      }
+    },
+    "transition_in": {
+      "type": "object",
+      "required": ["type", "justification"],
+      "properties": {
+        "type": { "type": "string", "enum": ["fade", "slide", "zoom", "wipe", "cut", "none"] },
+        "justification": { "type": "string", "minLength": 10, "description": "Pourquoi cette transition d'entrée est narrativement justifiée" },
+        "duration_seconds": { "type": "number", "minimum": 0, "maximum": 2 },
+        "visual_continuity": { "type": "string", "description": "Élément visuel conservé depuis la scène précédente" }
+      }
+    },
+    "transition_out": {
+      "type": "object",
+      "required": ["type", "justification", "prepares_next_scene"],
+      "properties": {
+        "type": { "type": "string", "enum": ["fade", "slide", "zoom", "wipe", "cut", "none"] },
+        "justification": { "type": "string", "minLength": 10, "description": "Pourquoi cette transition de sortie est narrativement justifiée" },
+        "prepares_next_scene": { "type": "string", "minLength": 10, "description": "Quelle information cette transition prépare pour la scène suivante" },
+        "duration_seconds": { "type": "number", "minimum": 0, "maximum": 2 },
+        "visual_continuity": { "type": "string", "description": "Élément visuel conservé vers la scène suivante" }
+      }
+    },
+    "outgoing_context": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Ce que cette scène transmet à la scène suivante (concepts, état visuel, question ouverte)"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Durée de la scène en secondes (doit correspondre à storyboard.json)"
+    },
+    "continuity_constraints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "description", "enforced_by"],
+        "properties": {
+          "type": { "type": "string", "enum": ["scientific", "pedagogical", "narrative", "visual", "temporal"] },
+          "description": { "type": "string", "minLength": 5 },
+          "enforced_by": { "type": "string", "enum": ["Continuity Engine", "Scientific Pedagogical QC", "human", "Visual Continuity Director"] }
+        }
+      }
+    },
+    "engine": { "type": "string", "enum": ["remotion", "manim", "blender"] },
+    "voiceover_sync": {
+      "type": "object",
+      "required": ["scene_id_in_voice", "word_count", "duration_match"],
+      "properties": {
+        "scene_id_in_voice": { "type": "string", "pattern": "^S[0-9]{2}$" },
+        "word_count": { "type": "integer", "minimum": 0 },
+        "duration_match": { "type": "boolean", "description": "true si la durée animation correspond à la durée voix ±0.5s" }
+      }
+    },
+    "review_status": {
+      "type": "string",
+      "enum": ["pending", "approved", "needs-changes"],
+      "default": "pending"
+    },
+    "source_facts": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^F[0-9]{2}$" },
+      "description": "IDs des faits de lesson.json utilisés dans cette scène (traçabilité scientifique)"
+    }
+  },
+  "additionalProperties": false
+}

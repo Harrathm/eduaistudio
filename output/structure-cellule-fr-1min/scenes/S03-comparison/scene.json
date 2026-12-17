@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "structure-cellule-fr-1min",
+  "engine": "remotion",
+  "title": "Cellule végétale ou animale ?",
+  "durationSeconds": 9,
+  "durationFrames": 270,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/structure-cellule-fr-1min/S03_comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03-comparison ../../output/structure-cellule-fr-1min/render/scenes/S03.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03-comparison ../../output/structure-cellule-fr-1min/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [
+    "leaf",
+    "cell"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "ComparisonSplit",
+    "CalloutBadge",
+    "Icon",
+    "SceneShell"
+  ],
+  "status": "previewed",
+  "notes": "Une comparaison Remotion côte à côte est le format recommandé pour distinguer deux structures.",
+  "engineSpecific": {
+    "compositionId": "S03-comparison"
+  }
+}

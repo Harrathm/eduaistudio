@@ -1,0 +1,75 @@
+# Visual Continuity Bible — {slug}
+
+> Produit par : Visual Continuity Director (Étape 11 du workflow 14 étapes)
+> Date : {date}
+> Slug : {slug}
+> Langue : {langue}
+
+## 1. Palette de couleurs (charte 2026)
+
+| Rôle | Code | Utilisation |
+|------|------|-------------|
+| Fond de scène | #0D1B2A (Navy 100) | Toutes les scènes |
+| Panneaux | #1A2E4A (Navy 85) | Cartes, bandeaux |
+| Accent principal | #FF6B2B (Orange 100) | Nœuds, badges, CTA — un seul par écran |
+| Accent secondaire | #FF8C42 (Orange 80) | Surfaces actives |
+| Chiffres clés | #FFB347 (Orange 60) | Sur navy (9,8:1) |
+| Texte principal | #FFFFFF (Blanc) | Titres, étiquettes |
+| Texte secondaire | #FFF8F0 (Crème) | Sous-titres, légendes |
+
+**Interdits** : violet v2.7, vert, rose, cyan, ambre, corail, saumon, brun.
+
+## 2. Conventions graphiques
+
+| Élément | Convention | Règle |
+|---------|------------|-------|
+| Nœud | Orange 100, Ø 8-18 px | Un nœud = une idée |
+| Flèche de flux | Orange 100, trait 3 px, courbe | Tracée ease-out-expo à la voix |
+| Leader line | Blanc 30 %, coude 90° max, ancre Orange 100 Ø 6 px | Étiquettes de schémas |
+| Pastille | Orange 100, texte Navy 100 | CTA unique au plan 6 |
+| Badge | Navy 85, filet Orange 30 | Programme officiel tunisien |
+
+## 3. Représentations biologiques standardisées
+
+| Élément | Représentation | Couleurs | Scènes d'apparition |
+|---------|---------------|----------|---------------------|
+| {element_bio_1} | {description} | {couleurs} | Sxx, Syy |
+| {element_bio_2} | {description} | {couleurs} | Sxx, Syy |
+
+## 4. Règles de mouvement
+
+| Paramètre | Valeur | Source |
+|-----------|--------|--------|
+| Easing | ease-out-expo cubic-bezier(0.19, 1, 0.22, 1) | config/eduai.theme.json |
+| Stagger | 6 images | config/video.properties.json |
+| Zoom max | ≤ 110 % | config/video.properties.json |
+| Cadence de coupe | 3-5 s | config/video.properties.json |
+| Générique | ≤ 90 images (3 s) | config/video.properties.json |
+
+**Interdits** : rebond, élasticité, pulsation, halo, dégradé décoratif, verre dépoli, vignette.
+
+## 5. Éléments récurrents par scène
+
+| Scène | Élément récurrent | Forme dans cette scène | Provenance (première scène) |
+|-------|------------------|----------------------|----------------------------|
+| S01 | {element} | {forme} | — |
+| S02 | {element} | {forme} | S01 |
+| Sxx | {element} | {forme} | Syy |
+
+## 6. Transitions graphiques entre scènes consécutives
+
+| De | Vers | Élément de liaison visuel | Type de transition |
+|----|------|-------------------------|-------------------|
+| S01 | S02 | Fond navy conservé | fade |
+| Sxx | Syy | {element_liaison} | {type} |
+
+## 7. Décisions du Visual Continuity Director
+
+- Charte appliquée : 2026 (navy + orange + crème)
+- Éléments récurrents : {nombre_elements_recurrents}
+- Changements de style : {changements_style} (doivent être justifiés)
+- Points nécessitant validation utilisateur : {points_validation}
+
+---
+*Généré par : Visual Continuity Director — EDUAI Motion Studio v3.9*
+*Statut : {statut}*

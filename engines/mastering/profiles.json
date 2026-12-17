@@ -1,0 +1,62 @@
+{
+  "$comment": "EDUAI Motion Studio v2 — Unit 5: ملفات الإتقان (Mastering Profiles). كل نسخة نهائية تُبنى وفق profile واحد — لا أرقام صلبة في master.py.",
+  "version": "2.0.0",
+  "defaults": {
+    "loudnessTargetLufs": -16,
+    "loudnessRange": "-1.5/+0.5",
+    "peakLimitDb": -1.0,
+    "voiceGainDb": 0,
+    "sampleRate": 48000
+  },
+  "profiles": {
+    "standard": {
+      "description": "النسخة القياسية للنشر: تعليق صوتي + موسيقى خفيفة بـ ducking + مؤثرات عند الانتقالات",
+      "tracks": {
+        "voice": { "enabled": true, "source": "voice.json", "gainDb": 0 },
+        "music": {
+          "enabled": true, "path": "assets/music/bed-ambient-loop.mp3", "gainDb": -22, "duckingDb": -8, "sidechain": "voice",
+          "intro": { "path": "assets/music/brand-intro-sting.mp3", "gainDb": -6, "comment": "v3.3: موسيقى مقدمة العلامة — t=0، تُقصّ على مدة لوحة الجينيريك (≤ 3 ث)" },
+          "outro": { "path": "assets/music/brand-outro-sting.mp3", "gainDb": -8, "comment": "v3.3: موسيقى الخاتمة — نهايتها محاذية لنهاية الفيديو بتلاشٍ نظيف" }
+        },
+        "sfx": { "enabled": true, "path": "assets/sfx/", "volume": 0.25, "hooks": ["transition-in", "counter-reveal", "quiz-appear"] }
+      },
+      "subtitles": { "mode": "soft-srt", "burn": false },
+      "exports": [
+        { "name": "youtube-1080p", "crf": 18, "resolution": "1920x1080" },
+        { "name": "preview-720p", "crf": 28, "resolution": "1280x720", "comment": "معاينة داخلية سريعة" }
+      ]
+    },
+    "clean": {
+      "description": "نسخة نظيفة: صوت التعليق فقط دون موسيقى — للتدريس الصفي والمراجعة",
+      "tracks": {
+        "voice": { "enabled": true, "source": "voice.json", "gainDb": 0 },
+        "music": { "enabled": false },
+        "sfx": { "enabled": false }
+      },
+      "subtitles": { "mode": "soft-srt", "burn": false },
+      "exports": [{ "name": "clean-1080p", "crf": 18, "resolution": "1920x1080" }]
+    },
+    "burned-ar": {
+      "description": "نسخة بترجمة محروقة للفيسبوك (تشغيل صامت في التايم لاين) — بلغة الدرس أياً كانت (الاسم تاريخي من v2؛ v2.4: ar أو fr أو en تلقائياً)",
+      "tracks": {
+        "voice": { "enabled": true, "source": "voice.json", "gainDb": 0 },
+        "music": {
+          "enabled": true, "path": "assets/music/bed-ambient-loop.mp3", "gainDb": -20, "duckingDb": -6, "sidechain": "voice",
+          "intro": { "path": "assets/music/brand-intro-sting.mp3", "gainDb": -6 },
+          "outro": { "path": "assets/music/brand-outro-sting.mp3", "gainDb": -8 }
+        },
+        "sfx": { "enabled": false }
+      },
+      "subtitles": { "mode": "burn-ass", "burn": true, "style": "rtl-bottom-cairo" },
+      "exports": [{ "name": "facebook-burned", "crf": 20, "resolution": "1280x720" }]
+    }
+  },
+  "sfxCatalog": {
+    "$comment": "مؤثرات موصى بها (ضع ملفاتك في assets/sfx/ بأسماء مطابقة)",
+    "transition-in": "whoosh-soft.mp3",
+    "counter-reveal": "tick-rising.mp3",
+    "quiz-appear": "pop-click.mp3",
+    "chapter-card": "chime-gentle.mp3"
+  },
+  "musicPolicy": "موسيقى خالية الحقوق فقط — لا تضف مساراً بلا ترخيص واضح، وسجل مصدره في output/<slug>/master/music-license.md. ملفا المقدمة والخاتمة المرفقان مولّدان إجرائياً داخل الاستوديو (بلا أي حقوق) — انظر assets/music/README.md لبدائلهما الحرة"
+}

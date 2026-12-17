@@ -1,0 +1,1 @@
+Le corps et l'interface utilisent DM Sans, avec Tajawal comme repli pour l'arabe.

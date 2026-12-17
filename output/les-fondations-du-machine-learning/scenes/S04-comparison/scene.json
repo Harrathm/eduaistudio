@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "remotion",
+  "title": "Comparaison des 3 paradigmes",
+  "durationSeconds": 35.5,
+  "durationFrames": 1065,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/les-fondations-du-machine-learning/S04_comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04-comparison ../../output/les-fondations-du-machine-learning/render/scenes/S04.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S04-comparison ../../output/les-fondations-du-machine-learning/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [
+    "teacher",
+    "magnifying-glass",
+    "game-controller"
+  ],
+  "componentsUsed": [
+    "ComparisonSplit",
+    "SmartArrow",
+    "LowerThird"
+  ],
+  "status": "previewed",
+  "notes": "Comparaison des trois paradigmes côte à côte — Remotion ComparisonSplit pour un tableau synchrone avec le voiceover",
+  "inputHash": "6f7894171f41e4a1",
+  "engineSpecific": {
+    "compositionId": "S04-comparison"
+  }
+}

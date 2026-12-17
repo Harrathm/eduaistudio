@@ -1,0 +1,24 @@
+{
+  "$comment": "عناوين الأقسام في PDF المرجع الأكاديمي — حسب لغة المرجع (ar/fr/en)",
+  "ar": {
+    "summary": "الملخص الأكاديمي",
+    "keyTerms": "المصطلحات الأساسية",
+    "keyFacts": "أرقام موثقة",
+    "curriculum": "المرجع في المنهاج",
+    "references": "المراجع"
+  },
+  "fr": {
+    "summary": "Résumé académique",
+    "keyTerms": "Termes essentiels",
+    "keyFacts": "Chiffres sourcés",
+    "curriculum": "Ancrage programme",
+    "references": "Références"
+  },
+  "en": {
+    "summary": "Academic summary",
+    "keyTerms": "Essential terms",
+    "keyFacts": "Sourced figures",
+    "curriculum": "Curriculum anchor",
+    "references": "References"
+  }
+}

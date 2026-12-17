@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "لماذا عينة رفيعة؟",
+  "durationSeconds": 18.0,
+  "durationFrames": 540,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S10-concept.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S10-concept ../../output/utilisation-microscope/previews/utilisation-microscope-S10-concept.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S10-concept ../../output/utilisation-microscope/render/scenes/S10.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "Icon",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "حقيقة F04 (ثقة medium بمصدر عام) — أساس مادي لاشتراط العينات الرفيعة في عنوان الوثيقة.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S10-concept"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/mastering.schema.json",
+  "lessonSlug": "immunite-soi-non-soi",
+  "profile": "standard",
+  "profileDescription": "النسخة القياسية للنشر: تعليق صوتي + موسيقى خفيفة بـ ducking + مؤثرات عند الانتقالات",
+  "audioMaster": "master\\audio-master.wav",
+  "loudnessTargetLufs": -16,
+  "outputs": [
+    {
+      "file": "master\\immunite-soi-non-soi_youtube-1080p.mp4",
+      "resolution": "1920x1080",
+      "crf": 18
+    },
+    {
+      "file": "master\\immunite-soi-non-soi_preview-720p.mp4",
+      "resolution": "1280x720",
+      "crf": 28
+    }
+  ],
+  "subtitles": {
+    "mode": "soft-srt",
+    "burn": false
+  },
+  "durationSeconds": 389.0,
+  "status": "mastered"
+}

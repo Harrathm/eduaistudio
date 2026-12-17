@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schemas/asset.manifest.schema.json",
+  "id": "svt-vegetal-chloroplaste",
+  "title": {
+    "fr": "Chloroplaste — grana, lamelles, stroma, ADN et amidon",
+    "ar": "البلاستيدة الخضراء — الجرانا والصفيحات والستروما والـDNA والنشا"
+  },
+  "domain": "svt",
+  "chapter": "photosynthese",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "1ere-sciences",
+    "2eme-sciences",
+    "3eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT (Tunisie) — Photosynthèse : structure du chloroplaste",
+  "tags": [
+    "chloroplaste",
+    "grana",
+    "thylakoide",
+    "photosynthese",
+    "stroma"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/cells.py",
+    "function": "build_chloroplast",
+    "params": {
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "chloroplaste.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "photosynthese",
+      "roles": [
+        "acteur principal : où se déroulent les deux phases"
+      ]
+    },
+    {
+      "video": "phase-photochimique",
+      "roles": [
+        "grana en surbrillance : siège des réactions lumineuses"
+      ]
+    },
+    {
+      "video": "phase-non-photochimique",
+      "roles": [
+        "stroma : lieu du cycle de Calvin"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, §8.1 Overview of Photosynthesis",
+      "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+      "publisher": "OpenStax"
+    },
+    {
+      "title": "OpenStax — Biology 2e, §8.2 The Light-Dependent Reactions of Photosynthesis",
+      "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "photosynthese",
+    "harvested": "2026-12-01"
+  },
+  "notes": "أقراص الثايلاكويد متوهجة خضراء داخل محفظة زجاجية مزدوجة — مع ADN حلقي وريبوسومات (نظرية التعايش الداخلي)."
+}

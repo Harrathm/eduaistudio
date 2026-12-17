@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "structure-cellule",
+  "engine": "remotion",
+  "title": "افتتاحية — عالم خفي",
+  "durationSeconds": 8.5,
+  "durationFrames": 255,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/structure-cellule/S01_intro.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx S01-intro ../../output/structure-cellule/previews/S01.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx S01-intro ../../output/structure-cellule/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "CounterStat",
+    "SmartArrow",
+    "Icon"
+  ],
+  "status": "final",
+  "notes": "Hook تشويقي بعنوان متحرك — Remotion الأسرع إنتاجاً؛ لا آلية علمية دقيقة تستدعي Manim ولا مجسم Blender في عرض قصير 30 ثانية",
+  "engineSpecific": {
+    "compositionId": "S01-intro"
+  }
+}

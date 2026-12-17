@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-nerveux-neurone",
+  "title": {
+    "fr": "Neurone — soma, dendrites, axone myélinisé et terminaisons",
+    "ar": "العصبون — جسم الخلية والتغصنات والمحوار المُميليني والنهايات"
+  },
+  "domain": "svt",
+  "chapter": "tissu-nerveux",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — tissu nerveux",
+  "tags": [
+    "neurone",
+    "dendrites",
+    "axone",
+    "myeline",
+    "gaine-schwann"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/cells.py",
+    "function": "build_neuron",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "neurone.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "tissu-nerveux",
+      "roles": [
+        "structure de la cellule nerveuse — ouverture du thème 4"
+      ]
+    },
+    {
+      "video": "message-nerveux",
+      "roles": [
+        "le trajet dendrite → axone → terminaison"
+      ]
+    },
+    {
+      "video": "effets-drogues",
+      "roles": [
+        "cible des drogues sur le circuit neuronal"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, ch.12 Nervous Tissue",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "tissu-nerveux",
+    "harvested": "2026-12-02"
+  },
+  "notes": "بنّاء U1 موجود منذ v2.0 — حصاده في المخزن هنا لتغطية الكتاب كاملاً (كل فصل ↔ أصله الجاهز). · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 1 : Le tissu nerveux، ص 162-173"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "النظام البصري: عدستان وقرص",
+  "durationSeconds": 19.5,
+  "durationFrames": 585,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S04-diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S04-diagram ../../output/utilisation-microscope/previews/utilisation-microscope-S04-diagram.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S04-diagram ../../output/utilisation-microscope/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SmartArrow",
+    "Icon"
+  ],
+  "status": "draft",
+  "notes": "مخطط تشريحي بتسميات وأسهم — مصفوفة المحركات توجّه Remotion مع DiagramLabel.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S04-diagram"
+  }
+}

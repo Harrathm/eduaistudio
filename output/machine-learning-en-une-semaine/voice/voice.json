@@ -1,0 +1,5206 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "language": "fr-FR",
+  "languageKey": "fr",
+  "provider": "edge-tts",
+  "voiceId": "fr-FR-DeniseNeural",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "Et si vous pouviez maîtriser le machine learning en sept jours ? Sept chapitres, un par jour, et tout commence maintenant.",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "durationSeconds": 8.3,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Et",
+          "start": 0.75,
+          "end": 0.879
+        },
+        {
+          "w": "si",
+          "start": 0.915,
+          "end": 1.044
+        },
+        {
+          "w": "vous",
+          "start": 1.081,
+          "end": 1.338
+        },
+        {
+          "w": "pouviez",
+          "start": 1.375,
+          "end": 1.825
+        },
+        {
+          "w": "maîtriser",
+          "start": 1.862,
+          "end": 2.44
+        },
+        {
+          "w": "le",
+          "start": 2.477,
+          "end": 2.606
+        },
+        {
+          "w": "machine",
+          "start": 2.642,
+          "end": 3.092
+        },
+        {
+          "w": "learning",
+          "start": 3.129,
+          "end": 3.644
+        },
+        {
+          "w": "en",
+          "start": 3.68,
+          "end": 3.809
+        },
+        {
+          "w": "sept",
+          "start": 3.846,
+          "end": 4.103
+        },
+        {
+          "w": "jours",
+          "start": 4.14,
+          "end": 4.461
+        },
+        {
+          "w": "Sept",
+          "start": 4.498,
+          "end": 4.755
+        },
+        {
+          "w": "chapitres",
+          "start": 4.792,
+          "end": 5.371
+        },
+        {
+          "w": "un",
+          "start": 5.408,
+          "end": 5.536
+        },
+        {
+          "w": "par",
+          "start": 5.573,
+          "end": 5.766
+        },
+        {
+          "w": "jour",
+          "start": 5.803,
+          "end": 6.06
+        },
+        {
+          "w": "et",
+          "start": 6.097,
+          "end": 6.225
+        },
+        {
+          "w": "tout",
+          "start": 6.262,
+          "end": 6.519
+        },
+        {
+          "w": "commence",
+          "start": 6.556,
+          "end": 7.07
+        },
+        {
+          "w": "maintenant",
+          "start": 7.107,
+          "end": 7.75
+        }
+      ],
+      "wordsCount": 20
+    },
+    {
+      "sceneId": "S02",
+      "type": "objectives",
+      "text": "Dans cette vidéo, vous distinguerez le machine learning de l'intelligence artificielle et de la programmation classique. Vous différencierez régression, classification et clustering. Vous comprendrez le deep learning et l'IA générative. Sept jours pour passer de débutant à autonome.",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "durationSeconds": 16.15,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Dans",
+          "start": 0.75,
+          "end": 0.969
+        },
+        {
+          "w": "cette",
+          "start": 1.008,
+          "end": 1.282
+        },
+        {
+          "w": "vidéo",
+          "start": 1.322,
+          "end": 1.595
+        },
+        {
+          "w": "vous",
+          "start": 1.635,
+          "end": 1.854
+        },
+        {
+          "w": "distinguerez",
+          "start": 1.893,
+          "end": 2.55
+        },
+        {
+          "w": "le",
+          "start": 2.589,
+          "end": 2.699
+        },
+        {
+          "w": "machine",
+          "start": 2.738,
+          "end": 3.121
+        },
+        {
+          "w": "learning",
+          "start": 3.161,
+          "end": 3.598
+        },
+        {
+          "w": "de",
+          "start": 3.638,
+          "end": 3.747
+        },
+        {
+          "w": "l'intelligence",
+          "start": 3.787,
+          "end": 4.553
+        },
+        {
+          "w": "artificielle",
+          "start": 4.592,
+          "end": 5.249
+        },
+        {
+          "w": "et",
+          "start": 5.289,
+          "end": 5.398
+        },
+        {
+          "w": "de",
+          "start": 5.438,
+          "end": 5.547
+        },
+        {
+          "w": "la",
+          "start": 5.587,
+          "end": 5.696
+        },
+        {
+          "w": "programmation",
+          "start": 5.736,
+          "end": 6.447
+        },
+        {
+          "w": "classique",
+          "start": 6.486,
+          "end": 6.979
+        },
+        {
+          "w": "Vous",
+          "start": 7.018,
+          "end": 7.237
+        },
+        {
+          "w": "différencierez",
+          "start": 7.277,
+          "end": 8.043
+        },
+        {
+          "w": "régression",
+          "start": 8.082,
+          "end": 8.629
+        },
+        {
+          "w": "classification",
+          "start": 8.669,
+          "end": 9.435
+        },
+        {
+          "w": "et",
+          "start": 9.474,
+          "end": 9.584
+        },
+        {
+          "w": "clustering",
+          "start": 9.623,
+          "end": 10.17
+        },
+        {
+          "w": "Vous",
+          "start": 10.21,
+          "end": 10.429
+        },
+        {
+          "w": "comprendrez",
+          "start": 10.468,
+          "end": 11.07
+        },
+        {
+          "w": "le",
+          "start": 11.11,
+          "end": 11.219
+        },
+        {
+          "w": "deep",
+          "start": 11.259,
+          "end": 11.478
+        },
+        {
+          "w": "learning",
+          "start": 11.517,
+          "end": 11.955
+        },
+        {
+          "w": "et",
+          "start": 11.995,
+          "end": 12.104
+        },
+        {
+          "w": "l'IA",
+          "start": 12.144,
+          "end": 12.362
+        },
+        {
+          "w": "générative",
+          "start": 12.402,
+          "end": 12.949
+        },
+        {
+          "w": "Sept",
+          "start": 12.989,
+          "end": 13.207
+        },
+        {
+          "w": "jours",
+          "start": 13.247,
+          "end": 13.521
+        },
+        {
+          "w": "pour",
+          "start": 13.56,
+          "end": 13.779
+        },
+        {
+          "w": "passer",
+          "start": 13.819,
+          "end": 14.147
+        },
+        {
+          "w": "de",
+          "start": 14.186,
+          "end": 14.296
+        },
+        {
+          "w": "débutant",
+          "start": 14.335,
+          "end": 14.773
+        },
+        {
+          "w": "à",
+          "start": 14.813,
+          "end": 14.922
+        },
+        {
+          "w": "autonome",
+          "start": 14.962,
+          "end": 15.399
+        }
+      ],
+      "wordsCount": 38
+    },
+    {
+      "sceneId": "S03",
+      "type": "concept",
+      "text": "Le machine learning est une branche de l'intelligence artificielle qui permet à une machine d'apprendre à partir des données, sans être programmée instruction par instruction. Contrairement à la programmation classique, où l'on écrit chaque règle, ici le modèle découvre lui-même les motifs dans les données. En 1959, Arthur Samuel créa le premier programme de dames capable d'apprendre sans stratégie programmée. Cette date marque la naissance de l'apprentissage automatique moderne, bien avant les ordinateurs actuels. Le livre s'organise en sept chapitres, un par jour, sur une semaine.",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "durationSeconds": 34.68,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Le",
+          "start": 0.75,
+          "end": 0.871
+        },
+        {
+          "w": "machine",
+          "start": 0.91,
+          "end": 1.332
+        },
+        {
+          "w": "learning",
+          "start": 1.371,
+          "end": 1.853
+        },
+        {
+          "w": "est",
+          "start": 1.893,
+          "end": 2.073
+        },
+        {
+          "w": "une",
+          "start": 2.112,
+          "end": 2.293
+        },
+        {
+          "w": "branche",
+          "start": 2.332,
+          "end": 2.755
+        },
+        {
+          "w": "de",
+          "start": 2.794,
+          "end": 2.914
+        },
+        {
+          "w": "l'intelligence",
+          "start": 2.953,
+          "end": 3.798
+        },
+        {
+          "w": "artificielle",
+          "start": 3.837,
+          "end": 4.561
+        },
+        {
+          "w": "qui",
+          "start": 4.6,
+          "end": 4.781
+        },
+        {
+          "w": "permet",
+          "start": 4.82,
+          "end": 5.182
+        },
+        {
+          "w": "à",
+          "start": 5.221,
+          "end": 5.341
+        },
+        {
+          "w": "une",
+          "start": 5.38,
+          "end": 5.561
+        },
+        {
+          "w": "machine",
+          "start": 5.6,
+          "end": 6.023
+        },
+        {
+          "w": "d'apprendre",
+          "start": 6.062,
+          "end": 6.725
+        },
+        {
+          "w": "à",
+          "start": 6.764,
+          "end": 6.885
+        },
+        {
+          "w": "partir",
+          "start": 6.924,
+          "end": 7.286
+        },
+        {
+          "w": "des",
+          "start": 7.325,
+          "end": 7.506
+        },
+        {
+          "w": "données",
+          "start": 7.545,
+          "end": 7.967
+        },
+        {
+          "w": "sans",
+          "start": 8.006,
+          "end": 8.247
+        },
+        {
+          "w": "être",
+          "start": 8.286,
+          "end": 8.528
+        },
+        {
+          "w": "programmée",
+          "start": 8.567,
+          "end": 9.17
+        },
+        {
+          "w": "instruction",
+          "start": 9.209,
+          "end": 9.872
+        },
+        {
+          "w": "par",
+          "start": 9.911,
+          "end": 10.092
+        },
+        {
+          "w": "instruction",
+          "start": 10.131,
+          "end": 10.795
+        },
+        {
+          "w": "Contrairement",
+          "start": 10.834,
+          "end": 11.618
+        },
+        {
+          "w": "à",
+          "start": 11.657,
+          "end": 11.778
+        },
+        {
+          "w": "la",
+          "start": 11.817,
+          "end": 11.937
+        },
+        {
+          "w": "programmation",
+          "start": 11.976,
+          "end": 12.761
+        },
+        {
+          "w": "classique",
+          "start": 12.8,
+          "end": 13.342
+        },
+        {
+          "w": "où",
+          "start": 13.381,
+          "end": 13.502
+        },
+        {
+          "w": "l'on",
+          "start": 13.541,
+          "end": 13.782
+        },
+        {
+          "w": "écrit",
+          "start": 13.821,
+          "end": 14.123
+        },
+        {
+          "w": "chaque",
+          "start": 14.162,
+          "end": 14.524
+        },
+        {
+          "w": "règle",
+          "start": 14.563,
+          "end": 14.865
+        },
+        {
+          "w": "ici",
+          "start": 14.904,
+          "end": 15.085
+        },
+        {
+          "w": "le",
+          "start": 15.124,
+          "end": 15.244
+        },
+        {
+          "w": "modèle",
+          "start": 15.283,
+          "end": 15.645
+        },
+        {
+          "w": "découvre",
+          "start": 15.684,
+          "end": 16.167
+        },
+        {
+          "w": "lui-même",
+          "start": 16.206,
+          "end": 16.688
+        },
+        {
+          "w": "les",
+          "start": 16.727,
+          "end": 16.908
+        },
+        {
+          "w": "motifs",
+          "start": 16.947,
+          "end": 17.309
+        },
+        {
+          "w": "dans",
+          "start": 17.348,
+          "end": 17.59
+        },
+        {
+          "w": "les",
+          "start": 17.629,
+          "end": 17.81
+        },
+        {
+          "w": "données",
+          "start": 17.849,
+          "end": 18.271
+        },
+        {
+          "w": "En",
+          "start": 18.31,
+          "end": 18.431
+        },
+        {
+          "w": "1959",
+          "start": 18.47,
+          "end": 18.711
+        },
+        {
+          "w": "Arthur",
+          "start": 18.75,
+          "end": 19.112
+        },
+        {
+          "w": "Samuel",
+          "start": 19.151,
+          "end": 19.513
+        },
+        {
+          "w": "créa",
+          "start": 19.552,
+          "end": 19.793
+        },
+        {
+          "w": "le",
+          "start": 19.832,
+          "end": 19.953
+        },
+        {
+          "w": "premier",
+          "start": 19.992,
+          "end": 20.414
+        },
+        {
+          "w": "programme",
+          "start": 20.453,
+          "end": 20.996
+        },
+        {
+          "w": "de",
+          "start": 21.035,
+          "end": 21.156
+        },
+        {
+          "w": "dames",
+          "start": 21.195,
+          "end": 21.496
+        },
+        {
+          "w": "capable",
+          "start": 21.535,
+          "end": 21.957
+        },
+        {
+          "w": "d'apprendre",
+          "start": 21.996,
+          "end": 22.66
+        },
+        {
+          "w": "sans",
+          "start": 22.699,
+          "end": 22.94
+        },
+        {
+          "w": "stratégie",
+          "start": 22.979,
+          "end": 23.522
+        },
+        {
+          "w": "programmée",
+          "start": 23.561,
+          "end": 24.164
+        },
+        {
+          "w": "Cette",
+          "start": 24.203,
+          "end": 24.505
+        },
+        {
+          "w": "date",
+          "start": 24.544,
+          "end": 24.785
+        },
+        {
+          "w": "marque",
+          "start": 24.824,
+          "end": 25.186
+        },
+        {
+          "w": "la",
+          "start": 25.225,
+          "end": 25.346
+        },
+        {
+          "w": "naissance",
+          "start": 25.385,
+          "end": 25.928
+        },
+        {
+          "w": "de",
+          "start": 25.967,
+          "end": 26.087
+        },
+        {
+          "w": "l'apprentissage",
+          "start": 26.127,
+          "end": 27.031
+        },
+        {
+          "w": "automatique",
+          "start": 27.07,
+          "end": 27.734
+        },
+        {
+          "w": "moderne",
+          "start": 27.773,
+          "end": 28.195
+        },
+        {
+          "w": "bien",
+          "start": 28.234,
+          "end": 28.475
+        },
+        {
+          "w": "avant",
+          "start": 28.514,
+          "end": 28.816
+        },
+        {
+          "w": "les",
+          "start": 28.855,
+          "end": 29.036
+        },
+        {
+          "w": "ordinateurs",
+          "start": 29.075,
+          "end": 29.739
+        },
+        {
+          "w": "actuels",
+          "start": 29.778,
+          "end": 30.2
+        },
+        {
+          "w": "Le",
+          "start": 30.239,
+          "end": 30.359
+        },
+        {
+          "w": "livre",
+          "start": 30.398,
+          "end": 30.7
+        },
+        {
+          "w": "s'organise",
+          "start": 30.739,
+          "end": 31.342
+        },
+        {
+          "w": "en",
+          "start": 31.381,
+          "end": 31.502
+        },
+        {
+          "w": "sept",
+          "start": 31.541,
+          "end": 31.782
+        },
+        {
+          "w": "chapitres",
+          "start": 31.821,
+          "end": 32.364
+        },
+        {
+          "w": "un",
+          "start": 32.403,
+          "end": 32.524
+        },
+        {
+          "w": "par",
+          "start": 32.563,
+          "end": 32.744
+        },
+        {
+          "w": "jour",
+          "start": 32.783,
+          "end": 33.024
+        },
+        {
+          "w": "sur",
+          "start": 33.063,
+          "end": 33.244
+        },
+        {
+          "w": "une",
+          "start": 33.283,
+          "end": 33.464
+        },
+        {
+          "w": "semaine",
+          "start": 33.503,
+          "end": 33.925
+        }
+      ],
+      "wordsCount": 86
+    },
+    {
+      "sceneId": "S04",
+      "type": "concept",
+      "text": "",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "durationSeconds": 35.71,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Il",
+          "start": 0.75,
+          "end": 0.88
+        },
+        {
+          "w": "existe",
+          "start": 0.921,
+          "end": 1.313
+        },
+        {
+          "w": "trois",
+          "start": 1.353,
+          "end": 1.679
+        },
+        {
+          "w": "grandes",
+          "start": 1.72,
+          "end": 2.177
+        },
+        {
+          "w": "méthodes",
+          "start": 2.218,
+          "end": 2.739
+        },
+        {
+          "w": "d'apprentissage",
+          "start": 2.78,
+          "end": 3.759
+        },
+        {
+          "w": "en",
+          "start": 3.799,
+          "end": 3.93
+        },
+        {
+          "w": "machine",
+          "start": 3.971,
+          "end": 4.427
+        },
+        {
+          "w": "learning",
+          "start": 4.468,
+          "end": 4.99
+        },
+        {
+          "w": "supervisé",
+          "start": 5.031,
+          "end": 5.618
+        },
+        {
+          "w": "non",
+          "start": 5.658,
+          "end": 5.854
+        },
+        {
+          "w": "supervisé",
+          "start": 5.895,
+          "end": 6.482
+        },
+        {
+          "w": "et",
+          "start": 6.523,
+          "end": 6.653
+        },
+        {
+          "w": "par",
+          "start": 6.694,
+          "end": 6.89
+        },
+        {
+          "w": "renforcement",
+          "start": 6.93,
+          "end": 7.713
+        },
+        {
+          "w": "Le",
+          "start": 7.754,
+          "end": 7.884
+        },
+        {
+          "w": "supervisé",
+          "start": 7.925,
+          "end": 8.512
+        },
+        {
+          "w": "apprend",
+          "start": 8.553,
+          "end": 9.009
+        },
+        {
+          "w": "avec",
+          "start": 9.05,
+          "end": 9.311
+        },
+        {
+          "w": "des",
+          "start": 9.352,
+          "end": 9.548
+        },
+        {
+          "w": "exemples",
+          "start": 9.588,
+          "end": 10.11
+        },
+        {
+          "w": "déjà",
+          "start": 10.151,
+          "end": 10.412
+        },
+        {
+          "w": "étiquetés",
+          "start": 10.453,
+          "end": 11.04
+        },
+        {
+          "w": "Le",
+          "start": 11.08,
+          "end": 11.211
+        },
+        {
+          "w": "non",
+          "start": 11.252,
+          "end": 11.447
+        },
+        {
+          "w": "supervisé",
+          "start": 11.488,
+          "end": 12.075
+        },
+        {
+          "w": "regroupe",
+          "start": 12.116,
+          "end": 12.638
+        },
+        {
+          "w": "des",
+          "start": 12.678,
+          "end": 12.874
+        },
+        {
+          "w": "données",
+          "start": 12.915,
+          "end": 13.371
+        },
+        {
+          "w": "similaires",
+          "start": 13.412,
+          "end": 14.064
+        },
+        {
+          "w": "sans",
+          "start": 14.105,
+          "end": 14.366
+        },
+        {
+          "w": "étiquette",
+          "start": 14.407,
+          "end": 14.994
+        },
+        {
+          "w": "de",
+          "start": 15.035,
+          "end": 15.165
+        },
+        {
+          "w": "vérité",
+          "start": 15.206,
+          "end": 15.597
+        },
+        {
+          "w": "terrain",
+          "start": 15.638,
+          "end": 16.095
+        },
+        {
+          "w": "Le",
+          "start": 16.135,
+          "end": 16.266
+        },
+        {
+          "w": "renforcement",
+          "start": 16.307,
+          "end": 17.089
+        },
+        {
+          "w": "apprend",
+          "start": 17.13,
+          "end": 17.587
+        },
+        {
+          "w": "par",
+          "start": 17.627,
+          "end": 17.823
+        },
+        {
+          "w": "essais",
+          "start": 17.864,
+          "end": 18.255
+        },
+        {
+          "w": "et",
+          "start": 18.296,
+          "end": 18.427
+        },
+        {
+          "w": "erreurs",
+          "start": 18.467,
+          "end": 18.924
+        },
+        {
+          "w": "guidé",
+          "start": 18.965,
+          "end": 19.291
+        },
+        {
+          "w": "par",
+          "start": 19.331,
+          "end": 19.527
+        },
+        {
+          "w": "des",
+          "start": 19.568,
+          "end": 19.764
+        },
+        {
+          "w": "récompenses",
+          "start": 19.804,
+          "end": 20.522
+        },
+        {
+          "w": "Aucune",
+          "start": 20.563,
+          "end": 20.954
+        },
+        {
+          "w": "ne",
+          "start": 20.995,
+          "end": 21.125
+        },
+        {
+          "w": "domine",
+          "start": 21.166,
+          "end": 21.557
+        },
+        {
+          "w": "chacune",
+          "start": 21.598,
+          "end": 22.055
+        },
+        {
+          "w": "excelle",
+          "start": 22.095,
+          "end": 22.552
+        },
+        {
+          "w": "selon",
+          "start": 22.593,
+          "end": 22.919
+        },
+        {
+          "w": "la",
+          "start": 22.96,
+          "end": 23.09
+        },
+        {
+          "w": "donnée",
+          "start": 23.131,
+          "end": 23.522
+        },
+        {
+          "w": "à",
+          "start": 23.563,
+          "end": 23.693
+        },
+        {
+          "w": "traiter",
+          "start": 23.734,
+          "end": 24.191
+        },
+        {
+          "w": "Chaque",
+          "start": 24.232,
+          "end": 24.623
+        },
+        {
+          "w": "méthode",
+          "start": 24.664,
+          "end": 25.12
+        },
+        {
+          "w": "répond",
+          "start": 25.161,
+          "end": 25.552
+        },
+        {
+          "w": "à",
+          "start": 25.593,
+          "end": 25.724
+        },
+        {
+          "w": "un",
+          "start": 25.764,
+          "end": 25.895
+        },
+        {
+          "w": "type",
+          "start": 25.936,
+          "end": 26.197
+        },
+        {
+          "w": "de",
+          "start": 26.237,
+          "end": 26.368
+        },
+        {
+          "w": "problème",
+          "start": 26.408,
+          "end": 26.93
+        },
+        {
+          "w": "différent",
+          "start": 26.971,
+          "end": 27.558
+        },
+        {
+          "w": "du",
+          "start": 27.599,
+          "end": 27.729
+        },
+        {
+          "w": "prix",
+          "start": 27.77,
+          "end": 28.031
+        },
+        {
+          "w": "d'une",
+          "start": 28.072,
+          "end": 28.398
+        },
+        {
+          "w": "maison",
+          "start": 28.439,
+          "end": 28.83
+        },
+        {
+          "w": "à",
+          "start": 28.871,
+          "end": 29.001
+        },
+        {
+          "w": "la",
+          "start": 29.042,
+          "end": 29.172
+        },
+        {
+          "w": "détection",
+          "start": 29.213,
+          "end": 29.8
+        },
+        {
+          "w": "d'une",
+          "start": 29.841,
+          "end": 30.167
+        },
+        {
+          "w": "fraude",
+          "start": 30.208,
+          "end": 30.599
+        },
+        {
+          "w": "Plus",
+          "start": 30.64,
+          "end": 30.901
+        },
+        {
+          "w": "de",
+          "start": 30.942,
+          "end": 31.072
+        },
+        {
+          "w": "cent",
+          "start": 31.113,
+          "end": 31.374
+        },
+        {
+          "w": "cinquante",
+          "start": 31.414,
+          "end": 32.002
+        },
+        {
+          "w": "mille",
+          "start": 32.042,
+          "end": 32.368
+        },
+        {
+          "w": "abonnés",
+          "start": 32.409,
+          "end": 32.866
+        },
+        {
+          "w": "suivent",
+          "start": 32.907,
+          "end": 33.363
+        },
+        {
+          "w": "la",
+          "start": 33.404,
+          "end": 33.534
+        },
+        {
+          "w": "chaîne",
+          "start": 33.575,
+          "end": 33.967
+        },
+        {
+          "w": "Machine",
+          "start": 34.007,
+          "end": 34.464
+        },
+        {
+          "w": "Learnia",
+          "start": 34.505,
+          "end": 34.961
+        }
+      ],
+      "wordsCount": 85
+    },
+    {
+      "sceneId": "S05",
+      "type": "concept",
+      "text": "",
+      "textFile": "voice/S05.txt",
+      "audioFile": "voice/S05.mp3",
+      "durationSeconds": 30.82,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "La",
+          "start": 0.75,
+          "end": 0.893
+        },
+        {
+          "w": "régression",
+          "start": 0.931,
+          "end": 1.644
+        },
+        {
+          "w": "prédit",
+          "start": 1.682,
+          "end": 2.11
+        },
+        {
+          "w": "une",
+          "start": 2.148,
+          "end": 2.362
+        },
+        {
+          "w": "quantité",
+          "start": 2.4,
+          "end": 2.97
+        },
+        {
+          "w": "continue",
+          "start": 3.008,
+          "end": 3.579
+        },
+        {
+          "w": "comme",
+          "start": 3.617,
+          "end": 3.973
+        },
+        {
+          "w": "le",
+          "start": 4.011,
+          "end": 4.154
+        },
+        {
+          "w": "prix",
+          "start": 4.192,
+          "end": 4.477
+        },
+        {
+          "w": "d'une",
+          "start": 4.515,
+          "end": 4.872
+        },
+        {
+          "w": "maison",
+          "start": 4.91,
+          "end": 5.338
+        },
+        {
+          "w": "ou",
+          "start": 5.376,
+          "end": 5.519
+        },
+        {
+          "w": "la",
+          "start": 5.557,
+          "end": 5.699
+        },
+        {
+          "w": "durée",
+          "start": 5.737,
+          "end": 6.094
+        },
+        {
+          "w": "d'un",
+          "start": 6.132,
+          "end": 6.417
+        },
+        {
+          "w": "trajet",
+          "start": 6.455,
+          "end": 6.883
+        },
+        {
+          "w": "Le",
+          "start": 6.921,
+          "end": 7.064
+        },
+        {
+          "w": "modèle",
+          "start": 7.102,
+          "end": 7.53
+        },
+        {
+          "w": "s'écrit",
+          "start": 7.568,
+          "end": 8.067
+        },
+        {
+          "w": "f",
+          "start": 8.105,
+          "end": 8.248
+        },
+        {
+          "w": "x",
+          "start": 8.286,
+          "end": 8.428
+        },
+        {
+          "w": "wx",
+          "start": 8.467,
+          "end": 8.609
+        },
+        {
+          "w": "b",
+          "start": 8.647,
+          "end": 8.79
+        },
+        {
+          "w": "où",
+          "start": 8.828,
+          "end": 8.971
+        },
+        {
+          "w": "w",
+          "start": 9.009,
+          "end": 9.151
+        },
+        {
+          "w": "est",
+          "start": 9.189,
+          "end": 9.403
+        },
+        {
+          "w": "l'inclinaison",
+          "start": 9.441,
+          "end": 10.368
+        },
+        {
+          "w": "de",
+          "start": 10.406,
+          "end": 10.549
+        },
+        {
+          "w": "la",
+          "start": 10.587,
+          "end": 10.73
+        },
+        {
+          "w": "droite",
+          "start": 10.768,
+          "end": 11.196
+        },
+        {
+          "w": "et",
+          "start": 11.234,
+          "end": 11.376
+        },
+        {
+          "w": "b",
+          "start": 11.414,
+          "end": 11.557
+        },
+        {
+          "w": "son",
+          "start": 11.595,
+          "end": 11.809
+        },
+        {
+          "w": "ordonnée",
+          "start": 11.847,
+          "end": 12.418
+        },
+        {
+          "w": "à",
+          "start": 12.456,
+          "end": 12.598
+        },
+        {
+          "w": "l'origine",
+          "start": 12.636,
+          "end": 13.278
+        },
+        {
+          "w": "L'entrée",
+          "start": 13.316,
+          "end": 13.887
+        },
+        {
+          "w": "s'appelle",
+          "start": 13.925,
+          "end": 14.566
+        },
+        {
+          "w": "X",
+          "start": 14.605,
+          "end": 14.747
+        },
+        {
+          "w": "la",
+          "start": 14.785,
+          "end": 14.928
+        },
+        {
+          "w": "caractéristique",
+          "start": 14.966,
+          "end": 16.036
+        },
+        {
+          "w": "et",
+          "start": 16.074,
+          "end": 16.216
+        },
+        {
+          "w": "la",
+          "start": 16.254,
+          "end": 16.397
+        },
+        {
+          "w": "sortie",
+          "start": 16.435,
+          "end": 16.863
+        },
+        {
+          "w": "y",
+          "start": 16.901,
+          "end": 17.044
+        },
+        {
+          "w": "l'étiquette",
+          "start": 17.082,
+          "end": 17.866
+        },
+        {
+          "w": "à",
+          "start": 17.904,
+          "end": 18.047
+        },
+        {
+          "w": "prédire",
+          "start": 18.085,
+          "end": 18.584
+        },
+        {
+          "w": "w",
+          "start": 18.622,
+          "end": 18.765
+        },
+        {
+          "w": "et",
+          "start": 18.803,
+          "end": 18.945
+        },
+        {
+          "w": "b",
+          "start": 18.983,
+          "end": 19.126
+        },
+        {
+          "w": "sont",
+          "start": 19.164,
+          "end": 19.449
+        },
+        {
+          "w": "les",
+          "start": 19.487,
+          "end": 19.701
+        },
+        {
+          "w": "paramètres",
+          "start": 19.739,
+          "end": 20.453
+        },
+        {
+          "w": "que",
+          "start": 20.491,
+          "end": 20.705
+        },
+        {
+          "w": "l'entraînement",
+          "start": 20.743,
+          "end": 21.741
+        },
+        {
+          "w": "ajuste",
+          "start": 21.779,
+          "end": 22.207
+        },
+        {
+          "w": "pour",
+          "start": 22.245,
+          "end": 22.53
+        },
+        {
+          "w": "coller",
+          "start": 22.568,
+          "end": 22.996
+        },
+        {
+          "w": "à",
+          "start": 23.034,
+          "end": 23.177
+        },
+        {
+          "w": "la",
+          "start": 23.215,
+          "end": 23.357
+        },
+        {
+          "w": "réalité",
+          "start": 23.396,
+          "end": 23.895
+        },
+        {
+          "w": "Le",
+          "start": 23.933,
+          "end": 24.075
+        },
+        {
+          "w": "modèle",
+          "start": 24.113,
+          "end": 24.541
+        },
+        {
+          "w": "relie",
+          "start": 24.579,
+          "end": 24.936
+        },
+        {
+          "w": "les",
+          "start": 24.974,
+          "end": 25.188
+        },
+        {
+          "w": "données",
+          "start": 25.226,
+          "end": 25.725
+        },
+        {
+          "w": "d'entrée",
+          "start": 25.763,
+          "end": 26.334
+        },
+        {
+          "w": "X",
+          "start": 26.372,
+          "end": 26.514
+        },
+        {
+          "w": "à",
+          "start": 26.553,
+          "end": 26.695
+        },
+        {
+          "w": "la",
+          "start": 26.733,
+          "end": 26.876
+        },
+        {
+          "w": "sortie",
+          "start": 26.914,
+          "end": 27.342
+        },
+        {
+          "w": "y",
+          "start": 27.38,
+          "end": 27.522
+        },
+        {
+          "w": "par",
+          "start": 27.561,
+          "end": 27.774
+        },
+        {
+          "w": "une",
+          "start": 27.813,
+          "end": 28.026
+        },
+        {
+          "w": "relation",
+          "start": 28.065,
+          "end": 28.635
+        },
+        {
+          "w": "mathématique",
+          "start": 28.673,
+          "end": 29.529
+        },
+        {
+          "w": "apprise",
+          "start": 29.567,
+          "end": 30.066
+        }
+      ],
+      "wordsCount": 78
+    },
+    {
+      "sceneId": "S06",
+      "type": "process",
+      "text": "La fonction coût, ou Loss, mesure l'erreur moyenne au carré entre la prédiction et la valeur attendue sur m points. La descente de gradient minimise cette erreur en avançant pas à pas dans la pente descendante. Chaque pas réduit légèrement l'erreur, jusqu'à atteindre le fond de la courbe. Dans l'exemple du livre, la vitesse d'apprentissage η vaut 1. C'est un randonneur dans le brouillard qui rejoint le fond de la vallée.",
+      "textFile": "voice/S06.txt",
+      "audioFile": "voice/S06.mp3",
+      "durationSeconds": 25.85,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "La",
+          "start": 0.75,
+          "end": 0.878
+        },
+        {
+          "w": "fonction",
+          "start": 0.914,
+          "end": 1.426
+        },
+        {
+          "w": "coût",
+          "start": 1.462,
+          "end": 1.718
+        },
+        {
+          "w": "ou",
+          "start": 1.754,
+          "end": 1.882
+        },
+        {
+          "w": "Loss",
+          "start": 1.917,
+          "end": 2.174
+        },
+        {
+          "w": "mesure",
+          "start": 2.209,
+          "end": 2.594
+        },
+        {
+          "w": "l'erreur",
+          "start": 2.629,
+          "end": 3.142
+        },
+        {
+          "w": "moyenne",
+          "start": 3.177,
+          "end": 3.626
+        },
+        {
+          "w": "au",
+          "start": 3.661,
+          "end": 3.79
+        },
+        {
+          "w": "carré",
+          "start": 3.825,
+          "end": 4.145
+        },
+        {
+          "w": "entre",
+          "start": 4.181,
+          "end": 4.501
+        },
+        {
+          "w": "la",
+          "start": 4.537,
+          "end": 4.665
+        },
+        {
+          "w": "prédiction",
+          "start": 4.701,
+          "end": 5.341
+        },
+        {
+          "w": "et",
+          "start": 5.377,
+          "end": 5.505
+        },
+        {
+          "w": "la",
+          "start": 5.541,
+          "end": 5.669
+        },
+        {
+          "w": "valeur",
+          "start": 5.704,
+          "end": 6.089
+        },
+        {
+          "w": "attendue",
+          "start": 6.124,
+          "end": 6.637
+        },
+        {
+          "w": "sur",
+          "start": 6.672,
+          "end": 6.865
+        },
+        {
+          "w": "m",
+          "start": 6.9,
+          "end": 7.028
+        },
+        {
+          "w": "points",
+          "start": 7.064,
+          "end": 7.448
+        },
+        {
+          "w": "La",
+          "start": 7.484,
+          "end": 7.612
+        },
+        {
+          "w": "descente",
+          "start": 7.647,
+          "end": 8.16
+        },
+        {
+          "w": "de",
+          "start": 8.196,
+          "end": 8.324
+        },
+        {
+          "w": "gradient",
+          "start": 8.359,
+          "end": 8.872
+        },
+        {
+          "w": "minimise",
+          "start": 8.907,
+          "end": 9.42
+        },
+        {
+          "w": "cette",
+          "start": 9.456,
+          "end": 9.776
+        },
+        {
+          "w": "erreur",
+          "start": 9.812,
+          "end": 10.196
+        },
+        {
+          "w": "en",
+          "start": 10.232,
+          "end": 10.36
+        },
+        {
+          "w": "avançant",
+          "start": 10.395,
+          "end": 10.908
+        },
+        {
+          "w": "pas",
+          "start": 10.943,
+          "end": 11.136
+        },
+        {
+          "w": "à",
+          "start": 11.171,
+          "end": 11.299
+        },
+        {
+          "w": "pas",
+          "start": 11.335,
+          "end": 11.527
+        },
+        {
+          "w": "dans",
+          "start": 11.563,
+          "end": 11.819
+        },
+        {
+          "w": "la",
+          "start": 11.854,
+          "end": 11.983
+        },
+        {
+          "w": "pente",
+          "start": 12.018,
+          "end": 12.338
+        },
+        {
+          "w": "descendante",
+          "start": 12.374,
+          "end": 13.079
+        },
+        {
+          "w": "Chaque",
+          "start": 13.114,
+          "end": 13.499
+        },
+        {
+          "w": "pas",
+          "start": 13.534,
+          "end": 13.727
+        },
+        {
+          "w": "réduit",
+          "start": 13.762,
+          "end": 14.147
+        },
+        {
+          "w": "légèrement",
+          "start": 14.182,
+          "end": 14.823
+        },
+        {
+          "w": "l'erreur",
+          "start": 14.858,
+          "end": 15.371
+        },
+        {
+          "w": "jusqu'à",
+          "start": 15.407,
+          "end": 15.855
+        },
+        {
+          "w": "atteindre",
+          "start": 15.891,
+          "end": 16.467
+        },
+        {
+          "w": "le",
+          "start": 16.503,
+          "end": 16.631
+        },
+        {
+          "w": "fond",
+          "start": 16.667,
+          "end": 16.923
+        },
+        {
+          "w": "de",
+          "start": 16.958,
+          "end": 17.087
+        },
+        {
+          "w": "la",
+          "start": 17.122,
+          "end": 17.25
+        },
+        {
+          "w": "courbe",
+          "start": 17.286,
+          "end": 17.67
+        },
+        {
+          "w": "Dans",
+          "start": 17.706,
+          "end": 17.962
+        },
+        {
+          "w": "l'exemple",
+          "start": 17.998,
+          "end": 18.574
+        },
+        {
+          "w": "du",
+          "start": 18.61,
+          "end": 18.738
+        },
+        {
+          "w": "livre",
+          "start": 18.774,
+          "end": 19.094
+        },
+        {
+          "w": "la",
+          "start": 19.129,
+          "end": 19.258
+        },
+        {
+          "w": "vitesse",
+          "start": 19.293,
+          "end": 19.742
+        },
+        {
+          "w": "d'apprentissage",
+          "start": 19.777,
+          "end": 20.738
+        },
+        {
+          "w": "η",
+          "start": 20.774,
+          "end": 20.902
+        },
+        {
+          "w": "vaut",
+          "start": 20.938,
+          "end": 21.194
+        },
+        {
+          "w": "1",
+          "start": 21.229,
+          "end": 21.358
+        },
+        {
+          "w": "C'est",
+          "start": 21.393,
+          "end": 21.714
+        },
+        {
+          "w": "un",
+          "start": 21.749,
+          "end": 21.877
+        },
+        {
+          "w": "randonneur",
+          "start": 21.913,
+          "end": 22.554
+        },
+        {
+          "w": "dans",
+          "start": 22.589,
+          "end": 22.845
+        },
+        {
+          "w": "le",
+          "start": 22.881,
+          "end": 23.009
+        },
+        {
+          "w": "brouillard",
+          "start": 23.045,
+          "end": 23.685
+        },
+        {
+          "w": "qui",
+          "start": 23.721,
+          "end": 23.913
+        },
+        {
+          "w": "rejoint",
+          "start": 23.949,
+          "end": 24.397
+        },
+        {
+          "w": "le",
+          "start": 24.433,
+          "end": 24.561
+        },
+        {
+          "w": "fond",
+          "start": 24.596,
+          "end": 24.853
+        },
+        {
+          "w": "de",
+          "start": 24.888,
+          "end": 25.016
+        },
+        {
+          "w": "la",
+          "start": 25.052,
+          "end": 25.18
+        },
+        {
+          "w": "vallée",
+          "start": 25.216,
+          "end": 25.6
+        }
+      ],
+      "wordsCount": 71
+    },
+    {
+      "sceneId": "S07",
+      "type": "concept",
+      "text": "",
+      "textFile": "voice/S07.txt",
+      "audioFile": "voice/S07.mp3",
+      "durationSeconds": 33.77,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "La",
+          "start": 0.75,
+          "end": 0.888
+        },
+        {
+          "w": "classification",
+          "start": 0.927,
+          "end": 1.893
+        },
+        {
+          "w": "prédit",
+          "start": 1.931,
+          "end": 2.345
+        },
+        {
+          "w": "une",
+          "start": 2.384,
+          "end": 2.591
+        },
+        {
+          "w": "classe",
+          "start": 2.63,
+          "end": 3.044
+        },
+        {
+          "w": "discrète",
+          "start": 3.083,
+          "end": 3.635
+        },
+        {
+          "w": "par",
+          "start": 3.674,
+          "end": 3.88
+        },
+        {
+          "w": "exemple",
+          "start": 3.919,
+          "end": 4.402
+        },
+        {
+          "w": "spam",
+          "start": 4.441,
+          "end": 4.717
+        },
+        {
+          "w": "ou",
+          "start": 4.756,
+          "end": 4.894
+        },
+        {
+          "w": "non-spam",
+          "start": 4.933,
+          "end": 5.485
+        },
+        {
+          "w": "chat",
+          "start": 5.523,
+          "end": 5.799
+        },
+        {
+          "w": "ou",
+          "start": 5.838,
+          "end": 5.976
+        },
+        {
+          "w": "chien",
+          "start": 6.015,
+          "end": 6.36
+        },
+        {
+          "w": "malade",
+          "start": 6.399,
+          "end": 6.813
+        },
+        {
+          "w": "ou",
+          "start": 6.852,
+          "end": 6.99
+        },
+        {
+          "w": "sain",
+          "start": 7.029,
+          "end": 7.304
+        },
+        {
+          "w": "Le",
+          "start": 7.343,
+          "end": 7.481
+        },
+        {
+          "w": "plus",
+          "start": 7.52,
+          "end": 7.796
+        },
+        {
+          "w": "proche",
+          "start": 7.835,
+          "end": 8.249
+        },
+        {
+          "w": "voisin",
+          "start": 8.288,
+          "end": 8.702
+        },
+        {
+          "w": "regarde",
+          "start": 8.74,
+          "end": 9.223
+        },
+        {
+          "w": "les",
+          "start": 9.262,
+          "end": 9.469
+        },
+        {
+          "w": "k",
+          "start": 9.508,
+          "end": 9.646
+        },
+        {
+          "w": "voisins",
+          "start": 9.685,
+          "end": 10.168
+        },
+        {
+          "w": "les",
+          "start": 10.207,
+          "end": 10.414
+        },
+        {
+          "w": "plus",
+          "start": 10.452,
+          "end": 10.728
+        },
+        {
+          "w": "proches",
+          "start": 10.767,
+          "end": 11.25
+        },
+        {
+          "w": "d'un",
+          "start": 11.289,
+          "end": 11.565
+        },
+        {
+          "w": "nouveau",
+          "start": 11.604,
+          "end": 12.087
+        },
+        {
+          "w": "point",
+          "start": 12.126,
+          "end": 12.47
+        },
+        {
+          "w": "Dans",
+          "start": 12.509,
+          "end": 12.785
+        },
+        {
+          "w": "l'exemple",
+          "start": 12.824,
+          "end": 13.445
+        },
+        {
+          "w": "du",
+          "start": 13.484,
+          "end": 13.622
+        },
+        {
+          "w": "livre",
+          "start": 13.661,
+          "end": 14.006
+        },
+        {
+          "w": "k",
+          "start": 14.044,
+          "end": 14.182
+        },
+        {
+          "w": "vaut",
+          "start": 14.221,
+          "end": 14.497
+        },
+        {
+          "w": "3",
+          "start": 14.536,
+          "end": 14.674
+        },
+        {
+          "w": "voisins",
+          "start": 14.713,
+          "end": 15.196
+        },
+        {
+          "w": "pour",
+          "start": 15.235,
+          "end": 15.511
+        },
+        {
+          "w": "voter",
+          "start": 15.55,
+          "end": 15.894
+        },
+        {
+          "w": "la",
+          "start": 15.933,
+          "end": 16.071
+        },
+        {
+          "w": "classe",
+          "start": 16.11,
+          "end": 16.524
+        },
+        {
+          "w": "majoritaire",
+          "start": 16.563,
+          "end": 17.322
+        },
+        {
+          "w": "Le",
+          "start": 17.361,
+          "end": 17.499
+        },
+        {
+          "w": "modèle",
+          "start": 17.537,
+          "end": 17.951
+        },
+        {
+          "w": "attribue",
+          "start": 17.99,
+          "end": 18.542
+        },
+        {
+          "w": "au",
+          "start": 18.581,
+          "end": 18.719
+        },
+        {
+          "w": "point",
+          "start": 18.758,
+          "end": 19.103
+        },
+        {
+          "w": "la",
+          "start": 19.142,
+          "end": 19.28
+        },
+        {
+          "w": "classe",
+          "start": 19.318,
+          "end": 19.732
+        },
+        {
+          "w": "la",
+          "start": 19.771,
+          "end": 19.909
+        },
+        {
+          "w": "plus",
+          "start": 19.948,
+          "end": 20.224
+        },
+        {
+          "w": "fréquente",
+          "start": 20.263,
+          "end": 20.884
+        },
+        {
+          "w": "parmi",
+          "start": 20.923,
+          "end": 21.267
+        },
+        {
+          "w": "ses",
+          "start": 21.306,
+          "end": 21.513
+        },
+        {
+          "w": "voisins",
+          "start": 21.552,
+          "end": 22.035
+        },
+        {
+          "w": "Le",
+          "start": 22.074,
+          "end": 22.212
+        },
+        {
+          "w": "vote",
+          "start": 22.251,
+          "end": 22.527
+        },
+        {
+          "w": "des",
+          "start": 22.566,
+          "end": 22.772
+        },
+        {
+          "w": "voisins",
+          "start": 22.811,
+          "end": 23.294
+        },
+        {
+          "w": "décide",
+          "start": 23.333,
+          "end": 23.747
+        },
+        {
+          "w": "de",
+          "start": 23.786,
+          "end": 23.924
+        },
+        {
+          "w": "la",
+          "start": 23.963,
+          "end": 24.101
+        },
+        {
+          "w": "classe",
+          "start": 24.14,
+          "end": 24.553
+        },
+        {
+          "w": "sans",
+          "start": 24.592,
+          "end": 24.868
+        },
+        {
+          "w": "équation",
+          "start": 24.907,
+          "end": 25.459
+        },
+        {
+          "w": "complexe",
+          "start": 25.498,
+          "end": 26.05
+        },
+        {
+          "w": "à",
+          "start": 26.089,
+          "end": 26.227
+        },
+        {
+          "w": "résoudre",
+          "start": 26.265,
+          "end": 26.817
+        },
+        {
+          "w": "C'est",
+          "start": 26.856,
+          "end": 27.201
+        },
+        {
+          "w": "simple",
+          "start": 27.24,
+          "end": 27.654
+        },
+        {
+          "w": "visuel",
+          "start": 27.693,
+          "end": 28.107
+        },
+        {
+          "w": "et",
+          "start": 28.145,
+          "end": 28.283
+        },
+        {
+          "w": "efficace",
+          "start": 28.322,
+          "end": 28.874
+        },
+        {
+          "w": "pour",
+          "start": 28.913,
+          "end": 29.189
+        },
+        {
+          "w": "reconnaître",
+          "start": 29.228,
+          "end": 29.987
+        },
+        {
+          "w": "des",
+          "start": 30.025,
+          "end": 30.232
+        },
+        {
+          "w": "images",
+          "start": 30.271,
+          "end": 30.685
+        },
+        {
+          "w": "ou",
+          "start": 30.724,
+          "end": 30.862
+        },
+        {
+          "w": "filtrer",
+          "start": 30.901,
+          "end": 31.384
+        },
+        {
+          "w": "des",
+          "start": 31.423,
+          "end": 31.63
+        },
+        {
+          "w": "e-mails",
+          "start": 31.668,
+          "end": 32.151
+        },
+        {
+          "w": "indésirables",
+          "start": 32.19,
+          "end": 33.018
+        }
+      ],
+      "wordsCount": 84
+    },
+    {
+      "sceneId": "S08",
+      "type": "concept",
+      "text": "",
+      "textFile": "voice/S08.txt",
+      "audioFile": "voice/S08.mp3",
+      "durationSeconds": 30.82,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Le",
+          "start": 0.75,
+          "end": 0.877
+        },
+        {
+          "w": "clustering",
+          "start": 0.913,
+          "end": 1.546
+        },
+        {
+          "w": "regroupe",
+          "start": 1.583,
+          "end": 2.089
+        },
+        {
+          "w": "des",
+          "start": 2.125,
+          "end": 2.315
+        },
+        {
+          "w": "données",
+          "start": 2.352,
+          "end": 2.795
+        },
+        {
+          "w": "similaires",
+          "start": 2.831,
+          "end": 3.464
+        },
+        {
+          "w": "sans",
+          "start": 3.501,
+          "end": 3.754
+        },
+        {
+          "w": "classe",
+          "start": 3.79,
+          "end": 4.17
+        },
+        {
+          "w": "prédéfinie",
+          "start": 4.207,
+          "end": 4.839
+        },
+        {
+          "w": "sans",
+          "start": 4.876,
+          "end": 5.129
+        },
+        {
+          "w": "étiquette",
+          "start": 5.166,
+          "end": 5.735
+        },
+        {
+          "w": "de",
+          "start": 5.772,
+          "end": 5.898
+        },
+        {
+          "w": "vérité",
+          "start": 5.935,
+          "end": 6.315
+        },
+        {
+          "w": "terrain",
+          "start": 6.351,
+          "end": 6.794
+        },
+        {
+          "w": "L'algorithme",
+          "start": 6.831,
+          "end": 7.59
+        },
+        {
+          "w": "K-Means",
+          "start": 7.627,
+          "end": 8.07
+        },
+        {
+          "w": "place",
+          "start": 8.106,
+          "end": 8.423
+        },
+        {
+          "w": "des",
+          "start": 8.459,
+          "end": 8.649
+        },
+        {
+          "w": "centroïdes",
+          "start": 8.686,
+          "end": 9.319
+        },
+        {
+          "w": "qui",
+          "start": 9.355,
+          "end": 9.545
+        },
+        {
+          "w": "attirent",
+          "start": 9.582,
+          "end": 10.088
+        },
+        {
+          "w": "les",
+          "start": 10.125,
+          "end": 10.314
+        },
+        {
+          "w": "points",
+          "start": 10.351,
+          "end": 10.731
+        },
+        {
+          "w": "voisins",
+          "start": 10.767,
+          "end": 11.21
+        },
+        {
+          "w": "puis",
+          "start": 11.247,
+          "end": 11.5
+        },
+        {
+          "w": "se",
+          "start": 11.537,
+          "end": 11.663
+        },
+        {
+          "w": "déplacent",
+          "start": 11.7,
+          "end": 12.269
+        },
+        {
+          "w": "au",
+          "start": 12.306,
+          "end": 12.432
+        },
+        {
+          "w": "centre",
+          "start": 12.469,
+          "end": 12.849
+        },
+        {
+          "w": "de",
+          "start": 12.885,
+          "end": 13.012
+        },
+        {
+          "w": "leur",
+          "start": 13.048,
+          "end": 13.302
+        },
+        {
+          "w": "groupe",
+          "start": 13.338,
+          "end": 13.718
+        },
+        {
+          "w": "jusqu'à",
+          "start": 13.754,
+          "end": 14.197
+        },
+        {
+          "w": "se",
+          "start": 14.234,
+          "end": 14.361
+        },
+        {
+          "w": "stabiliser",
+          "start": 14.397,
+          "end": 15.03
+        },
+        {
+          "w": "Chaque",
+          "start": 15.067,
+          "end": 15.446
+        },
+        {
+          "w": "centre",
+          "start": 15.483,
+          "end": 15.863
+        },
+        {
+          "w": "attire",
+          "start": 15.899,
+          "end": 16.279
+        },
+        {
+          "w": "ses",
+          "start": 16.315,
+          "end": 16.505
+        },
+        {
+          "w": "points",
+          "start": 16.542,
+          "end": 16.922
+        },
+        {
+          "w": "comme",
+          "start": 16.958,
+          "end": 17.275
+        },
+        {
+          "w": "un",
+          "start": 17.311,
+          "end": 17.438
+        },
+        {
+          "w": "aimant",
+          "start": 17.474,
+          "end": 17.854
+        },
+        {
+          "w": "puis",
+          "start": 17.891,
+          "end": 18.144
+        },
+        {
+          "w": "se",
+          "start": 18.18,
+          "end": 18.307
+        },
+        {
+          "w": "recentre",
+          "start": 18.344,
+          "end": 18.85
+        },
+        {
+          "w": "sur",
+          "start": 18.886,
+          "end": 19.076
+        },
+        {
+          "w": "la",
+          "start": 19.113,
+          "end": 19.239
+        },
+        {
+          "w": "moyenne",
+          "start": 19.276,
+          "end": 19.719
+        },
+        {
+          "w": "du",
+          "start": 19.756,
+          "end": 19.882
+        },
+        {
+          "w": "groupe",
+          "start": 19.919,
+          "end": 20.298
+        },
+        {
+          "w": "La",
+          "start": 20.335,
+          "end": 20.462
+        },
+        {
+          "w": "méthode",
+          "start": 20.498,
+          "end": 20.941
+        },
+        {
+          "w": "du",
+          "start": 20.978,
+          "end": 21.104
+        },
+        {
+          "w": "coude",
+          "start": 21.141,
+          "end": 21.457
+        },
+        {
+          "w": "choisit",
+          "start": 21.494,
+          "end": 21.937
+        },
+        {
+          "w": "le",
+          "start": 21.974,
+          "end": 22.1
+        },
+        {
+          "w": "nombre",
+          "start": 22.137,
+          "end": 22.516
+        },
+        {
+          "w": "optimal",
+          "start": 22.553,
+          "end": 22.996
+        },
+        {
+          "w": "de",
+          "start": 23.033,
+          "end": 23.159
+        },
+        {
+          "w": "clusters",
+          "start": 23.196,
+          "end": 23.702
+        },
+        {
+          "w": "Dans",
+          "start": 23.739,
+          "end": 23.992
+        },
+        {
+          "w": "l'exemple",
+          "start": 24.028,
+          "end": 24.598
+        },
+        {
+          "w": "du",
+          "start": 24.634,
+          "end": 24.761
+        },
+        {
+          "w": "livre",
+          "start": 24.798,
+          "end": 25.114
+        },
+        {
+          "w": "la",
+          "start": 25.151,
+          "end": 25.277
+        },
+        {
+          "w": "méthode",
+          "start": 25.314,
+          "end": 25.757
+        },
+        {
+          "w": "du",
+          "start": 25.793,
+          "end": 25.92
+        },
+        {
+          "w": "coude",
+          "start": 25.956,
+          "end": 26.273
+        },
+        {
+          "w": "identifie",
+          "start": 26.309,
+          "end": 26.879
+        },
+        {
+          "w": "K",
+          "start": 26.916,
+          "end": 27.042
+        },
+        {
+          "w": "égal",
+          "start": 27.079,
+          "end": 27.332
+        },
+        {
+          "w": "à",
+          "start": 27.369,
+          "end": 27.495
+        },
+        {
+          "w": "4",
+          "start": 27.532,
+          "end": 27.658
+        },
+        {
+          "w": "clusters",
+          "start": 27.695,
+          "end": 28.201
+        },
+        {
+          "w": "optimaux",
+          "start": 28.238,
+          "end": 28.744
+        },
+        {
+          "w": "pour",
+          "start": 28.781,
+          "end": 29.034
+        },
+        {
+          "w": "le",
+          "start": 29.07,
+          "end": 29.197
+        },
+        {
+          "w": "jeu",
+          "start": 29.233,
+          "end": 29.423
+        },
+        {
+          "w": "de",
+          "start": 29.46,
+          "end": 29.586
+        },
+        {
+          "w": "données",
+          "start": 29.623,
+          "end": 30.066
+        }
+      ],
+      "wordsCount": 81
+    },
+    {
+      "sceneId": "S09",
+      "type": "concept",
+      "text": "",
+      "textFile": "voice/S09.txt",
+      "audioFile": "voice/S09.mp3",
+      "durationSeconds": 31.97,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "La",
+          "start": 0.75,
+          "end": 0.874
+        },
+        {
+          "w": "détection",
+          "start": 0.91,
+          "end": 1.469
+        },
+        {
+          "w": "d'anomalies",
+          "start": 1.505,
+          "end": 2.187
+        },
+        {
+          "w": "repère",
+          "start": 2.224,
+          "end": 2.596
+        },
+        {
+          "w": "les",
+          "start": 2.632,
+          "end": 2.818
+        },
+        {
+          "w": "points",
+          "start": 2.855,
+          "end": 3.227
+        },
+        {
+          "w": "très",
+          "start": 3.263,
+          "end": 3.511
+        },
+        {
+          "w": "différents",
+          "start": 3.547,
+          "end": 4.168
+        },
+        {
+          "w": "de",
+          "start": 4.204,
+          "end": 4.328
+        },
+        {
+          "w": "la",
+          "start": 4.365,
+          "end": 4.489
+        },
+        {
+          "w": "majorité",
+          "start": 4.525,
+          "end": 5.021
+        },
+        {
+          "w": "comme",
+          "start": 5.057,
+          "end": 5.368
+        },
+        {
+          "w": "une",
+          "start": 5.404,
+          "end": 5.59
+        },
+        {
+          "w": "fraude",
+          "start": 5.626,
+          "end": 5.999
+        },
+        {
+          "w": "bancaire",
+          "start": 6.035,
+          "end": 6.531
+        },
+        {
+          "w": "ou",
+          "start": 6.567,
+          "end": 6.691
+        },
+        {
+          "w": "une",
+          "start": 6.728,
+          "end": 6.914
+        },
+        {
+          "w": "bouteille",
+          "start": 6.95,
+          "end": 7.508
+        },
+        {
+          "w": "défectueuse",
+          "start": 7.545,
+          "end": 8.227
+        },
+        {
+          "w": "sur",
+          "start": 8.263,
+          "end": 8.45
+        },
+        {
+          "w": "une",
+          "start": 8.486,
+          "end": 8.672
+        },
+        {
+          "w": "chaîne",
+          "start": 8.708,
+          "end": 9.08
+        },
+        {
+          "w": "de",
+          "start": 9.117,
+          "end": 9.241
+        },
+        {
+          "w": "production",
+          "start": 9.277,
+          "end": 9.897
+        },
+        {
+          "w": "C'est",
+          "start": 9.934,
+          "end": 10.244
+        },
+        {
+          "w": "de",
+          "start": 10.28,
+          "end": 10.404
+        },
+        {
+          "w": "l'apprentissage",
+          "start": 10.441,
+          "end": 11.371
+        },
+        {
+          "w": "non",
+          "start": 11.407,
+          "end": 11.594
+        },
+        {
+          "w": "supervisé",
+          "start": 11.63,
+          "end": 12.188
+        },
+        {
+          "w": "car",
+          "start": 12.224,
+          "end": 12.411
+        },
+        {
+          "w": "il",
+          "start": 12.447,
+          "end": 12.571
+        },
+        {
+          "w": "n'y",
+          "start": 12.607,
+          "end": 12.793
+        },
+        {
+          "w": "a",
+          "start": 12.83,
+          "end": 12.954
+        },
+        {
+          "w": "pas",
+          "start": 12.99,
+          "end": 13.176
+        },
+        {
+          "w": "d'étiquette",
+          "start": 13.212,
+          "end": 13.895
+        },
+        {
+          "w": "de",
+          "start": 13.931,
+          "end": 14.055
+        },
+        {
+          "w": "vérité",
+          "start": 14.091,
+          "end": 14.464
+        },
+        {
+          "w": "terrain",
+          "start": 14.5,
+          "end": 14.934
+        },
+        {
+          "w": "La",
+          "start": 14.97,
+          "end": 15.094
+        },
+        {
+          "w": "méthode",
+          "start": 15.131,
+          "end": 15.565
+        },
+        {
+          "w": "Local",
+          "start": 15.601,
+          "end": 15.911
+        },
+        {
+          "w": "Outlier",
+          "start": 15.948,
+          "end": 16.382
+        },
+        {
+          "w": "Factor",
+          "start": 16.418,
+          "end": 16.791
+        },
+        {
+          "w": "ou",
+          "start": 16.827,
+          "end": 16.951
+        },
+        {
+          "w": "LOF",
+          "start": 16.987,
+          "end": 17.173
+        },
+        {
+          "w": "mesure",
+          "start": 17.21,
+          "end": 17.582
+        },
+        {
+          "w": "l'isolement",
+          "start": 17.618,
+          "end": 18.3
+        },
+        {
+          "w": "de",
+          "start": 18.337,
+          "end": 18.461
+        },
+        {
+          "w": "chaque",
+          "start": 18.497,
+          "end": 18.869
+        },
+        {
+          "w": "point",
+          "start": 18.906,
+          "end": 19.216
+        },
+        {
+          "w": "Un",
+          "start": 19.252,
+          "end": 19.376
+        },
+        {
+          "w": "score",
+          "start": 19.412,
+          "end": 19.723
+        },
+        {
+          "w": "d'isolement",
+          "start": 19.759,
+          "end": 20.441
+        },
+        {
+          "w": "élevé",
+          "start": 20.478,
+          "end": 20.788
+        },
+        {
+          "w": "indique",
+          "start": 20.824,
+          "end": 21.258
+        },
+        {
+          "w": "qu'un",
+          "start": 21.295,
+          "end": 21.605
+        },
+        {
+          "w": "point",
+          "start": 21.641,
+          "end": 21.951
+        },
+        {
+          "w": "ne",
+          "start": 21.987,
+          "end": 22.112
+        },
+        {
+          "w": "ressemble",
+          "start": 22.148,
+          "end": 22.706
+        },
+        {
+          "w": "à",
+          "start": 22.742,
+          "end": 22.867
+        },
+        {
+          "w": "aucun",
+          "start": 22.903,
+          "end": 23.213
+        },
+        {
+          "w": "voisin",
+          "start": 23.249,
+          "end": 23.622
+        },
+        {
+          "w": "proche",
+          "start": 23.658,
+          "end": 24.03
+        },
+        {
+          "w": "Un",
+          "start": 24.066,
+          "end": 24.19
+        },
+        {
+          "w": "point",
+          "start": 24.227,
+          "end": 24.537
+        },
+        {
+          "w": "isolé",
+          "start": 24.573,
+          "end": 24.883
+        },
+        {
+          "w": "loin",
+          "start": 24.92,
+          "end": 25.168
+        },
+        {
+          "w": "du",
+          "start": 25.204,
+          "end": 25.328
+        },
+        {
+          "w": "nuage",
+          "start": 25.364,
+          "end": 25.675
+        },
+        {
+          "w": "de",
+          "start": 25.711,
+          "end": 25.835
+        },
+        {
+          "w": "données",
+          "start": 25.871,
+          "end": 26.305
+        },
+        {
+          "w": "est",
+          "start": 26.342,
+          "end": 26.528
+        },
+        {
+          "w": "signalé",
+          "start": 26.564,
+          "end": 26.998
+        },
+        {
+          "w": "comme",
+          "start": 27.035,
+          "end": 27.345
+        },
+        {
+          "w": "anomalie",
+          "start": 27.381,
+          "end": 27.877
+        },
+        {
+          "w": "utile",
+          "start": 27.914,
+          "end": 28.224
+        },
+        {
+          "w": "pour",
+          "start": 28.26,
+          "end": 28.508
+        },
+        {
+          "w": "détecter",
+          "start": 28.545,
+          "end": 29.041
+        },
+        {
+          "w": "la",
+          "start": 29.077,
+          "end": 29.201
+        },
+        {
+          "w": "fraude",
+          "start": 29.238,
+          "end": 29.61
+        },
+        {
+          "w": "ou",
+          "start": 29.646,
+          "end": 29.77
+        },
+        {
+          "w": "le",
+          "start": 29.806,
+          "end": 29.93
+        },
+        {
+          "w": "défaut",
+          "start": 29.967,
+          "end": 30.339
+        },
+        {
+          "w": "de",
+          "start": 30.375,
+          "end": 30.499
+        },
+        {
+          "w": "fabrication",
+          "start": 30.536,
+          "end": 31.218
+        }
+      ],
+      "wordsCount": 85
+    },
+    {
+      "sceneId": "S10",
+      "type": "concept",
+      "text": "",
+      "textFile": "voice/S10.txt",
+      "audioFile": "voice/S10.mp3",
+      "durationSeconds": 38.04,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "L'agent",
+          "start": 0.75,
+          "end": 1.205
+        },
+        {
+          "w": "apprend",
+          "start": 1.243,
+          "end": 1.698
+        },
+        {
+          "w": "par",
+          "start": 1.737,
+          "end": 1.932
+        },
+        {
+          "w": "essais",
+          "start": 1.97,
+          "end": 2.36
+        },
+        {
+          "w": "et",
+          "start": 2.399,
+          "end": 2.529
+        },
+        {
+          "w": "erreurs",
+          "start": 2.567,
+          "end": 3.022
+        },
+        {
+          "w": "dans",
+          "start": 3.061,
+          "end": 3.321
+        },
+        {
+          "w": "un",
+          "start": 3.359,
+          "end": 3.489
+        },
+        {
+          "w": "environnement",
+          "start": 3.528,
+          "end": 4.373
+        },
+        {
+          "w": "guidé",
+          "start": 4.411,
+          "end": 4.736
+        },
+        {
+          "w": "par",
+          "start": 4.775,
+          "end": 4.97
+        },
+        {
+          "w": "des",
+          "start": 5.008,
+          "end": 5.203
+        },
+        {
+          "w": "récompenses",
+          "start": 5.242,
+          "end": 5.957
+        },
+        {
+          "w": "positives",
+          "start": 5.995,
+          "end": 6.58
+        },
+        {
+          "w": "ou",
+          "start": 6.619,
+          "end": 6.749
+        },
+        {
+          "w": "négatives",
+          "start": 6.787,
+          "end": 7.372
+        },
+        {
+          "w": "plutôt",
+          "start": 7.411,
+          "end": 7.801
+        },
+        {
+          "w": "que",
+          "start": 7.839,
+          "end": 8.034
+        },
+        {
+          "w": "par",
+          "start": 8.072,
+          "end": 8.268
+        },
+        {
+          "w": "des",
+          "start": 8.306,
+          "end": 8.501
+        },
+        {
+          "w": "exemples",
+          "start": 8.539,
+          "end": 9.059
+        },
+        {
+          "w": "étiquetés",
+          "start": 9.098,
+          "end": 9.683
+        },
+        {
+          "w": "Dans",
+          "start": 9.721,
+          "end": 9.981
+        },
+        {
+          "w": "l'exemple",
+          "start": 10.02,
+          "end": 10.605
+        },
+        {
+          "w": "Q-learning",
+          "start": 10.643,
+          "end": 11.293
+        },
+        {
+          "w": "un",
+          "start": 11.332,
+          "end": 11.462
+        },
+        {
+          "w": "vaisseau",
+          "start": 11.5,
+          "end": 12.02
+        },
+        {
+          "w": "spatial",
+          "start": 12.059,
+          "end": 12.514
+        },
+        {
+          "w": "s'entraîne",
+          "start": 12.552,
+          "end": 13.202
+        },
+        {
+          "w": "sur",
+          "start": 13.241,
+          "end": 13.436
+        },
+        {
+          "w": "mille",
+          "start": 13.474,
+          "end": 13.799
+        },
+        {
+          "w": "épisodes",
+          "start": 13.838,
+          "end": 14.358
+        },
+        {
+          "w": "chacun",
+          "start": 14.396,
+          "end": 14.786
+        },
+        {
+          "w": "limité",
+          "start": 14.825,
+          "end": 15.215
+        },
+        {
+          "w": "à",
+          "start": 15.253,
+          "end": 15.383
+        },
+        {
+          "w": "mille",
+          "start": 15.422,
+          "end": 15.747
+        },
+        {
+          "w": "pas",
+          "start": 15.785,
+          "end": 15.98
+        },
+        {
+          "w": "maximum",
+          "start": 16.018,
+          "end": 16.473
+        },
+        {
+          "w": "Le",
+          "start": 16.512,
+          "end": 16.642
+        },
+        {
+          "w": "facteur",
+          "start": 16.68,
+          "end": 17.135
+        },
+        {
+          "w": "de",
+          "start": 17.174,
+          "end": 17.304
+        },
+        {
+          "w": "dévalorisation",
+          "start": 17.342,
+          "end": 18.252
+        },
+        {
+          "w": "γ",
+          "start": 18.291,
+          "end": 18.421
+        },
+        {
+          "w": "vaut",
+          "start": 18.459,
+          "end": 18.719
+        },
+        {
+          "w": "0",
+          "start": 18.758,
+          "end": 18.888
+        },
+        {
+          "w": "99",
+          "start": 18.926,
+          "end": 19.056
+        },
+        {
+          "w": "et",
+          "start": 19.095,
+          "end": 19.225
+        },
+        {
+          "w": "le",
+          "start": 19.263,
+          "end": 19.393
+        },
+        {
+          "w": "taux",
+          "start": 19.432,
+          "end": 19.692
+        },
+        {
+          "w": "d'apprentissage",
+          "start": 19.73,
+          "end": 20.705
+        },
+        {
+          "w": "α",
+          "start": 20.744,
+          "end": 20.874
+        },
+        {
+          "w": "vaut",
+          "start": 20.912,
+          "end": 21.172
+        },
+        {
+          "w": "0",
+          "start": 21.211,
+          "end": 21.341
+        },
+        {
+          "w": "1",
+          "start": 21.379,
+          "end": 21.509
+        },
+        {
+          "w": "L'agent",
+          "start": 21.547,
+          "end": 22.002
+        },
+        {
+          "w": "reçoit",
+          "start": 22.041,
+          "end": 22.431
+        },
+        {
+          "w": "une",
+          "start": 22.469,
+          "end": 22.664
+        },
+        {
+          "w": "récompense",
+          "start": 22.703,
+          "end": 23.353
+        },
+        {
+          "w": "positive",
+          "start": 23.391,
+          "end": 23.911
+        },
+        {
+          "w": "quand",
+          "start": 23.95,
+          "end": 24.275
+        },
+        {
+          "w": "il",
+          "start": 24.313,
+          "end": 24.443
+        },
+        {
+          "w": "se",
+          "start": 24.482,
+          "end": 24.612
+        },
+        {
+          "w": "rapproche",
+          "start": 24.65,
+          "end": 25.235
+        },
+        {
+          "w": "de",
+          "start": 25.274,
+          "end": 25.404
+        },
+        {
+          "w": "la",
+          "start": 25.442,
+          "end": 25.572
+        },
+        {
+          "w": "sortie",
+          "start": 25.611,
+          "end": 26.001
+        },
+        {
+          "w": "et",
+          "start": 26.039,
+          "end": 26.169
+        },
+        {
+          "w": "négative",
+          "start": 26.208,
+          "end": 26.728
+        },
+        {
+          "w": "à",
+          "start": 26.766,
+          "end": 26.896
+        },
+        {
+          "w": "chaque",
+          "start": 26.935,
+          "end": 27.325
+        },
+        {
+          "w": "déplacement",
+          "start": 27.363,
+          "end": 28.078
+        },
+        {
+          "w": "apprenant",
+          "start": 28.117,
+          "end": 28.702
+        },
+        {
+          "w": "ainsi",
+          "start": 28.74,
+          "end": 29.065
+        },
+        {
+          "w": "le",
+          "start": 29.103,
+          "end": 29.233
+        },
+        {
+          "w": "chemin",
+          "start": 29.272,
+          "end": 29.662
+        },
+        {
+          "w": "le",
+          "start": 29.7,
+          "end": 29.83
+        },
+        {
+          "w": "plus",
+          "start": 29.869,
+          "end": 30.129
+        },
+        {
+          "w": "court",
+          "start": 30.167,
+          "end": 30.492
+        },
+        {
+          "w": "vers",
+          "start": 30.531,
+          "end": 30.791
+        },
+        {
+          "w": "la",
+          "start": 30.829,
+          "end": 30.959
+        },
+        {
+          "w": "sortie",
+          "start": 30.998,
+          "end": 31.388
+        },
+        {
+          "w": "du",
+          "start": 31.426,
+          "end": 31.556
+        },
+        {
+          "w": "labyrinthe",
+          "start": 31.595,
+          "end": 32.245
+        },
+        {
+          "w": "Le",
+          "start": 32.283,
+          "end": 32.413
+        },
+        {
+          "w": "vaisseau",
+          "start": 32.452,
+          "end": 32.972
+        },
+        {
+          "w": "explore",
+          "start": 33.01,
+          "end": 33.465
+        },
+        {
+          "w": "échoue",
+          "start": 33.504,
+          "end": 33.894
+        },
+        {
+          "w": "réussit",
+          "start": 33.932,
+          "end": 34.387
+        },
+        {
+          "w": "et",
+          "start": 34.426,
+          "end": 34.556
+        },
+        {
+          "w": "affine",
+          "start": 34.594,
+          "end": 34.984
+        },
+        {
+          "w": "sa",
+          "start": 35.022,
+          "end": 35.152
+        },
+        {
+          "w": "stratégie",
+          "start": 35.191,
+          "end": 35.776
+        },
+        {
+          "w": "à",
+          "start": 35.814,
+          "end": 35.944
+        },
+        {
+          "w": "chaque",
+          "start": 35.983,
+          "end": 36.373
+        },
+        {
+          "w": "nouvel",
+          "start": 36.411,
+          "end": 36.801
+        },
+        {
+          "w": "épisode",
+          "start": 36.84,
+          "end": 37.295
+        }
+      ],
+      "wordsCount": 96
+    },
+    {
+      "sceneId": "S11",
+      "type": "concept",
+      "text": "",
+      "textFile": "voice/S11.txt",
+      "audioFile": "voice/S11.mp3",
+      "durationSeconds": 26.33,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Le",
+          "start": 0.75,
+          "end": 0.868
+        },
+        {
+          "w": "deep",
+          "start": 0.904,
+          "end": 1.14
+        },
+        {
+          "w": "learning",
+          "start": 1.176,
+          "end": 1.647
+        },
+        {
+          "w": "repose",
+          "start": 1.683,
+          "end": 2.037
+        },
+        {
+          "w": "sur",
+          "start": 2.073,
+          "end": 2.25
+        },
+        {
+          "w": "les",
+          "start": 2.286,
+          "end": 2.463
+        },
+        {
+          "w": "réseaux",
+          "start": 2.499,
+          "end": 2.912
+        },
+        {
+          "w": "de",
+          "start": 2.948,
+          "end": 3.065
+        },
+        {
+          "w": "neurones",
+          "start": 3.101,
+          "end": 3.573
+        },
+        {
+          "w": "artificiels",
+          "start": 3.609,
+          "end": 4.258
+        },
+        {
+          "w": "formés",
+          "start": 4.294,
+          "end": 4.647
+        },
+        {
+          "w": "par",
+          "start": 4.683,
+          "end": 4.86
+        },
+        {
+          "w": "la",
+          "start": 4.896,
+          "end": 5.014
+        },
+        {
+          "w": "rétropropagation",
+          "start": 5.05,
+          "end": 5.993
+        },
+        {
+          "w": "qui",
+          "start": 6.029,
+          "end": 6.206
+        },
+        {
+          "w": "ajuste",
+          "start": 6.242,
+          "end": 6.596
+        },
+        {
+          "w": "les",
+          "start": 6.632,
+          "end": 6.809
+        },
+        {
+          "w": "paramètres",
+          "start": 6.845,
+          "end": 7.434
+        },
+        {
+          "w": "couche",
+          "start": 7.47,
+          "end": 7.824
+        },
+        {
+          "w": "après",
+          "start": 7.86,
+          "end": 8.155
+        },
+        {
+          "w": "couche",
+          "start": 8.191,
+          "end": 8.545
+        },
+        {
+          "w": "Plusieurs",
+          "start": 8.581,
+          "end": 9.111
+        },
+        {
+          "w": "couches",
+          "start": 9.147,
+          "end": 9.56
+        },
+        {
+          "w": "de",
+          "start": 9.596,
+          "end": 9.714
+        },
+        {
+          "w": "neurones",
+          "start": 9.75,
+          "end": 10.221
+        },
+        {
+          "w": "transforment",
+          "start": 10.257,
+          "end": 10.965
+        },
+        {
+          "w": "l'entrée",
+          "start": 11.001,
+          "end": 11.473
+        },
+        {
+          "w": "en",
+          "start": 11.509,
+          "end": 11.627
+        },
+        {
+          "w": "une",
+          "start": 11.663,
+          "end": 11.839
+        },
+        {
+          "w": "prédiction",
+          "start": 11.875,
+          "end": 12.465
+        },
+        {
+          "w": "de",
+          "start": 12.501,
+          "end": 12.619
+        },
+        {
+          "w": "plus",
+          "start": 12.655,
+          "end": 12.891
+        },
+        {
+          "w": "en",
+          "start": 12.927,
+          "end": 13.045
+        },
+        {
+          "w": "plus",
+          "start": 13.081,
+          "end": 13.316
+        },
+        {
+          "w": "fine",
+          "start": 13.352,
+          "end": 13.588
+        },
+        {
+          "w": "L'architecture",
+          "start": 13.624,
+          "end": 14.45
+        },
+        {
+          "w": "transformer",
+          "start": 14.486,
+          "end": 15.134
+        },
+        {
+          "w": "a",
+          "start": 15.17,
+          "end": 15.288
+        },
+        {
+          "w": "été",
+          "start": 15.324,
+          "end": 15.501
+        },
+        {
+          "w": "inventée",
+          "start": 15.537,
+          "end": 16.009
+        },
+        {
+          "w": "en",
+          "start": 16.045,
+          "end": 16.162
+        },
+        {
+          "w": "2017",
+          "start": 16.198,
+          "end": 16.434
+        },
+        {
+          "w": "par",
+          "start": 16.47,
+          "end": 16.647
+        },
+        {
+          "w": "Google",
+          "start": 16.683,
+          "end": 17.037
+        },
+        {
+          "w": "Elle",
+          "start": 17.073,
+          "end": 17.309
+        },
+        {
+          "w": "transforme",
+          "start": 17.345,
+          "end": 17.934
+        },
+        {
+          "w": "une",
+          "start": 17.97,
+          "end": 18.147
+        },
+        {
+          "w": "phrase",
+          "start": 18.183,
+          "end": 18.537
+        },
+        {
+          "w": "en",
+          "start": 18.573,
+          "end": 18.691
+        },
+        {
+          "w": "vecteurs",
+          "start": 18.727,
+          "end": 19.198
+        },
+        {
+          "w": "de",
+          "start": 19.234,
+          "end": 19.352
+        },
+        {
+          "w": "sens",
+          "start": 19.388,
+          "end": 19.624
+        },
+        {
+          "w": "et",
+          "start": 19.66,
+          "end": 19.778
+        },
+        {
+          "w": "reconstruit",
+          "start": 19.814,
+          "end": 20.462
+        },
+        {
+          "w": "le",
+          "start": 20.498,
+          "end": 20.616
+        },
+        {
+          "w": "texte",
+          "start": 20.652,
+          "end": 20.947
+        },
+        {
+          "w": "mot",
+          "start": 20.983,
+          "end": 21.16
+        },
+        {
+          "w": "après",
+          "start": 21.196,
+          "end": 21.491
+        },
+        {
+          "w": "mot",
+          "start": 21.527,
+          "end": 21.704
+        },
+        {
+          "w": "grâce",
+          "start": 21.74,
+          "end": 22.034
+        },
+        {
+          "w": "au",
+          "start": 22.07,
+          "end": 22.188
+        },
+        {
+          "w": "mécanisme",
+          "start": 22.224,
+          "end": 22.755
+        },
+        {
+          "w": "d'attention",
+          "start": 22.791,
+          "end": 23.439
+        },
+        {
+          "w": "qui",
+          "start": 23.475,
+          "end": 23.652
+        },
+        {
+          "w": "met",
+          "start": 23.688,
+          "end": 23.865
+        },
+        {
+          "w": "en",
+          "start": 23.901,
+          "end": 24.019
+        },
+        {
+          "w": "lumière",
+          "start": 24.055,
+          "end": 24.468
+        },
+        {
+          "w": "les",
+          "start": 24.504,
+          "end": 24.681
+        },
+        {
+          "w": "mots",
+          "start": 24.717,
+          "end": 24.952
+        },
+        {
+          "w": "importants",
+          "start": 24.988,
+          "end": 25.578
+        }
+      ],
+      "wordsCount": 70
+    },
+    {
+      "sceneId": "S12",
+      "type": "concept",
+      "text": "",
+      "textFile": "voice/S12.txt",
+      "audioFile": "voice/S12.mp3",
+      "durationSeconds": 29.23,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Les",
+          "start": 0.75,
+          "end": 0.955
+        },
+        {
+          "w": "grands",
+          "start": 0.994,
+          "end": 1.404
+        },
+        {
+          "w": "modèles",
+          "start": 1.444,
+          "end": 1.922
+        },
+        {
+          "w": "de",
+          "start": 1.961,
+          "end": 2.098
+        },
+        {
+          "w": "langage",
+          "start": 2.137,
+          "end": 2.616
+        },
+        {
+          "w": "ou",
+          "start": 2.655,
+          "end": 2.792
+        },
+        {
+          "w": "LLM",
+          "start": 2.831,
+          "end": 3.036
+        },
+        {
+          "w": "produisent",
+          "start": 3.075,
+          "end": 3.759
+        },
+        {
+          "w": "du",
+          "start": 3.798,
+          "end": 3.934
+        },
+        {
+          "w": "langage",
+          "start": 3.974,
+          "end": 4.452
+        },
+        {
+          "w": "naturel",
+          "start": 4.491,
+          "end": 4.97
+        },
+        {
+          "w": "en",
+          "start": 5.009,
+          "end": 5.146
+        },
+        {
+          "w": "prédisant",
+          "start": 5.185,
+          "end": 5.8
+        },
+        {
+          "w": "le",
+          "start": 5.839,
+          "end": 5.976
+        },
+        {
+          "w": "mot",
+          "start": 6.015,
+          "end": 6.22
+        },
+        {
+          "w": "suivant",
+          "start": 6.259,
+          "end": 6.738
+        },
+        {
+          "w": "ChatGPT",
+          "start": 6.777,
+          "end": 7.256
+        },
+        {
+          "w": "est",
+          "start": 7.295,
+          "end": 7.5
+        },
+        {
+          "w": "sorti",
+          "start": 7.539,
+          "end": 7.881
+        },
+        {
+          "w": "en",
+          "start": 7.92,
+          "end": 8.057
+        },
+        {
+          "w": "novembre",
+          "start": 8.096,
+          "end": 8.643
+        },
+        {
+          "w": "2022",
+          "start": 8.682,
+          "end": 8.955
+        },
+        {
+          "w": "marquant",
+          "start": 8.994,
+          "end": 9.541
+        },
+        {
+          "w": "un",
+          "start": 9.58,
+          "end": 9.717
+        },
+        {
+          "w": "tournant",
+          "start": 9.756,
+          "end": 10.303
+        },
+        {
+          "w": "pour",
+          "start": 10.342,
+          "end": 10.616
+        },
+        {
+          "w": "l'IA",
+          "start": 10.655,
+          "end": 10.928
+        },
+        {
+          "w": "générative",
+          "start": 10.968,
+          "end": 11.651
+        },
+        {
+          "w": "La",
+          "start": 11.69,
+          "end": 11.827
+        },
+        {
+          "w": "série",
+          "start": 11.866,
+          "end": 12.208
+        },
+        {
+          "w": "deep",
+          "start": 12.247,
+          "end": 12.521
+        },
+        {
+          "w": "learning",
+          "start": 12.56,
+          "end": 13.107
+        },
+        {
+          "w": "de",
+          "start": 13.146,
+          "end": 13.283
+        },
+        {
+          "w": "l'auteur",
+          "start": 13.322,
+          "end": 13.869
+        },
+        {
+          "w": "a",
+          "start": 13.908,
+          "end": 14.045
+        },
+        {
+          "w": "dépassé",
+          "start": 14.084,
+          "end": 14.562
+        },
+        {
+          "w": "le",
+          "start": 14.601,
+          "end": 14.738
+        },
+        {
+          "w": "million",
+          "start": 14.777,
+          "end": 15.256
+        },
+        {
+          "w": "de",
+          "start": 15.295,
+          "end": 15.432
+        },
+        {
+          "w": "vues",
+          "start": 15.471,
+          "end": 15.744
+        },
+        {
+          "w": "Ces",
+          "start": 15.783,
+          "end": 15.988
+        },
+        {
+          "w": "modèles",
+          "start": 16.027,
+          "end": 16.506
+        },
+        {
+          "w": "écrivent",
+          "start": 16.545,
+          "end": 17.092
+        },
+        {
+          "w": "traduisent",
+          "start": 17.131,
+          "end": 17.815
+        },
+        {
+          "w": "et",
+          "start": 17.854,
+          "end": 17.991
+        },
+        {
+          "w": "codent",
+          "start": 18.03,
+          "end": 18.44
+        },
+        {
+          "w": "mais",
+          "start": 18.479,
+          "end": 18.753
+        },
+        {
+          "w": "ils",
+          "start": 18.792,
+          "end": 18.997
+        },
+        {
+          "w": "calculent",
+          "start": 19.036,
+          "end": 19.652
+        },
+        {
+          "w": "des",
+          "start": 19.691,
+          "end": 19.896
+        },
+        {
+          "w": "probabilités",
+          "start": 19.935,
+          "end": 20.755
+        },
+        {
+          "w": "ils",
+          "start": 20.794,
+          "end": 21.0
+        },
+        {
+          "w": "ne",
+          "start": 21.039,
+          "end": 21.175
+        },
+        {
+          "w": "comprennent",
+          "start": 21.214,
+          "end": 21.967
+        },
+        {
+          "w": "pas",
+          "start": 22.006,
+          "end": 22.211
+        },
+        {
+          "w": "comme",
+          "start": 22.25,
+          "end": 22.592
+        },
+        {
+          "w": "un",
+          "start": 22.631,
+          "end": 22.768
+        },
+        {
+          "w": "humain",
+          "start": 22.807,
+          "end": 23.217
+        },
+        {
+          "w": "Un",
+          "start": 23.256,
+          "end": 23.393
+        },
+        {
+          "w": "LLM",
+          "start": 23.432,
+          "end": 23.637
+        },
+        {
+          "w": "ne",
+          "start": 23.676,
+          "end": 23.813
+        },
+        {
+          "w": "raisonne",
+          "start": 23.852,
+          "end": 24.399
+        },
+        {
+          "w": "pas",
+          "start": 24.438,
+          "end": 24.643
+        },
+        {
+          "w": "vraiment",
+          "start": 24.682,
+          "end": 25.229
+        },
+        {
+          "w": "il",
+          "start": 25.268,
+          "end": 25.405
+        },
+        {
+          "w": "choisit",
+          "start": 25.444,
+          "end": 25.923
+        },
+        {
+          "w": "statistiquement",
+          "start": 25.962,
+          "end": 26.987
+        },
+        {
+          "w": "le",
+          "start": 27.027,
+          "end": 27.163
+        },
+        {
+          "w": "mot",
+          "start": 27.202,
+          "end": 27.407
+        },
+        {
+          "w": "le",
+          "start": 27.447,
+          "end": 27.583
+        },
+        {
+          "w": "plus",
+          "start": 27.622,
+          "end": 27.896
+        },
+        {
+          "w": "probable",
+          "start": 27.935,
+          "end": 28.482
+        }
+      ],
+      "wordsCount": 72
+    },
+    {
+      "sceneId": "S13",
+      "type": "quiz",
+      "text": "",
+      "textFile": "voice/S13.txt",
+      "audioFile": "voice/S13.mp3",
+      "durationSeconds": 14.15,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Question",
+          "start": 0.75,
+          "end": 1.271
+        },
+        {
+          "w": "rapide",
+          "start": 1.314,
+          "end": 1.705
+        },
+        {
+          "w": "quel",
+          "start": 1.748,
+          "end": 2.009
+        },
+        {
+          "w": "algorithme",
+          "start": 2.052,
+          "end": 2.703
+        },
+        {
+          "w": "regroupe",
+          "start": 2.747,
+          "end": 3.267
+        },
+        {
+          "w": "des",
+          "start": 3.311,
+          "end": 3.506
+        },
+        {
+          "w": "données",
+          "start": 3.55,
+          "end": 4.005
+        },
+        {
+          "w": "similaires",
+          "start": 4.049,
+          "end": 4.7
+        },
+        {
+          "w": "sans",
+          "start": 4.744,
+          "end": 5.004
+        },
+        {
+          "w": "étiquette",
+          "start": 5.048,
+          "end": 5.633
+        },
+        {
+          "w": "de",
+          "start": 5.677,
+          "end": 5.807
+        },
+        {
+          "w": "vérité",
+          "start": 5.851,
+          "end": 6.241
+        },
+        {
+          "w": "terrain",
+          "start": 6.285,
+          "end": 6.74
+        },
+        {
+          "w": "A",
+          "start": 6.784,
+          "end": 6.914
+        },
+        {
+          "w": "K-Means",
+          "start": 6.958,
+          "end": 7.413
+        },
+        {
+          "w": "B",
+          "start": 7.457,
+          "end": 7.587
+        },
+        {
+          "w": "Régression",
+          "start": 7.631,
+          "end": 8.282
+        },
+        {
+          "w": "linéaire",
+          "start": 8.325,
+          "end": 8.846
+        },
+        {
+          "w": "C",
+          "start": 8.889,
+          "end": 9.02
+        },
+        {
+          "w": "Q-learning",
+          "start": 9.063,
+          "end": 9.714
+        },
+        {
+          "w": "La",
+          "start": 9.758,
+          "end": 9.888
+        },
+        {
+          "w": "bonne",
+          "start": 9.932,
+          "end": 10.257
+        },
+        {
+          "w": "réponse",
+          "start": 10.301,
+          "end": 10.756
+        },
+        {
+          "w": "est",
+          "start": 10.8,
+          "end": 10.995
+        },
+        {
+          "w": "A",
+          "start": 11.039,
+          "end": 11.169
+        },
+        {
+          "w": "K-Means",
+          "start": 11.212,
+          "end": 11.668
+        },
+        {
+          "w": "le",
+          "start": 11.712,
+          "end": 11.842
+        },
+        {
+          "w": "clustering",
+          "start": 11.885,
+          "end": 12.536
+        },
+        {
+          "w": "non",
+          "start": 12.58,
+          "end": 12.775
+        },
+        {
+          "w": "supervisé",
+          "start": 12.819,
+          "end": 13.404
+        }
+      ],
+      "wordsCount": 30
+    },
+    {
+      "sceneId": "S14",
+      "type": "summary",
+      "text": "",
+      "textFile": "voice/S14.txt",
+      "audioFile": "voice/S14.mp3",
+      "durationSeconds": 36.15,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Récapitulons",
+          "start": 0.75,
+          "end": 1.589
+        },
+        {
+          "w": "cette",
+          "start": 1.632,
+          "end": 1.982
+        },
+        {
+          "w": "semaine",
+          "start": 2.025,
+          "end": 2.515
+        },
+        {
+          "w": "Jour",
+          "start": 2.558,
+          "end": 2.838
+        },
+        {
+          "w": "un",
+          "start": 2.881,
+          "end": 3.021
+        },
+        {
+          "w": "fondations",
+          "start": 3.064,
+          "end": 3.763
+        },
+        {
+          "w": "et",
+          "start": 3.806,
+          "end": 3.946
+        },
+        {
+          "w": "trois",
+          "start": 3.99,
+          "end": 4.339
+        },
+        {
+          "w": "branches",
+          "start": 4.383,
+          "end": 4.942
+        },
+        {
+          "w": "du",
+          "start": 4.985,
+          "end": 5.125
+        },
+        {
+          "w": "machine",
+          "start": 5.168,
+          "end": 5.658
+        },
+        {
+          "w": "learning",
+          "start": 5.701,
+          "end": 6.26
+        },
+        {
+          "w": "Jour",
+          "start": 6.304,
+          "end": 6.583
+        },
+        {
+          "w": "deux",
+          "start": 6.627,
+          "end": 6.906
+        },
+        {
+          "w": "régression",
+          "start": 6.95,
+          "end": 7.649
+        },
+        {
+          "w": "linéaire",
+          "start": 7.692,
+          "end": 8.251
+        },
+        {
+          "w": "et",
+          "start": 8.295,
+          "end": 8.435
+        },
+        {
+          "w": "descente",
+          "start": 8.478,
+          "end": 9.037
+        },
+        {
+          "w": "de",
+          "start": 9.08,
+          "end": 9.22
+        },
+        {
+          "w": "gradient",
+          "start": 9.264,
+          "end": 9.823
+        },
+        {
+          "w": "Jour",
+          "start": 9.866,
+          "end": 10.146
+        },
+        {
+          "w": "trois",
+          "start": 10.189,
+          "end": 10.539
+        },
+        {
+          "w": "classification",
+          "start": 10.582,
+          "end": 11.561
+        },
+        {
+          "w": "et",
+          "start": 11.604,
+          "end": 11.744
+        },
+        {
+          "w": "le",
+          "start": 11.787,
+          "end": 11.927
+        },
+        {
+          "w": "plus",
+          "start": 11.971,
+          "end": 12.25
+        },
+        {
+          "w": "proche",
+          "start": 12.294,
+          "end": 12.713
+        },
+        {
+          "w": "voisin",
+          "start": 12.756,
+          "end": 13.176
+        },
+        {
+          "w": "Jour",
+          "start": 13.219,
+          "end": 13.499
+        },
+        {
+          "w": "quatre",
+          "start": 13.542,
+          "end": 13.962
+        },
+        {
+          "w": "clustering",
+          "start": 14.005,
+          "end": 14.704
+        },
+        {
+          "w": "K-Means",
+          "start": 14.747,
+          "end": 15.237
+        },
+        {
+          "w": "et",
+          "start": 15.28,
+          "end": 15.42
+        },
+        {
+          "w": "la",
+          "start": 15.463,
+          "end": 15.603
+        },
+        {
+          "w": "méthode",
+          "start": 15.646,
+          "end": 16.136
+        },
+        {
+          "w": "du",
+          "start": 16.179,
+          "end": 16.319
+        },
+        {
+          "w": "coude",
+          "start": 16.362,
+          "end": 16.712
+        },
+        {
+          "w": "Jour",
+          "start": 16.755,
+          "end": 17.035
+        },
+        {
+          "w": "cinq",
+          "start": 17.078,
+          "end": 17.358
+        },
+        {
+          "w": "détection",
+          "start": 17.401,
+          "end": 18.03
+        },
+        {
+          "w": "d'anomalies",
+          "start": 18.074,
+          "end": 18.843
+        },
+        {
+          "w": "avec",
+          "start": 18.886,
+          "end": 19.166
+        },
+        {
+          "w": "LOF",
+          "start": 19.209,
+          "end": 19.419
+        },
+        {
+          "w": "Jour",
+          "start": 19.462,
+          "end": 19.742
+        },
+        {
+          "w": "six",
+          "start": 19.785,
+          "end": 19.995
+        },
+        {
+          "w": "apprentissage",
+          "start": 20.038,
+          "end": 20.947
+        },
+        {
+          "w": "par",
+          "start": 20.99,
+          "end": 21.2
+        },
+        {
+          "w": "renforcement",
+          "start": 21.243,
+          "end": 22.082
+        },
+        {
+          "w": "et",
+          "start": 22.126,
+          "end": 22.265
+        },
+        {
+          "w": "Q-learning",
+          "start": 22.309,
+          "end": 23.008
+        },
+        {
+          "w": "Jour",
+          "start": 23.051,
+          "end": 23.331
+        },
+        {
+          "w": "sept",
+          "start": 23.374,
+          "end": 23.654
+        },
+        {
+          "w": "deep",
+          "start": 23.697,
+          "end": 23.977
+        },
+        {
+          "w": "learning",
+          "start": 24.02,
+          "end": 24.58
+        },
+        {
+          "w": "réseaux",
+          "start": 24.623,
+          "end": 25.112
+        },
+        {
+          "w": "de",
+          "start": 25.156,
+          "end": 25.295
+        },
+        {
+          "w": "neurones",
+          "start": 25.339,
+          "end": 25.898
+        },
+        {
+          "w": "et",
+          "start": 25.941,
+          "end": 26.081
+        },
+        {
+          "w": "IA",
+          "start": 26.124,
+          "end": 26.264
+        },
+        {
+          "w": "générative",
+          "start": 26.308,
+          "end": 27.007
+        },
+        {
+          "w": "Chaque",
+          "start": 27.05,
+          "end": 27.47
+        },
+        {
+          "w": "jour",
+          "start": 27.513,
+          "end": 27.793
+        },
+        {
+          "w": "a",
+          "start": 27.836,
+          "end": 27.976
+        },
+        {
+          "w": "son",
+          "start": 28.019,
+          "end": 28.229
+        },
+        {
+          "w": "outil",
+          "start": 28.272,
+          "end": 28.622
+        },
+        {
+          "w": "et",
+          "start": 28.665,
+          "end": 28.805
+        },
+        {
+          "w": "vous",
+          "start": 28.848,
+          "end": 29.128
+        },
+        {
+          "w": "savez",
+          "start": 29.171,
+          "end": 29.521
+        },
+        {
+          "w": "maintenant",
+          "start": 29.564,
+          "end": 30.263
+        },
+        {
+          "w": "lequel",
+          "start": 30.306,
+          "end": 30.726
+        },
+        {
+          "w": "choisir",
+          "start": 30.769,
+          "end": 31.259
+        },
+        {
+          "w": "selon",
+          "start": 31.302,
+          "end": 31.652
+        },
+        {
+          "w": "le",
+          "start": 31.695,
+          "end": 31.835
+        },
+        {
+          "w": "problème",
+          "start": 31.878,
+          "end": 32.437
+        },
+        {
+          "w": "Vous",
+          "start": 32.481,
+          "end": 32.76
+        },
+        {
+          "w": "avez",
+          "start": 32.804,
+          "end": 33.083
+        },
+        {
+          "w": "maintenant",
+          "start": 33.127,
+          "end": 33.826
+        },
+        {
+          "w": "les",
+          "start": 33.869,
+          "end": 34.079
+        },
+        {
+          "w": "clés",
+          "start": 34.122,
+          "end": 34.402
+        },
+        {
+          "w": "pour",
+          "start": 34.445,
+          "end": 34.725
+        },
+        {
+          "w": "commencer",
+          "start": 34.768,
+          "end": 35.397
+        }
+      ],
+      "wordsCount": 81
+    },
+    {
+      "sceneId": "S15",
+      "type": "outro",
+      "text": "",
+      "textFile": "voice/S15.txt",
+      "audioFile": "voice/S15.mp3",
+      "durationSeconds": 11.18,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Merci",
+          "start": 0.75,
+          "end": 1.073
+        },
+        {
+          "w": "d'avoir",
+          "start": 1.113,
+          "end": 1.565
+        },
+        {
+          "w": "suivi",
+          "start": 1.605,
+          "end": 1.928
+        },
+        {
+          "w": "ce",
+          "start": 1.969,
+          "end": 2.098
+        },
+        {
+          "w": "cours",
+          "start": 2.138,
+          "end": 2.461
+        },
+        {
+          "w": "d'une",
+          "start": 2.501,
+          "end": 2.824
+        },
+        {
+          "w": "semaine",
+          "start": 2.864,
+          "end": 3.316
+        },
+        {
+          "w": "Abonnez-vous",
+          "start": 3.357,
+          "end": 4.131
+        },
+        {
+          "w": "likez",
+          "start": 4.172,
+          "end": 4.494
+        },
+        {
+          "w": "et",
+          "start": 4.535,
+          "end": 4.664
+        },
+        {
+          "w": "partagez",
+          "start": 4.704,
+          "end": 5.221
+        },
+        {
+          "w": "cette",
+          "start": 5.261,
+          "end": 5.584
+        },
+        {
+          "w": "vidéo",
+          "start": 5.624,
+          "end": 5.947
+        },
+        {
+          "w": "avec",
+          "start": 5.987,
+          "end": 6.246
+        },
+        {
+          "w": "celles",
+          "start": 6.286,
+          "end": 6.673
+        },
+        {
+          "w": "et",
+          "start": 6.714,
+          "end": 6.843
+        },
+        {
+          "w": "ceux",
+          "start": 6.883,
+          "end": 7.141
+        },
+        {
+          "w": "qui",
+          "start": 7.182,
+          "end": 7.375
+        },
+        {
+          "w": "veulent",
+          "start": 7.416,
+          "end": 7.868
+        },
+        {
+          "w": "comprendre",
+          "start": 7.908,
+          "end": 8.554
+        },
+        {
+          "w": "le",
+          "start": 8.594,
+          "end": 8.723
+        },
+        {
+          "w": "machine",
+          "start": 8.764,
+          "end": 9.215
+        },
+        {
+          "w": "learning",
+          "start": 9.256,
+          "end": 9.772
+        },
+        {
+          "w": "À",
+          "start": 9.813,
+          "end": 9.942
+        },
+        {
+          "w": "bientôt",
+          "start": 9.982,
+          "end": 10.434
+        }
+      ],
+      "wordsCount": 25
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 15,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

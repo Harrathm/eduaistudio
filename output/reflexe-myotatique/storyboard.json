@@ -1,0 +1,543 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "SVT4SE-REFLEXE-MYOTATIQUE",
+  "slug": "reflexe-myotatique",
+  "title": "Étude d'une réaction motrice : le réflexe myotatique",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 383.0,
+  "voiceoverLanguage": "fr",
+  "voiceoverWordsTotal": 913,
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "Manifestations du réflexe myotatique",
+      "domain": "biology"
+    },
+    {
+      "id": "C2",
+      "title": "Récepteurs et nerfs du parcours",
+      "domain": "anatomy"
+    },
+    {
+      "id": "C3",
+      "title": "Le centre : la moelle épinière",
+      "domain": "anatomy"
+    },
+    {
+      "id": "C4",
+      "title": "Vitesse de conduction et tracé du message",
+      "domain": "biology"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0.0,
+      "duration": 11.5,
+      "chapter": null,
+      "title": "افتتاحية تشويقية",
+      "visualDescription": "خلفية مختبر هادئة، عنوان يظهر بارتداد خفيف، وأيقونة مطرقةけた مع عدّاد.",
+      "animationNotes": "AnimatedTitle بارتداد spring ثم Icon للمطرقة؛ اختفاء نظيف.",
+      "onScreenText": {
+        "fr": "Le réflexe myotatique : spinal et involontaire",
+        "terms": [
+          "Réflexe myotatique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Le marteau frappe le tendon rotulien. La jambe se lève seule. Vous n'avez rien décidé. Ce réflexe ne va pas au cerveau. Il reste spinal.",
+        "words": 25
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "hammer"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "عدّاد رقمي وسؤال تشويقي يفتحان فضول التلميذ خلال أول عشر ثوانٍ"
+    },
+    {
+      "id": "S02",
+      "type": "objectives",
+      "engine": "remotion",
+      "start": 11.5,
+      "duration": 14.0,
+      "chapter": null,
+      "title": "بطاقة الأهداف",
+      "visualDescription": "ثلاث بطاقات زجاجية بأيقونات (الدعم التشريحي، الرسالة العصبية، التكامل) تظهر تباعاً.",
+      "animationNotes": "CalloutBadge بثلاث نغمات بتتابع stagger قياسي؛ سطر ختامي يذكر الأدوات البصرية.",
+      "onScreenText": {
+        "fr": "Trois objectifs : supports, message, intégration",
+        "terms": [
+          "Réflexe myotatique",
+          "Moelle épinière"
+        ]
+      },
+      "voiceover": {
+        "fr": "Vous saurez identifier les supports anatomiques du réflexe myotatique, expliquer la naissance, la propagation et la transmission du message nerveux, et comprendre le rôle intégrateur des centres de la moelle épinière.",
+        "words": 31
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "spine"
+        },
+        {
+          "type": "icon",
+          "ref": "nerve"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "بطاقات أهداف بأيقونات تعرف التلميذ بخريطة الرحلة قبل الانطلاق"
+    },
+    {
+      "id": "S03",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 25.5,
+      "duration": 43.0,
+      "chapter": "C1",
+      "title": "ظهورات المنعكس العضلي",
+      "visualDescription": "مطرقة تضرب الرباط الركبي، عضلة المربع تمتد، ثم تتقلص فوراً؛ نفس الشيء عند وتر أخيل.",
+      "animationNotes": "SmartArrow يرسم أثر الضربة ثم الانقباض؛ Icon للمطرقة والعضلة بتتابع؛ LowerThird يعرض اسم القسم.",
+      "onScreenText": {
+        "fr": "Coup sur tendon → étirement → contraction",
+        "terms": [
+          "Réflexe myotatique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Comment se manifeste le réflexe myotatique ? Un coup sec sur le tendon rotulien étire brusquement le muscle quadriceps. En réponse, le muscle se contracte immédiatement, sans aucune volonté de votre part. C'est le test clinique du rotulien, le réflexe rotulien classique. Même phénomène au tendon d'Achille : un tapotement étire le muscle, puis il se contracte. Une réaction rapide, automatique, involontaire et protectrice, propre au réflexe myotatique. Le centre de ce réflexe se trouve dans la moelle épinière, pas dans le cerveau. Chaque composante du parcours a un rôle précis dans cette réaction motrice. La moelle épinière coordonne tout cela en un éclair.",
+        "words": 104
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "hammer"
+        },
+        {
+          "type": "icon",
+          "ref": "muscle"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مخطط تشريحي بالحركة يظهر الاستجابة الفورية من دون دخول الدماغ"
+    },
+    {
+      "id": "S04",
+      "type": "process",
+      "engine": "remotion",
+      "start": 68.5,
+      "duration": 42.5,
+      "chapter": "C1",
+      "title": "التحويل في المغزل العصبي العضلي",
+      "visualDescription": "المغزل العصبي العضلي داخل العضلة يكتشف التمدد ويحول الطاقة الميكانيكية إلى إشارة كهربائية (حامل المستقبل).",
+      "animationNotes": "DiagramLabel لتسمية المغزل وحامل المستقبل؛ SmartArrow يوضح اتجاه التحويل؛ CounterStat للشدة.",
+      "onScreenText": {
+        "fr": "Fuseau neuromusculaire : étalement → potentiel",
+        "terms": [
+          "Fuseau neuromusculaire",
+          "Potentiel de récepteur"
+        ]
+      },
+      "voiceover": {
+        "fr": "Le récepteur qui déclenche tout s'appelle le fuseau neuromusculaire. Il est niché à l'intérieur du muscle et détecte son étalement. Quand le tendon est tapé, le muscle s'étire : le fuseau transforme cette énergie mécanique en un signal électrique, le potentiel de récepteur. Plus l'étirement est fort, plus le potentiel de récepteur est intense. C'est la transduction : l'énergie mécanique devient un message nerveux utilisable par la moelle épinière. Ce signal voyage ensuite le long du nerf vers la moelle épinière. La force de l'étalement détermine directement l'amplitude du potentiel de récepteur. Le nerf sensitif Ia transporte ce signal vers la moelle.",
+        "words": 102
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "spindle"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "تسلسل التحويل الميكانيكي-الكهربائي يناسب المخطط التتابعي في Remotion"
+    },
+    {
+      "id": "S05",
+      "type": "3d",
+      "engine": "blender",
+      "start": 111.0,
+      "duration": 31.5,
+      "chapter": "C2",
+      "title": "مقطع النخاع الشوكي والمغزل",
+      "visualDescription": "قطع ثلاثي الأبعاد للنخاع الشوكي يظهر المادة الرمادية على شكل فراشة، مع القرنين الظهرية والبطنية والمادة البيضاء حولها، والمغزل العصبي العضلي داخل العضلة.",
+      "animationNotes": "قالب organ_3d.py: دوران كاميرا هادئ (turntable) وتقرب dolly-in نحو القرنين؛ المواد الانبعاثية للقرنين.",
+      "onScreenText": {
+        "fr": "Moelle épinière : substance grise en papillon",
+        "terms": [
+          "Moelle épinière"
+        ]
+      },
+      "voiceover": {
+        "fr": "Passons à l'anatomie avec une coupe de la moelle épinière. Au centre, la substance grise en forme de papillon. La cornée dorsale reçoit les messages sensitifs, et la cornée ventrale émet les commandes motrices vers le muscle. Tout autour s'étend la substance blanche. C'est ce centre spinal, dans la moelle épinière, qui pilote le réflexe myotatique sans faire appel au cerveau. Cette organisation en cornes dorsale et ventrale est caractéristique de la substance grise rachidienne.",
+        "words": 75
+      },
+      "assets": [
+        {
+          "type": "model",
+          "ref": "svt-nerveux-arc-reflexe"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "المقطع التشريحي المجسم هو مشهد ثلاثي الأبعاد الوحيد؛ الإدراك بالحجم والالتفاف لا يكمل بالثنائي الأبعاد"
+    },
+    {
+      "id": "S06",
+      "type": "process",
+      "engine": "manim",
+      "start": 142.5,
+      "duration": 44.5,
+      "chapter": "C2",
+      "title": "قوس المنعكس العضلي",
+      "visualDescription": "تسلسل متتابع من اليمين إلى اليسار: تمدد العضلة → حامل المستقبل في المغزل → العصبون الحسي Ia → المشبك في القرن الظهرية → العصبون المحرك في القرن البطنية → الوصلة العصبية العضلية → الانقباض.",
+      "animationNotes": "قالب process_scene.py: الخلايا تظهر بتتابع ثم الأسهم ثم التسميات؛ Circumscribe على المشبك لحظة التأكيد على monosynaptique.",
+      "onScreenText": {
+        "fr": "Arc réflexe : Ia → moelle → moteur → muscle",
+        "terms": [
+          "Arc réflexe",
+          "Potentiel de récepteur"
+        ]
+      },
+      "voiceover": {
+        "fr": "Suivons le message nerveux pas à pas. Le muscle s'étire sous le coup du marteau. Le fuseau neuromusculaire détecte cet étalement et émet un potentiel de récepteur, proportionnel à l'intensité de l'étirement. Ce signal voyage dans le neurone sensitif Ia jusqu'au ganglion de la racine dorsale. Arrivé dans la moelle épinière, ce neurone fait synapse directement sur le neurone moteur de la cornée ventrale : c'est un réflexe monosynaptique. L'influx descend alors jusqu'à la jonction neuromusculaire, où le muscle se contracte. Tout ce parcours reste spinal, sans passer par le cerveau. La rapidité de cette réponse explique son rôle protecteur. La synapse directe rend le réflexe rapide.",
+        "words": 107
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "engines/manim/templates/process_scene.py"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "آلية متسلسلة بدقة علمية (تشابك مباشر، اتجاه واحد) تفرض محرك Manim"
+    },
+    {
+      "id": "S07",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 187.0,
+      "duration": 40.0,
+      "chapter": "C3",
+      "title": "الغليون 뿌리 الظهرية مقابل القرن الظهرية",
+      "visualDescription": "مقارنة بين غليون الجذر الظهرية (خارج النخاع، يحتوي على أجسام الخلايا العصبية الحساسة) والقرن الظهرية (داخل المادة الرمادية).",
+      "animationNotes": "ComparisonSplit الشاشة مقسومة؛ Icon للغليون والقرن؛ SmartArrow يوضح اتجاه الوصول والانطلاق.",
+      "onScreenText": {
+        "fr": "Ganglion dorsal ≠ cornée dorsale",
+        "terms": [
+          "Moelle épinière"
+        ]
+      },
+      "voiceover": {
+        "fr": "Deux structures à ne pas confondre. Le ganglion de la racine dorsale contient les corps cellulaires des neurones sensitifs, et il se trouve hors de la moelle épinière. La cornée dorsale, elle, fait partie de la substance grise à l'intérieur de la moelle : c'est là que le message nerveux arrive. Du côté opposé, la cornée ventrale émet les neurones moteurs vers le muscle. Deux niveaux, deux rôles, un seul trajet spinal. Cette distinction est cruciale pour identifier où se situe une lésion sur le trajet du réflexe. Connaître cette distinction évite toute erreur de diagnostic.",
+        "words": 96
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "ganglion"
+        },
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "مقارنة بنائية توضح الفارق التشريحي الشائع اللبس بين الغليون والقرن"
+    },
+    {
+      "id": "S08",
+      "type": "process",
+      "engine": "remotion",
+      "start": 227.0,
+      "duration": 45.0,
+      "chapter": "C3",
+      "title": "التكامل العصبي والتثبيط المتبادل",
+      "visualDescription": "النخاع الشوكي مركز يدمج المحفزات والمثبطات؛ العصبون البيني يربط بين العصبون الحسي والمحرك؛ تثبيط العضلة المضادة.",
+      "animationNotes": "SmartArrow بألوانين (محفز/مثبط) يتقاربان على العصبون المحرك؛ CalloutBadge تحذير تصحح فكرة الدماغ؛ FormulaCard للإدماج.",
+      "onScreenText": {
+        "fr": "Pas par le cerveau : trajet spinal direct",
+        "terms": [
+          "Interneurone",
+          "Intégration nerveuse"
+        ]
+      },
+      "voiceover": {
+        "fr": "Attention à une idée reçue : le réflexe ne remonte pas au cerveau puis ne redescend pas. Son trajet est spinal, direct et involontaire. Dans la moelle, des interneurones relient les neurones entre eux. Ils assurent l'inhibition réciproque : quand le muscle fléchisseur se contracte, le muscle antagoniste est inhibé et se relâche. Le centre nerveux intègre excitation et inhibition pour adapter la réponse. L'intégration nerveuse se fait donc au niveau spinal, dans la moelle épinière. L'interneurone est le neurone court qui relie deux neurones dans la moelle : il est à la base des circuits polysynaptiques et de l'inhibition réciproque. Ainsi, le réflexe reste rapide et adapté à la situation.",
+        "words": 111
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "component",
+          "ref": "FormulaCard"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F03"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "تصحيح فكرة أن المنعكس يصعد إلى الدماغ بصرياً عبر CalloutBadge وتحذير"
+    },
+    {
+      "id": "S09",
+      "type": "process",
+      "engine": "remotion",
+      "start": 272.0,
+      "duration": 37.0,
+      "chapter": "C4",
+      "title": "سرعة التوصيل وتتبع الرسالة",
+      "visualDescription": "منحنى سرعة التوصيل بال الأمتار في الثانية، مع بطاقة قياس تذكر أن التباطؤ يشير إلى إصابة في المسار (العصب الوركي).",
+      "animationNotes": "LineChart يُرسم تدريجياً مع عتبة؛ CounterStat للسرعة؛ LowerThird يعرض الاستخدام السريري.",
+      "onScreenText": {
+        "fr": "Vitesse de conduction : mètres par seconde",
+        "terms": [
+          "Arc réflexe"
+        ]
+      },
+      "voiceover": {
+        "fr": "Dernier point : la vitesse de conduction du message nerveux. On la mesure grâce aux potentiels évoqués, exprimés en mètres par seconde. Cette vitesse révèle l'intégrité du trajet nerveux : une baisse signale une lésion quelque part sur le parcours, par exemple au niveau du nerf sciatique. C'est un outil clinique précieux pour vérifier que l'arc réflexe est complet, du récepteur jusqu'au muscle, et que le trajet est spinal. Les potentiels évoqués permettent donc de confirmer l'intégrité de chaque maillon de l'arc réflexe, de la moelle épinière au muscle.",
+        "words": 89
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LineChart"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        },
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F02"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "منحنى كمّي وعداد سرعة يقدمان المقياس السريري في Remotion بتكلفة منخفضة"
+    },
+    {
+      "id": "S10",
+      "type": "quiz",
+      "engine": "remotion",
+      "start": 309.0,
+      "duration": 25.5,
+      "chapter": null,
+      "title": "سؤال تقييمي",
+      "visualDescription": "بطاقة سؤال: صحيح أم خطأ — المنعكس العضلي يصعد إلى الدماغ ثم ينزل إلى العضلة؟ أربعة خيارات، الإجابة الصحيحة تُظهر بعد 12 ثانية.",
+      "animationNotes": "QuizCard مع revealAt=360 إطاراً؛ الخيارات: صحيح/خطأ/لا أتردد/يتوقف؛ الخطأ يتميز باللون الأحمر.",
+      "onScreenText": {
+        "fr": "Vrai ou faux : le réflexe passe par le cerveau ?",
+        "terms": [
+          "Moelle épinière",
+          "Réflexe myotatique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Question rapide : vrai ou faux — le réflexe myotatique remonte jusqu'au cerveau, puis redescend vers le muscle pour le faire contracter ? Prenez quelques instants pour réfléchir. La réponse est faux. Le trajet est intégralement spinal : de la moelle épinière directement au muscle, sans passer par le cerveau. C'est ce qui rend le réflexe si rapide et involontaire.",
+        "words": 60
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "QuizCard"
+        },
+        {
+          "type": "icon",
+          "ref": "check-circle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "سؤال بكشف مؤجل يصحح الفكرة المسبقة الخاطئة قبل الملخص وينشط الاسترجاع"
+    },
+    {
+      "id": "S11",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 334.5,
+      "duration": 36.5,
+      "chapter": null,
+      "title": "خريطة الملخص",
+      "visualDescription": "خريطة ذهنية مركزها «المنعكس العضلي» وستة فروع: الدعم التشريحي، المغزل وحامل المستقبل، قوس المنعكس، النخاع والتكامل، التثبيط المتبادل، سرعة التوصيل.",
+      "animationNotes": "SummaryMap بستة فروع بتتابع stagger؛ توهج مركزي بنبض هادئ؛ لون biology لكل الفروع.",
+      "onScreenText": {
+        "fr": "Récap : arc réflexe myotatique et intégration",
+        "terms": [
+          "Réflexe myotatique",
+          "Arc réflexe",
+          "Moelle épinière",
+          "Intégration nerveuse",
+          "Interneurone"
+        ]
+      },
+      "voiceover": {
+        "fr": "Récapitulons. Le réflexe myotatique est une contraction involontaire provoquée par l'étirement du muscle. Le fuseau neuromusculaire détecte cet étalement et crée un potentiel de récepteur. Le message voyage via le neurone sensitif Ia jusqu'à la moelle épinière, où le neurone moteur déclenche la contraction : un arc réflexe monosynaptique. Le centre spinal intègre excitation et inhibition, avec l'inhibition réciproque du muscle antagoniste. Enfin, la vitesse de conduction atteste de l'intégrité du trajet. Vous maîtrisez maintenant l'arc réflexe myotatique. Tous ces savoirs répondent aux trois objectifs du cours.",
+        "words": 87
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SummaryMap"
+        },
+        {
+          "type": "icon",
+          "ref": "spine"
+        },
+        {
+          "type": "icon",
+          "ref": "muscle"
+        },
+        {
+          "type": "icon",
+          "ref": "nerve"
+        },
+        {
+          "type": "icon",
+          "ref": "brain"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خريطة بستة فروع تثبت الدرس وتخدم مراجعة البكالوريا"
+    },
+    {
+      "id": "S12",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 371.0,
+      "duration": 12.0,
+      "chapter": null,
+      "title": "الخاتمة",
+      "visualDescription": "شعار القناة بنبض توهج، دعوة اشتراك، وبطاقة الدرس القادم (المنعكسات الأخرى / الجهاز العصبي).",
+      "animationNotes": "EndCard مع نبض sin للشعار؛ بطاقة الدرس القادم تدخل متأخرة.",
+      "onScreenText": {
+        "fr": "Abonnez-vous — prochain cours SVT",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "C'est la fin de ce cours sur le réflexe myotatique. Abonnez-vous à la chaîne EDUAI Learning pour ne manquer aucun cours de SVT. À bientôt !",
+        "words": 26
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "EndCard"
+        },
+        {
+          "type": "icon",
+          "ref": "graduation-cap"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خاتمة بشعار ودعوة اشتراك وربط بالدرس الموالي — استمرارية القناة"
+    }
+  ]
+}

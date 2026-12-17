@@ -1,0 +1,96 @@
+{
+  "$schema": "schemas/mastering.schema.json",
+  "lessonSlug": "reflexe-myotatique",
+  "profile": "standard",
+  "profileDescription": "النسخة القياسية للنشر: تعليق صوتي + موسيقى خفيفة بـ ducking + مؤثرات عند الانتقالات",
+  "audioMaster": "master\\audio-master.wav",
+  "loudnessTargetLufs": -16,
+  "outputs": [
+    {
+      "file": "master\\reflexe-myotatique_youtube-1080p.mp4",
+      "resolution": "1920x1080",
+      "crf": 18
+    },
+    {
+      "file": "master\\reflexe-myotatique_preview-720p.mp4",
+      "resolution": "1280x720",
+      "crf": 28
+    }
+  ],
+  "subtitles": {
+    "mode": "soft-srt",
+    "burn": false
+  },
+  "durationSeconds": 383.0,
+  "status": "partial",
+  "sourceVideo": "render/merged_with_audio.mp4",
+  "sourceNote": "render/merged.mp4 ناقص (بلا S05، 351.0s) — استُعملت النسخة الكاملة 382.52s بعد التحقق بإسقاط SSIM لكل مشهد. S05 نفسه فيديو أزرق ثابت.",
+  "qualityGate": {
+    "verdict": "NOT-PUBLISHABLE",
+    "checkedAt": "2026-12-03",
+    "blockers": [
+      "S05 (blender، 31.5s): render/scenes/S05.mp4 أزرق ثابت (Y=41 ثابت، 788 إطار) — لا محتوى مرئي",
+      "النسخة النهائية: 31.5s تجمّد على اللون الأزرق بين 110.97s و142.47s (فقدان إطارات S05 في إعادة الترميز)",
+      "تعليق صوتي يتجاوز مدة 5 مشاهد → تراكب كلام ~12.5s (S01 +1.05 / S03 +3.22 / S04 +1.35 / S06 +1.58 / S11 +5.28)",
+      "خطأ علمي في النص المنطوق S05: «la cornée dorsale/ventrale» بدل «la corne dorsale/ventrale»"
+    ],
+    "audioChecks": {
+      "integratedLufs": -16.1,
+      "truePeakDb": -1.0,
+      "lraLu": 4.1,
+      "target": "-16 LUFS / TP <= -1.0 dB",
+      "result": "PASS"
+    },
+    "videoChecks": {
+      "containerDurationSeconds": 383.0,
+      "storyboardDurationSeconds": 383.0,
+      "deviationSeconds": 0.0,
+      "resolution": "1920x1080 (preview 1280x720)",
+      "fpsDeclared": "30/1",
+      "fpsAverage": 27.53,
+      "frameCount": 10532,
+      "expectedFrameCount": 11475,
+      "result": "FAIL — 31.5s freeze (S05)"
+    }
+  },
+  "deviations": [
+    {
+      "kind": "video-missing-scene",
+      "scene": "S05",
+      "severity": "blocker",
+      "detail": "render/scenes/S05.mp4 أزرق ثابت؛ render/merged.mp4 (351.0s) يستثنيه أصلًا — render.log: OUT OF TOLERANCE (-32.0s)"
+    },
+    {
+      "kind": "video-frame-loss",
+      "severity": "blocker",
+      "detail": "إعادة ترميز merged_with_audio: 10532 إطارًا بدل 11475 — فجوة PTS 31.5s عند 110.97s"
+    },
+    {
+      "kind": "narration-overflow",
+      "severity": "major",
+      "detail": "أطوال الصوت الفعلية أكبر من أزمنة المشاهد: S01 +1.05s، S03 +3.22s، S04 +1.35s، S06 +1.58s، S11 +5.28s — تراكب صوتي عند 5 حدود مشاهد"
+    },
+    {
+      "kind": "scientific-text",
+      "severity": "major",
+      "scene": "S05",
+      "detail": "«la cornée» (القرنية) بدل «la corne» (القرن) في النص المنطوق والترجمة"
+    },
+    {
+      "kind": "upstream-asset",
+      "severity": "minor",
+      "scene": "S05",
+      "detail": "S05 مرسوم بـ 25fps بدل 30fps المعيار — لم يُعَد ترميزه كما فُعل مع S06"
+    },
+    {
+      "kind": "sfx",
+      "severity": "info",
+      "detail": "لا assets/sfx ولا master/sfx-bed.wav — مؤثرات standard.hooks لم تُطبَّق (لا شيء يُدمج)"
+    },
+    {
+      "kind": "source-selection",
+      "severity": "info",
+      "detail": "master.py لا يدعم اختيار فيديو بديل — أُضيف --video (اختياري) واستُعمل مع render/merged_with_audio.mp4"
+    }
+  ]
+}

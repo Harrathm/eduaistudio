@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "la-structure-du-sol",
+  "engine": "remotion",
+  "title": "اختبار النفاذية",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-structure-du-sol/S10_comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s10-comparison ../../output/la-structure-du-sol/scenes/S10-comparison/preview.mp4 --frames=0-1 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx la-structure-du-sol-s10-comparison ../../output/la-structure-du-sol/render/scenes/S10.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [],
+  "componentsUsed": ["SceneShell", "ComparisonSplit", "CounterStat", "TransitionStack"],
+  "inputHash": "d2e3f4a5b6c7d8e9",
+  "status": "previewed",
+  "notes": "اختبار النفاذية — La structure du sol (6,0 s, ar, RTL). Deux plateaux rargile, ComparaisonSplit, CounterStat, transitions zoom-in / cut-out. Un seul accent Orange 100. Prévisualisation frames 0-1 rendus, compilation OK.",
+  "engineSpecific": {
+    "compositionId": "la-structure-du-sol-s10-comparison"
+  }
+}

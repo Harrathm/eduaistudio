@@ -1,0 +1,97 @@
+{
+  "$schema": "schemas/scene_instructions.schema.json",
+  "scene_id": "Sxx",
+  "lesson_slug": "{slug}",
+  "learning_objective": "{objectif_apprentissage}",
+  "scientific_concepts": ["{concept_1}", "{concept_2}"],
+  "prerequisites": ["S{precedente}"],
+  "incoming_context": "{contenu_recupere_depuis_scenes_precedentes}",
+  "narration": {
+    "text": "{texte_narration}",
+    "essential_message": "{message_essentiel}",
+    "language": "{langue}",
+    "word_count": {nombre_mots},
+    "estimated_duration": {duree_estimee}
+  },
+  "visual_elements": [
+    {
+      "element_id": "elem_1",
+      "type": "diagram",
+      "role": "{role_pedagogique}",
+      "visual_identity": {
+        "color": "#FF6B2B",
+        "size": "moyen",
+        "position": "centre"
+      },
+      "continuity": {
+        "same_as_scene": "S{premiere_apparition}",
+        "evolution": "{evolution_par_relation_premiere_apparition}"
+      }
+    }
+  ],
+  "animation_instructions": {
+    "engine_specific": {
+      "remotion": {
+        "components": ["{composant_1}", "{composant_2}"],
+        "motifs": ["{motif_1}", "{motif_2}"],
+        "easing": "ease-out-expo",
+        "staggerFrames": 6
+      },
+      "manim": null,
+      "blender": null
+    },
+    "sync_with_voiceover": {
+      "word_timings": [
+        {
+          "word": "{mot_1}",
+          "start": {temps_debut},
+          "end": {temps_fin},
+          "visual_event": "{evenement_visuel_lie}"
+        }
+      ],
+      "visual_events": [
+        {
+          "time": {temps},
+          "event": "{evenement_visuel}",
+          "linked_word": "{mot_lie}"
+        }
+      ]
+    },
+    "motion_primitive": "{primitive_mouvement}"
+  },
+  "transition_in": {
+    "type": "fade",
+    "justification": "{justification_entree}",
+    "duration_seconds": 0.8,
+    "visual_continuity": "{element_conserve_depuis_precedente}"
+  },
+  "transition_out": {
+    "type": "slide",
+    "justification": "{justification_sortie}",
+    "prepares_next_scene": "{prepare_suivante}",
+    "duration_seconds": 0.8,
+    "visual_continuity": "{element_conserve_vers_suivante}"
+  },
+  "outgoing_context": "{contenu_transmis_vers_suivante}",
+  "duration": {duree_scene},
+  "continuity_constraints": [
+    {
+      "type": "visual",
+      "description": "{contrainte_visuelle}",
+      "enforced_by": "Visual Continuity Director"
+    },
+    {
+      "type": "temporal",
+      "description": "{contrainte_temporelle}",
+      "enforced_by": "Continuity Engine"
+    }
+  ],
+  "engine": "{engine}",
+  "voiceover_sync": {
+    "scene_id_in_voice": "Sxx",
+    "word_count": {nombre_mots_voix},
+    "duration_match": true
+  },
+  "review_status": "pending",
+  "source_facts": ["F01", "F02"]
+}

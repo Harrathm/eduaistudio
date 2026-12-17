@@ -1,0 +1,87 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "schemas/curriculum.schema.json",
+  "title": "Curriculum Blueprint — bleuprint pédagogique (niveau / programme / compétences)",
+  "description": "Livrable du Curriculum Analyst (étape 3 du pipeline v3.9). Alignement au programme officiel tunisien (4ème Sciences Expérimentales, SVT). Tous les champs sont optionnels pour rétrocompatibilité.",
+  "type": "object",
+  "required": [
+    "$schema", "kind", "version", "slug", "level", "subject", "country"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/curriculum.schema.json" },
+    "kind": { "type": "string", "const": "eduai-curriculum-blueprint" },
+    "version": { "type": "integer", "minimum": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "lessonId": { "type": "string", "minLength": 3 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "level": { "type": "string", "minLength": 3 },
+    "subject": { "type": "string", "enum": ["biology", "geology", "computer_science"] },
+    "country": { "type": "string", "const": "Tunisia" },
+    "programItem": {
+      "type": "string",
+      "minLength": 5,
+      "description": "Item du programme officiel tunisien concerné par ce cours"
+    },
+    "domain": {
+      "type": "string",
+      "enum": ["biology", "geology", "hormone", "genetics", "anatomy", "computer_science"],
+      "description": "Domaine disciplinaire de la leçon"
+    },
+    "competences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "statement", "type"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^K[0-9]{2}$", "description": "Identifiant de compétence (K01, K02…)" },
+          "statement": { "type": "string", "minLength": 10 },
+          "type": { "type": "string", "enum": ["essentielle", "secondaire"] },
+          "relatedConcepts": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 3 },
+            "description": "Concepts Cxx liés à cette compétence"
+          }
+        }
+      },
+      "description": "Compétences visées par la leçon (essentielles et secondaires)"
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "statement"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^P[0-9]{2}$", "description": "Identifiant de prérequis (P01, P02…)" },
+          "statement": { "type": "string", "minLength": 5 },
+                        "source": { "type": "string", "minLength": 3, "description": "Unité ou cours d'origine du prérequis" }
+        }
+      },
+      "description": "Prérequis nécessaires avant d'aborder cette leçon"
+    },
+    "notionsEssentielles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 3 },
+      "description": "Notions indispensables à maîtriser (liées aux concepts Cxx de lesson.json)"
+    },
+    "notionsSecondaires": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 3 },
+      "description": "Notions d'approfondissement optionnelles"
+    },
+    "u8Reference": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Référence au chapitre U8 de library/curriculum/ utilisé comme base"
+    },
+    "u9Reference": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Référence au manuel scanné U9 (library/manuel/<niveau>/<matiere>/)"
+    },
+    "alignmentNotes": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Notes d'alignement au programme officiel (écarts, adaptations)"
+    }
+  }
+}

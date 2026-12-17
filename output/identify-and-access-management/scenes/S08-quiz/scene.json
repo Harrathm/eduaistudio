@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "identify-and-access-management",
+  "engine": "remotion",
+  "title": "Knowledge check",
+  "durationSeconds": 26.5,
+  "durationFrames": 795,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/identify-and-access-management/S08_quiz.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s08-quiz ../../output/identify-and-access-management/render/scenes/S08.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s08-quiz ../../output/identify-and-access-management/render/scenes/S08.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "QuizCard"
+  ],
+  "status": "draft",
+  "notes": "QuizCard is a native Remotion component; no scene-code complexity.",
+  "inputHash": "302a0b1c08afd615",
+  "engineSpecific": {
+    "compositionId": "identify-and-access-management-s08-quiz"
+  }
+}

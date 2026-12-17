@@ -1,0 +1,34 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "عدم التوافق Rh والمناعة المكتسبة",
+  "durationSeconds": 30.5,
+  "durationFrames": 915,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S09_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S09-process ../../output/immunite-soi-non-soi/scenes/S09-process2/preview.mp4 --scale=0.5 --frames=0-45",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S09-process ../../output/immunite-soi-non-soi/render/scenes/S09.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [
+    "embryo",
+    "syringe",
+    "cell",
+    "check-circle",
+    "alert-triangle"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "SmartArrow",
+    "CounterStat",
+    "CalloutBadge",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "مسار زمني آلي + وقاية → Remotion (الدقة العلمية محفوظة)؛ F05 حقن anti-D خلال 72 ساعة وF12 السيناريو الموثق",
+  "engineSpecific": {
+    "compositionId": "immunite-S09-process"
+  }
+}

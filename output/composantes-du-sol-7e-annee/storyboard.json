@@ -1,0 +1,1545 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "composantes-du-sol-7e-annee",
+  "slug": "composantes-du-sol-7e-annee",
+  "title": "مكونات التربة وخصائصها",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 420.0,
+  "format": "lesson-full",
+  "voiceoverLanguage": "ar",
+  "voiceoverWordsTotal": 853,
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "مكونات التربة ومصادرها",
+      "domain": "geology"
+    },
+    {
+      "id": "C2",
+      "title": "الكشف المخبري عن المكونات",
+      "domain": "geology"
+    },
+    {
+      "id": "C3",
+      "title": "أنواع التربة ونفاذيتها واستباقيتها",
+      "domain": "geology"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0.0,
+      "duration": 11.0,
+      "chapter": "C1",
+      "title": "افتتاحية: حفنة تراب واحدة؟",
+      "visualDescription": "LabShell فاتح Science Lab: حفنة تربة كبيرة في وسط المنصة، بأسلوب مخطط نظيف؛ تظهر أربعة أسهم قائدة LeaderLabel فارغة حولها بانتظار العناصر، تنتظر ملؤها تباعًا في المشهد الموالي. عنوان الدرس «مكونات التربة وخصائصها» أسفل المنصة بمحاذاة يمينية RTL.",
+      "animationNotes": "AnimatedTitle (بديل LabShell المخصص للعناوين) بظهور ease-out-expo؛ خطوط Teacher label فارغة تُرسم في 9 إطارات ثم تتلاشى عند قطع المشهد؛ لا تدرج ولا توهج ولا ظل.",
+      "onScreenText": {
+        "ar": "حفنة تراب… مزيج من عناصر متعددة",
+        "terms": [
+          "Le sol"
+        ]
+      },
+      "voiceover": {
+        "ar": "انظر إلى حفنة التراب بين يديك. هل هي صخر مفتّت؟ في الحقيقة، التربة (Le sol) مزيج من عناصر متعددة. اكتشفها معنا!",
+        "words": 21
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "بداية الفيلم: لا انتقال وارد.",
+        "out_justification": "خروج نحو S02 (بطاقة الأهداف): يهيّئ سؤال مفتوح: التربة ليست صخرًا واحدًا — ما عناصر المزيج؟",
+        "prepares_next_scene": "سؤال مفتوح: التربة ليست صخرًا واحدًا — ما عناصر المزيج؟",
+        "visual_continuity_in": "",
+        "visual_continuity_out": "حفنة التربة المركزية وأسهم التسميات الفارغة تبقى مرجعًا بصريًا حتى S03."
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Hook بسؤال مباشر من F01 يفتح فضول التلميذ في أول عشر ثوانٍ — Remotion أسرع وأدق هنا.",
+      "learning_objective": "يستدعي فهمَ التربة بوصفها مزيجًا لا مادة واحدة، ويطرح سؤال الدرس المركزي.",
+      "scientific_concepts": [
+        "حقيقة F01"
+      ],
+      "prerequisites": [],
+      "incoming_context": "",
+      "outgoing_context": "سؤال مفتوح: التربة ليست صخرًا واحدًا — ما عناصر المزيج؟",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "type": "objectives",
+      "engine": "remotion",
+      "start": 11.0,
+      "duration": 16.5,
+      "chapter": null,
+      "title": "بطاقة الأهداف",
+      "visualDescription": "خلفية LabShell الفاتحة: أربع بطاقات أهداف مرقمة تظهر تباعًا جهة اليمين (RTL)، كل بطاقة تحمل أيقونة مخبر بسيطة وعنوانًا قصيرًا: المكونات الخمسة، مصدر كل مكوّن، الكاشف المناسب، سلوك الماء في التربة.",
+      "animationNotes": "ظهور البطاقات بتتابع stagger 6 إطارات ease-out-expo من اليمين إلى اليسار؛ شريط تقدم الفصول LabShell ثابت أعلى الشاشة؛ بدون حركة نابضة.",
+      "onScreenText": {
+        "ar": "ماذا ستفهم بعد هذا الدرس؟",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "في نهاية هذا الدرس ستكون قادرا على تمييز مكونات التربة الخمسة، وشرح مصدر كل مكوّن، واستعمال الكاشف المناسب للكشف عنه، وتفسير سلوك الماء داخل التربة. وسنختم ببطاقة ملخص تجمع الكاشفات الستة والصيغتين معًا.",
+        "words": 33
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "ChapterCard"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S01: سؤال الافتتاحية عن عناصر المزيج ينتظر جوابًا منهجيًا منظمًا.",
+        "out_justification": "خروج نحو S03 (التربة مزيج من عديد العناصر): يهيّئ أهداف الدرس الأربعة: المكونات الخمسة، المصادر، الكاشفات، سلوك الماء.",
+        "prepares_next_scene": "أهداف الدرس الأربعة: المكونات الخمسة، المصادر، الكاشفات، سلوك الماء.",
+        "visual_continuity_in": "حفنة التربة في S01 تتلاشى؛ تبقى الخلفية الفاتحة والشعار.",
+        "visual_continuity_out": "وعد الأهداف في S02 يهيّئ خريطة الدرس التي ستُملأ في S03."
+      },
+      "factsUsed": [
+        "F01",
+        "F16"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "بطاقة أهداف واضحة قبل الدخول في التفاصيل — بنية lesson-full الإلزامية.",
+      "learning_objective": "يعرض أهداف التعلم الأربعة قبل الشرح ليوجّه انتباه التلميذ.",
+      "scientific_concepts": [
+        "حقيقة F01",
+        "حقيقة F16"
+      ],
+      "prerequisites": [
+        "S01"
+      ],
+      "incoming_context": "سؤال الافتتاحية عن عناصر المزيج ينتظر جوابًا منهجيًا منظمًا.",
+      "outgoing_context": "أهداف الدرس الأربعة: المكونات الخمسة، المصادر، الكاشفات، سلوك الماء.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 27.5,
+      "duration": 31.0,
+      "chapter": "C1",
+      "title": "التربة مزيج من عديد العناصر",
+      "visualDescription": "مقطع عرضي مبسط للتربة داخل حوض مخبري: أربع مناطق ملونة مميزة بألوان Science Lab للظهرية: حبيبات رمل وطين، بقايا دبال داكنة، جيوب ماء زرقاء فاتحة، وجيوب هواء بيضاء. LeaderLabel لكل منطقة بخط قائد يُرسم في 9 إطارات، والعنصر النشط حاليًا فقط بلون magenta #E0337B.",
+      "animationNotes": "تظهر المناطق تباعًا مع التعليق بتتابع 6 إطارات؛ خطوط قائدة تُرسم في 9 إطارات؛ تكبير تدريجي على المنطقة النشطة لا يتجاوز 110٪؛ الأسهم التسلسلية نحو اليسار (RTL).",
+      "onScreenText": {
+        "ar": "التربة: مواد معدنية + عضوية + ماء وأملاح + هواء",
+        "terms": [
+          "Le sol",
+          "Les sels minéraux dissous"
+        ]
+      },
+      "voiceover": {
+        "ar": "التربة مزيج من عديد العناصر، وليست مادة واحدة بسيطة. تتكون من مواد معدنية صلبة، ومن مواد عضوية، ومن ماء وأملاح معدنية ذائبة، ومن هواء يتخلل المسام. كل عنصر منها له مصدر مختلف، وله كاشف عملي خاص به. في هذا الفصل سنمر على المكونات واحدا واحدا، ثم نتعلم كيف نكشف عن كل مكوّن بتجربة بسيطة. وانظر كيف تتداخل هذه العناصر في كل نقطة من التربة.",
+        "words": 64
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S02: أهداف الدرس الأربعة المعلنة في S02 بانتظار التنفيذ.",
+        "out_justification": "خروج نحو S04 (المواد المعدنية الصلبة: الرمل والطين): يهيّئ خريطة المكونات الأربعة بوصفها إطارًا عامًا قبل التفصيل.",
+        "prepares_next_scene": "خريطة المكونات الأربعة بوصفها إطارًا عامًا قبل التفصيل.",
+        "visual_continuity_in": "خريطة فصل C1 وشريط التقدم مستمران من S02.",
+        "visual_continuity_out": "المناطق الأربع الملونة في S03 تُفصَّل مكوّنًا مكوّنًا في S04-S11."
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "نظرة شاملة على المزيج قبل التفصيل تمنح التلميذ خريطة ذهنية — مخطط Remotion بتسميات قائدة هو الأنسب.",
+      "learning_objective": "يقدّم التربة مزيجًا رباعي المكونات بمصادرها العامة.",
+      "scientific_concepts": [
+        "حقيقة F01"
+      ],
+      "prerequisites": [
+        "S02"
+      ],
+      "incoming_context": "أهداف الدرس الأربعة المعلنة في S02 بانتظار التنفيذ.",
+      "outgoing_context": "خريطة المكونات الأربعة بوصفها إطارًا عامًا قبل التفصيل.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 58.5,
+      "duration": 23.5,
+      "chapter": "C1",
+      "title": "المواد المعدنية الصلبة: الرمل والطين",
+      "visualDescription": "ميزان مخبري بحبيبات مكبرة: حبيبات رمل كبيرة خشنة بلون رملي، وحبيبات طين صفيحية صغيرة بلون بني طيني، مع لوحة مقارنة صغيرة أسفلها. LeaderLabel يعرض «الرمل (Le sable)» و«الطين (L'argile)» عند ذكر كل منهما في التعليق، ونشّط magenta على المكوّن المذكور فقط.",
+      "animationNotes": "تبديل التنشيط magenta بالتزامن مع نطق المصطلح؛ رسم الخطوط القائدة في 9 إطارات؛ انتقال ناعم fade/slide بين الحبيبات؛ بدون توهج ولا ظلال.",
+      "onScreenText": {
+        "ar": "رمل وطين: من تفتيت الصخرة الأم",
+        "terms": [
+          "Le sable",
+          "L'argile"
+        ]
+      },
+      "voiceover": {
+        "ar": "النوع الأول هو المواد المعدنية الصلبة، وهي ناتجة عن تفتيت الصخرة الأم عبر الزمن. من أهم أمثلتها الرمل (Le sable) والطين (L'argile). لاحظ أن كلا المادتين معدنيتان وصلبتان، لكنهما تختلفان في حجم الحبيبات وفي سلوكهما عند إضافة الماء إليهما. فكلاهما وليد تفتيت الصخرة الأم، لا وليد كائنات حية.",
+        "words": 48
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S03: الإطار الرباعي العام للمكونات من S03؛ المطلوب الآن مصدر كل مكوّن.",
+        "out_justification": "خروج نحو S05 (الكشف عن الرمل والطين): يهيّئ الرمل والطين معدنيان صلبان مختلفا الحجم من الصخرة الأم.",
+        "prepares_next_scene": "الرمل والطين معدنيان صلبان مختلفا الحجم من الصخرة الأم.",
+        "visual_continuity_in": "المنطقة المعدنية من مقطع S03 تكبر في S04؛ لون الحبيبات ثابت (#8F5610).",
+        "visual_continuity_out": "اللوحتان المقارنتان في S04 تمرّران سؤال التحقق العملي إلى S05."
+      },
+      "factsUsed": [
+        "F02"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "مقارنة بصرية لحبيبتين مختلفتي الحجم تجسد الفرق — Remotion/SVG أسرع من أي مجسم ثلاثي الأبعاد هنا.",
+      "learning_objective": "يميّز المواد المعدنية الصلبة (رمل/طين) ويصلها بتفتيت الصخرة الأم.",
+      "scientific_concepts": [
+        "حقيقة F02"
+      ],
+      "prerequisites": [
+        "S03"
+      ],
+      "incoming_context": "الإطار الرباعي العام للمكونات من S03؛ المطلوب الآن مصدر كل مكوّن.",
+      "outgoing_context": "الرمل والطين معدنيان صلبان مختلفا الحجم من الصخرة الأم.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "type": "process",
+      "engine": "remotion",
+      "start": 82.0,
+      "duration": 27.0,
+      "chapter": "C2",
+      "title": "الكشف عن الرمل والطين",
+      "visualDescription": "طاولة مخبر: صفيحتان زجاجيتان شفافتان بينهما قليل من التربة، ووعاء ماء صغير بجانبهما. أولًا تظهر حركة دلك الصفيحتين وتترك خدوشًا مرئية على الزجاج، ثم يُسكب الماء على التربة فتتكون كتلة عجينة لدنة. LeaderLabel لكل أداة ونتيجة، magenta على النتيجة الظاهرة حاليًا فقط.",
+      "animationNotes": "تسلسل من اليمين إلى اليسار (RTL): دلك الصفيحتان في خطوتين، ثم سكب الماء وعجن التربة؛ خطوات ثابتة بلا اهتزاز؛ كل خطوة تُنفذ عند نطقها في التعليق؛ تدرج خفيف في حركة الدلك لا يتجاوز لحظة واحدة.",
+      "onScreenText": {
+        "ar": "خدوش للرمل… عجينة لدنة للطين",
+        "terms": [
+          "Le sable",
+          "L'argile"
+        ]
+      },
+      "voiceover": {
+        "ar": "نكشف عن الرمل بوضع قليل من التربة بين صفيحتين زجاجيتين ودلكهما. إذا ظهرت خدوش على الصفيحتين، فهذا دليل على وجود الرمل. أما الطين فنكشفه بصب الماء على التربة. إذا تكوّنت عجينة لدنة متماسكة، نستنتج أن التربة تحتوي على الطين. تجربتان بسيطتان، ونتيجتان واضحتان لا تخطئهما العين. وهاتان التجربتان هما المعتمدتان للكشف عنهما عمليًا في المختبر.",
+        "words": 55
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        },
+        {
+          "type": "component",
+          "ref": "IndicatorVial"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S04: ادّعاء S04 أن الرمل والطين من تفتيت الصخرة الأم بانتظار التحقق.",
+        "out_justification": "خروج نحو S06 (المواد العضوية: الدبال): يهيّئ كاشفان أولان مثبتان: الخدوش للرمل والعجينة للطين.",
+        "prepares_next_scene": "كاشفان أولان مثبتان: الخدوش للرمل والعجينة للطين.",
+        "visual_continuity_in": "لون الرمل/الطين البني (#8F5610) ثابت من S04 إلى S05.",
+        "visual_continuity_out": "نتيجة الكشف تثبّت وجود مكوّن معدني قابل للملاحظة قبل الانتقال للعضوي في S06."
+      },
+      "factsUsed": [
+        "F03",
+        "F04"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "سلسلة تجربتين متتابعتين بدقة توقيت التعليق — Remotion يكفي لتنفيذهما بصريًا بلا آلية دقيقة تستدعي Manim.",
+      "learning_objective": "يكشف الرمل بخدوش الصفيحتين والطين بالعجينة اللدنة.",
+      "scientific_concepts": [
+        "حقيقة F03",
+        "حقيقة F04"
+      ],
+      "prerequisites": [
+        "S04"
+      ],
+      "incoming_context": "ادّعاء S04 أن الرمل والطين من تفتيت الصخرة الأم بانتظار التحقق.",
+      "outgoing_context": "كاشفان أولان مثبتان: الخدوش للرمل والعجينة للطين.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 109.0,
+      "duration": 26.0,
+      "chapter": "C1",
+      "title": "المواد العضوية: الدبال",
+      "visualDescription": "مقطع تربة يظهر طبقة سطحية داكنة غنية ببقايا أوراق متساقطة وهياكل كائنات دقيقة ميتة تتحول تدريجيًا إلى دبال داكن اللون. LeaderLabel «الدبال (L'humus)» يرسم خطه القائد نحو الطبقة الداكنة، مع سهم تسلسلي نحو اليسار يربط المصدر بالناتج: أوراق وبقايا ثم دبال.",
+      "animationNotes": "ظهور متواصل من اليمين إلى اليسار: أوراق ساقطة، ثم بقايا، ثم طبقة دبال؛ تنشيط magenta ينتقل مع كل مرحلة مروية في التعليق؛ خطوط قائدة في 9 إطارات.",
+      "onScreenText": {
+        "ar": "أوراق وبقايا ميتة تكوّنان الدبال",
+        "terms": [
+          "L'humus"
+        ]
+      },
+      "voiceover": {
+        "ar": "النوع الثاني هو المواد العضوية، وهي ناتجة عن تساقط الأوراق وبقايا الكائنات الحية الميتة. تتحول هذه البقايا داخل التربة فتكوّن الدبال (L'humus). لاحظ أن مصدر الدبال حيوي، بخلاف الرمل والطين اللذين مصدرهما الصخرة الأم. هذا الفرق في المصدر سيساعدك على تمييزهما بسهولة. ومن بقايا الكائنات الحية الميتة يأتي الجزء الأكبر من هذا المكوّن.",
+        "words": 53
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S03: المكون المعدني تحقق منه مخبريًا؛ يبقى المكون العضوي في الخريطة.",
+        "out_justification": "خروج نحو S07 (الكشف عن الدبال بالحرق): يهيّئ الدبال ناتج عضوي من بقايا حية ميتة، مختلف المصدر عن المعادن.",
+        "prepares_next_scene": "الدبال ناتج عضوي من بقايا حية ميتة، مختلف المصدر عن المعادن.",
+        "visual_continuity_in": "منطقة الدبال الداكنة من مقطع S03 تصبح البطاقة المركزية في S06.",
+        "visual_continuity_out": "سلسلة المصدر في S06 (أوراق ← تفكيك ← دبال) تُختبر بالنار في S07."
+      },
+      "factsUsed": [
+        "F05"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "سلسلة مصدر إلى ناتج قصيرة وواضحة بصريًا — Remotion أرخص وأسرع من Manim لهذا التسلسل البسيط.",
+      "learning_objective": "يعرّف الدبال ويصله بتساقط الأوراق وبقايا الكائنات الميتة.",
+      "scientific_concepts": [
+        "حقيقة F05"
+      ],
+      "prerequisites": [
+        "S05",
+        "S03"
+      ],
+      "incoming_context": "المكون المعدني تحقق منه مخبريًا؛ يبقى المكون العضوي في الخريطة.",
+      "outgoing_context": "الدبال ناتج عضوي من بقايا حية ميتة، مختلف المصدر عن المعادن.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "type": "process",
+      "engine": "remotion",
+      "start": 135.0,
+      "duration": 25.5,
+      "chapter": "C2",
+      "title": "الكشف عن الدبال بالحرق",
+      "visualDescription": "أنبوب اختبار بلوري فوق لهب هادئ: تربة داخله تسودّ تدريجيًا، ويتصاعد منها دخان أسود كثيف يعلو الأنبوب. LeaderLabel «دخان أسود = دبال» بخط قائد magenta على الدخان لحظة ظهوره، وملاحظة صغيرة أسفل الشاشة: تجربة بإشراف الأستاذ في المختبر.",
+      "animationNotes": "تسخين ثابت بلا وميض؛ سواد التربة ودخانها يظهران بالتزامن مع التعليق؛ حركة الدخان صاعدة بطيئة بخطوة ثابتة؛ قطع نظيف في النهاية fade قصير.",
+      "onScreenText": {
+        "ar": "دخان أسود فوق النار = دبال",
+        "terms": [
+          "L'humus"
+        ]
+      },
+      "voiceover": {
+        "ar": "للكشف عن الدبال، نضع التربة في أنبوب ونضعه فوق النار. نتحصل على تربة مسودّة، يصاحبها تصاعد دخان أسود. هذا الدخان الأسود دليل قاطع على وجود الدبال في مكوّنات التربة. احفظ هذه الإشارة البصرية جيدا: سواد زائد ودخان أسود يعنيان مادة عضوية محترقة. وتذكّر أن هذا الكشف يتم دائمًا بإشراف الأستاذ داخل المختبر.",
+        "words": 52
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "IndicatorVial"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S06: فرضية S06 أن الدبال مادة عضوية قابلة للاحتراق تنتظر دليلًا حسيًا.",
+        "out_justification": "خروج نحو S08 (الماء والأملاح المعدنية الذائبة): يهيّئ دخان أسود = دليل الدبال؛ تحذير سلامة بإشراف الأستاذ.",
+        "prepares_next_scene": "دخان أسود = دليل الدبال؛ تحذير سلامة بإشراف الأستاذ.",
+        "visual_continuity_in": "شكل الدبال المسوّد في S06 يظهر مسودًّا فعلًا داخل الأنبوب في S07.",
+        "visual_continuity_out": "إشارة الدخان الأسود تُحفظ بصريًا وتُستعاد في ملخص S17."
+      },
+      "factsUsed": [
+        "F06"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "تجربة كشف متسلسلة واحدة — Remotion يوثق الخطوات بدقة دون حاجة لمحرك آليات.",
+      "learning_objective": "يكشف الدبال بتصاعد دخان أسود عند الحرق فوق النار.",
+      "scientific_concepts": [
+        "حقيقة F06"
+      ],
+      "prerequisites": [
+        "S06"
+      ],
+      "incoming_context": "فرضية S06 أن الدبال مادة عضوية قابلة للاحتراق تنتظر دليلًا حسيًا.",
+      "outgoing_context": "دخان أسود = دليل الدبال؛ تحذير سلامة بإشراف الأستاذ.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 160.5,
+      "duration": 24.5,
+      "chapter": "C1",
+      "title": "الماء والأملاح المعدنية الذائبة",
+      "visualDescription": "مقطع تربة مكبر بمسام واضحة: جيوب ماء زرقاء فاتحة بين الحبيبات، وحبيبات ملحية دقيقة ذائبة داخل الماء. سهم مصدر مزدوج من اليمين: تحلل الصخرة الأم، وتفكيك المواد العضوية، وكلاهما يشيران إلى جيوب الماء والأملاح. LeaderLabel «الأملاح المعدنية الذائبة» باللون magenta عند ذكر مصدرها.",
+      "animationNotes": "سلسلة الأسهم من اليمين إلى اليسار كلٌّ في خطوتها الصوتية؛ ذوبان الحبيبات الملحية يظهر تدريجيًا دون جسيمات مبالغ فيها؛ تكبير ≤ 110٪ على المسام النشطة.",
+      "onScreenText": {
+        "ar": "ماء وأملاح ذائبة من التحلل والتفكيك",
+        "terms": [
+          "Les sels minéraux dissous"
+        ]
+      },
+      "voiceover": {
+        "ar": "النوع الثالث هو الماء والأملاح المعدنية الذائبة (Les sels minéraux dissous). تنشأ الأملاح عن تحلل الصخرة الأم، وعن تفكيك المواد العضوية أيضا. أما الماء فيوجد داخل مسام التربة بين الحبيبات. لذلك تجتمع في التربة مكونات صلبة وسائلة وغازية في توازن دقيق. ويذوب كثير من هذه الأملاح في ماء التربة ذاته.",
+        "words": 50
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S05: اكتمل المكونان الصلبان (معدني وعضوي)؛ بقي السائل والغاز في الخريطة.",
+        "out_justification": "خروج نحو S09 (الكشف عن الماء والأملاح): يهيّئ الماء والأملاح من مصدرين: تحلل الصخرة الأم وتفكيك العضويات.",
+        "prepares_next_scene": "الماء والأملاح من مصدرين: تحلل الصخرة الأم وتفكيك العضويات.",
+        "visual_continuity_in": "جيوب الماء الزرقاء (#9CCFD3) من مقطع S03 تتوسع في S08.",
+        "visual_continuity_out": "ذوبان الأملاح في مسام الماء يهيّئ كشفَي البخار والفوران في S09."
+      },
+      "factsUsed": [
+        "F07"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "مخطط مصدر مزدوج واضح بالأسماء والأسهم — Remotion/SmartArrow يكفي تمامًا.",
+      "learning_objective": "يشرح نشأة الماء والأملاح المعدنية الذائبة من التحلل والتفكيك.",
+      "scientific_concepts": [
+        "حقيقة F07"
+      ],
+      "prerequisites": [
+        "S03",
+        "S05"
+      ],
+      "incoming_context": "اكتمل المكونان الصلبان (معدني وعضوي)؛ بقي السائل والغاز في الخريطة.",
+      "outgoing_context": "الماء والأملاح من مصدرين: تحلل الصخرة الأم وتفكيك العضويات.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "type": "process",
+      "engine": "remotion",
+      "start": 185.0,
+      "duration": 27.5,
+      "chapter": "C2",
+      "title": "الكشف عن الماء والأملاح",
+      "visualDescription": "مختبر من خطوتين: الأولى أنبوب بتربة ساخنة يتصاعد منه بخار ماء صاعد؛ الثانية كأس IndicatorVial فيه تربة تُصب فوقها قطرات من حمض كلور الماء فتتكون فقاعات فوران واضحة على السطح. LeaderLabel «بخار = ماء» و«فوران = أملاح معدنية» مع magenta على النتيجة الحالية فقط.",
+      "animationNotes": "قطع حاد بين الخطوتين عند الانتقال الصوتي؛ صعود البخار والفوران بخطى ثابتة ease-out-expo؛ drop القطرات في 12 إطارًا وفق توقيت Science Lab؛ بدون توهج ولا نبض.",
+      "onScreenText": {
+        "ar": "بخار للماء… فوران للأملاح المعدنية",
+        "terms": [
+          "Les sels minéraux dissous"
+        ]
+      },
+      "voiceover": {
+        "ar": "نكشف عن وجود الماء بتسخين التربة داخل أنبوب. يتصاعد بخار الماء فنستنتج أن التربة تحتوي على الماء. وللكشف عن الأملاح المعدنية، نصب قطرات من حمض كلور الماء فوق التربة. نلاحظ فورانا واضحا يدل على احتواء التربة على الأملاح المعدنية الذائبة. بخار يعني الماء، وفوران يعني الأملاح. فتصبح النتيجة مرئية للعين بوضوح: بخار صاعد وفوران فوق السطح.",
+        "words": 56
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "IndicatorVial"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S08: مصدرا الماء والأملاح المعلنان في S08 بانتظار دليلين مخبريين.",
+        "out_justification": "خروج نحو S10 (الهواء داخل التربة): يهيّئ بخار = ماء؛ فوران = أملاح معدنية ذائبة.",
+        "prepares_next_scene": "بخار = ماء؛ فوران = أملاح معدنية ذائبة.",
+        "visual_continuity_in": "لون الماء الزجاجي (#9CCFD3) ثابت من S08 إلى S09.",
+        "visual_continuity_out": "الكشفان السائلان يغلقان ثنائية الماء/الأملاح ويفتحان مكوّن الهواء في S10."
+      },
+      "factsUsed": [
+        "F08",
+        "F09"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "تجربتان متتابعتان على طاولة واحدة — IndicatorVial مناسب للفوران، والبقية LeaderLabel وLabShell.",
+      "learning_objective": "يكشف الماء بالبخار عند التسخين والأملاح بالفوران مع حمض كلور الماء.",
+      "scientific_concepts": [
+        "حقيقة F08",
+        "حقيقة F09"
+      ],
+      "prerequisites": [
+        "S08"
+      ],
+      "incoming_context": "مصدرا الماء والأملاح المعلنان في S08 بانتظار دليلين مخبريين.",
+      "outgoing_context": "بخار = ماء؛ فوران = أملاح معدنية ذائبة.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 212.5,
+      "duration": 25.0,
+      "chapter": "C1",
+      "title": "الهواء داخل التربة",
+      "visualDescription": "مقطع تربة بجيوب هواء بيضاء داخل المسام، مع منافذ سطحية مرسومة: خطوط حرث، ثقوب صغيرة، وحفر وجحور حيوانات. أسهم رفيعة زرقاء هادئة تنزل من السطح إلى العمق عبر المنافذ، وLeaderLabel «هواء نافذ» مع magenta على الجيوب الهوائية الداخلية عند ذكرها.",
+      "animationNotes": "حركة الأسهم من أعلى إلى أسفل بخطوات ثابتة؛ منفذ واحد يُبرز في كل مرة مع ذكره صوتيًا؛ لا انسياب متدفق مبالغ — حركة بطيئة واثقة فقط.",
+      "onScreenText": {
+        "ar": "هواء نافذ بالحرث والثقوب والجحور",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "المكوّن الرابع هو الهواء. ينفذ الهواء إلى التربة عن طريق الحرث، وبالثقوب والحفر والجحور التي تحفرها الحيوانات داخلها. لاحظ أن الهواء لا يبقى محبوسا في الأعلى، بل يتخلل الطبقات عبر هذه المنافذ الصغيرة. وهكذا تتسرب الغازات إلى أعماق التربة باستمرار. ومن دون هذه المنافذ يبقى الهواء سطحيًا ولا يصل إلى العمق.",
+        "words": 51
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S09: المكونات الصلبة والسائلة اكتملت؛ بقي الهواء الغازي في الخريطة.",
+        "out_justification": "خروج نحو S11 (الكشف عن الهواء بالفقاعات): يهيّئ الهواء يدخل من السطح عبر منافذ إلى جيوب داخلية.",
+        "prepares_next_scene": "الهواء يدخل من السطح عبر منافذ إلى جيوب داخلية.",
+        "visual_continuity_in": "جيوب الهواء البيضاء من مقطع S03 تصبح موضوع S10 المركزي.",
+        "visual_continuity_out": "منافذ دخول الهواء في S10 تُثبت عمليًا بفقاعات الماء في S11."
+      },
+      "factsUsed": [
+        "F10"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "مخطط منافذ بأسهم — Remotion/SmartArrow أسرع وأوضح للتلميذ من أي نموذج ثلاثي الأبعاد.",
+      "learning_objective": "يشرح نفاذ الهواء إلى التربة بالحرث والثقوب وجحور الحيوانات.",
+      "scientific_concepts": [
+        "حقيقة F10"
+      ],
+      "prerequisites": [
+        "S03",
+        "S09"
+      ],
+      "incoming_context": "المكونات الصلبة والسائلة اكتملت؛ بقي الهواء الغازي في الخريطة.",
+      "outgoing_context": "الهواء يدخل من السطح عبر منافذ إلى جيوب داخلية.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "type": "process",
+      "engine": "remotion",
+      "start": 237.5,
+      "duration": 24.5,
+      "chapter": "C2",
+      "title": "الكشف عن الهواء بالفقاعات",
+      "visualDescription": "دورق زجاجي شفاف مملوء ماءً: تُغمر فيه طوبة تربة متماسكة، وتنطلق منها فقاعات هواء صاعدة إلى سطح الماء. LeaderLabel «فقاعات هوائية = هواء في التربة» بخط قائد magenta على عمود الفقاعات لحظة صعوده، مع مؤشر سرعة حقيقي SpeedBadge «×1» لتوثيق أن المحاكاة في زمن حقيقي.",
+      "animationNotes": "غمر الطوبة في خطوة واحدة ثابتة؛ صعود الفقاعات بخطى متساوية ease-out-expo؛ سهم صاعد واحد رفيع؛ إطار أخير ثابت يترك الفقاعات والمؤشر واضحين للقراءة.",
+      "onScreenText": {
+        "ar": "فقاعات صاعدة = هواء محبوس بالتربة",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "للكشف عن الهواء، نأخذ تربة متماسكة على شكل طوبة، ونضعها في دورق به ماء. نلاحظ تصاعد فقاعات هوائية تنطلق من التربة نحو السطح. هذه الفقاعات دليل مباشر على أن التربة تحتوي على الهواء داخل مسامها. لقد رأينا الهواء الخارج من التربة بأعيننا. فالفقاعات الصاعدة شاهد عيان على الهواء المتخلل للمسام.",
+        "words": 50
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "IndicatorVial"
+        },
+        {
+          "type": "component",
+          "ref": "SpeedBadge"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S10: ادّعاء S10 أن الهواء يتخلل المسام بانتظار مشاهدة مباشرة.",
+        "out_justification": "خروج نحو S12 (أنواع التربة الأربعة): يهيّئ فقاعات صاعدة في زمن حقيقي = هواء محبوس في التربة.",
+        "prepares_next_scene": "فقاعات صاعدة في زمن حقيقي = هواء محبوس في التربة.",
+        "visual_continuity_in": "جيوب الهواء البيضاء في S10 تُفرغ فقاعات في دورق S11.",
+        "visual_continuity_out": "اكتمال المكونات الأربعة يمهّد لتصنيف الأنواع في S12."
+      },
+      "factsUsed": [
+        "F11"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "تجربة واحدة واضحة العنصر — Remotion يكفي لتوثيق الفقاعات دون حاجة لمحرك آليات أو ثلاثي الأبعاد.",
+      "learning_objective": "يكشف الهواء المحبوس بفقاعات صاعدة من طوبة تربة في دورق ماء.",
+      "scientific_concepts": [
+        "حقيقة F11"
+      ],
+      "prerequisites": [
+        "S10"
+      ],
+      "incoming_context": "ادّعاء S10 أن الهواء يتخلل المسام بانتظار مشاهدة مباشرة.",
+      "outgoing_context": "فقاعات صاعدة في زمن حقيقي = هواء محبوس في التربة.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "type": "comparison",
+      "engine": "remotion",
+      "start": 262.0,
+      "duration": 22.0,
+      "chapter": "C3",
+      "title": "أنواع التربة الأربعة",
+      "visualDescription": "أربعة أكواب مخبرية على صف واحد، كل كوب تربة مختلفة اللون والقوام: دبّالية داكنة غنية بالدبال، كلسية فاتحة، رملية خشنة الحبيبات، طينية ناعمة متماسكة. تحت كل كوب LeaderLabel بالاسم، وبطاقة قانون صغيرة أعلى الصف: الاختلاف بسبب النسب والأحجام والتراص.",
+      "animationNotes": "ظهور الأكواب الأربعة بتتابع stagger 6 إطارات من اليمين إلى اليسار؛ القانون يظهر أخيرًا أسفل الصف؛ magenta فقط على الكوب المذكور صوتيًا في كل لحظة.",
+      "onScreenText": {
+        "ar": "دبّالية… كلسية… رملية… طينية",
+        "terms": [
+          "Le sol argileux"
+        ]
+      },
+      "voiceover": {
+        "ar": "تختلف خصائص التربة باختلاف نسب مكوناتها وأحجام حبيباتها وكيفية تراصها. لذلك نميز أنواعا متعددة: التربة الدبّالية، والتربة الكلسية، والتربة الرملية، والتربة الطينية. تذكّر أن النوع يتحدد غالبا بالمكوّن الغالب وبطريقة تراص الحبيبات داخل المزيج الكلي. فالنوع صورة عن نسب المكونات أكثر منه اسمًا شكليًا.",
+        "words": 44
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        },
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S11: المكونات الأربعة وكاشفاتها الستة اكتملت؛ المطلوب الآن تصنيف المزيج.",
+        "out_justification": "خروج نحو S13 (التربة الطينية: مثال مفصل): يهيّئ أربعة أنواع: دبّالية وكلسية ورملية وطينية بنسب مكونات مختلفة.",
+        "prepares_next_scene": "أربعة أنواع: دبّالية وكلسية ورملية وطينية بنسب مكونات مختلفة.",
+        "visual_continuity_in": "ألوان الخلطات الأربع تستعيد ألوان المكونات (دبال داكن، رمل خشن...).",
+        "visual_continuity_out": "تصنيف الأنواع يفتح دراسة حالة الطينية مفصّلًا في S13."
+      },
+      "factsUsed": [
+        "F12"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "مقارنة بنيوية بين أربعة خامات — ComparisonSplit/LeaderLabel في Remotion هو الاختيار الأمثل.",
+      "learning_objective": "يصنّف أنواع التربة الأربعة ويردّ اختلافها للنسب والأحجام والتراص.",
+      "scientific_concepts": [
+        "حقيقة F12"
+      ],
+      "prerequisites": [
+        "S05",
+        "S07",
+        "S09",
+        "S11"
+      ],
+      "incoming_context": "المكونات الأربعة وكاشفاتها الستة اكتملت؛ المطلوب الآن تصنيف المزيج.",
+      "outgoing_context": "أربعة أنواع: دبّالية وكلسية ورملية وطينية بنسب مكونات مختلفة.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 284.0,
+      "duration": 28.5,
+      "chapter": "C3",
+      "title": "التربة الطينية: مثال مفصل",
+      "visualDescription": "تكبير على حبيبات طينية صغيرة متراصة بشدة بلا فراغات تقريبًا، بجانبها قمع به تربة طينية يُسكب عليه ماء فيبطأ مروره. شريطا قياس صغيران أسفل الصورة: «نفاذية ضعيفة» و«استباقية عالية»، وLeaderLabel باسم التربة الطينية مع magenta على التراص لحظة ذكره.",
+      "animationNotes": "تكبير تدريجي ≤ 110٪ على التراص؛ نفاذ الماء في القمع بطيء ومتقطع بخطى واضحة؛ ظهور شريطي القياس واحدًا تلو الآخر مع التعليق؛ لا جسيمات ولا توهج.",
+      "onScreenText": {
+        "ar": "حبيبات صغيرة متراصة… تربة صعبة الاستغلال",
+        "terms": [
+          "Le sol argileux",
+          "La perméabilité",
+          "La capacité de rétention en eau"
+        ]
+      },
+      "voiceover": {
+        "ar": "خذ التربة الطينية (Le sol argileux) مثالا. تتكون من حبيبات صغيرة متراصة بشدة، فتصبح مسامها ضيقة جدا. يعطيها ذلك نفاذية (La perméabilité) ضعيفة، لأن الماء يمر ببطء عبر مسامها. وفي المقابل تكون استباقيتها (La capacité de rétention en eau) عالية، لأن الماء يبقى محتبسا فيها. لذلك تعد تربة صعبة الاستغلال. ولذلك يصعب حرثها واستغلالها في الزراعة رغم غنى مكوناتها.",
+        "words": 59
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "LeaderLabel"
+        },
+        {
+          "type": "component",
+          "ref": "MeasurementCallout"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S12: أحد الأنواع الأربعة في S12 (الطينية) يُختار مثالًا مفصّلًا.",
+        "out_justification": "خروج نحو S14 (قياس النفاذية): يهيّئ السبب (تراص) والنتيجتان (نفاذية ضعيفة/استباقية عالية) والصعوبة العملية.",
+        "prepares_next_scene": "السبب (تراص) والنتيجتان (نفاذية ضعيفة/استباقية عالية) والصعوبة العملية.",
+        "visual_continuity_in": "حبيبات الطين الصفيحية من S04 تعود مُتراصة في S13.",
+        "visual_continuity_out": "المسردان الكميان في S13 يُقاسان بصيغتين في S14 وS15."
+      },
+      "factsUsed": [
+        "F13",
+        "F14",
+        "F15"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "سبب ونتيجتان في مخطط واحد — Remotion بتكبير متحكم أفضل من أي آلية Manim هنا.",
+      "learning_objective": "يحلّل التربة الطينية: تراص الحبيبات يعطي نفاذية ضعيفة واستباقية عالية.",
+      "scientific_concepts": [
+        "حقيقة F13",
+        "حقيقة F14",
+        "حقيقة F15"
+      ],
+      "prerequisites": [
+        "S12"
+      ],
+      "incoming_context": "أحد الأنواع الأربعة في S12 (الطينية) يُختار مثالًا مفصّلًا.",
+      "outgoing_context": "السبب (تراص) والنتيجتان (نفاذية ضعيفة/استباقية عالية) والصعوبة العملية.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "type": "formula",
+      "engine": "remotion",
+      "start": 312.5,
+      "duration": 25.0,
+      "chapter": "C3",
+      "title": "قياس النفاذية",
+      "visualDescription": "قمع مخبري مثبت فوق دورق مدرج: تربة داخل القمع وماء يُسكب من كأس مدرج، وساعة توقيت صغيرة تعرض زمن النفاذ. MeasurementCallout يكتب الصيغة تدريجيًا: النفاذية = حجم الماء المسكوب / زمن نفاذ الماء، مع خطاف قياس على المقياس وmagenta على ناتج القسمة عند اكتماله.",
+      "animationNotes": "سكب الماء ثم تشغيل المؤقت ثم كتابة الصيغة بعد رؤية النفاذ فعليًا — قانون Science Lab: المعادلة بعد المشاهدة؛ كتابة القيم في 24 إطارًا؛ خطوط Maß ثابتة.",
+      "onScreenText": {
+        "ar": "النفاذية = الماء المسكوب ÷ زمن النفاذ",
+        "terms": [
+          "La perméabilité"
+        ]
+      },
+      "voiceover": {
+        "ar": "النفاذية هي مدى سماح التربة بمرور الماء عبر مسامها. نقيسها عمليا بسكب حجم معلوم من الماء وقياس زمن نفاذه. فتحسب: النفاذية تساوي حجم الماء المسكوب مقسوما على زمن نفاذ الماء. كلما كان الزمن قصيرا كان مرور الماء أسرع وكانت النفاذية أعلى. فوحدة النفاذية إذن تجمع بين الحجم والزمن في رقم واحد.",
+        "words": 51
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "MeasurementCallout"
+        },
+        {
+          "type": "component",
+          "ref": "FormulaCard"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S13: وصف النفاذية الضعيفة في S13 بانتظار تعريف إجرائي قابل للحساب.",
+        "out_justification": "خروج نحو S15 (قياس الاستباقية): يهيّئ صيغة النفاذية = مسكوب ÷ زمن النفاذ (دون أرقام مخترعة).",
+        "prepares_next_scene": "صيغة النفاذية = مسكوب ÷ زمن النفاذ (دون أرقام مخترعة).",
+        "visual_continuity_in": "قمع التربة الطينية في S13 يعود مختبرَ قياس في S14.",
+        "visual_continuity_out": "زمن النفاذ المقاس يهيّئ سؤال احتباس الماء المتبقي في S15."
+      },
+      "factsUsed": [
+        "F14"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "صيغة تكشف تدريجيًا بعد العرض العملي — FormulaCard/MeasurementCallout في Remotion مخصصتان لهذا.",
+      "learning_objective": "يحسب النفاذية: حجم الماء المسكوب مقسومًا على زمن نفاذ الماء.",
+      "scientific_concepts": [
+        "حقيقة F14"
+      ],
+      "prerequisites": [
+        "S13"
+      ],
+      "incoming_context": "وصف النفاذية الضعيفة في S13 بانتظار تعريف إجرائي قابل للحساب.",
+      "outgoing_context": "صيغة النفاذية = مسكوب ÷ زمن النفاذ (دون أرقام مخترعة).",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "type": "formula",
+      "engine": "remotion",
+      "start": 337.5,
+      "duration": 24.0,
+      "chapter": "C3",
+      "title": "قياس الاستباقية",
+      "visualDescription": "قمع بالتربة فوق دورق ماء نافذ، وبجانبه كأس ماء مسكوب مدرج ودورق الماء النافذ مدرج أيضًا. MeasurementCallout يعرض معادلتين صغيرتين متتاليتين: مسكوب ثم نافذ، ثم الصيغة النهائية: الاستباقية = حجم الماء المسكوب − حجم الماء النافذ، مع magenta على الفرق الناتج (الماء المحتبس).",
+      "animationNotes": "تسلسل أرقام من اليمين إلى اليسار: مسكوب، نافذ، ثم الفرق؛ كل قيمة تُكتب في 24 إطارًا ease-out-expo؛ بقية العناصر ثابتة لقراءة هادئة؛ لا حركة مبالغ فيها.",
+      "onScreenText": {
+        "ar": "الاستباقية = المسكوب − النافذ",
+        "terms": [
+          "La capacité de rétention en eau"
+        ]
+      },
+      "voiceover": {
+        "ar": "أما الاستباقية فهي مدى قدرة التربة على احتباس الماء. نقيس حجم الماء المسكوب أولا، ثم حجم الماء النافذ المار عبرها. فتحسب: الاستباقية تساوي حجم الماء المسكوب ناقص حجم الماء النافذ. الفرق بين الحجمين هو الماء المحتبس داخل التربة فعليا. وهذا الفرق المحسوب هو نفسه الماء الذي تحتفظ به التربة.",
+        "words": 49
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "MeasurementCallout"
+        },
+        {
+          "type": "component",
+          "ref": "FormulaCard"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S14: صيغة النفاذية مكتملة؛ بقي قياس الماء المحتبس كمًّا.",
+        "out_justification": "خروج نحو S16 (اختبار سريع): يهيّئ صيغة الاستباقية = مسكوب − نافذ، والفرق هو الماء المحتبس.",
+        "prepares_next_scene": "صيغة الاستباقية = مسكوب − نافذ، والفرق هو الماء المحتبس.",
+        "visual_continuity_in": "أسطوانتا القياس المدرجتان تواصلان لغة المختبر من S14.",
+        "visual_continuity_out": "الصيغتان الكميتان تُحفظان في شريط سفلي من خريطة الملخص S17."
+      },
+      "factsUsed": [
+        "F15"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "صيغة فرق تُبنى رقميًا خطوة بخطوة — FormulaCard/MeasurementCallout في Remotion كافيان تمامًا.",
+      "learning_objective": "يحسب الاستباقية: حجم المسكوب ناقص حجم النافذ = الماء المحتبس.",
+      "scientific_concepts": [
+        "حقيقة F15"
+      ],
+      "prerequisites": [
+        "S14"
+      ],
+      "incoming_context": "صيغة النفاذية مكتملة؛ بقي قياس الماء المحتبس كمًّا.",
+      "outgoing_context": "صيغة الاستباقية = مسكوب − نافذ، والفرق هو الماء المحتبس.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "type": "quiz",
+      "engine": "remotion",
+      "start": 361.5,
+      "duration": 22.5,
+      "chapter": null,
+      "title": "اختبار سريع",
+      "visualDescription": "بطاقة QuizCard من LabShell: سؤال أول مع خيارين بصريين (صفيحتا زجاج مخدوشتان مقابل عجينة لدنة)، ثم سؤال ثانٍ عن صفتي النفاذية والاستباقية للتربة الطينية بجذرين نصيين قصيرين. مؤقت صامت صغير SpeedBadge أسفل البطاقة دون أي إشارة ضوئية نابضة.",
+      "animationNotes": "ظهور السؤال الأول ثم خياريه بتتابع 6 إطارات؛ إيقاف بصري مقصود بعد كل سؤال (فراغ زمني داخل المشهد)؛ الانتقال للسؤال الثاني قطع fade قصير؛ لا مؤثرات صوتية ولا وميض.",
+      "onScreenText": {
+        "ar": "اختبر نفسك: مكوّنات وكاشفات ونفاذية؟",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "اختبر فهمك. سؤال أول: وضعت تربة بين صفيحتين زجاجيتين فلاحظت خدوشا واضحة. ما المكوّن الذي كشفته؟ سؤال ثان: تربة حبيباتها صغيرة ومتراصة. ما صفة نفاذيتها واستباقيتها؟ أوقف الفيديو لحظة وفكر، ثم قارن إجابتك بالملخص الموالي. سؤال ثالث: ما الكاشف الذي يدل على وجود الدبال في التربة؟",
+        "words": 46
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "QuizCard"
+        },
+        {
+          "type": "component",
+          "ref": "SpeedBadge"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S15: كل المعارف مكتملة (مكونات، كاشفات، أنواع، صيغتان) بانتظار تثبيت.",
+        "out_justification": "خروج نحو S17 (خريطة الملخص): يهيّئ أسئلة استرجاع بلا أجوبة ظاهرة؛ تثبيت نشط قبل الملخص.",
+        "prepares_next_scene": "أسئلة استرجاع بلا أجوبة ظاهرة؛ تثبيت نشط قبل الملخص.",
+        "visual_continuity_in": "بطاقة الاختبار تستعمل بنية البطاقات البيضاء نفسها.",
+        "visual_continuity_out": "إيقاف «أوقف الفيديو وفكّر» يهيّئ التلميذ لتلقي الملخص التصحيحي."
+      },
+      "factsUsed": [
+        "F03",
+        "F13"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "QuizCard مخصص لهذا الغرض في Remotion — قرار استرجاع نشط قبل الملخص يثبت التعلم.",
+      "learning_objective": "يسترجع الكاشفات وصفات الطينية قبل التلخيص (استرجاع نشط).",
+      "scientific_concepts": [
+        "حقيقة F03",
+        "حقيقة F13"
+      ],
+      "prerequisites": [
+        "S15"
+      ],
+      "incoming_context": "كل المعارف مكتملة (مكونات، كاشفات، أنواع، صيغتان) بانتظار تثبيت.",
+      "outgoing_context": "أسئلة استرجاع بلا أجوبة ظاهرة؛ تثبيت نشط قبل الملخص.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 384.0,
+      "duration": 26.5,
+      "chapter": null,
+      "title": "خريطة الملخص",
+      "visualDescription": "خريطة ملخص من LabShell: في المنتصف عقدة «التربة» وأربعة فروع ملونة للمكونات، وكل فرع يحمل كاشفه في سطر صغير أسفله. أسفل الخريطة سطرا الصيغتين بحروف واضحة: النفاذية والاستباقية. magenta يمر على الفرع الجاري تلخيصه صوتيًا فقط ثم يختفي.",
+      "animationNotes": "نمو الفروع تباعًا ease-out-expo بتتابع 6 إطارات من المركز إلى الأطراف؛ خطوط الربط تُرسم في 9 إطارات؛ إطار ختامي ثابت للقراءة قبل الانتقال للخاتمة.",
+      "onScreenText": {
+        "ar": "التربة: 4 مكونات… 6 كاشفات… صيغتان",
+        "terms": [
+          "L'humus"
+        ]
+      },
+      "voiceover": {
+        "ar": "لنلخص معا. تتكون التربة من مواد معدنية صلبة من تفتيت الصخرة الأم، ومواد عضوية تكوّن الدبال، وماء وأملاح ذائبة، وهواء نافذ عبر المسام. لكل مكوّن كاشف: الخدوش للرمل، والعجينة للطين، والدخان الأسود للدبال، والبخار للماء، والفوران للأملاح، والفقاعات للهواء. وتختلف الأنواع بالنسب والتراص. وتذكّر دائمًا أن الأنواع الأربعة أسماء لنسب مختلفة من المكونات نفسها.",
+        "words": 54
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "SummaryMap"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S16: أسئلة الاسترجاع في S16 عُلّقت بانتظار تصحيح ضمني في الملخص.",
+        "out_justification": "خروج نحو S18 (الخاتمة والدعوة للاشتراك): يهيّئ خريطة المزيج الكاملة قابلة للحفظ والمراجعة.",
+        "prepares_next_scene": "خريطة المزيج الكاملة قابلة للحفظ والمراجعة.",
+        "visual_continuity_in": "لون الدبال الداكن وبنية المناطق الأربع تعودان من S03.",
+        "visual_continuity_out": "الملخص يغلق الخريطة ويمرّر الدعوة الأخيرة إلى S18."
+      },
+      "factsUsed": [
+        "F01",
+        "F16",
+        "F12"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "خريطة مفاهيم مرئية تجمع الدرس كاملًا — SummaryMap في Remotion مصممة لهذا الدور.",
+      "learning_objective": "يلخّص المكونات وكاشفاتها وصيغتي الماء في خريطة واحدة.",
+      "scientific_concepts": [
+        "حقيقة F01",
+        "حقيقة F16",
+        "حقيقة F12"
+      ],
+      "prerequisites": [
+        "S16"
+      ],
+      "incoming_context": "أسئلة الاسترجاع في S16 عُلّقت بانتظار تصحيح ضمني في الملخص.",
+      "outgoing_context": "خريطة المزيج الكاملة قابلة للحفظ والمراجعة.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 410.5,
+      "duration": 9.5,
+      "chapter": null,
+      "title": "الخاتمة والدعوة للاشتراك",
+      "visualDescription": "LabShell هادئ: شعار EDUAI Learning في المنتصف، وتحته زر اشتراك برتقالي بعقدة CTA واحدة واضحة وبطاقة صغيرة «الدرس القادم: خصائص التربة واستغلالها». أسفل الشاشة شريط سفلي صغير: علوم الحياة والأرض — السنة السابعة أساسي.",
+      "animationNotes": "ظهور الشعار بهدوء ease-out-expo؛ بطاقة الدرس القادم تدخل متأخرة بتتابع 6 إطارات؛ إيقاف نظيف بلا نبض ولا توهج؛ تلاشي ختامي قصير.",
+      "onScreenText": {
+        "ar": "اشترك… الدرس القادم قريباً",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "بهذا فككنا مزيج التربة عنصرا عنصرا. راجع الكاشفات الستة، واشترك في EDUAI Learning. نلتقي في الدرس الموالي.",
+        "words": 17
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LabShell"
+        },
+        {
+          "type": "component",
+          "ref": "EndCard"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "دخول منظم من S17: خريطة الملخص المكتملة بانتظار إغلاق رسمي قصير.",
+        "out_justification": "خاتمة الفيلم.",
+        "prepares_next_scene": "رسالة ختامية: راجع البطاقة المرافقة، واشترك في EDUAI Learning.",
+        "visual_continuity_in": "شعار EDUAI Learning الأسود يختم هوية Science Lab الفاتحة.",
+        "visual_continuity_out": "نهاية الفيلم؛ تُحفظ الكاشفات الست والصيغتان للمراجعة اللاحقة."
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "خاتمة CTA قياسية للعلامة — EndCard في Remotion كافٍ ونظيف.",
+      "learning_objective": "يختم الدرس بدعوة اشتراك ومراجعة الكاشفات والصيغتين.",
+      "scientific_concepts": [
+        "مقدمة الدرس"
+      ],
+      "prerequisites": [
+        "S17"
+      ],
+      "incoming_context": "خريطة الملخص المكتملة بانتظار إغلاق رسمي قصير.",
+      "outgoing_context": "رسالة ختامية: راجع البطاقة المرافقة، واشترك في EDUAI Learning.",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "كل رقم أو صيغة من lesson.json facts (F14/F15) دون اختراع قيم عددية في المشاهد.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "pedagogical",
+          "description": "المصطلح الفرنسي بين قوسين عند أول ورود فقط في الفيديو كله؛ ≤12 كلمة لكل عنصر نصي.",
+          "enforced_by": "Scientific Pedagogical QC"
+        },
+        {
+          "type": "visual",
+          "description": "Science Lab: magenta #E0337B للمتغير حاليًا فقط؛ لا تدرجات ولا توهج ولا ظلال (anti-slop v3.8).",
+          "enforced_by": "Visual Continuity Director"
+        },
+        {
+          "type": "temporal",
+          "description": "مدة المشهد = round_0.5(كلمات/130×60+1.5) وبدايات متسلسلة بلا فجوات.",
+          "enforced_by": "Continuity Engine"
+        },
+        {
+          "type": "narrative",
+          "description": "كل انتقال fade يُبرَّر سرديًا (in_justification/out_justification) مع عنصر بصري محفوظ.",
+          "enforced_by": "Continuity Engine"
+        }
+      ]
+    }
+  ]
+}

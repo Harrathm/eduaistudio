@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S16",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "Quiz : la règle des transfusions",
+  "durationSeconds": 22.0,
+  "durationFrames": 660,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/S16_quiz.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S16-quiz ../../output/immunite-fr/render/scenes/S16.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S16-quiz ../../output/immunite-fr/render/scenes/S16.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S16.mp4",
+  "assetsUsed": [
+    "test-tubes",
+    "check-circle"
+  ],
+  "componentsUsed": [
+    "QuizCard",
+    "CalloutBadge"
+  ],
+  "status": "previewed",
+  "notes": "Question type bac sur la règle de transfusion, avec explication complète après révélation pour ancrer le mécanisme.",
+  "engineSpecific": {
+    "compositionId": "S16-quiz"
+  }
+}

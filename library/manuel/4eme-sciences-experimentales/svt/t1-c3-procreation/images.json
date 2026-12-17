@@ -1,0 +1,798 @@
+{
+  "chapter": "t1-c3-procreation",
+  "count": 44,
+  "images": [
+    {
+      "id": "p057-1186-micrographie",
+      "file": "images/p057-1186-micrographie.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Autoradiographie d'ovaire, marquage radioactif localisé",
+        "ar": "راديوغرافيا للمبيض، علامة إشعاعية موضعية"
+      },
+      "size": [
+        377,
+        268
+      ]
+    },
+    {
+      "id": "p057-0249-micrographie",
+      "file": "images/p057-0249-micrographie.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Spermatozoïdes humains observés au microscope",
+        "ar": "نطاف بشرية تُرى بالمجهر"
+      },
+      "size": [
+        238,
+        180
+      ]
+    },
+    {
+      "id": "p057-0251-micrographie",
+      "file": "images/p057-0251-micrographie.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Embryon humain au stade jeune",
+        "ar": "جنين بشري في طور مبكر"
+      },
+      "size": [
+        209,
+        180
+      ]
+    },
+    {
+      "id": "p057-0267-micrographie",
+      "file": "images/p057-0267-micrographie.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Immunofluorescence montrant des cellules infectées par le VIH",
+        "ar": "فلورة مناعية تظهر خلايا مصابة بفيروس العوز المناعي البشري"
+      },
+      "size": [
+        278,
+        177
+      ]
+    },
+    {
+      "id": "p057-0246-photo",
+      "file": "images/p057-0246-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Nouveau-né après accouchement",
+        "ar": "مولود جديد بعد الولادة"
+      },
+      "size": [
+        268,
+        206
+      ]
+    },
+    {
+      "id": "p057-0247-photo",
+      "file": "images/p057-0247-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Assortiment de pilules contraceptives",
+        "ar": "مجموعة حبوب منع الحمل"
+      },
+      "size": [
+        163,
+        204
+      ]
+    },
+    {
+      "id": "p057-0248-photo",
+      "file": "images/p057-0248-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Femme fumant une cigarette",
+        "ar": "امرأة تدخن سيجارة"
+      },
+      "size": [
+        168,
+        204
+      ]
+    },
+    {
+      "id": "p057-0250-photo",
+      "file": "images/p057-0250-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Fécondation in vitro, spermatozoïde et ovocyte",
+        "ar": "إلقاح خارجي، نطيفة وبييضة"
+      },
+      "size": [
+        238,
+        180
+      ]
+    },
+    {
+      "id": "p057-0252-photo",
+      "file": "images/p057-0252-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Bébé rampant",
+        "ar": "طفل يزحف"
+      },
+      "size": [
+        201,
+        178
+      ]
+    },
+    {
+      "id": "p057-0253-photo",
+      "file": "images/p057-0253-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Portrait du biologiste Robert Edwards",
+        "ar": "صورة عالم الأحياء روبرت إدواردز"
+      },
+      "size": [
+        125,
+        233
+      ]
+    },
+    {
+      "id": "p057-0254-photo",
+      "file": "images/p057-0254-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Femme effectuant un test de grossesse",
+        "ar": "امرأة تجري اختبار حمل"
+      },
+      "size": [
+        125,
+        232
+      ]
+    },
+    {
+      "id": "p057-0255-photo",
+      "file": "images/p057-0255-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Couple avec femme enceinte",
+        "ar": "زوجان مع امرأة حامل"
+      },
+      "size": [
+        286,
+        382
+      ]
+    },
+    {
+      "id": "p057-0256-photo",
+      "file": "images/p057-0256-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Article de presse sur la naissance de Louise Brown",
+        "ar": "مقال صحفي عن ولادة لويز براون"
+      },
+      "size": [
+        239,
+        258
+      ]
+    },
+    {
+      "id": "p057-0257-photo",
+      "file": "images/p057-0257-photo.jpg",
+      "page": 57,
+      "pages": [
+        57
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Échographie 3D d'un fœtus in utero",
+        "ar": "تصوير بالموجات فوق الصوتية ثلاثي الأبعاد للجنين في الرحم"
+      },
+      "size": [
+        215,
+        147
+      ]
+    },
+    {
+      "id": "p061-0274-schema",
+      "file": "images/p061-0274-schema.jpg",
+      "page": 61,
+      "pages": [
+        61
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schémas des étapes de la fécondation humaine",
+        "ar": "مخططات لأطوار الإلقاح البشري"
+      },
+      "size": [
+        648,
+        483
+      ]
+    },
+    {
+      "id": "p061-0268-micrographie",
+      "file": "images/p061-0268-micrographie.jpg",
+      "page": 61,
+      "pages": [
+        61
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Cellule VIH marquée (flèche) par immunofluorescence",
+        "ar": "خلية فيروس العوز المناعي البشري مُلَمَّعة (سهم) بالفلورة المناعية"
+      },
+      "size": [
+        293,
+        177
+      ]
+    },
+    {
+      "id": "p061-0269-micrographie",
+      "file": "images/p061-0269-micrographie.jpg",
+      "page": 61,
+      "pages": [
+        61
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Immunofluorescence : cellules cibles marquées",
+        "ar": "فلورة مناعية: خلايا أهداف مُلَمَّعة"
+      },
+      "size": [
+        279,
+        177
+      ]
+    },
+    {
+      "id": "p061-0273-photo",
+      "file": "images/p061-0273-photo.jpg",
+      "page": 61,
+      "pages": [
+        61
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Stades de développement embryonnaire après FIV",
+        "ar": "أطوار تطور جنيني بعد الإخصاب خارج الرحم"
+      },
+      "size": [
+        374,
+        363
+      ]
+    },
+    {
+      "id": "p062-0278-schema",
+      "file": "images/p062-0278-schema.jpg",
+      "page": 62,
+      "pages": [
+        62
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schémas de la réaction acrosomique et blocage de la polyspermie",
+        "ar": "مخططات للرد الأكروسومي وحظر التعدد المنوي"
+      },
+      "size": [
+        946,
+        555
+      ]
+    },
+    {
+      "id": "p063-0283-schema",
+      "file": "images/p063-0283-schema.jpg",
+      "page": 63,
+      "pages": [
+        63
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de la fécondation et migration de l'œuf dans les trompes",
+        "ar": "مخطط للإلقاح وهجوم البويضة في قنوات فالوب"
+      },
+      "size": [
+        637,
+        513
+      ]
+    },
+    {
+      "id": "p063-0284-schema",
+      "file": "images/p063-0284-schema.jpg",
+      "page": 63,
+      "pages": [
+        63
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de la nidation du blastocyste dans l'utérus",
+        "ar": "مخطط للانغراس الكيسة الأريمية في الرحم"
+      },
+      "size": [
+        233,
+        513
+      ]
+    },
+    {
+      "id": "p064-0289-schema",
+      "file": "images/p064-0289-schema.jpg",
+      "page": 64,
+      "pages": [
+        64
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma des échanges fœto-maternels au niveau placentaire",
+        "ar": "مخطط للتبادلات الجنينية-الأمومية عند مستوى المشيمة"
+      },
+      "size": [
+        425,
+        191
+      ]
+    },
+    {
+      "id": "p064-0279-micrographie",
+      "file": "images/p064-0279-micrographie.jpg",
+      "page": 64,
+      "pages": [
+        64
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Micrographies en MEB de spermatozoïdes anormaux",
+        "ar": "صور مجهرية بالمجهر الإلكتروني الماسح للنطاف الشاذة"
+      },
+      "size": [
+        913,
+        207
+      ]
+    },
+    {
+      "id": "p064-0288-photo",
+      "file": "images/p064-0288-photo.jpg",
+      "page": 64,
+      "pages": [
+        64
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Photo du placenta avec le cordon ombilical",
+        "ar": "صورة للمشيمة مع الحبل السري"
+      },
+      "size": [
+        281,
+        207
+      ]
+    },
+    {
+      "id": "p065-0293-graphique",
+      "file": "images/p065-0293-graphique.jpg",
+      "page": 65,
+      "pages": [
+        65
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Courbe d'évolution hormonale au cours de la grossesse",
+        "ar": "منحنى التطور الهرموني خلال الحمل"
+      },
+      "size": [
+        437,
+        254
+      ]
+    },
+    {
+      "id": "p065-0294-graphique",
+      "file": "images/p065-0294-graphique.jpg",
+      "page": 65,
+      "pages": [
+        65
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Variations hormonales au cours du cycle avec pilule combinée",
+        "ar": "التغيرات الهرمونية خلال الدورة مع حبوب منع الحمل المركبة"
+      },
+      "size": [
+        566,
+        391
+      ]
+    },
+    {
+      "id": "p066-0298-micrographie",
+      "file": "images/p066-0298-micrographie.jpg",
+      "page": 66,
+      "pages": [
+        66
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Micrographie MEB de spermatozoïdes humains",
+        "ar": "صورة مجهرية بالمجهر الإلكتروني الماسح للنطاف البشرية"
+      },
+      "size": [
+        265,
+        177
+      ]
+    },
+    {
+      "id": "p066-0299-micrographie",
+      "file": "images/p066-0299-micrographie.jpg",
+      "page": 66,
+      "pages": [
+        66
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Micrographie MEB d'un spermatozoïde",
+        "ar": "صورة مجهرية بالمجهر الإلكتروني الماسح لنطافة"
+      },
+      "size": [
+        265,
+        175
+      ]
+    },
+    {
+      "id": "p066-0300-micrographie",
+      "file": "images/p066-0300-micrographie.jpg",
+      "page": 66,
+      "pages": [
+        66
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Micrographie d'un spermatozoïde avec tête anormale",
+        "ar": "صورة مجهرية لنطافة برأس شاذ"
+      },
+      "size": [
+        255,
+        177
+      ]
+    },
+    {
+      "id": "p067-0304-schema",
+      "file": "images/p067-0304-schema.jpg",
+      "page": 67,
+      "pages": [
+        67
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de l'appareil génital féminin avec indication de l'ampulle",
+        "ar": "مخطط للأعضاء التناسلية الأنثوية مع تحديد البويضة"
+      },
+      "size": [
+        465,
+        208
+      ]
+    },
+    {
+      "id": "p067-0305-schema",
+      "file": "images/p067-0305-schema.jpg",
+      "page": 67,
+      "pages": [
+        67
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma des étapes de la fécondation in vitro",
+        "ar": "مخطط لأطوار الإلقاح خارج الرحم"
+      },
+      "size": [
+        423,
+        345
+      ]
+    },
+    {
+      "id": "p067-0306-micrographie",
+      "file": "images/p067-0306-micrographie.jpg",
+      "page": 67,
+      "pages": [
+        67
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Microinjection intracytoplasmique de spermatozoïde (ICSI)",
+        "ar": "حقن النطيفة داخل الهيولى (ICSI)"
+      },
+      "size": [
+        344,
+        296
+      ]
+    },
+    {
+      "id": "p068-0314-graphique",
+      "file": "images/p068-0314-graphique.jpg",
+      "page": 68,
+      "pages": [
+        68
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Histogramme comparatif de données statistiques",
+        "ar": "مقارنة البيانات الإحصائية بمخطط العمودي"
+      },
+      "size": [
+        737,
+        431
+      ]
+    },
+    {
+      "id": "p068-0311-photo",
+      "file": "images/p068-0311-photo.jpg",
+      "page": 68,
+      "pages": [
+        68
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Affiche illustrant les dangers du tabagisme pendant la grossesse",
+        "ar": "ملصق يوضح مخاطر التدخين خلال الحمل"
+      },
+      "size": [
+        206,
+        265
+      ]
+    },
+    {
+      "id": "p068-0315-photo",
+      "file": "images/p068-0315-photo.jpg",
+      "page": 68,
+      "pages": [
+        68
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Photo illustrant l'interdiction du tabac (croix rouge)",
+        "ar": "صورة توضيحية لحظر التبغ (صليح أحمر)"
+      },
+      "size": [
+        277,
+        271
+      ]
+    },
+    {
+      "id": "p068-0312-objet",
+      "file": "images/p068-0312-objet.jpg",
+      "page": 68,
+      "pages": [
+        68
+      ],
+      "type": "objet",
+      "typeAr": "جسم/أداة",
+      "desc": {
+        "fr": "Pictogramme d'interdiction de boire pendant la grossesse",
+        "ar": "رمز منع شرب الكحول خلال الحمل"
+      },
+      "size": [
+        215,
+        239
+      ]
+    },
+    {
+      "id": "p069-0320-graphique",
+      "file": "images/p069-0320-graphique.jpg",
+      "page": 69,
+      "pages": [
+        69
+      ],
+      "type": "graphique",
+      "typeAr": "منحنى بياناني",
+      "desc": {
+        "fr": "Histogramme comparatif de données statistiques",
+        "ar": "مقارنة البيانات الإحصائية بمخطط العمودي"
+      },
+      "size": [
+        463,
+        196
+      ]
+    },
+    {
+      "id": "p069-0319-photo",
+      "file": "images/p069-0319-photo.jpg",
+      "page": 69,
+      "pages": [
+        69
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Photo d'un nourrisson atteint de fente labiale (bec-de-lièvre)",
+        "ar": "صورة لرضيع يعاني من شفة الأرنب"
+      },
+      "size": [
+        117,
+        112
+      ]
+    },
+    {
+      "id": "p069-0321-photo",
+      "file": "images/p069-0321-photo.jpg",
+      "page": 69,
+      "pages": [
+        69
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Bébé présentant des anomalies physiques",
+        "ar": "رضيع يعاني من تشوهات جسدية"
+      },
+      "size": [
+        100,
+        143
+      ]
+    },
+    {
+      "id": "p070-0325-photo",
+      "file": "images/p070-0325-photo.jpg",
+      "page": 70,
+      "pages": [
+        70
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Massage cardiaque pratiqué sur un nourrisson",
+        "ar": "تدليك قلبي على رضيع"
+      },
+      "size": [
+        285,
+        213
+      ]
+    },
+    {
+      "id": "p070-0326-photo",
+      "file": "images/p070-0326-photo.jpg",
+      "page": 70,
+      "pages": [
+        70
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Nouveau-né avec dispositif médical de réanimation",
+        "ar": "مولود جديد مع جهاز إعادة الحياة"
+      },
+      "size": [
+        416,
+        227
+      ]
+    },
+    {
+      "id": "p071-0330-photo",
+      "file": "images/p071-0330-photo.jpg",
+      "page": 71,
+      "pages": [
+        71
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Comprimés médicamenteux de différentes couleurs",
+        "ar": "أقراص دوائية بألوان مختلفة"
+      },
+      "size": [
+        404,
+        310
+      ]
+    },
+    {
+      "id": "p072-0334-photo",
+      "file": "images/p072-0334-photo.jpg",
+      "page": 72,
+      "pages": [
+        72
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Femme pratiquant le jogging en forêt",
+        "ar": "امرأة تمارس الجري في الغابة"
+      },
+      "size": [
+        293,
+        452
+      ]
+    },
+    {
+      "id": "p080-0362-schema",
+      "file": "images/p080-0362-schema.jpg",
+      "page": 80,
+      "pages": [
+        80
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de la morphogenèse embryonnaire avec flèches évolutives",
+        "ar": "مخطط التشكل الجنيني مع أسهم تطورية"
+      },
+      "size": [
+        414,
+        321
+      ]
+    }
+  ]
+}

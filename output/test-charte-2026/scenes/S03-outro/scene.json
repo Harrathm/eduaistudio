@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "test-charte-2026",
+  "engine": "remotion",
+  "title": "الهوية جاهزة",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-charte-2026/test-charte-2026-S03-outro.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx test-charte-2026-S03-outro ../../output/test-charte-2026/previews/test-charte-2026-S03-outro.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx test-charte-2026-S03-outro ../../output/test-charte-2026/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "EndCard"
+  ],
+  "status": "draft",
+  "notes": "يوثق الخاتمة والشعار والنسبة والتباعد والضغط البصري للعنصر البرتقالي.",
+  "engineSpecific": {
+    "compositionId": "test-charte-2026-S03-outro"
+  }
+}

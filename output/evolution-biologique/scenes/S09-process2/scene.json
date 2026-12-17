@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Embryologie — stade précoce",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S09_process2.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s09-process2 ../../output/evolution-biologique/scenes/S09-process2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s09-process2 ../../output/evolution-biologique/scenes/S09-process2/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "KineticTitle",
+    "NodeFlow",
+    "InsetVignette",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S09 embryologie stade précoce (6,0 s, fr, LTR) : KineticTitle titre, NodeFlow 4 embryons (poisson/amphibien/reptile/mammifère) activés staggered 6, InsetVignette détail fentes branchiales. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "4e560cae6e34128a",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s09-process2"
+  }
+}

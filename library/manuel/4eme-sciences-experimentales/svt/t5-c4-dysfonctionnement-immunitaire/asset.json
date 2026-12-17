@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "manuel-t5c4-images",
+  "title": {
+    "fr": "Images du manuel — Le dysfonctionnement du système immunitaire (T5·C4)",
+    "ar": "صور الكتاب المدرسي — اختلال جهاز المناعة"
+  },
+  "domain": "manuel",
+  "chapter": "t5-c4-dysfonctionnement-immunitaire",
+  "type": "reference-image",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — Le dysfonctionnement du système immunitaire",
+  "tags": [
+    "manuel-scolaire",
+    "reference-visuelle",
+    "dysfonctionnement-immunitaire",
+    "schema",
+    "photo",
+    "graphique"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/plates.py",
+    "function": "build_reference_plate",
+    "params": {
+      "plate_width": 10.0,
+      "emission_strength": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview --engine cycles"
+  },
+  "files": {
+    "build": "build.py",
+    "manifest": "images.json"
+  },
+  "images": {
+    "manifest": "images.json",
+    "dir": "images",
+    "count": 13,
+    "types": {
+      "schema": 7,
+      "photo": 4,
+      "graphique": 2
+    },
+    "pages": [
+      327,
+      339
+    ]
+  },
+  "reuseFor": [
+    {
+      "video": "dysfonctionnement-immunitaire",
+      "roles": [
+        "plaque document — montrer la figure du manuel à l'écran",
+        "référence de vérité pour reconstruire le schéma en 3D",
+        "comparaison avant/après : manuel ↔ animation EDUAI"
+      ]
+    },
+    {
+      "video": "revision-dysfonctionnement-immunitaire",
+      "roles": [
+        "support de révision fidèle au manuel (Bac)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010 (images extraites, pages 327–339)",
+      "url": "https://www.cnp.tn/",
+      "publisher": "Centre National Pédagogique, Tunisie"
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "reviewer": "scientific-reviewer"
+  },
+  "origin": {
+    "lesson": "dysfonctionnement-immunitaire",
+    "harvested": "2026-12-04",
+    "pipeline": "extraction iLovePDF → rattachement aux pages (empreinte perceptive + corrélation croisée sur pages rendues) → classification VLM (type + description FR) → traduction AR"
+  },
+  "notes": "13 images rattachées à ce chapitre, vérifiées page par page. Types : schema=7, photo=4, graphique=2. Les images p.5/81/161/264 (pages d'ouverture d'axe) sont rattachées au premier chapitre de l'axe."
+}

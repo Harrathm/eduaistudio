@@ -1,0 +1,274 @@
+{
+  "S01": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 3.0,
+    "engine": "remotion"
+  },
+  "S02": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F01"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S03": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S04": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F01"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S05": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F02"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S06": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S07": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F07",
+      "F08",
+      "F09"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S08": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S09": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F10"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S10": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F11",
+      "F12"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S11": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F03"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S12": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F04",
+      "F05",
+      "F06"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S13": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F13"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S14": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [
+      "F14"
+    ],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S15": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S16": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S17": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 6.0,
+    "engine": "remotion"
+  },
+  "S18": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 5.0,
+    "engine": "remotion"
+  },
+  "S19": {
+    "prerequisites": [],
+    "dependents": [],
+    "incoming_context": "",
+    "outgoing_context": "",
+    "learning_objective": "",
+    "scientific_concepts": [],
+    "source_facts": [],
+    "transition_in": "fade",
+    "transition_out": "fade",
+    "duration": 5.0,
+    "engine": "remotion"
+  }
+}

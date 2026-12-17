@@ -1,0 +1,32 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "reflexe-myotatique",
+  "engine": "remotion",
+  "title": "خريطة الملخص",
+  "durationSeconds": 36.5,
+  "durationFrames": 1095,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/reflexe-myotatique/S11_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S11_summary ../../output/reflexe-myotatique/render/scenes/S11.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S11_summary ../../output/reflexe-myotatique/render/scenes/S11.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [
+    "target",
+    "arrow-right",
+    "bone",
+    "sparkles",
+    "zap",
+    "heart-pulse"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "SummaryMap",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "خريطة ملخص بستة فروع ≤ 4 كلمات لكل فرع (récepteur، voie Ia، centre spinal، synapse، inhibition réciproque، muscle).",
+  "engineSpecific": {
+    "compositionId": "S11_summary"
+  }
+}

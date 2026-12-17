@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Tajawal, 'Noto Sans Arabic', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="f-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF8C42"/></marker>
+    <marker id="f-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFB347"/></marker>
+    <marker id="f-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFCF8D"/></marker>
+    <marker id="f-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker>
+  </defs>
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+  <text x="1860" y="104" text-anchor="end" font-size="52" font-weight="700" fill="#FFFFFF">تنظيم الضغط الدموي — المنعكس الضاغط في حلقة مغلقة</text>
+  <text x="1860" y="148" text-anchor="end" font-size="25" fill="#C4B5A5">Régulation de la pression artérielle — baroréflexe en boucle fermée</text>
+  <circle cx="1150" cy="520" r="120" fill="#1A2E4A" stroke="#FFFFFF" stroke-width="5" opacity="1.0"/>
+  <text x="1150" y="505" text-anchor="middle" font-size="26" font-weight="700" fill="#FFFFFF" opacity="1.0">المركز التنظيمي</text>
+  <text x="1150" y="540" text-anchor="middle" font-size="22" font-weight="400" fill="#FFFFFF" opacity="1.0">البصلة الدماغية</text>
+  <text x="1150" y="568" text-anchor="middle" font-size="17" font-weight="400" fill="#C4B5A5" opacity="1.0">Bulbe rachidien</text>
+  <rect x="1460" y="250" width="380" height="110" rx="16" fill="#1A2E4A" stroke="#FF6B2B" stroke-width="3" opacity="0.97"/>
+  <text x="1650" y="296" text-anchor="middle" font-size="26" font-weight="700" fill="#FFFFFF" opacity="1.0">المستقبلات الضاغطة</text>
+  <text x="1650" y="330" text-anchor="middle" font-size="20" font-weight="400" fill="#FF6B2B" opacity="1.0">الجيوب السباتية + قوس الأبهر</text>
+  <rect x="1500" y="700" width="340" height="150" rx="16" fill="#1A2E4A" stroke="#FFF0E6" stroke-width="3" opacity="0.97"/>
+  <text x="1670" y="748" text-anchor="middle" font-size="27" font-weight="700" fill="#FFFFFF" opacity="1.0">القلب</text>
+  <text x="1670" y="780" text-anchor="middle" font-size="20" font-weight="400" fill="#FFF0E6" opacity="1.0">تواتر + قوة التقلّص</text>
+  <rect x="760" y="700" width="360" height="150" rx="16" fill="#1A2E4A" stroke="#FF8C42" stroke-width="3" opacity="0.97"/>
+  <text x="940" y="748" text-anchor="middle" font-size="27" font-weight="700" fill="#FFFFFF" opacity="1.0">الأوعية الدموية</text>
+  <text x="940" y="780" text-anchor="middle" font-size="20" font-weight="400" fill="#FF8C42" opacity="1.0">تضيّق / توسّع (تقبّض وعائي)</text>
+  <rect x="240" y="440" width="360" height="160" rx="16" fill="#1A2E4A" stroke="#FFB347" stroke-width="3" opacity="0.97"/>
+  <text x="420" y="496" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF" opacity="1.0">الضغط الدموي</text>
+  <text x="420" y="532" text-anchor="middle" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">Pression artérielle</text>
+  <text x="420" y="570" text-anchor="middle" font-size="22" font-weight="600" fill="#FFB347" opacity="1.0">‏≈ 120/80 mmHg</text>
+  <line x1="1520" y1="360" x2="1240" y2="470" stroke="#FF6B2B" stroke-width="5" marker-end="url(#f-cyan)" opacity="0.85"/>
+  <text x="1340" y="344" text-anchor="middle" font-size="19" font-weight="400" fill="#FF6B2B" opacity="1.0">عصب حسي (رسالة عصبية)</text>
+  <line x1="1250" y1="600" x2="1560" y2="700" stroke="#FF6B2B" stroke-width="5" marker-end="url(#f-red)" opacity="0.85"/>
+  <text x="1420" y="585" text-anchor="middle" font-size="19" font-weight="400" fill="#FFF0E6" opacity="1.0">عصب محرك</text>
+  <line x1="1050" y1="600" x2="950" y2="700" stroke="#FF8C42" stroke-width="5" marker-end="url(#f-green)" opacity="0.85"/>
+  <text x="900" y="660" text-anchor="middle" font-size="19" font-weight="400" fill="#FF8C42" opacity="1.0">تعصيب ودّي</text>
+  <line x1="1500" y1="745" x2="612" y2="560" stroke="#FFB347" stroke-width="5" marker-end="url(#f-amber)" opacity="0.85"/>
+  <line x1="940" y1="700" x2="420" y2="612" stroke="#FFB347" stroke-width="5" marker-end="url(#f-amber)" opacity="0.85"/>
+  <text x="950" y="588" text-anchor="middle" font-size="20" font-weight="400" fill="#FFB347" opacity="1.0">النتيجة: قيمة الضغط</text>
+  <line x1="600" y1="520" x2="700" y2="520" stroke="#FFFFFF" stroke-width="5" opacity="0.85"/>
+  <line x1="700" y1="520" x2="700" y2="215" stroke="#FFFFFF" stroke-width="5" opacity="0.85"/>
+  <line x1="700" y1="215" x2="1600" y2="215" stroke="#FFFFFF" stroke-width="5" opacity="0.85"/>
+  <line x1="1600" y1="215" x2="1600" y2="242" stroke="#FFFFFF" stroke-width="5" marker-end="url(#f-white)" opacity="0.85"/>
+  <text x="1150" y="198" text-anchor="middle" font-size="22" font-weight="600" fill="#FFFFFF" opacity="1.0">رجوع سالب (rétroaction négative): أي انحراف عن القيمة المرجعية يُصحَّح</text>
+  <rect x="240" y="700" width="430" height="150" rx="14" fill="#1A2E4A" stroke="#FF6B2B" stroke-width="2" opacity="0.95"/>
+  <text x="455" y="742" text-anchor="middle" font-size="24" font-weight="700" fill="#FF6B2B" opacity="1.0">ارتفاع الضغط ↑</text>
+  <text x="455" y="774" text-anchor="middle" font-size="20" font-weight="400" fill="#FFFFFF" opacity="1.0">توسيع الأوعية + إبطاء القلب</text>
+  <text x="455" y="802" text-anchor="middle" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">→ ينخفض الضغط إلى القيمة المرجعية</text>
+  <rect x="240" y="240" width="430" height="150" rx="14" fill="#1A2E4A" stroke="#FF8C42" stroke-width="2" opacity="0.95"/>
+  <text x="455" y="282" text-anchor="middle" font-size="24" font-weight="700" fill="#FF8C42" opacity="1.0">انخفاض الضغط ↓</text>
+  <text x="455" y="314" text-anchor="middle" font-size="20" font-weight="400" fill="#FFFFFF" opacity="1.0">تضييق الأوعية + تسريع القلب</text>
+  <text x="455" y="342" text-anchor="middle" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">→ يرتفع الضغط إلى القيمة المرجعية</text>
+  <text x="1860" y="1032" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">منطق التنظيم: قيمة مرجعية + مستقبلات + مركز + رجوع سالب — الكتاب ص 227-248</text>
+  <line x1="60" y1="1002" x2="1860" y2="1002" stroke="#C4B5A5" stroke-width="1" opacity="0.25"/>
+</svg>

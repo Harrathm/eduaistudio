@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/mastering.schema.json",
+  "lessonSlug": "la-meiose-capsule-fr",
+  "profile": "standard",
+  "profileDescription": "النسخة القياسية للنشر: تعليق صوتي + موسيقى خفيفة بـ ducking + مؤثرات عند الانتقالات",
+  "audioMaster": "master\\audio-master.wav",
+  "loudnessTargetLufs": -16,
+  "outputs": [
+    {
+      "file": "master\\la-meiose-capsule-fr_youtube-1080p.mp4",
+      "resolution": "1920x1080",
+      "crf": 18
+    },
+    {
+      "file": "master\\la-meiose-capsule-fr_preview-720p.mp4",
+      "resolution": "1280x720",
+      "crf": 28
+    }
+  ],
+  "subtitles": {
+    "mode": "soft-srt",
+    "burn": false
+  },
+  "durationSeconds": 61.5,
+  "status": "mastered"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S16",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Mécanisme — fin de séquence",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S16_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s16-diagram ../../output/test-design-v39/render/scenes/S16.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s16-diagram ../../output/test-design-v39/render/scenes/S16.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S16.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "FlowArrow"
+  ],
+  "status": "draft",
+  "notes": "Teste la conclusion du mécanisme et la stabilité de l'image finale.",
+  "inputHash": "ccd82714517120ad",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s16-diagram"
+  }
+}

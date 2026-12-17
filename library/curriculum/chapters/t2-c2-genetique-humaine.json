@@ -1,0 +1,324 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t2-c2-genetique-humaine",
+  "lessonId": "SVT4SE-GENETIQUE-HUMAINE",
+  "slug": "genetique-humaine",
+  "theme": {
+    "id": "t2",
+    "title": {
+      "fr": "La génétique",
+      "ar": "علم الوراثة"
+    }
+  },
+  "chapter": {
+    "number": 2,
+    "pages": {
+      "start": 113,
+      "end": 140
+    }
+  },
+  "title": {
+    "fr": "La génétique humaine",
+    "ar": "الوراثة البشرية"
+  },
+  "durationTargetSec": 450,
+  "objectives": [
+    "Reconnaître les particularités de la génétique humaine",
+    "Expliquer le mode de transmission des caractères et des maladies héréditaires chez l'homme",
+    "Être conscient des dangers de la consanguinité et de l'importance du diagnostic prénatal"
+  ],
+  "questions": [
+    "لماذا يصعب دراسة الوراثة عند الإنسان؟",
+    "كيف نقرأ شجرة عائلية ونستخرج نمط توارث صفة؟",
+    "ما خطر زواج الأقارب؟ وما دور التشخيص قبل الولادة؟"
+  ],
+  "prerequisites": [
+    "منهجية التحليل الوراثي والمقعد التزاوجي (الفصل الأول)",
+    "الطرز الوراثية: متماثلة ومختلف اللواقح"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الشجرة العائلية",
+      "fr": "Arbre généalogique (pedigree)",
+      "definition": "تمثيل أجيال عائلة: مربعات للذكور ودوائر للإناث؛ مصمت للمصاب ومنقّط للحامل السليم"
+    },
+    {
+      "ar": "النمط النووي",
+      "fr": "Caryotype",
+      "definition": "الترتيب المعياري لصبغيات خلية في طور استوائي: 46 صبغياً (22 زوجاً جسمياً + زوج جنسي)"
+    },
+    {
+      "ar": "الثلاثي 21",
+      "fr": "Trisomie 21",
+      "definition": "وجود ثلاثة صبغيات في الزوج 21 (47 صبغياً) بسبب انعدام انفصال: إعاقة ذهنية وملامح مميزة"
+    },
+    {
+      "ar": "زواج الأقارب",
+      "fr": "Consanguinité",
+      "definition": "زواج أفراد يجمعهم سلف مشترك: يرفع احتمال اجتماع حليلين متنحيين مريضين عند الذرية"
+    },
+    {
+      "ar": "التشخيص قبل الولادة",
+      "fr": "Diagnostic prénatal",
+      "definition": "البحث عن الشذوذات الصبغية والمورثية عند الجنين: بزل السلى (amniocentèse) وتحليل النمط النووي"
+    },
+    {
+      "ar": "المورثة المرتبطة بـ X",
+      "fr": "Hérédité liée à l'X",
+      "definition": "صفات تحملها جينات الصبغي X: تظهر عند الذكور (XY) بنسبة أعلى إن كانت متنحية — كعمى الألوان"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "خصوصية الوراثة البشرية",
+      "type": "reasoning",
+      "visualMetaphor": "لوح مقارنة: جيل طويل، أفراد قليلو النسل، لا تهجينات تجريبية — اعتماد الشجرة العائلية",
+      "engineSuggestion": "remotion",
+      "domain": "genetics",
+      "assets": [
+        "svt-genetique-arbre-genealogique"
+      ]
+    },
+    {
+      "name": "قراءة الشجرة العائلية",
+      "type": "reasoning",
+      "visualMetaphor": "ثلاثة أجيال برموز دولية: مربع/دائرة، مصمت/منقّط، خط زواج وخط نسب — استنتاج النمط",
+      "engineSuggestion": "remotion",
+      "domain": "genetics",
+      "assets": [
+        "svt-genetique-arbre-genealogique"
+      ]
+    },
+    {
+      "name": "النمط النووي والشذوذات",
+      "type": "structure",
+      "visualMetaphor": "23 زوجاً مرتبة تنازلياً بصفّين والزوج الجنسي XY/XX؛ الثلاثي 21 زوج ثلاثي",
+      "engineSuggestion": "blender",
+      "domain": "genetics",
+      "assets": [
+        "svt-genetique-caryotype"
+      ]
+    },
+    {
+      "name": "زواج الأقارب والتشخيص",
+      "type": "reasoning",
+      "visualMetaphor": "حساب احتمالات اجتماع حليلين متنحيين؛ بزل السلى وقراءة نمط نووي جنيني",
+      "engineSuggestion": "hybrid",
+      "domain": "genetics",
+      "assets": [
+        "svt-genetique-arbre-genealogique",
+        "svt-genetique-caryotype"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "46",
+      "unit": "صبغياً",
+      "statementAr": "النمط النووي البشري الطبيعي 46 صبغياً: 44 جسمياً + جنسيان (XX أو XY)",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "47",
+      "unit": "صبغياً",
+      "statementAr": "الثلاثي 21 (متلازمة داون) = 47 صبغياً بثلاثة في الزوج 21",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "عمى الألوان صفة متنحية مرتبطة بالصبغي X: يظهر عند الذكور أكثر لأنهم أحادي اللواقح فيها",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "قرية برج صالحي (نابل): حالة وبائية لِصَمَم خلقي متنحٍّ ساهم فيها زواج الأقارب (دراسة الكتاب)",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "خصوصيات الوراثة البشرية",
+      "summary": "لا تهجينات موجَّهة، جيل طويل، أولاد قليلون: الشجرة العائلية هي الأداة",
+      "relatedConcepts": [
+        "خصوصية الوراثة البشرية"
+      ]
+    },
+    {
+      "heading": "أنماط التوارث",
+      "summary": "جسمي سائد/متنحٍ، مرتبط بـ X سائد/متنحٍ: قراءة الشجرة واستخراج الطرز الوراثية",
+      "relatedConcepts": [
+        "قراءة الشجرة العائلية"
+      ]
+    },
+    {
+      "heading": "الشذوذات الصبغية",
+      "summary": "النمط النووي الطبيعي والثلاثي 21: انعدام انفصال في المرحلة الأولى أو الثانية",
+      "relatedConcepts": [
+        "النمط النووي والشذوذات"
+      ]
+    },
+    {
+      "heading": "زواج الأقارب والتشخيص قبل الولادة",
+      "summary": "ارتفاع خطر الأمراض المتنحية عند السلف المشترك؛ بزل السلى وتحليل النمط النووي والاستشارة الوراثية",
+      "relatedConcepts": [
+        "زواج الأقارب والتشخيص"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: علم الوراثة بلا مختبر تهجين",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "برقية سؤال: كيف ندرس وراثة كائن لا نستطيع تهجينه؟ صورة شجرة عائلية قديمة",
+      "animationNotes": "TransitionStack؛ ظهور تدريجي للشجرة",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "قواعد قراءة الشجرة",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 55,
+      "visualDescription": "مفتاح الرموز: مربع/دائرة، مصمت/منقّط، خطا الزواج والنسب — ثم شجرة ثلاثية الأجيال تُقرأ حيّة",
+      "animationNotes": "إضاءة كل رمز عند تعريفه؛ تتبع الحليلات بألوان",
+      "assets": [
+        "svt-genetique-arbre-genealogique"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "أنماط التوارث الأربعة",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 70,
+      "visualDescription": "أربع شجرات مصغرة: جسمي سائد (يظهر في كل جيل)، جسمي متنحٍ (يقفز جيلاً)، مرتبط بـ X سائد/متنحٍ",
+      "animationNotes": "مقارنة أربعة ألواح؛ بطاقة استدلال لكل نمط",
+      "assets": [
+        "svt-genetique-arbre-genealogique"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "النمط النووي",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 55,
+      "visualDescription": "23 زوجاً بصفّين تتدرج أحجامها، سنتروميرات متوهجة، الزوج الجنسي XY — ثم نسخة الثلاثي 21",
+      "animationNotes": "عدّ الأزواج عدّاً؛ تكبير الزوج 21 وإظهار الثلاثي",
+      "assets": [
+        "svt-genetique-caryotype"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "عمى الألوان: وراثة مرتبطة بـ X",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 50,
+      "visualDescription": "أم حاملة × أب سليم: بنات حاملات وأبناء نصفهم مصاب — مقعد تزاوجي بأمشاج X/Y",
+      "animationNotes": "شبكة أمشاج ملونة بالصبغيين؛ نسب ظاهرية متحركة",
+      "assets": []
+    },
+    {
+      "id": "S06",
+      "title": "زواج الأقارب: دراسة برج صالحي",
+      "type": "data",
+      "engine": "remotion",
+      "durationSec": 50,
+      "visualDescription": "خريطة تونس تتكثف في قرية معزولة؛ نسبة الصمم الخلقي ترتفع مع السلف المشترك — احتمالات ملموسة",
+      "animationNotes": "خريطة حرارية؛ CounterStat للاحتمالات قبل/بعد",
+      "assets": []
+    },
+    {
+      "id": "S07",
+      "title": "التشخيص قبل الولادة",
+      "type": "application",
+      "engine": "hybrid",
+      "durationSec": 45,
+      "visualDescription": "بزل السلى تحت إيكوغرافيا ← زرع الخلايا ← نمط نووي جنيني: قرار مستنير",
+      "animationNotes": "تسلسل طبي واقعي؛ بطاقة الاستشارة الوراثية",
+      "assets": [
+        "svt-genetique-caryotype"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "خلاصة ورسالة صحية",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "خريطة: شجرة ← نمط ← احتمال ← تشخيص — مع رسالة الاستشارة قبل الزواج",
+      "animationNotes": "KineticText؛ شاشة ختام",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "صفة متنحية مرتبطة بالصبغي X تظهر عند:",
+      "options": [
+        "الذكور والإناث بالتساوي",
+        "الذكور أكثر لأنهم يحملون X واحداً",
+        "الإناث فقط",
+        "الجيل الأول فقط"
+      ],
+      "answer": 1,
+      "explanation": "الذكر XY يحمل X واحداً: حليل متنحٍ واحد يكفي لظهور الصفة — لذا عمى الألوان أكثر عند الذكور."
+    },
+    {
+      "question": "في النمط النووي لثلاثي 21 يكون العدد الكلي:",
+      "options": [
+        "46 صبغياً",
+        "45 صبغياً",
+        "47 صبغياً",
+        "44 صبغياً"
+      ],
+      "answer": 2,
+      "explanation": "زوج 21 يضم ثلاثة صبغيات بدل اثنين: 44 جسمياً + 3 + جنسيان = 47."
+    },
+    {
+      "question": "خطر زواج الأقارب يكمن في:",
+      "options": [
+        "رفعه احتمال اجتماع حليلين متنحيين متماثلين من سلف مشترك",
+        "إحداث طفرات جديدة",
+        "رفع عدد الصبغيات",
+        "منع الإلقاح"
+      ],
+      "answer": 0,
+      "explanation": "السلف المشترك يرفع احتمال وراثة الحليل المريض من الجهتين معاً: زيادة نسبة المصابين بالأمراض المتنحية."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-genetique-arbre-genealogique",
+      "svt-genetique-caryotype",
+      "svt-cellule-meiose"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن كل صفة غائبة في جيل تختفي نهائياً",
+      "correct": "الحليل المتنحي ينتقل صامتاً"
+    },
+    {
+      "wrong": "خلط الشذوذ العددي بالمرض المورثي",
+      "correct": "الثلاثي 21 زيادة صبغ كامل (47) بينما المرض المورثي خلل حليل واحد — عرضهما على النمط النووي يفصل بينهما"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+output/*/render/
+*.mp4
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+*.tmp
+output/deep-audit/

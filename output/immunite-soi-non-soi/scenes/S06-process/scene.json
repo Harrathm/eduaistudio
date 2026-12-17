@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "manim",
+  "title": "رد التلحم (agglutination)",
+  "durationSeconds": 23.0,
+  "durationFrames": 690,
+  "entryFile": "scene.py",
+  "previewCommand": "python -m manim -ql --media_dir output/immunite-soi-non-soi/render/media output/immunite-soi-non-soi/scenes/S06-process/scene.py S06ProcessScene",
+  "renderCommand": "python -m manim -qh --format=mp4 --media_dir output/immunite-soi-non-soi/render/media output/immunite-soi-non-soi/scenes/S06-process/scene.py S06ProcessScene",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py",
+    "CalloutBadge"
+  ],
+  "status": "previewed",
+  "notes": "آلية خلوية متسلسلة بدقة علمية في الحركة (لقاء ثم تكتل) → Manim حصراً؛ لا خلط محركين",
+  "engineSpecific": {
+    "sceneClass": "S06ProcessScene"
+  }
+}

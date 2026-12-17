@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S15",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "engine": "remotion",
+  "title": "Question éclair : qui produit la testostérone ?",
+  "durationSeconds": 26.0,
+  "durationFrames": 780,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/appareil-reproducteur-homme/S15_quiz.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s15-quiz ../../output/appareil-reproducteur-homme/scenes/S15-quiz/preview.mp4 --frames=0-90 --scale=0.5 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx appareil-reproducteur-homme-s15-quiz ../../output/appareil-reproducteur-homme/render/scenes/S15.mp4 --codec=h264 --crf=18 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+  "output": "render/scenes/S15.mp4",
+  "assetsUsed": [
+    "hormone"
+  ],
+  "componentsUsed": [
+    "Icon",
+    "SceneShell",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Quiz à choix multiple avec révélation : QuizCard Remotion, un seul quiz dans le film.",
+  "inputHash": "bf1fe9efbf5706b3",
+  "engineSpecific": {
+    "compositionId": "appareil-reproducteur-homme-s15-quiz"
+  }
+}

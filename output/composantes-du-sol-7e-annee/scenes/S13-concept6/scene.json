@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S13",
+  "lessonSlug": "composantes-du-sol-7e-annee",
+  "engine": "remotion",
+  "title": "التربة الطينية: مثال مفصل",
+  "durationSeconds": 28.5,
+  "durationFrames": 855,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/composantes-du-sol-7e-annee/S13_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s13-concept ../../output/composantes-du-sol-7e-annee/render/scenes/S13.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s13-concept ../../output/composantes-du-sol-7e-annee/render/scenes/S13.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S13.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LabShell",
+    "LeaderLabel",
+    "IndicatorVial",
+    "SpeedBadge"
+  ],
+  "status": "previewed",
+  "notes": "سبب ونتيجتان في مخطط واحد — Remotion بتكبير متحكم أفضل من أي آلية Manim هنا. | Built manually (Science Lab, RTL): composantes-du-sol-s13-concept",
+  "inputHash": "64188e897f3a811f",
+  "engineSpecific": {
+    "compositionId": "composantes-du-sol-s13-concept"
+  }
+}

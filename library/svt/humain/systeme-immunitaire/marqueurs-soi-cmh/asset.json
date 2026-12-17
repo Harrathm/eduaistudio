@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-marqueurs-soi",
+  "title": {
+    "fr": "Marqueurs du soi — CMH-I (cellule somatique) vs CMH-II (cellule présentatrice)",
+    "ar": "معلّقات الذات — CMH-I في الخلية الجسمية مقابل CMH-II في الخلية العارضة"
+  },
+  "domain": "svt",
+  "chapter": "soi-non-soi",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — soi non soi",
+  "tags": [
+    "cmh",
+    "mhc",
+    "marqueurs-du-soi",
+    "antigene",
+    "cellule-presentatrice"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/immunity.py",
+    "function": "build_mhc_marker",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview --kind self"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "marqueurs-soi-cmh.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "soi-non-soi",
+      "roles": [
+        "les deux visages du soi : CMH-I partout / CMH-II sur les APC (ch.1 thème 5)"
+      ]
+    },
+    {
+      "video": "reponse-cellulaire",
+      "roles": [
+        "reconnaissance du soi modifié par les LT8"
+      ]
+    },
+    {
+      "video": "greffe-rejet",
+      "roles": [
+        "pourquoi une greffe est rejetée — mismatch CMH"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, §21.4 The Adaptive Immune Response: B Lymphocytes and Antibodies",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "soi-non-soi",
+    "harvested": "2026-12-02"
+  },
+  "notes": "الببتيد الذاتي أخضر زهادي على CMH-I، والببتيد الغريب مرجاني متوهج على CMH-II — قراءة بصرية فورية للذات/اللاذات. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 1 : Le soi et le non soi، ص 266-281"
+}

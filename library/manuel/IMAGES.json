@@ -1,0 +1,219 @@
+{
+  "chapters": [
+    {
+      "chapter": "t1-c1-fonction-reproductrice-homme",
+      "assetId": "manuel-t1c1-images",
+      "count": 31,
+      "pages": [
+        6,
+        25
+      ],
+      "theme": "t1",
+      "title": {
+        "fr": "La fonction reproductrice chez l'homme",
+        "ar": "الوظيفة التناسلية عند الرجل"
+      }
+    },
+    {
+      "chapter": "t1-c2-fonction-reproductrice-femme",
+      "assetId": "manuel-t1c2-images",
+      "count": 30,
+      "pages": [
+        26,
+        56
+      ],
+      "theme": "t1",
+      "title": {
+        "fr": "La fonction reproductrice chez la femme",
+        "ar": "الوظيفة التناسلية عند المرأة"
+      }
+    },
+    {
+      "chapter": "t1-c3-procreation",
+      "assetId": "manuel-t1c3-images",
+      "count": 44,
+      "pages": [
+        57,
+        80
+      ],
+      "theme": "t1",
+      "title": {
+        "fr": "La procréation",
+        "ar": "الولادة والإخصاب (التناسل)"
+      }
+    },
+    {
+      "chapter": "t2-c1-brassage-information-genetique",
+      "assetId": "manuel-t2c1-images",
+      "count": 44,
+      "pages": [
+        83,
+        112
+      ],
+      "theme": "t2",
+      "title": {
+        "fr": "Le brassage de l'information génétique",
+        "ar": "الخزم (إعادة الخلط) للمعلومة الوراثية"
+      }
+    },
+    {
+      "chapter": "t2-c2-genetique-humaine",
+      "assetId": "manuel-t2c2-images",
+      "count": 25,
+      "pages": [
+        113,
+        140
+      ],
+      "theme": "t2",
+      "title": {
+        "fr": "La génétique humaine",
+        "ar": "الوراثة البشرية"
+      }
+    },
+    {
+      "chapter": "t3-evolution-biologique",
+      "assetId": "manuel-t3evolution-images",
+      "count": 19,
+      "pages": [
+        141,
+        160
+      ],
+      "theme": "t3",
+      "title": {
+        "fr": "L'évolution biologique — phylogénie et spéciation",
+        "ar": "التطور الحيوي — التطور النوعي والتنوع النوعي"
+      }
+    },
+    {
+      "chapter": "t4-c1-tissu-nerveux",
+      "assetId": "manuel-t4c1-images",
+      "count": 31,
+      "pages": [
+        162,
+        173
+      ],
+      "theme": "t4",
+      "title": {
+        "fr": "Le tissu nerveux",
+        "ar": "النسيج العصبي"
+      }
+    },
+    {
+      "chapter": "t4-c2-reflexe-myotatique",
+      "assetId": "manuel-t4c2-images",
+      "count": 52,
+      "pages": [
+        174,
+        207
+      ],
+      "theme": "t4",
+      "title": {
+        "fr": "Étude d'une réaction motrice : le réflexe myotatique",
+        "ar": "دراسة فعل حركي: المنعكس العضلي (المَيطاني)"
+      }
+    },
+    {
+      "chapter": "t4-c3-muscle-squelettique",
+      "assetId": "manuel-t4c3-images",
+      "count": 32,
+      "pages": [
+        208,
+        226
+      ],
+      "theme": "t4",
+      "title": {
+        "fr": "Le fonctionnement du muscle squelettique",
+        "ar": "عمل العضلة الهيكلية"
+      }
+    },
+    {
+      "chapter": "t4-c4-regulation-pression-arterielle",
+      "assetId": "manuel-t4c4-images",
+      "count": 16,
+      "pages": [
+        227,
+        248
+      ],
+      "theme": "t4",
+      "title": {
+        "fr": "La régulation de la pression artérielle",
+        "ar": "تنظيم الضغط الدموي (الشرياني)"
+      }
+    },
+    {
+      "chapter": "t4-c5-hygiene-systeme-nerveux",
+      "assetId": "manuel-t4c5-images",
+      "count": 10,
+      "pages": [
+        249,
+        263
+      ],
+      "theme": "t4",
+      "title": {
+        "fr": "L'hygiène du système nerveux",
+        "ar": "نظافة الجهاز العصبي"
+      }
+    },
+    {
+      "chapter": "t5-c1-soi-non-soi",
+      "assetId": "manuel-t5c1-images",
+      "count": 36,
+      "pages": [
+        266,
+        281
+      ],
+      "theme": "t5",
+      "title": {
+        "fr": "Le soi et le non soi",
+        "ar": "الذات واللاذات"
+      }
+    },
+    {
+      "chapter": "t5-c2-acteurs-immunite-specifique",
+      "assetId": "manuel-t5c2-images",
+      "count": 59,
+      "pages": [
+        282,
+        305
+      ],
+      "theme": "t5",
+      "title": {
+        "fr": "Les acteurs de l'immunité spécifique",
+        "ar": "فعلة المناعة النوعية"
+      }
+    },
+    {
+      "chapter": "t5-c3-deroulement-reponse-immunitaire",
+      "assetId": "manuel-t5c3-images",
+      "count": 40,
+      "pages": [
+        306,
+        326
+      ],
+      "theme": "t5",
+      "title": {
+        "fr": "Le déroulement de la réponse immunitaire spécifique",
+        "ar": "سير الاستجابة المناعية النوعية"
+      }
+    },
+    {
+      "chapter": "t5-c4-dysfonctionnement-immunitaire",
+      "assetId": "manuel-t5c4-images",
+      "count": 13,
+      "pages": [
+        327,
+        339
+      ],
+      "theme": "t5",
+      "title": {
+        "fr": "Le dysfonctionnement du système immunitaire",
+        "ar": "اختلال جهاز المناعة"
+      }
+    }
+  ],
+  "$comment": "INDEX maître de la banque d'images du manuel — généré par scripts/eduai_v28_images.py + manifests — CLI: scripts/manuel_images.py",
+  "generated": "2026-12-04",
+  "book": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+  "totalImages": 482,
+  "totalChapters": 15
+}

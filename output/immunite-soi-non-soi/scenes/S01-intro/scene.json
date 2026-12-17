@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S01",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "افتتاحية مدهشة",
+  "durationSeconds": 8.5,
+  "durationFrames": 255,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S01_intro.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S01-intro ../../output/immunite-soi-non-soi/scenes/S01-intro/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S01-intro ../../output/immunite-soi-non-soi/render/scenes/S01.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S01.mp4",
+  "assetsUsed": [
+    "cell"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "CounterStat",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "صدمة رقمية من حقيقة موثقة F04 تفتح فضول التلميذ في أول ثوانٍ؛ Remotion للعنوان والعدّاد. تنبيه: معرّف التركيبة أصبح immunite-S01-intro لأن Remotion يرفض الشرطة السفلية ولأن S01-intro محجوز للدرس المرجعي (تصحيح في src/scenes/index.ts).",
+  "engineSpecific": {
+    "compositionId": "immunite-S01-intro"
+  }
+}

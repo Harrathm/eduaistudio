@@ -1,0 +1,8 @@
+{
+  "book": "svt-7b-cnp",
+  "pdf": "svt_7b (1).pdf",
+  "dpi": 150,
+  "pagesRendered": 20,
+  "engine": "PyMuPDF",
+  "language": "ar"
+}

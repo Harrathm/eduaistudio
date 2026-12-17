@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Mécanisme — étape 2",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S11_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s11-diagram ../../output/test-design-v39/render/scenes/S11.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s11-diagram ../../output/test-design-v39/render/scenes/S11.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel"
+  ],
+  "status": "draft",
+  "notes": "Teste la répétition du motif nœud + flèche avec repère.",
+  "inputHash": "c971a1873c25d1fb",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s11-diagram"
+  }
+}

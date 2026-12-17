@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "immunite-fr",
+  "engine": "manim",
+  "title": "الطور الفعال الخلطي",
+  "durationSeconds": 26.5,
+  "durationFrames": 795,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S10-process4/scene.py S10ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/immunite-fr/render/media output/immunite-fr/scenes/S10-process4/scene.py S10ProcessScene",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py"
+  ],
+  "status": "draft",
+  "notes": "آلية فعالية خلطية ثلاثية متسلسلة (تحييد، انحلال، تعديل) بدقة → Manim حصراً؛ تصحيح التصور «الجسم المضاد يقتل مباشرة»",
+  "engineSpecific": {
+    "sceneClass": "S10ProcessScene"
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "svt-4e-sci-tn-immunite-soi-non-soi",
+  "slug": "immunite-soi-non-soi",
+  "title": "المناعة: الذات واللاذات (Immunité : soi et non soi)",
+  "titleFr": "Immunité : soi et non soi",
+  "subject": "biology",
+  "level": "4ème Sciences Expérimentales",
+  "country": "Tunisia",
+  "durationTarget": { "min": 360, "max": 480 },
+  "prerequisites": [
+    "معرفة تركيب الدم: الكريات الحمراء (hématies)، الكريات البيضاء (leucocytes)، البلازما (plasma)، والفرق بين البلازما والمصل (sérum)",
+    "معرفة مفهوم الخلية وغشائها والجزيئات الحيوية (البروتينات protéines، البروتينات السكرية glycoprotéines)",
+    "معرفة الميكروبات (microbes): البكتيريا، الفيروسات، الفطريات المجهرية، الطفيليات، ومفهوم المستضد المرضي",
+    "المفاهيم الأساسية للمناعة الفطرية (immunité naturelle): الحواجز البيولوجية، التفاعل الالتهابي (réaction inflammatoire)، البلعمة (phagocytose)، ودور البلاعم (phagocytes)",
+    "أساسيات الوراثة: الجينات (gènes)، الكروموسومات (chromosomes)، الأليلات (allèles)"
+  ],
+  "objectives": [
+    "يميز التلميذ بين «الذات» (soi) و«اللاذات» (non soi)، ويفسر أن الجهاز المناعي يتحمل أجزاء الجسم الخاصة به ويرفض ما هو أجنبي عنه.",
+    "يحدد التلميذ العلامات الجزيئية للذات (marqueurs moléculaires du soi) على مستوى فصائل الدم (groupes sanguins) وعلى مستوى الأنسجة (marqueurs tissulaires)، كما ورد في هدف الفصل الأول.",
+    "يحدد التلميذ المستضد (antigène) وخصائصه (antigénicité، immunogénicité)، والجسم المضاد (anticorps)، والمحدد المستضدي (déterminant antigénique / épitope).",
+    "يفسر التلميذ التلحم (agglutination / hémagglutination)، ويستخرج قاعدة نقل الدم من العلاقة بين مستضدات التلحم (agglutinogènes) وأضداد التلحم (agglutinines).",
+    "يحدد التلميذ فصائل الدم الأربعة في نظام ABO وخصائص كل منها، ويطبّق قاعدة توافق النقل الدموي (transfusion sanguine).",
+    "يفسر التلميذ دور عامل الريسوس (facteur Rhésus): Rh+ / Rh-، وعدم التوافق Rh، والمنع بحقن مضادات anti-D، والمناعة المكتسبة، ومخاطر المجموعة الدموية Rh+ على جنين Rh-.",
+    "يفسر التلميذ ظاهرة قبول الطعم ورفضه (greffe، acceptation / rejet du greffon)، والتوافق النسيجي (histocompatibilité)، وأنواع الطعم (autogreffe، homogreffe، isogreffe، allogreffe، xénogreffe).",
+    "يحدد التلميذ العلامات النسيجية للذات: البروتينات السكرية مستضدات التوافق HLA (Human Leucocyte Antigen)، وفئتيها (HLA classe I / II)، وتحديدها الوراثي بالمركب الرئيسي للتوافق النسيجي CMH (Complexe Majeur d'Histocompatibilité).",
+    "يستخرج التلميذ مفهوم «الذات المعدلة» (soi modifié): تفتيت البروتينات، الطردة peptide + HLA، التسامح مقابل الرفض المناعي، والخلايا المعدلة أو المصابة بالفيروس أو السرطانية.",
+    "يذكر التلميذ المصطلحات والحقائق الأساسية لهذا الدرس ويستعملها في تحليل مواقف (تذكير E RAPPELER)."
+  ],
+  "keyTerms": [
+    {
+      "ar": "الذات (Soi)",
+      "fr": "soi",
+      "definition": "كل ما يعود للكائن الحي نفسه ويحمل علاماته الجزيئية الخاصة، ويتحمّله الجهاز المناعي دون رد فعل؛ حالة عدم التفاعل معه تسمى «التسامح» (tolérance). المصدر: المناعة، الفصل 1."
+    },
+    {
+      "ar": "اللاذات (Non soi)",
+      "fr": "non soi",
+      "definition": "كل عنصر أو جزيء أجنبي عن الكائن الحي يُعترف به الجهاز المناعي ويرفضه؛ يشمل المستضدات (antigènes) والميكروبات والخلايا المعدلة (soi modifié)؛ يتم التعرف عليه وإطلاق استجابة مناعية."
+    },
+    {
+      "ar": "المستضد (Antigène)",
+      "fr": "antigène",
+      "definition": "جزيء، من أصل ميكروبي أو غيره، حر أو محمول على خلية، ممرض أو غير ممرض، يتعرف عليه الجهاز المناعي (antigénicité) وبعضه يطلق استجابة مناعية نوعية (immunogénicité)؛ بفضل تسلسلات glucidiques أو protidiques تسمى محددات مستضدية (déterminants antigéniques / épitopes)."
+    },
+    {
+      "ar": "الجسم المضاد (Anticorps)",
+      "fr": "anticorps",
+      "definition": "جزيء بروتيني (anticorps) ينتجه الجهاز المناعي يتعرف بنوعية على مستضد معين ويرتبط به لتعطيله أو تمييزه؛ موجود في البلازما والمصل؛ مثالان في هذا الدرس: الأضداد agglutinines والمضادات anti-D."
+    },
+    {
+      "ar": "مستضد التلحم (Agglutinogène)",
+      "fr": "agglutinogène",
+      "definition": "بروتين سكري (glycoprotéine) غشائي مستضد على سطح الكريات الحمراء يمثل علامة دموية؛ يوجد نوعان agglutinogène A و agglutinogène B؛ يتفاعل مع الضد المقابل ويسبب التلحم؛ لا يتعايش في الدم الواحد مع الضد المقابل له."
+    },
+    {
+      "ar": "ضد التلحم (Agglutinine)",
+      "fr": "agglutinine",
+      "definition": "جسم مضاد (anticorps) في البلازما أو المصل يتفاعل مع مستضد التلحم المقابل ويسبب تلحم الكريات الحمراء؛ يوجد نوعان agglutinine anti-A و agglutinine anti-B؛ لا يتعايش في الدم الواحد مع مستضد التلحم المقابل."
+    },
+    {
+      "ar": "التلحم (Agglutination / hémagglutination)",
+      "fr": "agglutination",
+      "definition": "التصاق حبيبات أو كريات دم حمراء وتكتلها في كتل حبيبية عند لقاء مستضد التلحم بالضد المقابل في دم غير متوافق؛ يعطل الدورة الدموية وقد يسبب الموت؛ تسمى التلحم للدم hémagglutination."
+    },
+    {
+      "ar": "فصائل الدم في نظام ABO (Système ABO)",
+      "fr": "système ABO",
+      "definition": "نظام علامات دموية من أربع فصائل A و B و AB و O تحددها وجود مستضدات التلحم agglutinogènes على الكريات الحمراء وأضداد agglutinines في البلازما؛ تُستعمل لتحديد توافق النقل الدموي."
+    },
+    {
+      "ar": "عامل الريسوس (Facteur Rhésus / Rhésus)",
+      "fr": "facteur Rhésus",
+      "definition": "مستضد غشائي على الكريات الحمراء مستقل عن نظام ABO؛ من يملكه Rhésus positif (Rh+، 85% من الأفراد) ومن يفتقر إليه Rhésus négatif (Rh-)؛ لا توجد أضداد anti-D فطرية لدى Rh- بل تظهر بعد تعرضه لعامل Rh+."
+    },
+    {
+      "ar": "النقل الدموي (Transfusion sanguine)",
+      "fr": "transfusion sanguine",
+      "definition": "نقل دم من متبرع إلى مستقبل لتعويض خسارة دموية أو معالجة نقص؛ يشترط توافق دم المتبرع والمستقبل في نظام ABO وعامل الريسوس لتجنب التلحم والتفاعلات المميتة؛ القاعدة: أن لا تلتقي مستضدات التلحم للمتبرع بأضدادها المقابلة لدى المستقبل."
+    },
+    {
+      "ar": "الطعم (الزرع) (Greffe / greffon)",
+      "fr": "greffe",
+      "definition": "زرع أنسجة أو أعضاء (greffon) ليحل محل نسيج أو عضو متضرر؛ نتيجتان: قبول (acceptation، يتوعي الطعم ويمتزج بالأنسجة) أو رفض (rejet، يتجفف ويتدهور)؛ تعتمد على التوافق النسيجي والصلة الوراثية بين المتبرع والمستقبل."
+    },
+    {
+      "ar": "التوافق النسيجي (Histocompatibilité)",
+      "fr": "histocompatibilité",
+      "definition": "تطابق العلامات النسيجية (مستضدات التوافق HLA) بين المتبرع والمستقبل يؤدي إلى قبول الطعم؛ عدم التطابق histoincompatibilité يؤدي إلى رفضه؛ تزداد نسبة النجاح مع القرابة الوراثية ويتطابق التوأم المتماثل (jumeaux homozygotes)."
+    },
+    {
+      "ar": "المستضدات النسيجية HLA (Human Leucocyte Antigen)",
+      "fr": "HLA",
+      "definition": "بروتينات سكرية غشائية (glycoprotéines) مستضدات توافق تُسمى marqueurs HLA؛ علامات الذات الجزيئية الخاصة بكل فرد (عدا التوأم المتماثل)؛ تُعرض على السطح كهوائيات مع الطرقات peptides؛ اكتُشفت على الكريات البيضاء (Jean Dausset، 1956) ثم على كل الخلايا الحاوية لنواة."
+    },
+    {
+      "ar": "المركب الرئيسي للتوافق النسيجي CMH (Complexe Majeur d'Histocompatibilité)",
+      "fr": "CMH",
+      "definition": "مركب جيني يتحكم في تصنيع جزيئات HLA؛ يتكون من 4 جينات A و B و C و D؛ الجينات A و B و C تتحكم في HLA classe I والجين D في HLA classe II؛ موضعه على الذراع القصير للكروموسوم 6؛ الجينات متعددة الأشكال (polymorphes) فكل فرد له تركيبة أليلات فريدة."
+    },
+    {
+      "ar": "علامة جزيئية للذات (Marqueur moléculaire du soi)",
+      "fr": "marqueur moléculaire du soi",
+      "definition": "جزيء على سطح الخلية يميزها كخاصة بالكائن الحي نفسه؛ مثل مستضدات التلحم في نظام ABO وعامل الريسوس، ومستضدات التوافق HLA؛ يُعترف بها الجهاز المناعي كذات متحملة."
+    },
+    {
+      "ar": "المحدد المستضدي (Déterminant antigénique / Épitope)",
+      "fr": "déterminant antigénique",
+      "definition": "تسلسل glucidique أو protidique محدد في المستضد يرتبط به الجسم المضاد بدقة (antigénicité) ويطلق عليه المناعيين الاستجابة (immunogénicité)؛ يسمى أيضاً épitope."
+    },
+    {
+      "ar": "تسامح الذات (Tolérance du soi)",
+      "fr": "tolérance",
+      "definition": "حالة اللاتفاعل أو عدم الاستجابة لدى الجهاز المناعي تجاه المكونات الخاصة بالكائن نفسه (الذات)؛ المصدر يصفها بأنها «حالة تسامح» (état de tolérance) مقابل الرفض تجاه اللاذات."
+    },
+    {
+      "ar": "الذات المعدلة (Soi modifié)",
+      "fr": "soi modifié",
+      "definition": "خلية من الجسم ذات علامات غشائية معدلة (طرفة غريبة أو متحورة + HLA)؛ لم تعد متحملة؛ تُعتبر لاذات وتطلق استجابة مناعية نوعية ورفضاً؛ مثال: خلايا مصابة بالفيروس أو سرطانية."
+    },
+    {
+      "ar": "المناعة الفطرية (Immunité naturelle)",
+      "fr": "immunité naturelle",
+      "definition": "مجموعة وسائل الدفاع الفطرية غير النوعية (innés) الموجهة ضد أي عدوان على الجسم؛ حواجز بيولوجية (الجلد skin والمخاطات muqueuses وإفرازاتها)، تفاعل التهابي (réaction inflammatoire)، البلعمة (phagocytose) بالبلاعم (phagocytes)."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "التمييز بين الذات واللاذات (reconnaissance du soi et du non soi)",
+      "type": "regulation",
+      "visualMetaphor": "منفذ أمني عند بوابة الخلية: بطاقة هوية جزيئية (HLA/agglutinogène) تُفحص، الذات يُمرَّر واللاذات يُعزل ويُطلق إنذار.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "فصائل الدم في نظام ABO وعامل الريسوس (systèmes ABO et Rhésus)",
+      "type": "comparison",
+      "visualMetaphor": "أقفال ومفاتيح: مستضدات على الكريات الحمراء (A/B/Rh+) وأضداد في البلازما (anti-A/anti-B/anti-D)، بطاقات فصيلة لكل شخص ومفتاح ريسوس إضافي.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "رد التلحم (agglutination)",
+      "type": "process",
+      "visualMetaphor": "كريات حمراء تتكتل كالفيلكروف عند لقاء مستضد التلحم بالضد المقابل في دم غير متوافق، مكونة عقداً حبيبية مانعة للدورة.",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    },
+    {
+      "name": "قاعدة توافق النقل الدموي (règle de transfusion sanguine)",
+      "type": "comparison",
+      "visualMetaphor": "جدول تبادل متبرع↔مستقبل: تدفق دم آمن إذا لم تلتقِ مستضدات التلحم للمتبرع بأضدادها لدى المستقبل، وتجمعات تلحم مانعة عند عدم التوافق؛ بما في ذلك عامل Rh.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "المستضدات النسيجية HLA والتوافق النسيجي (antigènes d'histocompatibilité)",
+      "type": "structure",
+      "visualMetaphor": "خلية ثلاثية الأبعاد بأشعة HLA على غشائها كبطاقات هوية فريدة لكل فرد؛ تطابق البطاقات يقبل الطعم واختلافها يرفضه.",
+      "engineSuggestion": "blender",
+      "domain": "anatomy"
+    },
+    {
+      "name": "المركب الرئيسي للتوافق النسيجي CMH (Complexe Majeur d'Histocompatibilité)",
+      "type": "structure",
+      "visualMetaphor": "منطقة على الذراع القصير للكروموسوم 6 تحوي 4 مواضع جينية A و B و C و D، لكل موضع أشكال متعددة (أليلات)، تتوزع إلى فئة I وفئة II.",
+      "engineSuggestion": "remotion",
+      "domain": "genetics"
+    },
+    {
+      "name": "الذات المعدلة تُعتبر لاذات (soi modifié)",
+      "type": "process",
+      "visualMetaphor": "خلية طبيعية مقابل خلية معدلة: بروتين مُفتت طرفة غريبة مع HLA → طردة «لاذات» تُشعل الاستجابة المناعية والرفض؛ مقابل طردة «ذات» → تسامح.",
+      "engineSuggestion": "manim",
+      "domain": "biology"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "4",
+      "statementAr": "يوجد 4 فصائل دم في نظام ABO تسمى A و B و AB و O.",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 «Le soi et le non soi» — خلاصة الأنشطة والمعارف (synthèse)",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "2",
+      "statementAr": "يوجد نوعان من مستضدات التلحم الغشائية (glycoprotéines membranaires) على الكريات الحمراء: agglutinogène A و agglutinogène B.",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — نشاط 2 وخلاصة",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "2",
+      "statementAr": "يوجد في البلازما نوعان من أضداد التلحم (anticorps): agglutinine anti-A و agglutinine anti-B.",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — نشاط 2 وخلاصة",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "85",
+      "unit": "%",
+      "statementAr": "85% من الأفراد يملكون عامل الريسوس Rh+ (Rhésus positif، العلامة Rh+) ويسمون Rhésus positif، والبقية Rhésus négatif (Rh-).",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — النظام Rhésus",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "72",
+      "unit": "h",
+      "statementAr": "تُمنع المخاطرة بالمناعة المكتسبة (maladie hémolytique du nouveau-né) بحقن الأم Rh- بمضادات anti-D (anti-Rhésus) خلال 72 ساعة التي تلي ولادة طفل Rh+.",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — المناعة المكتسبة والمنع (maladie hémolytique du nouveau-né)",
+      "confidence": "high"
+    },
+    {
+      "id": "F06",
+      "value": "1956",
+      "statementAr": "في 1956، أبرز الطبيب الفرنسي Jean Dausset علامات غشائية على الكريات البيضاء أطلق عليها HLA (Human Leucocyte Antigen)؛ ثم تبيّن أن كل الخلايا الحاوية لنواة تحملها.",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — العلامات النسيجية للذات (HLA)",
+      "confidence": "high"
+    },
+    {
+      "id": "F07",
+      "value": "4",
+      "statementAr": "يتكون المركب الرئيسي للتوافق النسيجي CMH من 4 جينات: A و B و C و D؛ A و B و C → CMH classe I (HLA classe I)، D → CMH classe II (HLA classe II).",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — التحديد الوراثي للعلامات HLA (CMH)",
+      "confidence": "high"
+    },
+    {
+      "id": "F08",
+      "value": "6",
+      "statementAr": "تقع جينات CMH في منطقة دقيقة على الذراع القصير للكروموسوم 6.",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — CMH (chromosome 6)",
+      "confidence": "high"
+    },
+    {
+      "id": "F09",
+      "value": "2",
+      "statementAr": "كل جزيء HLA يتكون أساساً من سلسلتين ببتيديتين (deux peptides a et b).",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — طبيعة العلامات النسيجية (HLA)",
+      "confidence": "high"
+    },
+    {
+      "id": "F10",
+      "value": "2",
+      "statementAr": "يوجد فئتان من HLA: classe I على سطح كل خلية حاوية لنواة، و classe II على خلايا المناعة (macrophages، monocytes، lymphocytes).",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — فئات HLA",
+      "confidence": "high"
+    },
+    {
+      "id": "F11",
+      "value": "2",
+      "unit": "semaines",
+      "statementAr": "في الرسم التوضيحي للفصل، بعد أسبوعين (Après 2 semaines) من الطعم، بعض الطعوم الناجحة تندمج وبعضها يتبعها رفض الطعم (rejet du greffon)؛ صورة OCR المصدر غير قابلة للتحقق التفصيلي.",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — رسم «Greffe de peau» وشرحه (التسمية Après 2 semaines)",
+      "confidence": "medium"
+    },
+    {
+      "id": "F12",
+      "value": "Rh- × Rh+",
+      "statementAr": "إذا كانت الأم Rh- والجنين Rh+ (والأب Rh+)، يخلط الدم الجنيني في الولادة الأولى فتتكون لدى الأم أجسام anti-D؛ في الحمل الثاني بجنين Rh+ يحدث نقص دم (anémie) بتحلل الكريات الحمراء (lyse) = maladie hémolytique du nouveau-né، وقد تكون مميتة.",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — المناعة المكتسبة والمنع (maladie hémolytique du nouveau-né)",
+      "confidence": "high"
+    },
+    {
+      "id": "F13",
+      "value": "règle",
+      "statementAr": "قاعدة النقل الدموي: يجب ألا تلتقي مستضدات التلحم (agglutinogènes) لدى المتبرع مع أضدادها المقابلة (agglutinines) في دم المستقبل؛ وما لدى المتبرع من أجسام مضادة مخفف بالدم لدى المستقبل فلا يضر.",
+      "source": "منهج SVT 4e SE، المناعة، الفصل 1 — règle de transfusion sanguine",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "مقدمة عامة للمناعة (Le système immunitaire)",
+      "summary": "رغم التلامس الدائم مع ميكروبات كثيرة في البيئة يكون الإصابة نادراً؛ الجهاز المناعي يضع حواجز بيولوجية (الجلد skin والمخاطات muqueuses وإفرازاتها) ثم خلايا مناعية تعرف الأجنبي وتفعّل استجابة مناعية لإزالته؛ المناعة الفطرية (immunité naturelle) تشمل الحواجز والتفاعل الالتهابي والبلعمة.",
+      "relatedConcepts": ["التمييز بين الذات واللاذات (reconnaissance du soi et du non soi)"]
+    },
+    {
+      "heading": "الفصل الأول: الذات واللاذات (Chapitre 1 : Le soi et le non soi)",
+      "summary": "تُظهر تجارب النقل الدموي والطعم أن الجهاز المناعي يتحمل ما هو خاص بالكائن نفسه «الذات» (soi) ويرفض ما هو أجنبي «اللاذات» (non soi)؛ أساس التمييز علامات جزيئية على الخلية.",
+      "relatedConcepts": ["التمييز بين الذات واللاذات (reconnaissance du soi et du non soi)"]
+    },
+    {
+      "heading": "النقل الدموي (Transfusion sanguine)",
+      "summary": "يُستعمل النقل الدموي لتعويض الدم في حالات النزف الشديد؛ يجب أن يكون دم المتبرع متوافقاً مع دم المستقبل، وإلا يحدث تلحم (agglutination) يعطل الدورة الدموية وقد يكون مميتاً.",
+      "relatedConcepts": ["قاعدة توافق النقل الدموي (règle de transfusion sanguine)", "رد التلحم (agglutination)"]
+    },
+    {
+      "heading": "الطعم: قبول ورفض (Greffe: acceptation / rejet)",
+      "summary": "الطعم (greffe) له نتيجتان: قبول الطعم (acceptation: توعية واندماج مع الأنسجة) أو رفضه (rejet: تجفاف وتدهور)؛ طعم الجلد يُقبل دائماً إن كان من نفس الشخص وتوجد مخاطرة بالرفض إن كان من شخص آخر.",
+      "relatedConcepts": ["المستضدات النسيجية HLA والتوافق النسيجي (antigènes d'histocompatibilité)"]
+    },
+    {
+      "heading": "هدف الفصل الأول (Objectifs)",
+      "summary": "الهدف الوارد في المصدر: تحديد العلامات الجزيئية للذات (marqueurs moléculaires du soi) على مستوى فصائل الدم وعلى مستوى الأنسجة، وتحديد ما الذي يسمح للجهاز المناعي بالتعرف على الذات واللاذات.",
+      "relatedConcepts": ["التمييز بين الذات واللاذات (reconnaissance du soi et du non soi)"]
+    },
+    {
+      "heading": "التذكير (E RAPPELER)",
+      "summary": "المصطلحات الأساسية الواردة في الفصل: المستضد antigène، الميكروبات microbes، المرض المعدٍ maladie infectieuse، تركيب الدم، المصل sérum، المناعة الفطرية immunité naturelle، التفاعل الالتهابي réaction inflammatoire، البلعمة phagocytose، البلعم phagocyte.",
+      "relatedConcepts": ["التمييز بين الذات واللاذات (reconnaissance du soi et du non soi)"]
+    },
+    {
+      "heading": "العلامات الجزيئية للذات على الكريات الحمراء (Groupes sanguins)",
+      "summary": "علامات الدم هي بروتينات سكرية (glycoprotéines) على غشاء الكريات الحمراء؛ نظام ABO بمستضدي التلحم agglutinogènes A/B وأضداد agglutinines anti-A/anti-B و4 فصائل A و B و AB و O، ونظام ريسوس Rh+ / Rh-.",
+      "relatedConcepts": ["فصائل الدم في نظام ABO وعامل الريسوس (systèmes ABO et Rhésus)"]
+    },
+    {
+      "heading": "التلحم (Agglutination)",
+      "summary": "يحدث تلحم الكريات الحمراء عند لقاء مستضد التلحم agglutinogène A مع agglutinine anti-A أو agglutinogène B مع agglutinine anti-B؛ لا يتعايش في الدم الواحد مستضد التلحم مع ضده المقابل؛ النتيجة كتل حبيبية مانعة للدورة قد تكون مميتة.",
+      "relatedConcepts": ["رد التلحم (agglutination)"]
+    },
+    {
+      "heading": "عامل الريسوس والمناعة المكتسبة (Rhésus et maladie hémolytique du nouveau-né)",
+      "summary": "عامل Rhésus مستضد إضافي غشائي؛ Rh+ 85%؛ لا توجد أضداد anti-D فطرية لدى Rh- بل تظهر عند تعرضه لـ Rh+؛ لا يُنقل الدم Rh+ لمستقبل Rh-؛ الأم Rh- بجنين Rh+ تُعالج بحقن anti-D خلال 72 ساعة لتجنب المناعة المكتسبة maladie hémolytique du nouveau-né.",
+      "relatedConcepts": ["فصائل الدم في نظام ABO وعامل الريسوس (systèmes ABO et Rhésus)"]
+    },
+    {
+      "heading": "العلامات النسيجية للذات: HLA (Marqueurs tissulaires du soi)",
+      "summary": "العلامات النسيجية للذات بروتينات سكرية (glycoprotéines) مستضدات توافق HLA (Human Leucocyte Antigen)؛ موضعة كهوائيات على كل خلية حاوية لنواة (classe I) وعلى خلايا المناعة (classe II)؛ خاصة بكل فرد عدا التوأم المتماثل؛ التوافق النسيجي histocompatibilité يحدد قبول/رفض الطعم.",
+      "relatedConcepts": ["المستضدات النسيجية HLA والتوافق النسيجي (antigènes d'histocompatibilité)"]
+    },
+    {
+      "heading": "التحديد الوراثي CMH (Complexe Majeur d'Histocompatibilité)",
+      "summary": "المركب الرئيسي للتوافق النسيجي CMH يتحكم في تصنيع HLA؛ 4 جينات A/B/C/D على الذراع القصير للكروموسوم 6؛ الجينات متعددة الأشكال (polymorphes) وتركيبة كل فرد فريدة؛ جينات الفئة I (A,B,C) والفئة II (D).",
+      "relatedConcepts": ["المركب الرئيسي للتوافق النسيجي CMH (Complexe Majeur d'Histocompatibilité)"]
+    },
+    {
+      "heading": "الذات المعدلة تُعتبر لاذات (Soi modifié)",
+      "summary": "خلايا معدلة أو مصابة بالفيروس أو سرطانية تُعرض طرفات غريبة (peptide viral، peptide d'allogreffe، peptide mutant) مع HLA؛ يتعرف الجهاز المناعي بالطردة HLA-peptide كلاذات ويُطلق استجابة مناعية نوعية ورفضاً؛ الذات السليمة → تسامح.",
+      "relatedConcepts": ["الذات المعدلة تُعتبر لاذات (soi modifié)"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "في نقل الدم يكفي أن يكون الدم متوافقاً مع المجموعة الدموية دون النظر لعامل الريسوس.",
+      "correct": "يجب مراعاة التوافق في نظام ABO وعامل الريسوس معاً؛ المستقبل Rh- لا يقبل دماً من متبرع Rh+ (وإلا سيتشكل لديه anti-D ويحدث تلحم)؛ أما المستقبل Rh+ فيمكنه استقبال الدم من المتبرعين Rh- و Rh+."
+    },
+    {
+      "wrong": "التلحم يحدث بسبب أجسام مضادة anti-A / anti-B الموجودة في دم المتبرع.",
+      "correct": "التلحم يحدث عند لقاء مستضدات التلحم لدى المتبرع مع أضدادها المقابلة في دم المستقبل؛ أجسام المتبرع المضادة غير خطيرة لأنها مخففة بالدم لدى المستقبل."
+    },
+    {
+      "wrong": "المجموعة الدموية O تعني عدم وجود أي مستضد أو جسم مضاد.",
+      "correct": "المجموعة O خالية من مستضدي التلحم agglutinogènes A/B على الكريات الحمراء، لكن البلازما تحوي ضدَّي تلحم anti-A و anti-B؛ والمستقبل O لا يقبل سوى دم O."
+    },
+    {
+      "wrong": "المجموعة الدموية AB يمكنها التبرع بالدم لجميع الفصائل.",
+      "correct": "المستقبل AB يقبل الدم من جميع الفصائل (مستقبل عام)، لكن المتبرع AB لا يمكنه التبرع إلا للمستقبل AB لأن كرياته تحمل agglutinogène A و B."
+    },
+    {
+      "wrong": "الأم Rh- ستحمل أطفالاً Rh+ بسلام دائماً أو سيتلف الطفل في أول مرة.",
+      "correct": "الولادة الأولى بجنين Rh+ عند أم Rh- تتيح تكوين أجسام anti-D عند الأم؛ الخطر بدءاً من الحمل الثاني بجنين Rh+؛ والمنع بحقن anti-D خلال 72 ساعة من الولادة."
+    },
+    {
+      "wrong": "رفض الطعم يعتمد على المجموعة الدموية فقط.",
+      "correct": "قبول/رفض الطعم يعتمد على التوافق النسيجي: تطابق مستضدات التوافق HLA (CMH) بين المتبرع والمستقبل؛ القرابة الوراثية والتوأم المتماثل يرفعان نسبة النجاح؛ المجموعة الدموية ليست كافية."
+    },
+    {
+      "wrong": "مستضدات HLA موجودة فقط على الكريات البيضاء.",
+      "correct": "اكتُشفت HLA على الكريات البيضاء أولاً، لكن ثبت أن مستضدات HLA classe I موجودة على سطح كل خلية حاوية لنواة، وHLA classe II على خلايا المناعة."
+    },
+    {
+      "wrong": "الخلايا الخاصة بالجسم لا تُعتبر لاذات أبداً.",
+      "correct": "الخلايا المعدلة أو المصابة بالفيروس أو السرطانية (soi modifié) تُعرض طرفات غريبة مع HLA ويُعتبر المركب HLA-peptide لاذات يُطلق استجابة مناعية ورفضاً."
+    },
+    {
+      "wrong": "التوأم المتماثل (homozygotes) لا يتشاركان بنفس العلامات النسيجية.",
+      "correct": "التوأم المتماثل لهما نفس المورثات ونفس جزيئات HLA؛ لذلك تُقبل الأطعمة بينهما (homogreffes/isogreffes)."
+    }
+  ],
+  "references": [
+    {
+      "title": "L'IMMUNITÉ — Thème du manuel SVT, Chapitre 1 : Le soi et le non soi",
+      "source": "Manuel scolaire SVT, 4ème année secondaire Sciences Expérimentales, édition tunisienne ; document source fourni (immunité.md, texte OCR ; les tableaux sous forme d'images non extractibles ont été ignorés)"
+    },
+    {
+      "title": "E RAPPELER — notions de base du chapitre 1 (antigène, microbes, maladie infectieuse, sang, sérum, immunité naturelle, réaction inflammatoire, phagocytose, phagocyte)",
+      "source": "Chapitre 1 «Le soi et le non soi» du manuel source SVT 4e SE"
+    },
+    {
+      "title": "Programme officiel de SVT — 4ème année Sciences Expérimentales",
+      "source": "Ministère de l'Éducation de la Tunisie — البرنامج الرسمي للوزارة للسنة الرابعة علوم تجريبية"
+    },
+    {
+      "title": "Mise en évidence des antigènes d'histocompatibilité HLA (Jean Dausset, 1956)",
+      "source": "Chapitre 1 du manuel source SVT 4e SE (L'IMMUNITÉ)"
+    },
+    {
+      "title": "Systèmes sanguins ABO et Rhésus ; transfusion sanguine ; greffe et histocompatibilité",
+      "source": "Notions standardisées du manuel SVT tunisien, chapitre 1 de L'IMMUNITÉ (synthèse et exercices du manuel source)"
+    }
+  ]
+}

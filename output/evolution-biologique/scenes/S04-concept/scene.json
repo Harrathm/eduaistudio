@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Définition — évolution biologique",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S04_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s04-concept ../../output/evolution-biologique/scenes/S04-concept/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s04-concept ../../output/evolution-biologique/scenes/S04-concept/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "KineticTitle",
+    "LowerThird",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S04 définition évolution biologique (6,0 s, fr, LTR) : KineticTitle cascade, arbre bifurqué en ligne (tronc unique → branches → espèces Humain/Chat/Baleine), racine pastille Orange 100 « ancêtre commun », LowerThird « Définition — évolution biologique ». NodeFlow (stub) non retenu : rangée horizontale inadaptée à un arbre bifurqué → arbre SVG en ligne. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "a5d52ed31d474cde",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s04-concept"
+  }
+}

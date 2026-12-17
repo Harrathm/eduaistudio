@@ -1,0 +1,21 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S18",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Synthèse — chiffres clés",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S18_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s18-summary ../../output/test-design-v39/render/scenes/S18.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s18-summary ../../output/test-design-v39/render/scenes/S18.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S18.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [],
+  "status": "draft",
+  "notes": "Teste les chiffres Orange 60 et le contraste sur navy.",
+  "inputHash": "ff9268b8e29b11cd",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s18-summary"
+  }
+}

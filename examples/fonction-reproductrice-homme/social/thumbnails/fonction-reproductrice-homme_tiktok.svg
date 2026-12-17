@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"
+     xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#1A2E4A"/>
+      <stop offset="1" stop-color="#0D1B2A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#FF6B2B" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FF6B2B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fond Navy 100٪ + عمق خفيف + توهج برتقالي وحيد (charte 2026) -->
+  <rect width="1080" height="1920" fill="#0D1B2A"/>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+
+  <!-- motif circuit — de nœud en nœud vers le titre (≤ 15٪ de surface) -->
+  <path d="M46,576 L210,576 L210,384 L340,384"
+        stroke="#FF6B2B" stroke-width="2" opacity="0.55" fill="none"/>
+  <circle cx="210" cy="384" r="4" fill="#FF6B2B" opacity="0.9"/>
+  <path d="M46,844 L320,844 L320,537"
+        stroke="#C4B5A5" stroke-width="1" opacity="0.30" fill="none"/>
+  <circle cx="320" cy="537" r="3" fill="#C4B5A5" opacity="0.45"/>
+
+  <image href="../../../../assets/brand/logo-white.png" xlink:href="../../../../assets/brand/logo-white.png" x="794" y="46" width="190" height="147" opacity="0.96"/>
+
+  <!-- شارة الفصل: برتقالي 100٪ بنص كحلي (charte 2026) -->
+  <g direction="rtl">
+    <rect x="96" y="52" width="360" height="126.0" rx="6"
+          fill="#FF6B2B"/>
+    <text x="276" y="139.0" text-anchor="middle"
+          font-family="Inter, Cairo, 'Segoe UI', sans-serif" font-weight="800"
+          font-size="60" fill="#0D1B2A"
+          letter-spacing="1.5">SVT • 4ÈME SC. EXP</text>
+  </g>
+
+  <!-- العنوان: Playfair ExtraBold للاتيني، Cairo للعربي — أبيض -->
+  <text x="1008" y="870.72" text-anchor="start" direction="rtl"
+        font-family="Playfair Display, Cairo, 'Segoe UI', sans-serif" font-weight="800"
+        font-size="144" fill="#FFFFFF"><tspan x="1008" dy="0">الوظيفة التناسلية عند</tspan><tspan x="1008" dy="175.68">الرجل</tspan></text>
+
+  <!-- فاصل برتقالي قصير تحت العنوان (hairline charte) -->
+  <rect x="814" y="1089.6000000000001"
+        width="194" height="7" rx="2" fill="#FF6B2B"/>
+
+  <!-- نقطة الجذب: برتقالي 60٪ على الكحلي (تباين 9.8:1) -->
+  <text x="1008" y="1195.6000000000001"
+        text-anchor="start" direction="rtl"
+        font-family="Inter, Tajawal, sans-serif" font-weight="500"
+        font-size="72" fill="#FFB347">100,000,000+ نطفة يومياً</text>
+
+  <rect x="930" y="1846" width="100" height="40" rx="6" fill="#1A2E4A" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="980" y="1873" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">6:27</text>
+</svg>

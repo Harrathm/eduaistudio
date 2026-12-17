@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S15",
+  "lessonSlug": "composantes-du-sol-7e-annee",
+  "engine": "remotion",
+  "title": "قياس الاستباقية",
+  "durationSeconds": 24.0,
+  "durationFrames": 720,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/composantes-du-sol-7e-annee/S15_formula.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s15-formula ../../output/composantes-du-sol-7e-annee/render/scenes/S15.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s15-formula ../../output/composantes-du-sol-7e-annee/render/scenes/S15.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S15.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LabShell",
+    "LeaderLabel",
+    "IndicatorVial",
+    "SpeedBadge"
+  ],
+  "status": "previewed",
+  "notes": "صيغة فرق تُبنى رقميًا خطوة بخطوة — FormulaCard/MeasurementCallout في Remotion كافيان تمامًا. | Built manually (Science Lab, RTL): composantes-du-sol-s15-formula",
+  "inputHash": "756f93949a56d562",
+  "engineSpecific": {
+    "compositionId": "composantes-du-sol-s15-formula"
+  }
+}

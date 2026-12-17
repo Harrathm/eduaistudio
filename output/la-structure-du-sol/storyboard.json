@@ -1,0 +1,874 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "SVT-7AF-SOL-01",
+  "slug": "la-structure-du-sol",
+  "title": "المكونات والتربة — بنية ومكونات التربة",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 75.0,
+  "format": "brand-standard",
+  "voiceoverLanguage": "ar",
+  "voiceoverWordsTotal": 150,
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "مكونات التربة",
+      "domain": "geology"
+    },
+    {
+      "id": "C2",
+      "title": "خواص التربة",
+      "domain": "geology"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0.0,
+      "duration": 3.0,
+      "chapter": null,
+      "plan": 1,
+      "title": "مقدمة العلامة",
+      "visualDescription": "خلفية بحرية 100 مع شبكة جزيئية دقيقة، الدائرة تنير عقدة عقدة، شعار EDUAI Learning واضح.",
+      "animationNotes": "KineticTitle، الدائرة تنير ease-out-expo، عقدة برتقالية 100، مدة ≤ 90 إطار.",
+      "onScreenText": {
+        "ar": "البنية والتربة",
+        "terms": [
+          "التربة"
+        ]
+      },
+      "voiceover": {
+        "ar": "أهلاً بكم في درس جديد عن التربة اليوم.",
+        "words": 6
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "KineticTitle"
+        },
+        {
+          "type": "component",
+          "ref": "circuit"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "فتح الفيديو بالعلامة التجارية",
+        "out_justification": "الانتقال إلى المحتوى",
+        "prepares_next_scene": "تقديم موضوع التربة",
+        "visual_continuity_in": "",
+        "visual_continuity_out": "الخلفية البحرية محفوظة"
+      },
+      "factsUsed": [],
+      "reviewStatus": "pending",
+      "learning_objective": "تعريف موضوع الدرس: التربة",
+      "scientific_concepts": [
+        "التربة"
+      ],
+      "prerequisites": [],
+      "incoming_context": "",
+      "outgoing_context": "موضوع التربة كماءل للدراسة",
+      "continuity_constraints": [
+        {
+          "type": "visual",
+          "description": "الخلفية البحرية ثابتة",
+          "enforced_by": "Visual Continuity Director"
+        }
+      ],
+      "rationale": "مقدمة العلامة ≤ 3 ث، pure Remotion"
+    },
+    {
+      "id": "S02",
+      "type": "hook",
+      "engine": "remotion",
+      "start": 3.0,
+      "duration": 6.0,
+      "chapter": null,
+      "plan": 2,
+      "title": "الإشكالية — مكونات التربة",
+      "visualDescription": "شارة « البرنامج الرسمي التونسي »، سؤال الطالب بالأبيض 72 بيكسل، خط برتقالي 100، duo المعلمة-المتعلّم، ردّ المدرس الذكي.",
+      "animationNotes": "تحية قصيرة 8 إطارات + تزاحم 6 إطارات، السؤال يظهر كلمة كلمة، ردّ المدرس بعد 400 مللي ثانية.",
+      "onScreenText": {
+        "ar": "ما مكونات التربة؟ كيف تتعرف على كل مكون؟",
+        "terms": [
+          "المكونات"
+        ]
+      },
+      "voiceover": {
+        "ar": "تنظر إلى التربة وتتساءل: ما مكوناتها؟ كيف تتعرف على كل مكون؟",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "badgePanel"
+        },
+        {
+          "type": "component",
+          "ref": "characters"
+        },
+        {
+          "type": "component",
+          "ref": "chatBubbles"
+        },
+        {
+          "type": "component",
+          "ref": "KineticTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "slide",
+        "in_justification": "من العلامة إلى المحتوى",
+        "out_justification": "من السؤال إلى الملاحظة",
+        "prepares_next_scene": "عرض عينة التربة الخام",
+        "visual_continuity_in": "الخلفية البحرية",
+        "visual_continuity_out": "عينة التربة"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "صياغة الإشكالية المركزية: مكونات التربة",
+      "scientific_concepts": [
+        "التربة",
+        "المكونات"
+      ],
+      "prerequisites": [
+        "S01"
+      ],
+      "incoming_context": "موضوع التربة كماءل للدراسة",
+      "outgoing_context": "عينة التربة كعنصر دراسي",
+      "continuity_constraints": [
+        {
+          "type": "narrative",
+          "description": "السؤال المركزي يُحتفظ به حتى الحل",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "rationale": "هوكر للإشكالية — Remotion أسرع من 3D"
+    },
+    {
+      "id": "S03",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 9.0,
+      "duration": 6.0,
+      "chapter": "C1",
+      "plan": 3,
+      "title": "ملاحظة التربة الخام",
+      "visualDescription": "عينة من التربة مكبّرة، عدسة مكبرة، ميدانه ecosystem تونسي.",
+      "animationNotes": "NodeFlow مع 4 عناصر تُنشَّر بتتابع 6، العدسة المكبرة على detal، InsetVignette للتفصيل.",
+      "onScreenText": {
+        "ar": "عينة التربة: مزيج من مواد",
+        "terms": [
+          "التربة",
+          "المواد"
+        ]
+      },
+      "voiceover": {
+        "ar": "هذه عينة من التربة. نراها كمزيج من مواد مختلفة.",
+        "words": 10
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "NodeFlow"
+        },
+        {
+          "type": "component",
+          "ref": "InsetVignette"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "slide",
+        "out": "cut",
+        "in_justification": "من السؤال إلى الملاحظة",
+        "out_justification": "من الملاحظة إلى الاختبار الأول",
+        "prepares_next_scene": "اختبار الرمل",
+        "visual_continuity_in": "عينة التربة",
+        "visual_continuity_out": "عينة التربة"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "ملاحظة التربة كمزيجheterogeneous",
+      "scientific_concepts": [
+        "التربة",
+        "المواد"
+      ],
+      "prerequisites": [
+        "S02"
+      ],
+      "incoming_context": "عينة التربة كعنصر دراسي",
+      "outgoing_context": "عينة جاهزة للاختبارات",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "التربة mixed of 5 composantes",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ],
+      "rationale": "ملاحظة العينة — Remotion كافٍ"
+    },
+    {
+      "id": "S04",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 15.0,
+      "duration": 6.0,
+      "chapter": "C1",
+      "plan": 3,
+      "title": "اختبار الرمل",
+      "visualDescription": "صفيحتان زجاجيتان تُحكَّمان، خدوش بيضاء على الرمل، pastille برتقالية 100 على الرمل.",
+      "animationNotes": "DiagramLabel مع التسميات، خدوش تظهر بتتابع 6، MicroCamera ≤ 110%.",
+      "onScreenText": {
+        "ar": "الرمل: مادة معدنية صلبة",
+        "terms": [
+          "الرمل",
+          "المادة المعدنية الصلبة"
+        ]
+      },
+      "voiceover": {
+        "ar": "الرمل مادة معدنية صلبة. نتعرّف عليه بخدش الصفيحتين.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "cut",
+        "out": "cut",
+        "in_justification": "من الملاحظة إلى الاختبار الأول",
+        "out_justification": "من الرمل إلى الطين",
+        "prepares_next_scene": "اختبار الطين",
+        "visual_continuity_in": "عينة التربة",
+        "visual_continuity_out": "اللوحة الزجاجية"
+      },
+      "factsUsed": [
+        "F02"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "التعرف على الرمل كمادة معدنية صلبة",
+      "scientific_concepts": [
+        "الرمل",
+        "المادة المعدنية الصلبة"
+      ],
+      "prerequisites": [
+        "S03"
+      ],
+      "incoming_context": "عينة جاهزة للاختبارات",
+      "outgoing_context": "الرمل identified كmetallic solid",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "الرمل من تفتيت الصخرة الأم",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ],
+      "rationale": "اختبار الرمل — Remotion (DiagramLabel)"
+    },
+    {
+      "id": "S05",
+      "type": "diagram",
+      "engine": "remotion",
+      "start": 21.0,
+      "duration": 6.0,
+      "chapter": "C1",
+      "plan": 3,
+      "title": "اختبار الطين",
+      "visualDescription": "إضافة ماء إلى الطين، عجينة بلاستيكية تتشكل، pastille برتقالية 100 على الطين.",
+      "animationNotes": "DiagramLabel مع التسميات، عجينة تظهر بتتابع 6، MicroCamera ≤ 110%.",
+      "onScreenText": {
+        "ar": "الطين: عجينة بلاستيكية مع الماء",
+        "terms": [
+          "الطين",
+          "العجينة البلاستيكية"
+        ]
+      },
+      "voiceover": {
+        "ar": "الطين مادة معدنية صلبة ناعمة. نضيف الماء فتصبح عجينة لدنة.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "cut",
+        "out": "cut",
+        "in_justification": "من الرمل إلى الطين",
+        "out_justification": "من الطين المعدني إلى الهوموس العضوي",
+        "prepares_next_scene": "اختبار الهوموس",
+        "visual_continuity_in": "اللوحة الزجاجية",
+        "visual_continuity_out": "عينة التربة"
+      },
+      "factsUsed": [
+        "F03"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "التعرف على الطين كمادة معدنية ناعمة",
+      "scientific_concepts": [
+        "الطين",
+        "العجينة البلاستيكية"
+      ],
+      "prerequisites": [
+        "S04"
+      ],
+      "incoming_context": "الرمل identified كmetallic solid",
+      "outgoing_context": "الطين identified كmetallic solid ناعم",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "الطين من تفتيت الصخرة الأم",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ],
+      "rationale": "اختبار الطين — Remotion (DiagramLabel)"
+    },
+    {
+      "id": "S06",
+      "type": "process",
+      "engine": "remotion",
+      "start": 27.0,
+      "duration": 6.0,
+      "chapter": "C1",
+      "plan": 4,
+      "title": "اختبار الهوموس",
+      "visualDescription": "إحراق كمية صغيرة، دخان أسود يتصاعد، pastille برتقالية 100 على الهوموس.",
+      "animationNotes": "NodeFlow مع 4 هوموس تُنشَّر بتتابع 6، الدخان يبرز عند الكلمة، InsetVignette للتفصيل.",
+      "onScreenText": {
+        "ar": "الهوموس: مادة عضوية، دخان أسود",
+        "terms": [
+          "الهوموس",
+          "المادة العضوية"
+        ]
+      },
+      "voiceover": {
+        "ar": "الدبال مادة عضوية. نحرق كمية صغيرة فتصاعد دخان أسود.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "NodeFlow"
+        },
+        {
+          "type": "component",
+          "ref": "InsetVignette"
+        }
+      ],
+      "transitions": {
+        "in": "cut",
+        "out": "cut",
+        "in_justification": "من الطين المعدني إلى الهوموس العضوي",
+        "out_justification": "من الهوموس إلى الماء",
+        "prepares_next_scene": "اختبار الماء",
+        "visual_continuity_in": "عينة التربة",
+        "visual_continuity_out": "أنبوب الاختبار"
+      },
+      "factsUsed": [
+        "F04"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "التعرف على الهوموس كمادة عضوية",
+      "scientific_concepts": [
+        "الهوموس",
+        "المادة العضوية"
+      ],
+      "prerequisites": [
+        "S05"
+      ],
+      "incoming_context": "الطين identified كmetallic solid ناعم",
+      "outgoing_context": "الهوموس identified كمادة organique",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "الهوموس من بقايا كائنات ميتة",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ],
+      "rationale": "اختبار الهوموس — Remotion (NodeFlow)"
+    },
+    {
+      "id": "S07",
+      "type": "process",
+      "engine": "remotion",
+      "start": 33.0,
+      "duration": 6.0,
+      "chapter": "C1",
+      "plan": 4,
+      "title": "اختبار الماء",
+      "visualDescription": "تسخين العينة، بخار ماء يتصاعد، pastille برتقالية 100 على الماء.",
+      "animationNotes": "NodeFlow مع العينة تُحرّ، البخار يظهر عند الكلمة، MicroCamera ≤ 110%.",
+      "onScreenText": {
+        "ar": "الماء: موجود في مسام التربة",
+        "terms": [
+          "الماء",
+          "البخار"
+        ]
+      },
+      "voiceover": {
+        "ar": "في التربة ماء. نسخن العينة فتبخر الماء.",
+        "words": 10
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "NodeFlow"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "cut",
+        "out": "cut",
+        "in_justification": "من الهوموس إلى الماء",
+        "out_justification": "من الماء إلى الأملاح",
+        "prepares_next_scene": "اختبار الأملاح",
+        "visual_continuity_in": "أنبوب الاختبار",
+        "visual_continuity_out": "أنبوب الاختبار"
+      },
+      "factsUsed": [
+        "F06"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "التعرف على الماء في مسام التربة",
+      "scientific_concepts": [
+        "الماء",
+        "البخار"
+      ],
+      "prerequisites": [
+        "S06"
+      ],
+      "incoming_context": "الهوموس identified كمادة organique",
+      "outgoing_context": "الماء identified في المسام",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "الماء موجود في مسام التربة",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ],
+      "rationale": "اختبار الماء — Remotion (NodeFlow)"
+    },
+    {
+      "id": "S08",
+      "type": "process",
+      "engine": "remotion",
+      "start": 39.0,
+      "duration": 6.0,
+      "chapter": "C1",
+      "plan": 4,
+      "title": "اختبار الأملاح المعدنية",
+      "visualDescription": "إضافة حمض كلور الماء، فقاعات تتصاعد، pastille برتقالية 100 على الأملاح.",
+      "animationNotes": "NodeFlow مع العينة تُضاف لها الحمض، الفقاعات تظهر عند الكلمة، stagger 6.",
+      "onScreenText": {
+        "ar": "الأملاح: ذائبة، تفرز مع الحمض",
+        "terms": [
+          "الأملاح المعدنية",
+          "الحمض"
+        ]
+      },
+      "voiceover": {
+        "ar": "الأملاح المعدنية ذائبة في الماء. نضيف حمض فتنفجر.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "NodeFlow"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "cut",
+        "out": "cut",
+        "in_justification": "من الماء إلى الأملاح",
+        "out_justification": "من الأملاح إلى الهواء",
+        "prepares_next_scene": "اختبار الهواء",
+        "visual_continuity_in": "أنبوب الاختبار",
+        "visual_continuity_out": "أنبوب الاختبار"
+      },
+      "factsUsed": [
+        "F05"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "التعرف على الأملاح المعدنية ذائبة",
+      "scientific_concepts": [
+        "الأملاح المعدنية",
+        "الحمض"
+      ],
+      "prerequisites": [
+        "S07"
+      ],
+      "incoming_context": "الماء identified في المسام",
+      "outgoing_context": "الأملاح identified كmetallic dissous",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "الأملاح من تحلل الصخرة الأم والمادة العضوية",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ],
+      "rationale": "اختبار الأملاح — Remotion (NodeFlow)"
+    },
+    {
+      "id": "S09",
+      "type": "process",
+      "engine": "remotion",
+      "start": 45.0,
+      "duration": 6.0,
+      "chapter": "C1",
+      "plan": 4,
+      "title": "اختبار الهواء",
+      "visualDescription": "ضغط على العينة، فقاعات هواء تطلق، pastille برتقالية 100 على الهواء.",
+      "animationNotes": "NodeFlow مع الضغط على العينة، الفقاعات تظهر عند الكلمة، stagger 6.",
+      "onScreenText": {
+        "ar": "الهواء: في مسام التربة",
+        "terms": [
+          "الهواء",
+          "الفقاعات"
+        ]
+      },
+      "voiceover": {
+        "ar": "في التربة هواء أيضًا. نضغط على العينة فتنطلق فقاعات.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "NodeFlow"
+        },
+        {
+          "type": "component",
+          "ref": "MicroCamera"
+        }
+      ],
+      "transitions": {
+        "in": "cut",
+        "out": "zoom",
+        "in_justification": "من الأملاح إلى الهواء",
+        "out_justification": "من المكونات إلى الخواص",
+        "prepares_next_scene": "اختبار النفاذية",
+        "visual_continuity_in": "أنبوب الاختبار",
+        "visual_continuity_out": "التربة في قمع"
+      },
+      "factsUsed": [
+        "F06"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "التعرف على الهواء في مسام التربة",
+      "scientific_concepts": [
+        "الهواء",
+        "الفقاعات"
+      ],
+      "prerequisites": [
+        "S08"
+      ],
+      "incoming_context": "الأملاح identified كmetallic dissous",
+      "outgoing_context": "الهواء identified في المسام، كل المكونات identified",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "الهواء موجود في مسام التربة",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ],
+      "rationale": "اختبار الهواء — Remotion (NodeFlow)"
+    },
+    {
+      "id": "S10",
+      "type": "comparison",
+      "engine": "remotion",
+      "start": 51.0,
+      "duration": 6.0,
+      "chapter": "C2",
+      "plan": 4,
+      "title": "اختبار النفاذية",
+      "visualDescription": "صaginان (رمل وطين)، ماء يمر، موقت بصري، الرمل أسرع.",
+      "animationNotes": "ComparisonSplit في لوحين، الماء يتدفق، الأرقام تظهر برتقالي 60.",
+      "onScreenText": {
+        "ar": "النفاذية: الرمل أسرع من الطين",
+        "terms": [
+          "النفةذية",
+          "التربة الرملية",
+          "التربة الطينية"
+        ]
+      },
+      "voiceover": {
+        "ar": "الرمل يسمح بمرور الماء بسرعة. الطين يبطئ مرور الماء.",
+        "words": 13
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "zoom",
+        "out": "cut",
+        "in_justification": "من المكونات إلى الخواص",
+        "out_justification": "من النفاذية إلى الاستباقية",
+        "prepares_next_scene": "اختبار الاستباقية",
+        "visual_continuity_in": "التربة في قمع",
+        "visual_continuity_out": "نفس الجهاز"
+      },
+      "factsUsed": [
+        "F07",
+        "F09"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "مقارنة النفاذية بين الرمل والطين",
+      "scientific_concepts": [
+        "النفةذية",
+        "التربة الرملية",
+        "التربة الطينية"
+      ],
+      "prerequisites": [
+        "S09"
+      ],
+      "incoming_context": "كل المكونات identified، التربة في قمع",
+      "outgoing_context": "الرمل più permeable من الطين",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "النفةذية = حجم الماء ÷ الزمن",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ],
+      "rationale": "مقارنة النفاذية — Remotion (ComparisonSplit)"
+    },
+    {
+      "id": "S11",
+      "type": "comparison",
+      "engine": "remotion",
+      "start": 57.0,
+      "duration": 6.0,
+      "chapter": "C2",
+      "plan": 4,
+      "title": "اختبار الاستباقية",
+      "visualDescription": "نفس الجهاز، قياس الماء المحتبس، الطين يحتفظ أكثر، جدول مقارنة.",
+      "animationNotes": "ComparisonSplit في لوحين، الماء المحتبس يُقاس، الأرقام برتقالي 60.",
+      "onScreenText": {
+        "ar": "الاستباقية: الطين يحتفظ بماء أكثر",
+        "terms": [
+          "الاستباقية",
+          "التربة الطينية"
+        ]
+      },
+      "voiceover": {
+        "ar": "الطين يحتفظ بكمية ماء أكبر من الرمل.",
+        "words": 12
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "cut",
+        "out": "fade",
+        "in_justification": "من النفاذية إلى الاستباقية",
+        "out_justification": "من المقارنة إلى التركيب",
+        "prepares_next_scene": "تركيب نهائي",
+        "visual_continuity_in": "نفس الجهاز",
+        "visual_continuity_out": "بطاقة ملخص"
+      },
+      "factsUsed": [
+        "F08",
+        "F10"
+      ],
+      "reviewStatus": "pending",
+      "learning_objective": "مقارنة الاستباقية بين الرمل والطين",
+      "scientific_concepts": [
+        "الاستباقية",
+        "التربة الطينية"
+      ],
+      "prerequisites": [
+        "S10"
+      ],
+      "incoming_context": "الرمل più permeable من الطين",
+      "outgoing_context": "الطين più retentif من الرمل، كل الخصائص مقارنة",
+      "continuity_constraints": [
+        {
+          "type": "scientific",
+          "description": "الاستباقية = حجم الماء المسكوب − حجم الماء النافذ",
+          "enforced_by": "Scientific Pedagogical QC"
+        }
+      ],
+      "rationale": "مقارنة الاستباقية — Remotion (ComparisonSplit)"
+    },
+    {
+      "id": "S12",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 63.0,
+      "duration": 6.0,
+      "chapter": null,
+      "plan": 5,
+      "title": "تركيب نهائي",
+      "visualDescription": "بطاقة ملخص واضحة على البحرية: 5 نقاط أساسية، كل نقطة سابقة pastille برتقالية 100، أرقام رئيسية برتقالي 60.",
+      "animationNotes": "scoreCard (قالب بطاقة النتائج)، pastille تظهر واحدة واحدة، لا تأثير مرن.",
+      "onScreenText": {
+        "ar": "التربة: 5 مكونات قابلة للاختبار",
+        "terms": [
+          "التربة",
+          "الرمل",
+          "الطين",
+          "الهوموس",
+          "الأملاح",
+          "الماء",
+          "الهواء"
+        ]
+      },
+      "voiceover": {
+        "ar": "تذكّر: التربة مكونة من خمسة مواد: الرمل، الطين، الدبال، الأملاح، والماء والهواء.",
+        "words": 16
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "scoreCard"
+        },
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade",
+        "in_justification": "من المقارنة إلى التركيب",
+        "out_justification": "من التركيب إلى الخاتمة",
+        "prepares_next_scene": "الخاتمة والدعوة",
+        "visual_continuity_in": "بطاقة ملخص",
+        "visual_continuity_out": "الخلفية البحرية"
+      },
+      "factsUsed": [],
+      "reviewStatus": "pending",
+      "learning_objective": "تذكّر 5 مكونات التربة",
+      "scientific_concepts": [
+        "التربة",
+        "الرمل",
+        "الطين",
+        "الهوموس",
+        "الأملاح",
+        "الماء",
+        "الهواء"
+      ],
+      "prerequisites": [
+        "S11"
+      ],
+      "incoming_context": "الطين più retentif من الرمل، كل الخصائص مقارنة",
+      "outgoing_context": "التربة = 5 composantes، كل компонент identifiable",
+      "continuity_constraints": [
+        {
+          "type": "pedagogical",
+          "description": "5 composantes فقط في الملخص",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "rationale": "تركيب مرئي — Remotion (scoreCard)"
+    },
+    {
+      "id": "S13",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 69.0,
+      "duration": 6.0,
+      "chapter": null,
+      "plan": 6,
+      "title": "الخاتمة والدعوة",
+      "visualDescription": "شعار EDUAI Learning أبيض، pastille CTA برتقالية 100 « اشترك »، bandeau pieds calligraphié.",
+      "animationNotes": "ctaPill plein Orange 100 texte Navy 100، footerBand calligraphié،fondu propre et arrêt net.",
+      "onScreenText": {
+        "ar": "اشترك — EDUAI Learning",
+        "terms": []
+      },
+      "voiceover": {
+        "ar": "الآن تعرفون مكونات التربة. جربوا التحليل بأنفسكم في المنزل أو المدرسة.",
+        "words": 14
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ctaPill"
+        },
+        {
+          "type": "component",
+          "ref": "footerBand"
+        },
+        {
+          "type": "component",
+          "ref": "mascot"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "none",
+        "in_justification": "من التركيب إلى الخاتمة",
+        "out_justification": "نهاية الفيديو",
+        "prepares_next_scene": "",
+        "visual_continuity_in": "الخلفية البحرية",
+        "visual_continuity_out": ""
+      },
+      "factsUsed": [],
+      "reviewStatus": "pending",
+      "learning_objective": "دعوة للممارسة العملية",
+      "scientific_concepts": [],
+      "prerequisites": [
+        "S12"
+      ],
+      "incoming_context": "التربة = 5 composantes، كل компонент identifiable",
+      "outgoing_context": "",
+      "continuity_constraints": [
+        {
+          "type": "temporal",
+          "description": "النهاية بعد 76 ثانية",
+          "enforced_by": "Continuity Engine"
+        }
+      ],
+      "rationale": "خاتمة مع CTA واحد — Remotion (ctaPill + footerBand)"
+    }
+  ]
+}

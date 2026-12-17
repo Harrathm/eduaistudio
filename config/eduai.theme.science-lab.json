@@ -1,0 +1,313 @@
+{
+  "$comment": "Profil alternatif SCIENCE LAB — seconde identité visuelle du studio, utilisable scène par scène via SCIENCE_LAB (engines/remotion2d/src/theme.ts). La charte navy/orange (eduai.theme.json) reste la marque EDUAI par défaut. Source: motionforge style « Science Lab » (STYLE.md, déc. 2026, MIT), adapté aux moteurs EDUAI (Remotion/Manim/Blender) et soumis aux lois du studio: anti-slop v3.8 (aucun halo/dégradé décoratif/ombre/glassmorphism/pulsation) et mouvement ease-out-expo + stagger 6 + zoom ≤110 %.",
+  "name": "EDUAI Learning — Science Lab (profil alternatif · motionforge Science Lab adapté)",
+  "version": "1.0.0",
+  "profileOf": "config/eduai.theme.json",
+  "status": "alternatif — activation scène par scène; aucun changement des leçons existantes",
+  "inspiredBy": "motionforge « Science Lab » — paillasse de labo claire: verrerie étiquetée propre, molécules ball-and-stick en3D à côté, réactif qui change de couleur à la commande, appels de mesure avec unités correctes.",
+  "essence": {
+    "oneSentence": "voir l'expérience et les particules derrière au même moment.",
+    "adjectives": ["clair", "exact", "manuel"],
+    "signatureMove": "le liquide d'un bécher change de couleur pendant que la molécule de l'inset casse et reforme ses liaisons."
+  },
+  "usage": {
+    "useFor": [
+      "réactions chimiques, états de matière, biologie cellulaire",
+      "techniques de labo, démonstrations physique/chimie/bio",
+      "un sujet de science expliqué en tête de vidéo"
+    ],
+    "avoidFor": [
+      "conseil médical, expériences dangereuses à la maison",
+      "sujets sans mise en place physique (droit, histoire, marketing)"
+    ],
+    "honestySafety": "équations équilibrées et vérifiées; quantités et résultats issus de l'expérience ou d'une source citée; le pied « simulation » sur tout rendu simulé; les couleurs d'indicateur à l'écran correspondent au vrai indicateur; ligne de sécurité visible le cas échéant."
+  },
+  "colors": {
+    "$comment": "5 jetons canon motionforge + dérivés de travail documentés. Le magenta ne marque QUE le changement. CPK = contenu (couleurs d'atomes), pas palette — cohérent toute la vidéo.",
+    "background": "#EDF4F1",
+    "ink": "#14303A",
+    "accent": "#E0337B",
+    "glass": "#9CCFD3",
+    "support": "#5E7A82",
+    "surface": {
+      "raised": "#FFFFFF",
+      "band": "#DCE8E3",
+      "sunken": "#E2EBE7"
+    },
+    "accentScale": {
+      "a100": "#E0337B",
+      "a80": "#E75591",
+      "a60": "#EE7DB0",
+      "a30": "#F6C2D8",
+      "a10": "#FDEDF4"
+    },
+    "glassScale": {
+      "g100": "#9CCFD3",
+      "g60": "#C3E4E6",
+      "g30": "#E2F1F2"
+    },
+    "text": {
+      "primary": "#14303A",
+      "secondary": "#33525C",
+      "muted": "#5E7A82",
+      "onAccent": "#FFFFFF",
+      "onInk": "#EDF4F1"
+    },
+    "state": {
+      "$comment": "dérivés de travail non-canon (le style n'en définit pas) — contraste ≥ 4,5:1 sur background",
+      "success": "#1F7A5A",
+      "warning": "#8F5610",
+      "danger": "#B92D3F",
+      "info": "#4E6870"
+    },
+    "domain": {
+      "$comment": "le profil ne code pas les matières par couleur — domainColor() du profil retourne toujours l'accent (le magenta marque le changement, rien d'autre)",
+      "default": "#E0337B"
+    },
+    "cpk": {
+      "$comment": "convention CPK — contenu, pas palette: carbone gris foncé, hydrogène blanc cerné, oxygène rouge, azote bleu; reste constant toute la vidéo",
+      "carbon": "#3C3C3C",
+      "hydrogen": "#FFFFFF",
+      "oxygen": "#D64545",
+      "nitrogen": "#3560C4",
+      "sulfur": "#D9A61E",
+      "chlorine": "#3E9E4E",
+      "phosphorus": "#D2762E",
+      "stick": "#5E7A82"
+    },
+    "panel": {
+      "fill": "#FFFFFF",
+      "border": "#14303A",
+      "policy": "panneaux blancs opaques + filet ink 1,5 px — aucun verre dépoli, aucune ombre, aucun dégradé (anti-slop v3.8)"
+    },
+    "highlight": {
+      "$comment": "matière verrerie du style:2 traits plats, jamais un halo",
+      "streak": "#FFFFFF",
+      "streakOpacity": 0.2,
+      "streakWidth": 6
+    }
+  },
+  "logo": {
+    "monochrome": {
+      "onLight": "assets/brand/logo-black.png",
+      "onDark": "assets/brand/logo-white.png"
+    },
+    "watermark": "assets/brand/logo-watermark.png",
+    "policy": "logos officiels de la chaîne uniquement — aucun logo reconstruit (v3.0.1)"
+  },
+  "gradients": {
+    "policy": "aucun dégradé — fond de paillasse plat; la lumière vient de la composition, pas d'un effet (anti-slop v3.8)",
+    "allowed": []
+  },
+  "typography": {
+    "$comment": "Display Lexend 700 (sentence case, −0,02 em); labels et équations Atkinson Hyperlegible (lisibilité l/1/I et 0/O dans les formules); légendes Lexend 600; repli Noto Sans (grec μ/Δ, cyrillique). Sous/indices à 70 % de taille, jamais simulés par l'espacement.",
+    "heading": {
+      "family": "Lexend",
+      "weights": [600, 700],
+      "letterSpacingEm": -0.02
+    },
+    "body": {
+      "family": "Atkinson Hyperlegible",
+      "weights": [400, 700]
+    },
+    "label": {
+      "family": "Atkinson Hyperlegible",
+      "weight": 700,
+      "size": 34
+    },
+    "equation": {
+      "family": "Atkinson Hyperlegible",
+      "weight": 400,
+      "size": 56,
+      "note": "vérifier le rendu de → et ⇌"
+    },
+    "caption": {
+      "family": "Lexend",
+      "weight": 600,
+      "size": 50
+    },
+    "fallback": {
+      "family": "Noto Sans",
+      "note": "grec (μ, Δ), cyrillique, dévanagari — charger latin + latin-ext partout"
+    },
+    "direction": "ltr",
+    "directionNote": "profil LTR (fr/en) — les leçons arabes restent sur la charte navy/orange par défaut (AGENTS.md §7)",
+    "sizes": {
+      "hero": 120,
+      "title": 96,
+      "subtitle": 50,
+      "equation": 56,
+      "label": 34,
+      "caption": 50,
+      "chip": 26
+    }
+  },
+  "spacing": {
+    "xs": 8,
+    "s": 16,
+    "m": 24,
+    "l": 40,
+    "xl": 64,
+    "xxl": 96
+  },
+  "radius": {
+    "s": 6,
+    "m": 10,
+    "l": 16,
+    "pill": 999
+  },
+  "shadow": {
+    "policy": "aucune ombre — la propreté est le point (anti-slop v3.8)",
+    "card": "none",
+    "softCard": "none"
+  },
+  "motion": {
+    "$comment": "loi du studio inchangée (ease-out-expo, stagger 6, zoom ≤110 %); les durées signature du style traduisent ses secondes en images @30fps: 0,3 s → 9 img; 0,2 s → 6 img; 0,8 s → 24 img; 0,4 s → 12 img",
+    "easingName": "ease-out-expo",
+    "easing": "cubic-bezier(0.19, 1, 0.22, 1)",
+    "durationsFrames": {
+      "micro": 8,
+      "short": 9,
+      "medium": 12,
+      "long": 24,
+      "reveal": 27
+    },
+    "staggerFrames": 6,
+    "zoomMax": 1.1,
+    "signatureFrames": {
+      "leaderLineDraw": 9,
+      "labelFade": 6,
+      "labelExitFade": 9,
+      "apparatusDraw": 24,
+      "apparatusExit": 12,
+      "dropFall": 12,
+      "bondShrink": 9,
+      "atomDrift": 18,
+      "bondGrow": 9,
+      "hueTween": 30,
+      "valueTyping": 2
+    },
+    "rhythm": {
+      "stepSeconds": { "min": 3, "max": 5 },
+      "shotSeconds": { "min": 2, "max": 4 },
+      "comment": "rythme démo labo: plans de prise réelle 2-4 s, coupe sur l'action (verser, déposer, flammes); une macro suit chaque large; les réactions lentes devenaient time-lapse avec badge de vitesse; l'équation arrive APRÈS que le spectateur a vu l'effet"
+    },
+    "camera": {
+      "push2dPercent": 3,
+      "orbit3dDegrees": 15,
+      "moleculeSpinDegPerSec": "20-30",
+      "comment": "2D statique avec poussée de 3 % sur la partie active; orbite 3D ≤ 15°; molécules qui tournent 20-30°/s sur y"
+    },
+    "spring": {
+      "damping": 240,
+      "stiffness": 100,
+      "mass": 0.9
+    },
+    "noPulse": "anti-slop v3.8: aucune pulsation, aucune boucle d'attention — un élément se pose une fois puis reste stable",
+    "personality": "courbe unique ease-out-expo — départ rapide, arrivée posée; aucun rebond; stagger 6 images; zooms ≤ 110 %; cadence 3-5 s; aucune pulsation ni lueur"
+  },
+  "surfaces": {
+    "$comment": "le grain 0,03 du style est DÉSACTIVÉ ici: l'anti-slop v3.8 du studio interdit toute texture décorative. Aucun fond quadrillé derrière l'appareillage (jamais de papier millimétré).",
+    "background": "aplat paillasse #EDF4F1 + filet de réflexion plat à 70,3 % de la hauteur (y 1350 sur 1920) — aplats seuls, zéro grain",
+    "reflectionBandYPercent": 70.3,
+    "grain": 0,
+    "apparatus": "verrerie en vecteur plat: contour ink; verrerie teintée glass; reflets = streak vertical 6 px blanc 20 % + ellipse de bord; liquides à ménisque courbé",
+    "molecule": "ball-and-stick: bâtons à 0,24 du diamètre d'atome; matériaux plats (pas de dégradé radial sur les sphères)",
+    "never": [
+      "papier millimétré ou grille derrière l'appareillage",
+      "glows sci-fi, ADN lumineux, potions vertes qui bouillonnent",
+      "halo, ombre portée, dégradé décoratif, verre dépoli, pulsation"
+    ]
+  },
+  "layout": {
+    "zones916": {
+      "title": "y 250-420",
+      "apparatus": "y 450-1300",
+      "moleculeInset": "cercle 360 px à x 80-440, y 460-820 (hors rail de boutons)",
+      "equationLine": "centrée y 1330-1420",
+      "captions": "y 1480-1620"
+    },
+    "zones169": "appareillage centré, inset molécule au tiers droit, équation le long du bas",
+    "zones11": "appareillage à gauche, inset à droite",
+    "density": "un appareillage, au plus cinq labels, un inset molécule — jamais plus"
+  },
+  "signatureScenes": [
+    {
+      "id": "labelledApparatus",
+      "name": "Appareillage étiqueté",
+      "recipe": "contour tracé en 0,8 s (24 img), puis au plus cinq labels qui entrent en cascade sur leurs lignes de rappel (tracé 0,3 s + fondu texte 0,2 s, stagger 6 img)"
+    },
+    {
+      "id": "bondSwap",
+      "name": "Échange de liaisons",
+      "recipe": "réactifs dans l'inset, une flèche se trace, les bactones rétrécissent vers leur milieu (0,3 s), les atomes dérivent (0,6 s), les nouvelles liaisons poussent (0,3 s)"
+    },
+    {
+      "id": "indicatorFlip",
+      "name": "Virage de l'indicateur",
+      "recipe": "une goutte tombe (0,4 s), la teinte du liquide bascule vers le magenta sur le temps réel de réaction, mis à l'échelle et légendé"
+    },
+    {
+      "id": "measurementCallout",
+      "name": "Appel de mesure",
+      "recipe": "un crochet court du ménisque au trait de graduation, la valeur s'écrit avec les chiffres significatifs corrects (« 25.0 mL »)"
+    },
+    {
+      "id": "scaleJump",
+      "name": "Saut d'échelle",
+      "recipe": "bécher → cellule ou cristal → molécule en trois coupes avec étiquettes d'échelle (cm, µm, nm)"
+    }
+  ],
+  "buildRecipe": [
+    "1) liste méthode + affirmation (claim)",
+    "2) coordonnées molécules depuis une base de structures publique, vérifiées",
+    "3) appareillage SVG + scènes molécules",
+    "4) édition footage, légendes, mix",
+    "5) qa-review (/review avant tout export)"
+  ],
+  "styleChecks": [
+    "unités et chiffres significatifs corrects",
+    "équations équilibrées",
+    "couleurs d'atomes CPK constantes",
+    "ligne de sécurité présente si nécessaire",
+    "≤ 5 labels par écran, un seul accent magenta par écran",
+    "les couleurs d'écran suivent le vrai indicateur"
+  ],
+  "commonFailures": [
+    "gétrie moléculaire fausse (utiliser de vraies coordonnées)",
+    "encombrement de labels (cinq au plus)",
+    "couleurs de liquide qui ne correspondent pas à la vraie réaction"
+  ],
+  "sound": {
+    "bed": "électronique pluck légère, 100-110 BPM, −28 LUFS",
+    "effects": ["verre qui tinte", "versement", "effervescence — préférer le son réel du footage", "tick doux sur chaque label à 0,12 de la voix"],
+    "mix": "la voix d'abord; normalisation selon le profil d'éditeur du studio (master.py, −16 LUFS, crête ≤ −1 dBTP) — la valeur −14 LUFS du style est une référence motionforge",
+    "note": "les effets réels du footage priment sur les bibliothèques"
+  },
+  "engineMapping": {
+    "$comment": "traduction des templates hyperframes + three.js du style vers les moteurs EDUAI (pas de dépendance three.js sans approbation — Remotion dessine le ball-and-stick en SVG, Blender reste disponible pour le3D réel)",
+    "kinetic-title": "KineticTitle",
+    "checklist-reveal": "StaggerReveal + LeaderLabel",
+    "stat-counter": "CounterStat",
+    "word-captions": "KineticText",
+    "product-turntable-3d": "MoleculeInset (SVG y-spin) ou Blender U1 pour un instrument GLB",
+    "qa-review": "/review (scientific-reviewer)"
+  },
+  "components": {
+    "$comment": "composants Remotion du profil — indexés dans engines/remotion2d/src/library/library.json",
+    "LabShell": "conteneur de scène clair (paillasse + filet + pastille chapitre + progression)",
+    "LeaderLabel": "label nu + ligne de rappel tracée",
+    "MeasurementCallout": "crochet de mesure + valeur qui s'écrit",
+    "IndicatorVial": "bécher vecteur + ménisque + virage d'indicateur",
+    "MoleculeInset": "cercle inset ball-and-stick avec rotation y (CPK)",
+    "SpeedBadge": "pastille mono « ×8 » pour le time-lapse"
+  },
+  "usageRules": {
+    "oneAccent": "le magenta accent100 ne marque QUE le changement en cours — jamais décoratif",
+    "labelsMax": "au plus cinq labels par écran",
+    "density": "un appareillage + un inset molécule au maximum",
+    "atomsCpk": "CPK strict et constant: carbone gris foncé, hydrogène blanc cerné, oxygène rouge, azote bleu",
+    "simulation": "tout rendu simulé porte le pied « simulation »",
+    "flat": "vecteur plat — profondeur par aplats (blanc → band → sunken) et filets, jamais par un effet (anti-slop v3.8)"
+  }
+}

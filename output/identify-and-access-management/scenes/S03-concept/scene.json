@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "identify-and-access-management",
+  "engine": "remotion",
+  "title": "Foundations: identity, authentication, authorization",
+  "durationSeconds": 44.5,
+  "durationFrames": 1335,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/identify-and-access-management/S03_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s03-concept ../../output/identify-and-access-management/render/scenes/S03.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s03-concept ../../output/identify-and-access-management/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SmartArrow",
+    "ComparisonSplit",
+    "LowerThird"
+  ],
+  "status": "draft",
+  "notes": "Definitions plus a fixed visual metaphor suit Remotion DiagramLabel/SmartArrow; no cellular precision is needed, so not Manim.",
+  "inputHash": "2317e48ba833c212",
+  "engineSpecific": {
+    "compositionId": "identify-and-access-management-s03-concept"
+  }
+}

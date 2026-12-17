@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-glandes-annexes",
+  "title": { "fr": "Glandes annexes — prostate, vésicules séminales, glandes de Cowper", "ar": "الغدد الملحقة — البروستات والحويصلتان المنويتان وغدتا كاوبِر" },
+  "domain": "svt",
+  "chapter": "reproduction-humaine",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": ["4eme-sciences-experimentales"],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La fonction reproductrice chez l'homme",
+  "tags": ["prostate", "vesicules-seminales", "cowper", "sperme", "secretions"],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/organs.py",
+    "function": "build_accessory_glands",
+    "params": { "scale": 1.0 },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": { "build": "build.py", "model": "glandes-annexes.blend", "preview": "preview.png" },
+  "reuseFor": [
+    { "video": "trajet-des-spermatozoides", "roles": ["apports sécrétoires (composition du sperme)", "fluide séminal vs spermatozoïdes"] },
+    { "video": "structure-du-testicule", "roles": ["complément du tractus génital"] },
+    { "video": "fonction-endocrine-du-testicule", "roles": ["repère : testostérone vs sécrétions exocrines"] }
+  ],
+  "sources": [
+    { "title": "OpenStax — Anatomy and Physiology 2e, §27.1 Anatomy and Physiology of the Testicular Reproductive System", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system", "publisher": "OpenStax" },
+    { "title": "OpenStax — Biology 2e, §43.3 Human Reproductive Anatomy and Gametogenesis", "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis", "publisher": "OpenStax" }
+  ],
+  "review": { "status": "pending", "reviewer": "scientific-reviewer" },
+  "origin": { "lesson": "fonction-reproductrice-homme", "harvested": "2026-11-28" },
+  "notes": "الإحليل الخلفي زجاجي يمرّ بالبروستات لإبراز موقعها حول المجاري — إبراز تربوي مقصود. الحويصلتان بألوان THEME.hormone لتمييز الإفراز عن القنوات."
+}

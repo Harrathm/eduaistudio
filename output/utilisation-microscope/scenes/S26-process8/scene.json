@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S26",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "ما بعد المراقبة",
+  "durationSeconds": 16.0,
+  "durationFrames": 480,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S26-process.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S26-process ../../output/utilisation-microscope/previews/utilisation-microscope-S26-process.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S26-process ../../output/utilisation-microscope/render/scenes/S26.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S26.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "Icon",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "عرف مختبري قياسي يكمل دورة الاستعمال ويعزز السلوك المنظم.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S26-process"
+  }
+}

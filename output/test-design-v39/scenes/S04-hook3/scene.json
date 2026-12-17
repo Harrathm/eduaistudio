@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Accroche — duo et puces de contenu",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S04_hook.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s04-hook ../../output/test-design-v39/render/scenes/S04.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s04-hook ../../output/test-design-v39/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "ChipRow"
+  ],
+  "status": "draft",
+  "notes": "Teste le duo personnages, la bulle IA et la rangée de puces avec stagger 6 images.",
+  "inputHash": "539635d10e59a94f",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s04-hook"
+  }
+}

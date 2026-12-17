@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Différences moléculaires — 1 / 3 / 2",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S12_formula2.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s12-formula2 ../../output/evolution-biologique/scenes/S12-formula2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s12-formula2 ../../output/evolution-biologique/scenes/S12-formula2/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "KineticTitle",
+    "ComparisonSplit",
+    "CounterStat",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S12 différences moléculaires 1/3/2 (6,0 s, fr, LTR) : ComparisonSplit 3 panneaux comparant Homme-Chien (1 sub), Homme-Poule (3 diff), Chien-Poule (2 diff), avec CounterStat chiffres clés. Stagger 6 images entre les panneaux. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "84e2794569dea953",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s12-formula2"
+  }
+}

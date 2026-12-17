@@ -1,0 +1,283 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t4-c5-hygiene-systeme-nerveux",
+  "lessonId": "SVT4SE-HYGIENE-NERVEUSE",
+  "slug": "hygiene-systeme-nerveux",
+  "theme": {
+    "id": "t4",
+    "title": {
+      "fr": "Neurophysiologie",
+      "ar": "الفيزيولوجيا العصبية"
+    }
+  },
+  "chapter": {
+    "number": 5,
+    "pages": {
+      "start": 249,
+      "end": 263
+    }
+  },
+  "title": {
+    "fr": "L'hygiène du système nerveux",
+    "ar": "نظافة الجهاز العصبي"
+  },
+  "durationTargetSec": 360,
+  "objectives": [
+    "Définir le stress",
+    "Expliquer les mécanismes physiologiques mis en jeu dans le stress",
+    "Définir la notion de drogue et indiquer les types de drogues et leurs effets",
+    "Expliquer le mode d'action des drogues sur le système nerveux",
+    "Dégager les mesures d'hygiène du système nerveux"
+  ],
+  "questions": [
+    "ما الإجهاد (السترس) وما آثاره الفسيولوجية؟",
+    "كيف تعمل المخدرات على المشبك؟",
+    "ما قواعد حماية الجهاز العصبي؟"
+  ],
+  "prerequisites": [
+    "المشبك الكيميائي والناقلات العصبية (الفصل الأول)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الإجهاد",
+      "fr": "Stress",
+      "definition": "استجابة الجسم لعامل ضاغط: تسلسل هرموني (كورتيزول/أدرينالين) يجهّز للكفاح أو الهرب — مضر عند التكرار"
+    },
+    {
+      "ar": "المخدر",
+      "fr": "Drogue",
+      "definition": "مادة تعمل على الجهاز العصبي فتعدّل الوعي والإدراك والسلوك، ويؤدي تكرارها إلى التبعية (اعتماد)"
+    },
+    {
+      "ar": "التبعية",
+      "fr": "Dépendance",
+      "definition": "حاجة قهرية للمادة (جسدية ونفسية) مع تحمّل متزايد: جرعة أكبر لنفس الأثر"
+    },
+    {
+      "ar": "التحمّل",
+      "fr": "Tolérance",
+      "definition": "تراجع استجابة المشابك للمادة فيلجأ المتعاطي لجرعات أعلى — حلقة التدهور"
+    },
+    {
+      "ar": "أعراض الانسحاب",
+      "fr": "Sevrage",
+      "definition": "اضطرابات جسدية ونفسية عند التوقف عن مادة أحدثت تبعية"
+    },
+    {
+      "ar": "الناقل العصبي",
+      "fr": "Neurotransmetteur",
+      "definition": "جزيء مشبكي تعدّل المخدرات عمله: تقليد، أو منع إفراز، أو عرقلة الاسترداد"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "السترس: تسلسل هرموني",
+      "type": "process",
+      "visualMetaphor": "محفّز ← الوطاء ← نخامية ← كظريات (كورتيزول) + أدرينالين: تعبئة طاقة تستنزف عند التكرار",
+      "engineSuggestion": "remotion",
+      "domain": "hormone",
+      "assets": []
+    },
+    {
+      "name": "المخدرات على المشبك",
+      "type": "mechanism",
+      "visualMetaphor": "مشبك بثلاث نقاط تأثير: تقليد الناقل، إغراق بالإفراج، عرقلة الاسترداد — مع متلألئ المخدر",
+      "engineSuggestion": "blender",
+      "domain": "neuro",
+      "assets": [
+        "svt-nerveux-synapse"
+      ]
+    },
+    {
+      "name": "حلقة التبعية",
+      "type": "process",
+      "visualMetaphor": "تجربة ← لذة (مكافأة) ← تكرار ← تبعية وتحمل ← انسحاب ← جرعة أعلى: دوامة مغلقة",
+      "engineSuggestion": "remotion",
+      "domain": "sante",
+      "assets": []
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": null,
+      "unit": null,
+      "statementAr": "تعمل معظم المخدرات على المشابك: تقليد الناقلات أو إغراقها أو عرقلة استردادها",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "التبعية ظاهرة بيولوجية: تعديل دائم في دوائر المكافأة الدماغية لا مجرد 'ضعف إرادة'",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "الإجهاد المزمن يرفع الكورتيزول بصفة دائمة: ارتفاع ضغط، ضعف مناعة، اضطراب نوم",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "medium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "الإجهاد",
+      "summary": "سلسلة هرمونية تكيفية؛ حادة نافعة ومزمنة مدمرة",
+      "relatedConcepts": [
+        "السترس: تسلسل هرموني"
+      ]
+    },
+    {
+      "heading": "المخدرات",
+      "summary": "تعريف وأنواع (مثبطات، منشطات، مهلوسات) ومضارها الصحية والاجتماعية",
+      "relatedConcepts": [
+        "المخدرات على المشبك"
+      ]
+    },
+    {
+      "heading": "آلية العمل المشبكي",
+      "summary": "نقاط التأثير الثلاث على الناقل العصبي ودوامة التبعية والانسحاب",
+      "relatedConcepts": [
+        "حلقة التبعية"
+      ]
+    },
+    {
+      "heading": "قواعد النظافة العصبية",
+      "summary": "نوم منتظم، نشاط بدني، تدبير الإجهاد، اجتناب المواد، طلب المساعدة",
+      "relatedConcepts": []
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: امتحان الغد",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "طالب قبل الامتحان: قلب متسارع وأيد باردة — هذا الإجهاد، فماذا يجري داخلياً؟",
+      "animationNotes": "لقطة واقعية؛ نبض متصاعد",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "تسلسل الإجهاد الهرموني",
+      "type": "process",
+      "engine": "remotion",
+      "durationSec": 55,
+      "visualDescription": "محفّز ← وطاء ← نخامية (ACTH) ← الكظر (كورتيزول/أدرينالين): تعبئة غلوكوز وأكسجين",
+      "animationNotes": "محور هرموني متوهج؛ مقارنة الإجهاد الحاد بالمزمن",
+      "assets": []
+    },
+    {
+      "id": "S03",
+      "title": "المخدرات: تعريف وأنواع",
+      "type": "structure",
+      "engine": "remotion",
+      "durationSec": 40,
+      "visualDescription": "ثلاث عائلات (مثبطات/منشطات/مهلوسات) بأمثلة ومضار كل منها",
+      "animationNotes": "بطاقات مصنفة؛ أيقونات تحذير",
+      "assets": []
+    },
+    {
+      "id": "S04",
+      "title": "على المشبك: كيف تعمل؟",
+      "type": "mechanism",
+      "engine": "blender",
+      "durationSec": 65,
+      "visualDescription": "المشبك بوضعية الإفراغ تظهر عليه جزيئات مخدر: تقلّد الناقل أو تفرغه غمراً أو تسدّ استرداده",
+      "animationNotes": "وضعية --stage exocytose؛ جزيئات المخدر بلون تحذيري مميز",
+      "assets": [
+        "svt-nerveux-synapse"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "دوامة التبعية",
+      "type": "process",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "حلقة مغلقة: لذة ← تكرار ← تحمل ← انسحاب ← جرعة أعلى — والدائرة تضيق",
+      "animationNotes": "دائرة تدور وتضيق بصرياً؛ CounterStat للجرعة",
+      "assets": []
+    },
+    {
+      "id": "S06",
+      "title": "قواعد الوقاية",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 40,
+      "visualDescription": "نوم، رياضة، تدبير الإجهاد، رفض العرض الأول، طلب الدعم — قواعد عملية",
+      "animationNotes": "قائمة تفاعلية؛ رسالة ختامية إيجابية",
+      "assets": []
+    },
+    {
+      "id": "S07",
+      "title": "خلاصة المحور الرابع كاملاً",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "من العصبون إلى المنعكس إلى العضلة إلى التنظيم إلى الحماية — خريطة المحور",
+      "animationNotes": "KineticText؛ دعوة للمحور الخامس",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "يعمل معظم المخدرات على الجهاز العصبي عبر:",
+      "options": [
+        "تحطيم العصبونات مباشرة",
+        "التدخل في عمل الناقلات العصبية بالمشبك",
+        "رفع عدد الصبغيات",
+        "منع تكوين الدبق"
+      ],
+      "answer": 1,
+      "explanation": "نقاط التأثير: تقليد الناقل أو تغيير إفرازه أو عرقلة استرداده — كلها مشبكية."
+    },
+    {
+      "question": "التبعية (الاعتماد) تعني:",
+      "options": [
+        "تعاطياً عرضياً في المناسبات",
+        "حاجة قهرية للمادة مع تحمّل متزايد وأعراض انسحاب",
+        "حساسية جلدية للمادة",
+        "رفض المادة"
+      ],
+      "answer": 1,
+      "explanation": "التبعية ظاهرة بيولوجية-نفسية: جرعة أعلى لنفس الأثر واضطراب عند التوقف."
+    },
+    {
+      "question": "الإجهاد المزمن يضر لأنه:",
+      "options": [
+        "يرفع الكورتيزول بصفة دائمة ف يستنزف الجسم",
+        "يقتل العصبونات في ثوانٍ",
+        "يوقف القلب",
+        "لا أثر له"
+      ],
+      "answer": 0,
+      "explanation": "التعبئة الهرمونية نافعة لحظياً؛ استمرارها يرفع الضغط ويضعف المناعة ويضطرب النوم."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-nerveux-synapse",
+      "svt-nerveux-neurone"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن التبعية 'ضعف إرادة'",
+      "correct": "إنها تعديل بيولوجي لدوائر المكافأة يحتاج علاجاً ودعماً"
+    },
+    {
+      "wrong": "الظن أن 'جرعة واحدة لن تضر'",
+      "correct": "العرض الأول هو مدخل الدوامة"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

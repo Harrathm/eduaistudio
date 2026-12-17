@@ -1,0 +1,30 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Synchrone vs asynchrone",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S06_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s06-concept2 ../../output/creation-cours-en-ligne/scenes/S06-concept2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s06-concept2 ../../output/creation-cours-en-ligne/render/scenes/S06.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [
+    "assets/icons/clock.svg",
+    "assets/icons/layers.svg"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "ComparisonSplit",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Concept comparaison binaire : ComparisonSplit Synchrone (clock) / Asynchrone (layers, calendar absente, écart), titre Playfair 72 blanc centré, flèche Orange 100, fondu croisé 8 frames ease-out-expo, sortie fondu.",
+  "inputHash": "6f20ca0c9b5137db",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s06-concept2"
+  }
+}

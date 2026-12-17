@@ -1,0 +1,140 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "test-design-v39",
+  "slug": "test-design-v39",
+  "title": "Test de design EDUAI Motion Studio v3.9.0",
+  "titleFr": "Test de design EDUAI Motion Studio v3.9.0",
+  "subject": "computer_science",
+  "level": "4ème année secondaire — Sciences expérimentales",
+  "country": "Tunisia",
+  "language": "fr",
+  "objectives": [
+    "Valider le nouveau design de marque Cormorant Garamond et DM Sans sur les vidéos EDUAI.",
+    "Vérifier la cohérence des couleurs charte 2026 (navy #0D1B2A, orange #FF6B2B, crème #FFF8F0).",
+    "Confirmer l'absence de dégradés, halos et ombres portées (règle anti-slop v3.8)."
+  ],
+  "prerequisites": [
+    "Connaître l'identité visuelle EDUAI Learning charte 2026.",
+    "Avoir accès aux fichiers de configuration du studio."
+  ],
+  "keyTerms": [
+    {
+      "ar": "هوية بصرية",
+      "fr": "identité visuelle",
+      "definition": "Ensemble des règles graphiques (couleurs, typographie, mise en page) qui reconnaissent la marque EDUAI Learning."
+    },
+    {
+      "ar": "كحلي",
+      "fr": "navy",
+      "definition": "Couleur principale de fond des scènes, code #0D1B2A dans la charte 2026."
+    },
+    {
+      "ar": "برتقالي",
+      "fr": "orange",
+      "definition": "Couleur d'accent unique forte, code #FF6B2B, réservée aux nœuds, badges et CTA."
+    },
+    {
+      "ar": "كريم",
+      "fr": "crème",
+      "definition": "Couleur secondaire claire #FFF8F0 utilisée pour les encadrés et les détails."
+    },
+    {
+      "ar": "خط كرموروم غاراموند",
+      "fr": "Cormorant Garamond",
+      "definition": "Police de titres latins adoptée dans le nouveau design eduai_learning.html."
+    },
+    {
+      "ar": "خط دي إم سانز",
+      "fr": "DM Sans",
+      "definition": "Police de corps et d'interface latins adoptée dans le nouveau design eduai_learning.html."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Présentation du studio EDUAI Motion Studio v3.9.0",
+      "type": "structure",
+      "visualMetaphor": "Carte de visite animée du studio avec logo, polices et couleurs charte.",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    },
+    {
+      "name": "Démonstration du nouveau design typographique",
+      "type": "comparison",
+      "visualMetaphor": "Affichage côte à côte des polices Cormorant Garamond et DM Sans sur fond navy.",
+      "engineSuggestion": "remotion",
+      "domain": "computer_science"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "navy",
+      "unit": "couleur",
+      "statementFr": "Le fond de toutes les scènes EDUAI est navy profond #0D1B2A à plat, sans dégradé ni vignette.",
+      "source": "config/eduai.theme.json v3.8.0",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "orange",
+      "unit": "couleur",
+      "statementFr": "L'orange #FF6B2B est l'accent unique fort par écran, réservé aux nœuds, badges et CTA à texte navy.",
+      "source": "config/brand.md §2",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "Cormorant Garamond",
+      "unit": "police",
+      "statementFr": "Cormorant Garamond est la police de titres latins du nouveau design eduai_learning.html, repli Cairo pour l'arabe.",
+      "source": "config/eduai.theme.json typography.heading",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "DM Sans",
+      "unit": "police",
+      "statementFr": "DM Sans est la police de corps et d'interface latins du nouveau design eduai_learning.html, repli Tajawal pour l'arabe.",
+      "source": "config/eduai.theme.json typography.body",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Présentation du studio",
+      "summary": "EDUAI Motion Studio v3.9.0 produit des vidéos moisson SVT selon la charte graphique 2026 avec le nouveau design eduai_learning.html.",
+      "relatedConcepts": ["Présentation du studio EDUAI Motion Studio v3.9.0"]
+    },
+    {
+      "heading": "Nouveau design typographique",
+      "summary": "Les titres passent en Cormorant Garamond et le corps en DM Sans, avec Tajawal/Cairo pour l'arabe, couleurs navy/orange/crème conservées.",
+      "relatedConcepts": ["Démonstration du nouveau design typographique"]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Le nouveau design utilise Playfair Display et Inter comme avant.",
+      "correct": "Le nouveau design eduai_learning.html utilise Cormorant Garamond (titres) et DM Sans (corps), pas Playfair Display ni Inter."
+    },
+    {
+      "wrong": "On peut ajouter des halos et dégradés décoratifs sur les vidéos EDUAI.",
+      "correct": "La règle anti-slop v3.8 interdit tout halo, dégradé décoratif, ombre portée ou vitre dépoli ; la profondeur vient des aplats navy 100 → 85 → 65."
+    }
+  ],
+  "references": [
+    {
+      "title": "EDUAI Charte Graphique 2026",
+      "source": "config/eduai.theme.json",
+      "url": "config/eduai.theme.json"
+    },
+    {
+      "title": "Guide d'identité visuelle EDUAI Learning",
+      "source": "config/brand.md",
+      "url": "config/brand.md"
+    }
+  ],
+  "durationTarget": {
+    "min": 100,
+    "max": 125
+  }
+}

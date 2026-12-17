@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "test-design-v39",
+  "engine": "remotion",
+  "title": "Contexte — balayage de chapitre",
+  "durationSeconds": 6,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-design-v39/S05_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s05-concept ../../output/test-design-v39/render/scenes/S05.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx test-design-v39-s05-concept ../../output/test-design-v39/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LowerThird"
+  ],
+  "status": "draft",
+  "notes": "Teste le balayage de chapitre, le titre 72 px et le lower third fileté.",
+  "inputHash": "f565cb9716248cfc",
+  "engineSpecific": {
+    "compositionId": "test-design-v39-s05-concept"
+  }
+}

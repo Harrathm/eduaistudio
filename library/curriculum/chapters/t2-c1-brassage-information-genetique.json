@@ -1,0 +1,320 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t2-c1-brassage-information-genetique",
+  "lessonId": "SVT4SE-BRASSAGE",
+  "slug": "brassage-genetique",
+  "theme": {
+    "id": "t2",
+    "title": {
+      "fr": "La génétique",
+      "ar": "علم الوراثة"
+    }
+  },
+  "chapter": {
+    "number": 1,
+    "pages": {
+      "start": 83,
+      "end": 112
+    }
+  },
+  "title": {
+    "fr": "Le brassage de l'information génétique",
+    "ar": "الخزم (إعادة الخلط) للمعلومة الوراثية"
+  },
+  "durationTargetSec": 450,
+  "objectives": [
+    "Préciser les rôles de la méiose et de la fécondation dans le brassage chromosomique",
+    "Analyser et interpréter des résultats expérimentaux de dihybridisme",
+    "Pratiquer une démarche hypothético-déductive avec les symboles et le vocabulaire du généticien",
+    "Résoudre des problèmes de génétique"
+  ],
+  "questions": [
+    "كيف تنتج الأمشاج توليفات وراثية جديدة لم توجد عند الأبوين؟",
+    "ما الفرق بين الخزم البيني والخزم بين الصبغيات؟",
+    "كيف تُفسّر نسب الطرز الظاهرية في تهجين سلالتين؟"
+  ],
+  "prerequisites": [
+    "الانقسام الاختزالي ومراحله (من المرحلة الأولى)",
+    "مفهوم الجين والحليل والطرز الظاهري والوراثي"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الخزم بين الصبغيات",
+      "fr": "Brassage interchromosomique",
+      "definition": "توزيع مستقل للصبغيات المتماثلة في المرحلة الثانية: توليفات كروموسومية جديدة في الأمشاج"
+    },
+    {
+      "ar": "الخزم داخل الصبغي",
+      "fr": "Brassage intrachromosomique",
+      "definition": "تبادل قطع بين كروماتيدات متماثلة (تصالب) في المرحلة الأولى: توليفات مورثية جديدة"
+    },
+    {
+      "ar": "التصالب",
+      "fr": "Crossing-over",
+      "definition": "تبادل قطع الكروماتيدات بين صبغيين متماثلين في طور التزاوج بالانقسام الاختزالي"
+    },
+    {
+      "ar": "التهجين الثنائي",
+      "fr": "Dihybridisme",
+      "definition": "متابعة حليلين معاً في تهجين: النسب النظرية 9:3:3:1 عند جينين مستقلين في F2"
+    },
+    {
+      "ar": "السنتيمورغان",
+      "fr": "Centimorgan (cM)",
+      "definition": "وحدة المسافة على الخريطة العاملية: سنتيمورغان واحد = نسبة إعادة تركيب 1%"
+    },
+    {
+      "ar": "بطاقة عاملية",
+      "fr": "Carte factorielle",
+      "definition": "تمثيل مواقع الجينات النسبية على الصبغي اعتماداً على نسب إعادة التركيب"
+    },
+    {
+      "ar": "السلالة النقية",
+      "fr": "Lignée pure",
+      "definition": "أفراد متشابهو التزاوج يعطون جيلاً متجانساً: متماثلو اللواقح للمورثات المدروسة"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "الخزم داخل الصبغي",
+      "type": "mechanism",
+      "visualMetaphor": "صبغيان متماثلان (كهرماني/سماوي) يتبادلان قطعاً فيتصالبان ثم ينفصلان معادَي التركيب",
+      "engineSuggestion": "blender",
+      "domain": "genetics",
+      "assets": [
+        "svt-cellule-meiose"
+      ]
+    },
+    {
+      "name": "الخزم بين الصبغيات",
+      "type": "mechanism",
+      "visualMetaphor": "أزواج متماثلة تصطف بأوضاع مختلفة في المرحلة الثانية: 2ⁿ توليفة ممكنة",
+      "engineSuggestion": "blender",
+      "domain": "genetics",
+      "assets": [
+        "svt-cellule-meiose"
+      ]
+    },
+    {
+      "name": "المقعد التزاوجي",
+      "type": "reasoning",
+      "visualMetaphor": "شبكة 4×4 تتقاطع فيها أمشاج F1 لتعطي الطرز الظاهرية بنسب 9:3:3:1 عند الاستقلال",
+      "engineSuggestion": "remotion",
+      "domain": "genetics",
+      "assets": [
+        "svt-genetique-brassage"
+      ]
+    },
+    {
+      "name": "الترابط والخريطة العاملية",
+      "type": "reasoning",
+      "visualMetaphor": "نسب بعيدة عن 9:3:3:1 = جينان مرتبطان؛ المسافة بالسنتيمورغان تُرسم خريطة",
+      "engineSuggestion": "remotion",
+      "domain": "genetics",
+      "assets": [
+        "svt-genetique-brassage"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "1",
+      "unit": "cM = 1%",
+      "statementAr": "سنتيمورغان واحد يقابل نسبة إعادة تركيب 1%",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "9:3:3:1",
+      "unit": null,
+      "statementAr": "النظرية 9:3:3:1 في F2 تدل على استقلال جينين (تحقق مونديل الثاني) في ذبابة الخل",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "2²³",
+      "unit": null,
+      "statementAr": "عدد التوليفات الكروموسومية الممكنة في الأمشاج البشرية 2²³ بفضل الخزم بين الصبغيات",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "يحدث التصالب في طور التزاوج من المرحلة الأولى للاختزالي (prophase I)",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "سلوك الصبغيات خلال الاختزالي",
+      "summary": "المرحلة الأولى: تصالب وتبادل قطع (خزم داخلي)؛ المرحلة الثانية: توزيع مستقل للمتماثلات (خزم بيني)",
+      "relatedConcepts": [
+        "الخزم داخل الصبغي",
+        "الخزم بين الصبغيات"
+      ]
+    },
+    {
+      "heading": "التهجين الأحادي والثنائي",
+      "summary": "من السلالات النقية إلى F1 المتجانسة ثم F2 المتفاوتة: رموز الجيني ومنهجية المقعد التزاوجي",
+      "relatedConcepts": [
+        "المقعد التزاوجي"
+      ]
+    },
+    {
+      "heading": "الاستقلال والترابط",
+      "summary": "نسب F2 القريبة من 9:3:3:1 = استقلال؛ المتباعدة عنها = ترابط على صبغي واحد وإعادة تركيب بالتصالب",
+      "relatedConcepts": [
+        "الترابط والخريطة العاملية"
+      ]
+    },
+    {
+      "heading": "الخريطة العاملية",
+      "summary": "ترتيب الجينات ومسافاتها على الصبغي اعتماداً على نسب إعادة التركيب (بوحدة السنتيمورغان)",
+      "relatedConcepts": [
+        "الترابط والخريطة العاملية"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: لماذا لا يشبه الأخ أخاه تماماً؟",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "صورتان لأخوين متشابهتين مختلفتان — سؤال التنوع يفتح الدرس",
+      "animationNotes": "SplitScreen؛ سؤال معلق",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "الخزم داخل الصبغي: التصالب",
+      "type": "mechanism",
+      "engine": "blender",
+      "durationSec": 70,
+      "visualDescription": "صبغيان متماثلان يلتقيان، يتبادلان قطعة ملونة (أبوي كهرماني/أمي سماوي)، ثم ينفصلان بكروماتيدات معادة التركيب",
+      "animationNotes": "توهج منطقة التصالب؛ القطعة المعاد تدويرها بلون مميز أثناء الدوران",
+      "assets": [
+        "svt-cellule-meiose"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "الخزم بين الصبغيات",
+      "type": "mechanism",
+      "engine": "blender",
+      "durationSec": 50,
+      "visualDescription": "زوجان متماثلان يصطفان بوضعين مختلفين في المرحلة الأولى: أربع توليفات ممكنة من الأمشاج",
+      "animationNotes": "خطّان للاصطفاف يتبادلان؛ عدّاد توليفات 2ⁿ",
+      "assets": [
+        "svt-cellule-meiose"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "تهجين ذبابة الخل الثنائي",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 80,
+      "visualDescription": "سلالتان نقيتان ← F1 متجانسة ← F2: مقعد تزاوجي 4×4 بأمشاج ملونة وطرز 9:3:3:1",
+      "animationNotes": "شبكة تُبنى خلية خلية؛ أعمدة النسب تُرسم LineChart",
+      "assets": [
+        "svt-genetique-brassage"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "حين تخون النسب النظرية: الترابط",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 60,
+      "visualDescription": "نسب شاذة (كثرة الطرز الأبوية) = جينان مرتبطان؛ إعادة التركيب بالتصالب تُحسب نسبتها",
+      "animationNotes": "مقارنة عمودين: نظرية مقابل ملاحظة؛ حساب نسبة إعادة التركيب",
+      "assets": [
+        "svt-genetique-brassage"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "الخريطة العاملية",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "شريط صبغي تُوضع عليه الجينات بمسافات سنتيمورغانية محسوبة",
+      "animationNotes": "مسطرة متدرجة تُبنى؛ ثلاثة جينات تُرتّب بالمسافات",
+      "assets": []
+    },
+    {
+      "id": "S07",
+      "title": "خلاصة: الخزمان والإلقاح",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 30,
+      "visualDescription": "معادلة التنوع: خزم داخلي + خزم بيني + إلقاح عشوائي = فرد فريد",
+      "animationNotes": "KineticText للمعادلة؛ رقم 2²³ متحرك",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "في المرحلة الثانية للاختزالي يتحقق:",
+      "options": [
+        "الخزم داخل الصبغي بالتصالب",
+        "الخزم بين الصبغيات بالتوزيع المستقل",
+        "استرجاع 2n",
+        "تكوين السلاسل"
+      ],
+      "answer": 1,
+      "explanation": "التوزيع المستقل للمتماثلات في المرحلة الثانية هو الخزم بين الصبغيات؛ أما التصالب ففي المرحلة الأولى."
+    },
+    {
+      "question": "نسبة إعادة تركيب 12% تعني مسافة عاملية:",
+      "options": [
+        "1.2 cM",
+        "12 cM",
+        "24 cM",
+        "88 cM"
+      ],
+      "answer": 1,
+      "explanation": "السنتيمورغان = 1% إعادة تركيب، فنسبة 12% تعني مسافة 12 سنتيمورغان بين الموقعين."
+    },
+    {
+      "question": "في F2 لتهجين ثنائي بجينين مستقلين، النسبة الظاهرية المتوقعة:",
+      "options": [
+        "3:1",
+        "1:2:1",
+        "9:3:3:1",
+        "1:1:1:1"
+      ],
+      "answer": 2,
+      "explanation": "استقلال الجينين يعطي 9:3:3:1 — اختبار منديل الثاني."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-cellule-meiose",
+      "svt-genetique-brassage",
+      "svt-cellule-adn"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن التصالب يحدث بين كروماتيدتين أختين",
+      "correct": "بل بين كروماتيدات صبغيين متماثلين"
+    },
+    {
+      "wrong": "خلف النسب الشاذة عن خلل الانقسام",
+      "correct": "بل هي دليل الترابط"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

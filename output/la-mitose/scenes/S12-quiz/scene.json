@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "la-mitose",
+  "engine": "remotion",
+  "title": "Quiz : quelle formule après la mitose ?",
+  "durationSeconds": 26.5,
+  "durationFrames": 795,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-mitose/S12_quiz.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S12_quiz ../../output/la-mitose/render/scenes/S12.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S12_quiz ../../output/la-mitose/render/scenes/S12.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [
+    "check-circle"
+  ],
+  "componentsUsed": [
+    "QuizCard"
+  ],
+  "status": "draft",
+  "notes": "Question à révélation différée active la récupération avant le résumé — moment idéal pour l'évaluation formative.",
+  "engineSpecific": {
+    "compositionId": "S12_quiz"
+  }
+}

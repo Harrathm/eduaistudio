@@ -1,0 +1,474 @@
+{
+ "$schema": "schemas/brief.schema.json",
+ "kind": "eduai-project-brief",
+ "version": 1,
+ "generatedAt": "2026-12-12",
+ "slug": "utilisation-microscope",
+ "language": {
+  "key": "ar",
+  "direction": "rtl",
+  "voiceTag": "ar-TN",
+  "wpm": 130
+ },
+ "format": {
+  "name": "brand-standard",
+  "totalDuration": {
+   "min": 100,
+   "max": 125,
+   "target": 120
+  },
+  "sceneBounds": {
+   "min": 2.5,
+   "max": 6
+  },
+  "voiceoverWords": {
+   "ar": {
+    "min": 150,
+    "max": 225
+   },
+   "fr": {
+    "min": 175,
+    "max": 260
+   },
+   "en": {
+    "min": 175,
+    "max": 260
+   }
+  },
+  "quizScenes": {
+   "enabled": false,
+   "comment": "لا تقييم في صيغة الدقيقتين — التقييم يذهب إلى التمرين المرافق"
+  },
+  "plans": [
+   {
+    "plan": 1,
+    "sceneType": "intro",
+    "window": {
+     "start": 0,
+     "end": 3
+    },
+    "duration": {
+     "min": 2.5,
+     "max": 3
+    }
+   },
+   {
+    "plan": 2,
+    "sceneType": "hook",
+    "window": {
+     "start": 3,
+     "end": 20
+    },
+    "duration": {
+     "min": 12,
+     "max": 17
+    }
+   },
+   {
+    "plan": 3,
+    "sceneType": [
+     "concept",
+     "diagram"
+    ],
+    "window": {
+     "start": 20,
+     "end": 50
+    },
+    "duration": {
+     "min": 25,
+     "max": 30
+    }
+   },
+   {
+    "plan": 4,
+    "sceneType": [
+     "process",
+     "formula",
+     "comparison",
+     "3d"
+    ],
+    "window": {
+     "start": 50,
+     "end": 90
+    },
+    "duration": {
+     "min": 35,
+     "max": 40
+    }
+   },
+   {
+    "plan": 5,
+    "sceneType": "summary",
+    "window": {
+     "start": 90,
+     "end": 110
+    },
+    "duration": {
+     "min": 15,
+     "max": 20
+    }
+   },
+   {
+    "plan": 6,
+    "sceneType": "outro",
+    "window": {
+     "start": 110,
+     "end": 120
+    },
+    "duration": {
+     "min": 8,
+     "max": 10
+    }
+   }
+  ]
+ },
+ "motion": {
+  "easingName": "ease-out-expo",
+  "staggerFrames": 6,
+  "zoomMax": 1.1,
+  "cutCadenceSeconds": {
+   "min": 3,
+   "max": 5
+  },
+  "genericMaxFrames": 90
+ },
+ "brand": {
+  "bgDeep": "#0D1B2A",
+  "bgSurface": "#1A2E4A",
+  "primary": "#FF6B2B",
+  "primarySoft": "#FF8C42",
+  "textPrimary": "#FFFFFF",
+  "textSecondary": "#FFF8F0",
+  "typography": {
+   "heading": {
+    "family": "Playfair Display",
+    "weights": [
+     700,
+     800
+    ],
+    "letterSpacingEm": -0.005
+   },
+   "body": {
+    "family": "Inter",
+    "weights": [
+     400,
+     500,
+     600,
+     800
+    ]
+   },
+   "direction": "rtl",
+   "directionNote": "La direction suit la langue du cours (RTL arabe / LTR fr-en) — charte 2026, typographie latine Playfair + Inter avec repli arabe Cairo + Tajawal",
+   "sizes": {
+    "hero": 96,
+    "title": 72,
+    "subtitle": 44,
+    "label": 38,
+    "caption": 30,
+    "chip": 26
+   }
+  }
+ },
+ "lessonReady": true,
+ "storyboardReady": true,
+ "sceneIndex": [
+  {
+   "id": "S01",
+   "type": "intro",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 12.0,
+   "words": 23,
+   "chapter": "",
+   "title": "افتتاحية — عالم ينتظر من يفتحه"
+  },
+  {
+   "id": "S02",
+   "type": "objectives",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 14.0,
+   "words": 27,
+   "chapter": "",
+   "title": "بطاقة الأهداف"
+  },
+  {
+   "id": "S03",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 6.5,
+   "words": 11,
+   "chapter": "أجزاء المجهر وأنظمته",
+   "title": "فاصل الفصل الأول"
+  },
+  {
+   "id": "S04",
+   "type": "diagram",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 19.5,
+   "words": 37,
+   "chapter": "أجزاء المجهر وأنظمته",
+   "title": "النظام البصري: عدستان وقرص"
+  },
+  {
+   "id": "S05",
+   "type": "diagram",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 19.0,
+   "words": 35,
+   "chapter": "أجزاء المجهر وأنظمته",
+   "title": "أدوات القيادة والسند"
+  },
+  {
+   "id": "S06",
+   "type": "diagram",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 17.0,
+   "words": 32,
+   "chapter": "أجزاء المجهر وأنظمته",
+   "title": "المرآة بوجهيها"
+  },
+  {
+   "id": "S07",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 18.0,
+   "words": 32,
+   "chapter": "أجزاء المجهر وأنظمته",
+   "title": "الأنظمة الثلاثة المتكاملة"
+  },
+  {
+   "id": "S08",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 16.5,
+   "words": 32,
+   "chapter": "أجزاء المجهر وأنظمته",
+   "title": "قاعدة الحمل الآمن"
+  },
+  {
+   "id": "S09",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 6.5,
+   "words": 11,
+   "chapter": "التحضير والإعداد",
+   "title": "فاصل الفصل الثاني"
+  },
+  {
+   "id": "S10",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 18.0,
+   "words": 33,
+   "chapter": "التحضير والإعداد",
+   "title": "لماذا عينة رفيعة؟"
+  },
+  {
+   "id": "S11",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 15.5,
+   "words": 30,
+   "chapter": "التحضير والإعداد",
+   "title": "ما هو المحضر المجهري؟"
+  },
+  {
+   "id": "S12",
+   "type": "process",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 11.0,
+   "words": 21,
+   "chapter": "التحضير والإعداد",
+   "title": "الإعداد 1: الاقتران"
+  },
+  {
+   "id": "S13",
+   "type": "process",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 11.5,
+   "words": 22,
+   "chapter": "التحضير والإعداد",
+   "title": "الإعداد 2: الإضاءة"
+  },
+  {
+   "id": "S14",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 6.5,
+   "words": 11,
+   "chapter": "خطوات المشاهدة",
+   "title": "فاصل الفصل الثالث"
+  },
+  {
+   "id": "S15",
+   "type": "process",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 12.5,
+   "words": 21,
+   "chapter": "خطوات المشاهدة",
+   "title": "الخطوة 1: تثبيت المحضر"
+  },
+  {
+   "id": "S16",
+   "type": "process",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 13.0,
+   "words": 25,
+   "chapter": "خطوات المشاهدة",
+   "title": "الخطوة 2: النزول بحذر"
+  },
+  {
+   "id": "S17",
+   "type": "process",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 12.0,
+   "words": 23,
+   "chapter": "خطوات المشاهدة",
+   "title": "الخطوة 3: الرفع حتى الظهور"
+  },
+  {
+   "id": "S18",
+   "type": "process",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 11.5,
+   "words": 20,
+   "chapter": "خطوات المشاهدة",
+   "title": "الخطوة 4: التوضيح الدقيق"
+  },
+  {
+   "id": "S19",
+   "type": "process",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 11.5,
+   "words": 22,
+   "chapter": "خطوات المشاهدة",
+   "title": "الخطوة 5: الانتقال بين العدسات"
+  },
+  {
+   "id": "S20",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 16.0,
+   "words": 31,
+   "chapter": "خطوات المشاهدة",
+   "title": "مركز مجال الرؤية"
+  },
+  {
+   "id": "S21",
+   "type": "comparison",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 14.5,
+   "words": 27,
+   "chapter": "خطوات المشاهدة",
+   "title": "الضابطان جنباً إلى جنب"
+  },
+  {
+   "id": "S22",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 7.5,
+   "words": 13,
+   "chapter": "قوة التكبير والتوثيق",
+   "title": "فاصل الفصل الرابع"
+  },
+  {
+   "id": "S23",
+   "type": "formula",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 12.5,
+   "words": 23,
+   "chapter": "قوة التكبير والتوثيق",
+   "title": "معادلة التكبير"
+  },
+  {
+   "id": "S24",
+   "type": "formula",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 16.0,
+   "words": 29,
+   "chapter": "قوة التكبير والتوثيق",
+   "title": "مثال عملي محسوب"
+  },
+  {
+   "id": "S25",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 15.5,
+   "words": 30,
+   "chapter": "قوة التكبير والتوثيق",
+   "title": "سجل التكبير"
+  },
+  {
+   "id": "S26",
+   "type": "process",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 16.0,
+   "words": 31,
+   "chapter": "قوة التكبير والتوثيق",
+   "title": "ما بعد المراقبة"
+  },
+  {
+   "id": "S27",
+   "type": "quiz",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 25.0,
+   "words": 44,
+   "chapter": "",
+   "title": "اختبار الفهم"
+  },
+  {
+   "id": "S28",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 38.5,
+   "words": 72,
+   "chapter": "",
+   "title": "خريطة الملخص"
+  },
+  {
+   "id": "S29",
+   "type": "outro",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 11.0,
+   "words": 21,
+   "chapter": "",
+   "title": "الخاتمة ودعوة الاشتراك"
+  }
+ ],
+ "totals": {
+  "scenes": 29,
+  "approved": 29,
+  "durationSeconds": 424.5,
+  "words": 789
+ },
+ "storyboardHash": "e5d9ebe971f97ee4",
+ "stale": false
+}

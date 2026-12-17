@@ -1,0 +1,697 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "machine-learning-en-une-semaine",
+  "slug": "machine-learning-en-une-semaine",
+  "title": "Apprendre le Machine Learning en une semaine",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 428.5,
+  "voiceoverLanguage": "fr",
+  "voiceoverWordsTotal": 1016,
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "Jour 1 — Les fondations du machine learning",
+      "domain": "data-science"
+    },
+    {
+      "id": "C2",
+      "title": "Jour 2 — La régression",
+      "domain": "data-science"
+    },
+    {
+      "id": "C3",
+      "title": "Jour 3 — La classification",
+      "domain": "data-science"
+    },
+    {
+      "id": "C4",
+      "title": "Jour 4 — Le clustering",
+      "domain": "data-science"
+    },
+    {
+      "id": "C5",
+      "title": "Jour 5 — La détection d'anomalies",
+      "domain": "data-science"
+    },
+    {
+      "id": "C6",
+      "title": "Jour 6 — L'apprentissage par renforcement",
+      "domain": "data-science"
+    },
+    {
+      "id": "C7",
+      "title": "Jour 7 — Deep learning et IA générative",
+      "domain": "data-science"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "start": 0,
+      "duration": 10,
+      "chapter": null,
+      "title": "Hook — Apprendre le ML en une semaine",
+      "visualDescription": "Titre hero qui tombe avec rebond léger, puis compteur géant s'arrêtant sur 7 avec icône étincelle à côté.",
+      "animationNotes": "AnimatedTitle rebond spring puis CounterStat après 40 frames ; icône sparkles pulsante ; fondu propre à la fin.",
+      "onScreenText": {
+        "fr": "Machine learning en 7 jours",
+        "terms": [
+          "Machine learning (apprentissage automatique)"
+        ]
+      },
+      "voiceover": {
+        "fr": "Et si vous pouviez maîtriser le machine learning en sept jours ? Sept chapitres, un par jour, et tout commence maintenant.",
+        "words": 21
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "sparkles"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Adresse directe au débutant avec un paradoxe (sept jours) pour créer la curiosité immédiatement."
+    },
+    {
+      "id": "S02",
+      "type": "objectives",
+      "engine": "remotion",
+      "start": 10,
+      "duration": 16.5,
+      "chapter": null,
+      "title": "Objectifs de la semaine",
+      "visualDescription": "Trois badges CalloutBadge avec icônes (cible, engrenage, cerveau) qui apparaissent l'un après l'autre, chacun portant un objectif.",
+      "animationNotes": "CalloutBadge en trois teintes (info/success/warning) en stagger standard ; ligne finale rappelant les outils visuels.",
+      "onScreenText": {
+        "fr": "Objectifs : distinguer, comprendre, prédire",
+        "terms": [
+          "Machine learning (apprentissage automatique)"
+        ]
+      },
+      "voiceover": {
+        "fr": "Dans cette vidéo, vous distinguerez le machine learning de l'intelligence artificielle et de la programmation classique. Vous différencierez régression, classification et clustering. Vous comprendrez le deep learning et l'IA générative. Sept jours pour passer de débutant à autonome.",
+        "words": 38
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "target"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Badge d'objectifs par icônes pour que le spectateur connaisse la carte du voyage avant de partir."
+    },
+    {
+      "id": "S03",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 26.5,
+      "duration": 36,
+      "chapter": "C1",
+      "title": "Jour 1 — Qu'est-ce que le machine learning ?",
+      "visualDescription": "Titre animé du chapitre 1 avec icône cerveau, puis deux boîtes qui s'opposent : programmation classique (règles écrites) vs machine learning (modèle qui découvre).",
+      "animationNotes": "AnimatedTitle puis deux blocs glissent latéralement ; SmartArrow indique le basculement ; LowerThird présente le chapitre.",
+      "onScreenText": {
+        "fr": "Qu'est-ce que le machine learning ?",
+        "terms": [
+          "Machine learning (apprentissage automatique)",
+          "Modèle"
+        ]
+      },
+      "voiceover": {
+        "fr": "Le machine learning est une branche de l'intelligence artificielle qui permet à une machine d'apprendre à partir des données, sans être programmée instruction par instruction. Contrairement à la programmation classique, où l'on écrit chaque règle, ici le modèle découvre lui-même les motifs dans les données. En 1959, Arthur Samuel créa le premier programme de dames capable d'apprendre sans stratégie programmée. Cette date marque la naissance de l'apprentissage automatique moderne, bien avant les ordinateurs actuels. Le livre s'organise en sept chapitres, un par jour, sur une semaine.",
+        "words": 86
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "brain"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        },
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01",
+        "F02"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Définition centrale du jour 1 avec la date et le chiffre 7 issus des faits, sans équation."
+    },
+    {
+      "id": "S04",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 62.5,
+      "duration": 36.5,
+      "chapter": "C1",
+      "title": "Jour 1 — Les trois branches",
+      "visualDescription": "Trois cartes CalloutBadge disposées horizontalement avec icônes (professeur, aimant, robot) et labels des trois branches du machine learning.",
+      "animationNotes": "CalloutBadge en trois tons avec stagger de 6 frames ; icône pulsante sur chacune ; ligne de synthèse finale.",
+      "onScreenText": {
+        "fr": "Trois méthodes : supervisé, non supervisé, renforcement",
+        "terms": [
+          "Apprentissage par renforcement",
+          "Clustering (regroupement)",
+          "Régression"
+        ]
+      },
+      "voiceover": {
+        "fr": "Il existe trois grandes méthodes d'apprentissage en machine learning : supervisé, non supervisé et par renforcement. Le supervisé apprend avec des exemples déjà étiquetés. Le non supervisé regroupe des données similaires sans étiquette de vérité terrain. Le renforcement apprend par essais et erreurs, guidé par des récompenses. Aucune ne domine : chacune excelle selon la donnée à traiter. Chaque méthode répond à un type de problème différent, du prix d'une maison à la détection d'une fraude. Plus de cent cinquante mille abonnés suivent la chaîne Machine Learnia.",
+        "words": 87
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "layers"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        },
+        {
+          "type": "icon",
+          "ref": "brain"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F04",
+        "F03"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Comparaison qualitative des trois branches par badges, moteur Remotion suffisant et moins coûteux qu'une 3D."
+    },
+    {
+      "id": "S05",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 99,
+      "duration": 33,
+      "chapter": "C2",
+      "title": "Jour 2 — Régression linéaire f(x) = wx + b",
+      "visualDescription": "Carte verre FormulaCard révélant f(x) = wx + b, avec courbe droite qui se dessine, puis étiquettes X (entrée) et y (sortie) reliées.",
+      "animationNotes": "FormulaCard par révélation verticale ; ligne droite qui se trace ; DiagramLabel X et y apparaissent en tandem.",
+      "onScreenText": {
+        "fr": "f(x) = wx + b",
+        "terms": [
+          "Régression",
+          "Modèle",
+          "Feature (caractéristique)",
+          "Label (étiquette)"
+        ]
+      },
+      "voiceover": {
+        "fr": "La régression prédit une quantité continue, comme le prix d'une maison ou la durée d'un trajet. Le modèle s'écrit f(x) = wx + b, où w est l'inclinaison de la droite et b son ordonnée à l'origine. L'entrée s'appelle X, la caractéristique, et la sortie y, l'étiquette à prédire. w et b sont les paramètres que l'entraînement ajuste pour coller à la réalité. Le modèle relie les données d'entrée X à la sortie y par une relation mathématique apprise.",
+        "words": 79
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "activity"
+        },
+        {
+          "type": "component",
+          "ref": "FormulaCard"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F05"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Formule simple révélée mot à mot : idéal pour Remotion, pas besoin de Manim ici."
+    },
+    {
+      "id": "S06",
+      "type": "process",
+      "engine": "manim",
+      "start": 132,
+      "duration": 30,
+      "chapter": "C2",
+      "title": "Jour 2 — La descente de gradient",
+      "visualDescription": "Courbe en U (fonction coût) avec un point qui descend pas à pas vers le minimum, flèche de pente et annotation du minimum global.",
+      "animationNotes": "Courbe tracée graduellement ; point qui glisse selon le gradient avec easing spring ; flèche de pente qui s'oriente.",
+      "onScreenText": {
+        "fr": "Descente de gradient",
+        "terms": [
+          "Descente de gradient",
+          "Modèle"
+        ]
+      },
+      "voiceover": {
+        "fr": "La fonction coût, ou Loss, mesure l'erreur moyenne au carré entre la prédiction et la valeur attendue sur m points. La descente de gradient minimise cette erreur en avançant pas à pas dans la pente descendante. Chaque pas réduit légèrement l'erreur, jusqu'à atteindre le fond de la courbe. Dans l'exemple du livre, la vitesse d'apprentissage η vaut 1. C'est un randonneur dans le brouillard qui rejoint le fond de la vallée.",
+        "words": 71
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "engines/manim/templates/process_scene.py"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F06",
+        "F07"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Mécanisme de minimisation précis : courbe et point qui descend exigent le moteur Manim (seule scène Manim du vidéo)."
+    },
+    {
+      "id": "S07",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 162,
+      "duration": 35,
+      "chapter": "C3",
+      "title": "Jour 3 — Classification et le plus proche voisin",
+      "visualDescription": "Écran divisé en deux : points bleus et rouges d'un côté, nouveau point à classer de l'autre, avec trois flèches vers les k=3 voisins les plus proches.",
+      "animationNotes": "ComparisonSplit avec deux faces ; SmartArrow trois flèches vers les voisins ; badge k=3 s'affiche au centre.",
+      "onScreenText": {
+        "fr": "Classification : classe discrète",
+        "terms": [
+          "Classification",
+          "Label (étiquette)"
+        ]
+      },
+      "voiceover": {
+        "fr": "La classification prédit une classe discrète, par exemple spam ou non-spam, chat ou chien, malade ou sain. Le plus proche voisin regarde les k voisins les plus proches d'un nouveau point. Dans l'exemple du livre, k vaut 3 voisins pour voter la classe majoritaire. Le modèle attribue au point la classe la plus fréquente parmi ses voisins. Le vote des voisins décide de la classe, sans équation complexe à résoudre. C'est simple, visuel, et efficace pour reconnaître des images ou filtrer des e-mails indésirables.",
+        "words": 84
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "check-circle"
+        },
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F08"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Comparaison visuelle binaire avec vote des k voisins : ComparisonSplit + SmartArrow suffisent, pas de 3D."
+    },
+    {
+      "id": "S08",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 197,
+      "duration": 34,
+      "chapter": "C4",
+      "title": "Jour 4 — Clustering K-Means et méthode du coude",
+      "visualDescription": "Nuage de points avec trois aimants (centroïdes) qui se déplacent vers le centre de leur groupe, puis un graphique en coude montrant K=4 optimal.",
+      "animationNotes": "SmartArrow des points vers les centroïdes ; BarChart du coude qui se dessine ; badge K=4 mis en évidence.",
+      "onScreenText": {
+        "fr": "Clustering K-Means, K = 4",
+        "terms": [
+          "Clustering (regroupement)"
+        ]
+      },
+      "voiceover": {
+        "fr": "Le clustering regroupe des données similaires sans classe prédéfinie, sans étiquette de vérité terrain. L'algorithme K-Means place des centroïdes qui attirent les points voisins, puis se déplacent au centre de leur groupe jusqu'à se stabiliser. Chaque centre attire ses points comme un aimant, puis se recentre sur la moyenne du groupe. La méthode du coude choisit le nombre optimal de clusters. Dans l'exemple du livre, la méthode du coude identifie K égal à 4 clusters optimaux pour le jeu de données.",
+        "words": 81
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "layers"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "BarChart"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F09"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Groupes visuels + barres du coude : Remotion avec BarChart et SmartArrow couvre le besoin sans Blender."
+    },
+    {
+      "id": "S09",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 231,
+      "duration": 35.5,
+      "chapter": "C5",
+      "title": "Jour 5 — Détection d'anomalies (LOF)",
+      "visualDescription": "Nuage de points serrés avec un seul point isolé loin du groupe, entouré d'un cercle rouge d'alerte et d'un badge « anomalie ».",
+      "animationNotes": "Points qui se regroupent ; point isolé qui s'écarte ; cercle rouge qui se dessine autour ; badge danger apparaît.",
+      "onScreenText": {
+        "fr": "Détection d'anomalies (LOF)",
+        "terms": [
+          "Anomalie"
+        ]
+      },
+      "voiceover": {
+        "fr": "La détection d'anomalies repère les points très différents de la majorité, comme une fraude bancaire ou une bouteille défectueuse sur une chaîne de production. C'est de l'apprentissage non supervisé, car il n'y a pas d'étiquette de vérité terrain. La méthode Local Outlier Factor, ou LOF, mesure l'isolement de chaque point. Un score d'isolement élevé indique qu'un point ne ressemble à aucun voisin proche. Un point isolé loin du nuage de données est signalé comme anomalie, utile pour détecter la fraude ou le défaut de fabrication.",
+        "words": 85
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "alert-triangle"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Point isolé dans un nuage : composition 2D simple, pas besoin de modélisation 3D."
+    },
+    {
+      "id": "S10",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 266.5,
+      "duration": 39,
+      "chapter": "C6",
+      "title": "Jour 6 — Apprentissage par renforcement (Q-learning)",
+      "visualDescription": "Robot dans un labyrinthe avec flèches état→action→récompense, badge +1 à la sortie, et compteur des mille épisodes en bas.",
+      "animationNotes": "SmartArrow bouclant entre les quatre nœuds ; badge récompense qui apparaît à la sortie ; CounterStat des épisodes.",
+      "onScreenText": {
+        "fr": "Q-learning : agent, état, action, récompense",
+        "terms": [
+          "Apprentissage par renforcement"
+        ]
+      },
+      "voiceover": {
+        "fr": "L'agent apprend par essais et erreurs dans un environnement, guidé par des récompenses positives ou négatives plutôt que par des exemples étiquetés. Dans l'exemple Q-learning, un vaisseau spatial s'entraîne sur mille épisodes, chacun limité à mille pas maximum. Le facteur de dévalorisation γ vaut 0,99 et le taux d'apprentissage α vaut 0,1. L'agent reçoit une récompense positive quand il se rapproche de la sortie et négative à chaque déplacement, apprenant ainsi le chemin le plus court vers la sortie du labyrinthe. Le vaisseau explore, échoue, réussit, et affine sa stratégie à chaque nouvel épisode.",
+        "words": 94
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "activity"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F12",
+        "F13"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Boucle agent/environnement avec flèches et compteur : Remotion avec SmartArrow et CounterStat suffit."
+    },
+    {
+      "id": "S11",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 305.5,
+      "duration": 29.5,
+      "chapter": "C7",
+      "title": "Jour 7 — Deep learning et réseaux de neurones",
+      "visualDescription": "Plusieurs couches de cercles connectés comme des robinets modulant un flux, de l'entrée à la sortie, avec badge rétropropagation qui remonte.",
+      "animationNotes": "Cercles et connexions qui apparaissent couche par couche ; flèche de retour (rétropropagation) qui remonte vers l'entrée.",
+      "onScreenText": {
+        "fr": "Deep learning : réseaux de neurones",
+        "terms": [
+          "Réseau de neurones (artificiel)",
+          "Descente de gradient"
+        ]
+      },
+      "voiceover": {
+        "fr": "Le deep learning repose sur les réseaux de neurones artificiels, formés par la rétropropagation qui ajuste les paramètres couche après couche. Plusieurs couches de neurones transforment l'entrée en une prédiction de plus en plus fine. L'architecture transformer a été inventée en 2017 par Google. Elle transforme une phrase en vecteurs de sens et reconstruit le texte mot après mot grâce au mécanisme d'attention, qui met en lumière les mots importants.",
+        "words": 70
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "brain"
+        },
+        {
+          "type": "component",
+          "ref": "CalloutBadge"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F11"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Structure en couches par connexions : Remotion avec Icon et CalloutBadge, pas de besoin de 3D organique."
+    },
+    {
+      "id": "S12",
+      "type": "concept",
+      "engine": "remotion",
+      "start": 335,
+      "duration": 30.5,
+      "chapter": "C7",
+      "title": "Jour 7 — LLM et IA générative",
+      "visualDescription": "Badge LLM avec un flux de texte qui s'écrit mot à mot, icône étincelle, et compteur d'un million de vues en bas à droite.",
+      "animationNotes": "KineticText simulé par apparition de mots ; badge LLM qui pulse ; CounterStat du million de vues.",
+      "onScreenText": {
+        "fr": "LLM et IA générative",
+        "terms": [
+          "LLM (grand modèle de langage)"
+        ]
+      },
+      "voiceover": {
+        "fr": "Les grands modèles de langage, ou LLM, produisent du langage naturel en prédisant le mot suivant. ChatGPT est sorti en novembre 2022, marquant un tournant pour l'IA générative. La série deep learning de l'auteur a dépassé le million de vues. Ces modèles écrivent, traduisent et codent, mais ils calculent des probabilités, ils ne comprennent pas comme un humain. Un LLM ne raisonne pas vraiment : il choisit statistiquement le mot le plus probable.",
+        "words": 73
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "sparkles"
+        },
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        },
+        {
+          "type": "component",
+          "ref": "CounterStat"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F10",
+        "F14"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Texte qui s'écrit et statistique : Remotion avec KineticText-like et CounterStat, pas de 3D."
+    },
+    {
+      "id": "S13",
+      "type": "quiz",
+      "engine": "remotion",
+      "start": 365.5,
+      "duration": 14.5,
+      "chapter": null,
+      "title": "Quiz récapitulatif",
+      "visualDescription": "Carte QuizCard avec la question au centre, trois options A/B/C, et la bonne réponse K-Means qui se révèle après quelques secondes.",
+      "animationNotes": "QuizCard avec reveal différé ; bonne réponse verte avec icône check-circle ; mauvaises options qui s'estompent.",
+      "onScreenText": {
+        "fr": "Quiz : K-Means ou régression ?",
+        "terms": [
+          "Clustering (regroupement)",
+          "Régression",
+          "Apprentissage par renforcement"
+        ]
+      },
+      "voiceover": {
+        "fr": "Question rapide : quel algorithme regroupe des données similaires sans étiquette de vérité terrain ? A. K-Means. B. Régression linéaire. C. Q-learning. La bonne réponse est A : K-Means, le clustering non supervisé.",
+        "words": 33
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "QuizCard"
+        },
+        {
+          "type": "icon",
+          "ref": "check-circle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Question à révéler différé pour activer la mémorisation avant le résumé."
+    },
+    {
+      "id": "S14",
+      "type": "summary",
+      "engine": "remotion",
+      "start": 380,
+      "duration": 36.5,
+      "chapter": null,
+      "title": "Résumé — les 7 jours en une carte",
+      "visualDescription": "Carte mentale centrale « Machine learning en une semaine » avec sept branches (une par jour) et leurs icônes, lignes qui se dessinent l'une après l'autre.",
+      "animationNotes": "SummaryMap à sept branches en stagger ; tétage central avec pulsation douce ; couleur data-science sur toutes les branches.",
+      "onScreenText": {
+        "fr": "Résumé : 7 jours, 7 chapitres",
+        "terms": [
+          "Machine learning (apprentissage automatique)"
+        ]
+      },
+      "voiceover": {
+        "fr": "Récapitulons cette semaine. Jour un : fondations et trois branches du machine learning. Jour deux : régression linéaire et descente de gradient. Jour trois : classification et le plus proche voisin. Jour quatre : clustering K-Means et la méthode du coude. Jour cinq : détection d'anomalies avec LOF. Jour six : apprentissage par renforcement et Q-learning. Jour sept : deep learning, réseaux de neurones et IA générative. Chaque jour a son outil, et vous savez maintenant lequel choisir selon le problème. Vous avez maintenant les clés pour commencer.",
+        "words": 88
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SummaryMap"
+        },
+        {
+          "type": "icon",
+          "ref": "clock"
+        },
+        {
+          "type": "icon",
+          "ref": "brain"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Carte à sept branches ancre les sept jours dans la mémoire visuelle avant la conclusion."
+    },
+    {
+      "id": "S15",
+      "type": "outro",
+      "engine": "remotion",
+      "start": 416.5,
+      "duration": 12,
+      "chapter": null,
+      "title": "Conclusion et appel à l'action",
+      "visualDescription": "Logo de la chaîne avec pulsation de lumière, carte d'abonnement dégradée, et lien vers la ressource suivante.",
+      "animationNotes": "EndCard avec pulsation sin lente du logo ; carte d'appel à l'action qui entre avec un léger décalage.",
+      "onScreenText": {
+        "fr": "Merci ! Abonnez-vous à la chaîne",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Merci d'avoir suivi ce cours d'une semaine. Abonnez-vous, likez et partagez cette vidéo avec celles et ceux qui veulent comprendre le machine learning. À bientôt !",
+        "words": 26
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "EndCard"
+        },
+        {
+          "type": "icon",
+          "ref": "graduation-cap"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "none"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Fin avec logo, CTA et ouverture vers la suite — continuité de la chaîne."
+    }
+  ]
+}

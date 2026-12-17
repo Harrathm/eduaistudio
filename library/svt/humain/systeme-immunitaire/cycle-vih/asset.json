@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-cycle-vih",
+  "title": {
+    "fr": "Cycle du VIH — de la fixation CD4 au bourgeonnement (9 étapes)",
+    "ar": "دورة فيروس العوز المناعي — من التثبت على CD4 إلى التبرعم (9 مراحل)"
+  },
+  "domain": "svt",
+  "chapter": "dysfonctionnement-immunitaire",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — dysfonctionnement immunitaire",
+  "tags": [
+    "vih",
+    "sida",
+    "lt4",
+    "cd4",
+    "transcriptase-inverse",
+    "provirus",
+    "bourgeonnement"
+  ],
+  "asset": {
+    "file": "cycle-vih.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "cycle-vih.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "dysfonctionnement-immunitaire",
+      "roles": [
+        "le doc 5 du manuel ch.4 thème 5 — cycle de multiplication"
+      ]
+    },
+    {
+      "video": "depistage",
+      "roles": [
+        "séropositivité : anticorps anti-VIH détectables"
+      ]
+    },
+    {
+      "video": "prevention",
+      "roles": [
+        "modes de transmission — points de rupture du cycle"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Microbiology, §6.1 Viruses",
+      "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "dysfonctionnement-immunitaire",
+    "harvested": "2026-12-02"
+  },
+  "notes": "دورة من 9 محطات على خلية LT4: تثبّت CD4 → دخول → نسخ عكسي → تكامل (بروفيروس) → نسخ → ترجمة → تجميع → تبرعم — كما في وثيقة الكتاب. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 4 : Le dysfonctionnement du système immunitaire، ص 330-336"
+}

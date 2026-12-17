@@ -1,0 +1,353 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t1-c3-procreation",
+  "lessonId": "SVT4SE-PROCREATION",
+  "slug": "procreation",
+  "theme": {
+    "id": "t1",
+    "title": {
+      "fr": "Reproduction humaine et santé",
+      "ar": "التكاثر البشري والصحة"
+    }
+  },
+  "chapter": {
+    "number": 3,
+    "pages": {
+      "start": 57,
+      "end": 80
+    }
+  },
+  "title": {
+    "fr": "La procréation",
+    "ar": "الولادة والإخصاب (التناسل)"
+  },
+  "durationTargetSec": 480,
+  "objectives": [
+    "Préciser les conditions et décrire les étapes de la fécondation et des premières étapes embryonnaires",
+    "Connaître la composition et le mode d'action de la pilule contraceptive",
+    "Reconnaître quelques causes de stérilité et des techniques de la procréation médicalement assistée (PMA)"
+  ],
+  "questions": [
+    "ما شروط الإلقاح وأين يجري؟",
+    "كيف تتطور البيضة الملقحة في الأيام الأولى؟",
+    "كيف تمنع وسائل منع الحمل الإلقاح أو التعشيش؟",
+    "متى نلجأ إلى الإخصاب طبي المساعد وبأي مراحل؟"
+  ],
+  "prerequisites": [
+    "الدورة الجنسية وتنظيمها الهرموني (الفصل الثاني)",
+    "بنية البييضة II والنطفة"
+  ],
+  "keyTerms": [
+    {
+      "ar": "الإلقاح",
+      "fr": "Fécondation",
+      "definition": "اندماج مشيجين (n) لاسترجاع الصيغة (2n=46): تثبيت النطفة على المنطقة الشفافة ← دخول ← ردّ قشري يمنع تعدد الإلقاح"
+    },
+    {
+      "ar": "المنطقة الشفافة",
+      "fr": "Zone pellucide",
+      "definition": "غلاف غليكوبروتيني يحيط بالبييضة؛ يصلبه الردّ القشري بعد دخول أول نطفة"
+    },
+    {
+      "ar": "الانقسام الخلوي المبكر",
+      "fr": "Segmentation",
+      "definition": "انقسامات متساوية متتالية للبيضة الملقحة: 2 ← 4 ← توتية ← كيسة أريمية دون نمو حجمي"
+    },
+    {
+      "ar": "الكيسة الأريمية",
+      "fr": "Blastocyste",
+      "definition": "الطور الخامس: غلاف أرومي مغذ + كتلة خلوية داخلية (الجنين المستقبلي) + جوف كيسي"
+    },
+    {
+      "ar": "التعشيش",
+      "fr": "Nidation",
+      "definition": "انغراس الكيسة الأريمية في بطانة الرحم الإفرازية — يبدأ إفراز HCG فيمنع الطمث"
+    },
+    {
+      "ar": "HCG",
+      "fr": "HCG (gonadotrophine chorionique)",
+      "definition": "هرمون تفرزه أغشية الجنين بعد التعشيش: يحافظ على الجسم الأصفر — وهو ما يكشفه اختبار الحمل"
+    },
+    {
+      "ar": "مانع الحمل",
+      "fr": "Contraceptif",
+      "definition": "جزيء أو وسيلة تمنع الإلقاح أو التعشيش: حاجزية أو هرمونية أو داخل رحمية"
+    },
+    {
+      "ar": "الإخصاب في الأنبوب ونقل الجنين",
+      "fr": "FIVETE",
+      "definition": "سحب بييضات بعد تحريض هرموني ← إلقاح مخبري ← زرع الجنين ← نقله إلى الرحم"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "مراحل الإلقاح",
+      "type": "process",
+      "visualMetaphor": "أربع وضعيات متعاقبة لبييضة تحاط بالنطاف: اقتراب ← تلامس ← اندماج ← ردّ قشري متوهج",
+      "engineSuggestion": "blender",
+      "domain": "reproduction",
+      "assets": [
+        "svt-humain-fecondation"
+      ]
+    },
+    {
+      "name": "الأطوار الجنينية الأولى",
+      "type": "process",
+      "visualMetaphor": "سلسلة تحوّل من بيضة بنواتين مشيجيتين إلى كيسة أريمية بجوف وكتلة داخلية",
+      "engineSuggestion": "blender",
+      "domain": "reproduction",
+      "assets": [
+        "svt-humain-embryon-premiers-stades"
+      ]
+    },
+    {
+      "name": "وسائل منع الحمل",
+      "type": "reasoning",
+      "visualMetaphor": "بطاقات مقارنة: آلية كل وسيلة ومكان نقطة التأثير في مسار الإلقاح-التعشيش",
+      "engineSuggestion": "remotion",
+      "domain": "sante",
+      "assets": [
+        "svt-humain-contraception"
+      ]
+    },
+    {
+      "name": "الإخصاب طبي المساعد",
+      "type": "process",
+      "visualMetaphor": "مسار من خمس محطات مرقمة لزوجين يعالجان العقم: من التحريض إلى النقل",
+      "engineSuggestion": "remotion",
+      "domain": "sante",
+      "assets": [
+        "svt-humain-pma"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": null,
+      "unit": null,
+      "statementAr": "يجري الإلقاح في الثلث العلوي من البوق (الجزء الواسع) ويدوم نحو 24 ساعة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "medium"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "الردّ القشري يمنع دخول أكثر من نطفة (أحادية الإلقاح) بتصلب المنطقة الشفافة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "≈5",
+      "unit": "أيام",
+      "statementAr": "يصل الجنين طور الكيسة الأريمية بعد نحو 5 أيام من الإلقاح جاهزاً للتعشيش",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "medium"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "اختبار الحمل يكشف هرمون HCG المفرز بعد التعشيش مباشرة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": null,
+      "unit": null,
+      "statementAr": "الحبة المركّبة (إستروجين + بروجستيرون) تمنع الإباضة عبر كبح ذروة LH",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "شروط الإلقاح ومراحله",
+      "summary": "بييضة II حية + نطاف متحركة ذات قدرة إخصابية (بعد مسار في الطرق الأنثوية) في الثلث العلوي للبوق؛ تثبيت رأس النطفة ← ردّ قشري ← اندماج البرونواتين",
+      "relatedConcepts": [
+        "مراحل الإلقاح"
+      ]
+    },
+    {
+      "heading": "الأطوار الجنينية الأولى والتعشيش",
+      "summary": "انقسامات مبكرة أثناء هبوط البوق ← توتية ← كيسة أريمية ← انغراس في البطانة الإفرازية (اليوم 6-7 تقريباً) ← إفراز HCG",
+      "relatedConcepts": [
+        "الأطوار الجنينية الأولى"
+      ]
+    },
+    {
+      "heading": "منع الحمل",
+      "summary": "وسائل حاجزية (واقٍ) أو هرمونية (حبة مركّبة/صغرى: كبح الإباضة وتخييط المخاط) أو داخل رحمية (لولب: سمّية للنطاف) أو نهائية (تعقيم)",
+      "relatedConcepts": [
+        "وسائل منع الحمل"
+      ]
+    },
+    {
+      "heading": "العقم والإخصاب طبي المساعد",
+      "summary": "أسباب العقم (انسداد البوقين، ضعف النطاف، اضطراب هرموني)؛ FIVETE: تحريض ← سحب ← إلقاح مخبري (أو ICSI) ← زرع ← نقل",
+      "relatedConcepts": [
+        "الإخصاب طبي المساعد"
+      ]
+    },
+    {
+      "heading": "قواعد صحية للحمل",
+      "summary": "متابعة طبية، تغذية متوازنة، اجتناب التدخين والكحول والمخدرات والأدوية غير الموصوفة",
+      "relatedConcepts": []
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: سباق نحو بييضة واحدة",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "حقل نجوم من النطاف يسبح نحو بييضة متوهجة وحيدة — 'من بين مئات الملايين واحدة فقط'",
+      "animationNotes": "جسيمات Parallax؛ تضييق تدريجي على البييضة",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "مراحل الإلقاح",
+      "type": "process",
+      "engine": "blender",
+      "durationSec": 75,
+      "visualDescription": "بييضة II بتاجها الإشعاعي تستقبل النطاف: اقتراب ← تلامس المنطقة الشفافة ← دخول ← ردّ قشري متوهج يصدّ البقية",
+      "animationNotes": "تتابع الوضعيات الأربع بتحريك animate_fertilize؛ وميض الردّ القشري",
+      "assets": [
+        "svt-humain-fecondation"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "استرجاع الصيغة 2n=46",
+      "type": "mechanism",
+      "engine": "remotion",
+      "durationSec": 30,
+      "visualDescription": "نواتان مشيجيتان (n=23 لكل) تندمجان فتتكون البيضة 2n=46 — توازن كمي بصري",
+      "animationNotes": "CounterStat 23+23=46 مع دمج بصري للنواتين",
+      "assets": []
+    },
+    {
+      "id": "S04",
+      "title": "الأطوار الجنينية الأولى",
+      "type": "process",
+      "engine": "blender",
+      "durationSec": 65,
+      "visualDescription": "بيضة ← 2 ← 4 ← توتية ← كيسة أريمية بغلاف مغذ وكتلة داخلية وجوف، ثم انغراسها في بطانة إفرازية",
+      "animationNotes": "مورفينغ بين الأطوار الخمسة (--stage)؛ مقطع رحم يستقبل الكيسة",
+      "assets": [
+        "svt-humain-embryon-premiers-stades"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "اختبار الحمل: HCG",
+      "type": "data",
+      "engine": "remotion",
+      "durationSec": 30,
+      "visualDescription": "شريط اختبار: أجسام مضادة ملونة تلتقط HCG فيظهر الخط — الربط بين التعشيش والهرمون",
+      "animationNotes": "مخطط شريط تفاعلي؛ عدسة تكبير على موقع الالتقاط",
+      "assets": []
+    },
+    {
+      "id": "S06",
+      "title": "وسائل منع الحمل",
+      "type": "reasoning",
+      "engine": "remotion",
+      "durationSec": 70,
+      "visualDescription": "ست بطاقات: لكل وسيلة آليتها ونقطة تأثيرها (منع الإباضة/تخييط المخاط/صدّ النطاف/منع التعشيش)",
+      "animationNotes": "بطاقات تنكشف تباعاً؛ شريط سفلي يقارن الحماية من الأمراض",
+      "assets": [
+        "svt-humain-contraception"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "الإخصاب طبي المساعد FIVETE",
+      "type": "process",
+      "engine": "remotion",
+      "durationSec": 60,
+      "visualDescription": "خمس محطات مرقمة: تحريض ← سحب البييضات ← إلقاح مخبري ← زرع ← نقل — مع إشارة لحالات اللجوء",
+      "animationNotes": "مسار أرقام متحرك؛ لقطة مخبرية لحقن ICSI عند الذكر",
+      "assets": [
+        "svt-humain-pma"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "خلاصة المحور الأول كاملاً",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 30,
+      "visualDescription": "سلسلة كاملة: جهاز ذكري ← جهاز أنثوي ← إلقاح ← جنين ← تنظيم — خريطة المحور الأول",
+      "animationNotes": "KineticText متسلسل؛ دعوة للاشتراك",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "الردّ القشري بعد دخول النطفة يضمن:",
+      "options": [
+        "تغذية البييضة",
+        "أحادية الإلقاح بتصلب المنطقة الشفافة",
+        "انقسام البييضة",
+        "انغراس الجنين"
+      ],
+      "answer": 1,
+      "explanation": "تحرر الحبيبات القشرية يصلّب المنطقة الشفافة فتُصدّ النطاف الأخرى: إلقاح واحد فقط."
+    },
+    {
+      "question": "يُكشف اختبار الحمل مبكراً الهرمون:",
+      "options": [
+        "LH",
+        "FSH",
+        "HCG المفرز من أغشية الجنين",
+        "البروجسترون"
+      ],
+      "answer": 2,
+      "explanation": "بعد التعشيش يفرز الجنين HCG الذي يحافظ على الجسم الأصفر — وهو ما يلتقطه الاختبار."
+    },
+    {
+      "question": "تعمل الحبة المركّبة أساساً عبر:",
+      "options": [
+        "قتل النطاف",
+        "منع الإباضة بكبح ذروة LH",
+        "منع الانغراس فقط",
+        "إفراغ البوق"
+      ],
+      "answer": 1,
+      "explanation": "الإستروجين+البروجستيرون يبقيان مستوى رافعاً فيمنعان ذروة LH: لا إباضة."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-humain-fecondation",
+      "svt-humain-embryon-premiers-stades",
+      "svt-humain-contraception",
+      "svt-humain-pma",
+      "svt-humain-cycle-sexuel"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن اختبار الحمل يكشف الحمل قبل التعشيش",
+      "correct": "الاختبار يلتقط HCG الذي لا يُفرز إلا بعد انغراس الكيسة الأريمية في البطانة"
+    },
+    {
+      "wrong": "خلط منع الحمل بالإجهاض",
+      "correct": "الحبة المركّبة تمنع الإباضة أصلاً — لا علاقة لها بجنين معشش"
+    },
+    {
+      "wrong": "الظن أن الإلقاح يجري في الرحم",
+      "correct": "بل في البوق"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

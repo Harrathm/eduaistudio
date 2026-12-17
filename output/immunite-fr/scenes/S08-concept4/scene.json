@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "L'anticorps en forme de Y",
+  "durationSeconds": 23.5,
+  "durationFrames": 705,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/S08_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S08-concept ../../output/immunite-fr/render/scenes/S08.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S08-concept ../../output/immunite-fr/render/scenes/S08.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [
+    "membrane",
+    "microscope"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "DiagramLabel",
+    "SmartArrow"
+  ],
+  "status": "previewed",
+  "notes": "La structure-fonction de l'anticorps est un classique du bac ; le schéma porte les cinq légendes attendues dans l'exercice du manuel p.301.",
+  "engineSpecific": {
+    "compositionId": "S08-concept"
+  }
+}

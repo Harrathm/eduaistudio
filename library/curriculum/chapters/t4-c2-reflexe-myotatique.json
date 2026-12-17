@@ -1,0 +1,301 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t4-c2-reflexe-myotatique",
+  "lessonId": "SVT4SE-REFLEXE-MYOTATIQUE",
+  "slug": "reflexe-myotatique",
+  "theme": {
+    "id": "t4",
+    "title": {
+      "fr": "Neurophysiologie",
+      "ar": "الفيزيولوجيا العصبية"
+    }
+  },
+  "chapter": {
+    "number": 2,
+    "pages": {
+      "start": 174,
+      "end": 207
+    }
+  },
+  "title": {
+    "fr": "Étude d'une réaction motrice : le réflexe myotatique",
+    "ar": "دراسة فعل حركي: المنعكس العضلي (المَيطاني)"
+  },
+  "durationTargetSec": 420,
+  "objectives": [
+    "Identifier les supports anatomiques du réflexe myotatique",
+    "Expliquer la naissance, la propagation et la transmission du message nerveux",
+    "Expliquer le rôle intégrateur des centres nerveux"
+  ],
+  "questions": [
+    "لماذا يضرب الطبيب الوتر بالمرقمة؟",
+    "ما المسار الكامل للمنعكس العضلي؟",
+    "ما دور النخاع الشوكي كمركز تكامل؟"
+  ],
+  "prerequisites": [
+    "بنية العصبون والمشبك وكمون العمل (الفصل الأول)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "المنعكس العضلي",
+      "fr": "Réflexe myotatique",
+      "definition": "تقلص عضلي لا إرادي ناتج عن مدّها: منعكس أحادي المشبك (rotulien، أخيلي) مركزه النخاع الشوكي"
+    },
+    {
+      "ar": "المغزل العصبي العضلي",
+      "fr": "Fuseau neuromusculaire",
+      "definition": "مستقبل حسي داخل العضلة يتحسس امتدادها ويحول الطاقة الميكانيكية إلى كمون مستقبل"
+    },
+    {
+      "ar": "قوس المنعكس",
+      "fr": "Arc réflexe",
+      "definition": "الحلقة الكاملة: مستقبل ← عصبون حسي ← مركز (نخاع) ← عصبون محرك ← ناقل عصبي-عضلي ← عضلة"
+    },
+    {
+      "ar": "النخاع الشوكي",
+      "fr": "Moelle épinière",
+      "definition": "حبل عصبي في القناة الفقرية: مادة رمادية على شكل فراشة (قرون ظهرية وبطنية) في مادة بيضاء"
+    },
+    {
+      "ar": "التكامل العصبي",
+      "fr": "Intégration nerveuse",
+      "definition": "قدرة مركز عصبي على جمع رسائل مثبطة ومنبهة وإنتاج رد ملائم: سماحية، تثبيط، توجيه"
+    },
+    {
+      "ar": "الكمون المستقبلي",
+      "fr": "Potentiel de récepteur",
+      "definition": "كمون متدرج يتناسب مع شدة المنبه في نهاية عصبون حسي (موقع التحول)"
+    },
+    {
+      "ar": "العصبون البيني",
+      "fr": "Interneurone",
+      "definition": "عصبون صغير داخل النخاع يربط عصبوناً بآخر: أساس الحلقات متعددة المشابك والتثبيط المتبادل"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "قوس المنعكس العضلي",
+      "type": "structure",
+      "visualMetaphor": "مقطع نخاعي كامل الحلقة: مغزل حسي ← عقدة ظهرية ← مشبك ← قرن بطني ← عضلة",
+      "engineSuggestion": "blender",
+      "domain": "neuro",
+      "assets": [
+        "svt-nerveux-arc-reflexe"
+      ]
+    },
+    {
+      "name": "التحول في المستقبل",
+      "type": "mechanism",
+      "visualMetaphor": "مطرقة تمدّ العضلة ← المغزل يولّد كموناً مستقبلياً متناسباً مع الشدة",
+      "engineSuggestion": "hybrid",
+      "domain": "neuro",
+      "assets": [
+        "svt-nerveux-arc-reflexe"
+      ]
+    },
+    {
+      "name": "التكامل النخاعي",
+      "type": "mechanism",
+      "visualMetaphor": "المشبك المركزي: رسائل منبهة ومثبطة تجتمع على العصبون المحرك فيتخذ قرار التقلص",
+      "engineSuggestion": "blender",
+      "domain": "neuro",
+      "assets": [
+        "svt-nerveux-synapse"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": null,
+      "unit": null,
+      "statementAr": "المنعكس الدوراني (rotulien) أحادي المشبك: عصبون حسي Ia يشتبك مباشرة على العصبون المحرك",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "إصابة النخاع الشوكي السفلى تُزيل المنعكس الدوراني، وقطع العصب الوركي يبطله — تحديد المسار",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "الإثارة المتزامنة للطرق الصاعدة يوقف تقلص العضلة المضادة: تثبيط متبادل بالعصبونات البينية",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "مظاهر المنعكس العضلي",
+      "summary": "ضربة على الوتر ← مدّ العضلة ← تقلص لا إرادي فوري: اختبار سريري (دوراني/أخيلي)",
+      "relatedConcepts": [
+        "قوس المنعكس العضلي"
+      ]
+    },
+    {
+      "heading": "مستقبلات وأعصاب المسار",
+      "summary": "المغزل العصبي العضلي مستقبلاً؛ العصبون الحسي Ia بعقدته الظهرية؛ العصبون المحرك بقرنه البطني",
+      "relatedConcepts": [
+        "قوس المنعكس العضلي",
+        "التحول في المستقبل"
+      ]
+    },
+    {
+      "heading": "المركز: النخاع الشوكي",
+      "summary": "قرن ظهري يستقبل وقرن بطني يصدر؛ عصبونات بينية للمنعكسات المركبة والتثبيط المتبادل",
+      "relatedConcepts": [
+        "التكامل النخاعي"
+      ]
+    },
+    {
+      "heading": "سرعة الرسالة وتشريحها",
+      "summary": "قياس سرعة التوصيل بأسجلة قطب مستحث: التحقق من سلامة المسار (سريرياً)",
+      "relatedConcepts": []
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: المطرقة والركبة",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "مقطع فحص طبي: ضربة مطرقة ورَفعة ساق لاإرادية — سؤال: ماذا حدث في جسمك؟",
+      "animationNotes": "لقطة واقعية مرسومة؛ تقريب على الركبة",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "تشريح الحلقة",
+      "type": "structure",
+      "engine": "blender",
+      "durationSec": 70,
+      "visualDescription": "القوس كاملاً: مغزل في العضلة ← عصبون حسي بعقدة ظهرية ← فراشة نخاعية بمشبك متوهج ← عصبون محرك ← ليف عضلي",
+      "animationNotes": "تتبع بالألوان: سماوي حسي، كهرماني محرك، مرجاني المشبك؛ دوران حول النخاع",
+      "assets": [
+        "svt-nerveux-arc-reflexe"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "تحول الطاقة في المغزل",
+      "type": "mechanism",
+      "engine": "hybrid",
+      "durationSec": 45,
+      "visualDescription": "مدّ العضلة يمطط المغزل فتتولد كمونات مستقبلية متناسبة ثم كمونات عمل بتردد يتناسب مع الشدة",
+      "animationNotes": "مخطط مغزل يتمطط؛ راسم كمونات حي",
+      "assets": [
+        "svt-nerveux-arc-reflexe",
+        "svt-nerveux-potentiel-action"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "داخل النخاع: المشبق المركزي",
+      "type": "mechanism",
+      "engine": "blender",
+      "durationSec": 55,
+      "visualDescription": "نهاية العصبون الحسي تفرغ ناقلها على زوائد العصبون المحرك في القرن البطني — قرار التقلص",
+      "animationNotes": "استعمال مشهد المشبك بوضعية الإفراغ؛ توهج المستقبلات",
+      "assets": [
+        "svt-nerveux-synapse"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "التكامل: منعكسات وتثبيط متبادل",
+      "type": "mechanism",
+      "engine": "hybrid",
+      "durationSec": 55,
+      "visualDescription": "عصبونات بينية: منعكس مركب، تثبيط العضلة المضادة، وصول رسائل عليا يعدّل الاستجابة",
+      "animationNotes": "مخطط بتجميع بصري لمداخل متعددة على المحرك",
+      "assets": [
+        "svt-nerveux-synapse",
+        "svt-nerveux-arc-reflexe"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "تطبيق باك: تحليل أسجلة",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 45,
+      "visualDescription": "أسجلة قطبين: كمونات عضلية ومسافة زمنية ← حساب سرعة التوصيل واستنتاج سلامة أو إصابة",
+      "animationNotes": "راسم أسجلة حقيقي من الكتاب؛ خطوات حساب مبررة",
+      "assets": []
+    },
+    {
+      "id": "S07",
+      "title": "خلاصة الفصل",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "خريطة القوس بخمسة مفاصل ملوّنة مع زمن المنعكس (~50 ms)",
+      "animationNotes": "KineticText؛ زمن إجمالي متحرك",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "المنعكس الدوراني منعكس:",
+      "options": [
+        "لا إرادي أحادي المشبك مركزه النخاع الشوكي",
+        "إرادي مركزه المخيخ",
+        "لا إرادي متعدد المشابك مركزه البصلة",
+        "هرموني"
+      ],
+      "answer": 0,
+      "explanation": "مدّ العضلة ← عصبون Ia يشتبك مباشرة على المحرك في النخاع: أحادي المشبك ولاإرادي."
+    },
+    {
+      "question": "يقع جسم العصبون الحسي في المنعكس العضلي في:",
+      "options": [
+        "القرن الظهري للنخاع",
+        "العقدة الجذرية الظهرية خارج النخاع",
+        "المغزل العصبي العضلي",
+        "القرن البطني"
+      ],
+      "answer": 1,
+      "explanation": "العصبونات الحسية أولية: أجسامها في العقد (ganglions) الجذرية الظهرية خارج النخاع."
+    },
+    {
+      "question": "التثبيط المتبادل يظهر عند:",
+      "options": [
+        "انقباض العضلة وتقلص مضادتها معاً",
+        "انقباض عضلة مع تثبيط مضاتها عبر عصبون بيني مثبط",
+        "غياب المنعكس",
+        "إرهاق العصبون"
+      ],
+      "answer": 1,
+      "explanation": "عصبون بيني مثبط يكبح العصبون المحرك للعضلة المضادة: حركة سلسة متناسقة."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-nerveux-arc-reflexe",
+      "svt-nerveux-synapse",
+      "svt-nerveux-neurone",
+      "svt-nerveux-potentiel-action"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن المنعكس 'يصعد إلى الدماغ ثم ينزل'",
+      "correct": "المسار نخاعي مباشر لا إرادي"
+    },
+    {
+      "wrong": "خلط العقدة الجذرية الظهرية بالقرن الظهري",
+      "correct": "الأولى كتلة أجسام عصبونات حسية خارج النخام، والثاني جزء الفراشة الرمادية داخل النخام"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

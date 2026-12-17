@@ -1,0 +1,337 @@
+{
+  "$schema": "../../schemas/chapter.schema.json",
+  "id": "t5-c3-deroulement-reponse-immunitaire",
+  "lessonId": "SVT4SE-REPONSE-IMMUNITAIRE",
+  "slug": "deroulement-reponse-immunitaire",
+  "theme": {
+    "id": "t5",
+    "title": {
+      "fr": "L'immunité",
+      "ar": "المناعة"
+    }
+  },
+  "chapter": {
+    "number": 3,
+    "pages": {
+      "start": 306,
+      "end": 326
+    }
+  },
+  "title": {
+    "fr": "Le déroulement de la réponse immunitaire spécifique",
+    "ar": "سير الاستجابة المناعية النوعية"
+  },
+  "durationTargetSec": 450,
+  "objectives": [
+    "Décrire le déroulement de la réponse immunitaire spécifique",
+    "Expliquer les mécanismes mis en jeu lors des différentes phases de la réponse",
+    "Préciser le rôle pivot de la coopération cellulaire (LT4, interleukines) dans le déclenchement des deux voies"
+  ],
+  "questions": [
+    "كيف تتضافر الفعلة من التقاط المستضد إلى القضاء عليه؟",
+    "ما الفرق بين المسارين الخلطي والخلووي؟",
+    "كيف يعمل التلقيح على نفس المنطق؟"
+  ],
+  "prerequisites": [
+    "الفعلة وخصائص النوعية (الفصل الثاني)",
+    "الذات واللاذات وCMH (الفصل الأول)"
+  ],
+  "keyTerms": [
+    {
+      "ar": "التعريف بالحالة",
+      "fr": "Présentation de l'antigène",
+      "definition": "البلعم يبتلع المستضد ويعرض ببتيداته على CMH-II لتنبيه LT4 النوعية"
+    },
+    {
+      "ar": "اللمفاوية T4 المنظمة",
+      "fr": "LT4 auxiliaire (helper)",
+      "definition": "تنشط بالتعريف فتفرز إنترلوكينات تحفز LB وLT8: مفتاح تشغيل المسارين"
+    },
+    {
+      "ar": "المسار الخلطي",
+      "fr": "Voie humorale",
+      "definition": "LB ← بلازموسيت ← أجسام مضادة متداولة تحيّد المستضدات الحرة وتشكّل معقدات مناعية"
+    },
+    {
+      "ar": "المسار الخلووي",
+      "fr": "Voie cellulaire",
+      "definition": "LT8 ← قاتلة مفعّلة تميّز الخلية المصابة عبر CMH-I وتُذيبها بالبرفورين (ثقوب ليتية)"
+    },
+    {
+      "ar": "التعاون الخلوي",
+      "fr": "Coopération cellulaire",
+      "definition": "تنسيق البلعم وLT4 وLB وLT8 بالإنترلوكينات: لا استجابة بدونه"
+    },
+    {
+      "ar": "المعقد المناعي",
+      "fr": "Complexe immun",
+      "definition": "ارتباط أجسام مضادة بمستضدات: تحييد، ترسيب، وتسهيل البلعمة"
+    },
+    {
+      "ar": "التلقيح",
+      "fr": "Vaccination",
+      "definition": "حقن مستضد غير ممرض (مُوهَّن أو أناتوكسين): استجابة أولى + ذاكرة — استجابة ثانية سريعة عند العدوى الحقيقية"
+    }
+  ],
+  "concepts": [
+    {
+      "name": "تعاون فعلة الاستجابة",
+      "type": "process",
+      "visualMetaphor": "مخطط المسارين: بلعم عارض ← LT4 محورية ← LB/بلازموسيت/أجسام مضادة + LT8/برفورين/تحلل",
+      "engineSuggestion": "remotion",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-reponse-deux-voies"
+      ]
+    },
+    {
+      "name": "الحياد والمعقد المناعي",
+      "type": "mechanism",
+      "visualMetaphor": "جسم مضاد يطوّق مستضداً حراً: تحييد ثم بلعمة للمعقد",
+      "engineSuggestion": "blender",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-anticorps",
+        "svt-immunite-phagocytose"
+      ]
+    },
+    {
+      "name": "التحلل بالبرفورين",
+      "type": "mechanism",
+      "visualMetaphor": "LTc تلتصق بخلية مصابة وتغرز بروتينات مثقّبة: ماء يدخل ← انفجار الخلية",
+      "engineSuggestion": "blender",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-lymphocyte-t"
+      ]
+    },
+    {
+      "name": "التلقيح والذاكرة",
+      "type": "application",
+      "visualMetaphor": "منحنى استجابتين: أولى بطيئة وضعيفة وثانية فورية قوية بفضل لمفاويات الذاكرة",
+      "engineSuggestion": "remotion",
+      "domain": "immunite",
+      "assets": [
+        "svt-immunite-reponse-deux-voies"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": null,
+      "unit": null,
+      "statementAr": "لا تنطلق الاستجابة النوعية إلا بعد التعريف بالمستضد عبر CMH-II وتنشيط LT4",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": null,
+      "unit": null,
+      "statementAr": "تتولى الأجسام المضادة المستضدات الحرة، واللمفاويات القاتلة الخلايا المصابة — تكامل مسارين",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": null,
+      "unit": null,
+      "statementAr": "البرفورين يَعقِد قنوات في غشاء الهدف: دخول الماء وتحلله",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": null,
+      "unit": null,
+      "statementAr": "التلقيح لا يعطي مناعة جاهزة بل ذاكرة: الأجسام المضادة تُقاس بعد أيام من الجرعة",
+      "source": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "مرحلة التعريف والتنشيط",
+      "summary": "البلعمة والعرض على CMH-II، ارتباط TCR لـLT4، وإفراز الإنترلوكينات",
+      "relatedConcepts": [
+        "تعاون فعلة الاستجابة"
+      ]
+    },
+    {
+      "heading": "المسار الخلطي",
+      "summary": "تكثير LB ← بلازموسيتات ← أجسام مضادة ← حياد ومعقدات مناعية",
+      "relatedConcepts": [
+        "الحياد والمعقد المناعي"
+      ]
+    },
+    {
+      "heading": "المسار الخلووي",
+      "summary": "تكثير LT8 ← قاتلة ← تعرف على CMH-I للخلية المصابة ← تحلل بالبرفورين",
+      "relatedConcepts": [
+        "التحلل بالبرفورين"
+      ]
+    },
+    {
+      "heading": "التلقيح",
+      "summary": "استغلال الذاكرة وقائياً: مستضد غير ممرض يستدعي استجابة أولى ويخزن ذاكرة جاهزة",
+      "relatedConcepts": [
+        "التلقيح والذاكرة"
+      ]
+    }
+  ],
+  "scenePlan": [
+    {
+      "id": "S01",
+      "title": "افتتاحية: إنذار في العقدة",
+      "type": "intro",
+      "engine": "remotion",
+      "durationSec": 12,
+      "visualDescription": "جرح صغير ومستضدات تنساب نحو عقدة لمفية تتوهج — بدء العد التنازلي",
+      "animationNotes": "جريان جسيمات؛ توهج العقدة",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "title": "التعريف: البلعم يعرض الغنيمة",
+      "type": "process",
+      "engine": "blender",
+      "durationSec": 60,
+      "visualDescription": "بلعم يبتلع ميكروباً (مشهد البلعمة) ثم يعرض ببتيداته على CMH-II",
+      "animationNotes": "وضعيات البلعمة الأربع ثم مقطع العرض بالببتيد المرجاني",
+      "assets": [
+        "svt-immunite-phagocytose",
+        "svt-immunite-marqueurs-soi"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "LT4: قائد الأوركسترا",
+      "type": "process",
+      "engine": "blender",
+      "durationSec": 50,
+      "visualDescription": "LT4 ترتبط بالعرض فتنشط وتتعدد وتفرز إنترلوكينات كهرمانية تنتشر",
+      "animationNotes": "حلقات إنترلوكين تتسع؛ نبض تكاثر",
+      "assets": [
+        "svt-immunite-lymphocyte-t"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "المخطط الكامل للمسارين",
+      "type": "process",
+      "engine": "remotion",
+      "durationSec": 85,
+      "visualDescription": "المخطط التوليفي: بلعم ← LT4 ← مسار خلطي (LB/بلازموسيت/أجسام مضادة) ومسار خلووي (LT8/تحلل) نحو الخلية المصابة",
+      "animationNotes": "بناء تدريجي للمخطط؛ تلوين المسارين",
+      "assets": [
+        "svt-immunite-reponse-deux-voies"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "الحياد الخلطي عن قرب",
+      "type": "mechanism",
+      "engine": "blender",
+      "durationSec": 50,
+      "visualDescription": "أجسام مضادة تطوّق مستضدات حرة وتلصقها بمعقدات مناعية تُبتلع",
+      "animationNotes": "حركة Y على مستضد متعدد المواقع؛ بلعمة المعقد",
+      "assets": [
+        "svt-immunite-anticorps"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "التحلل الخلووي عن قرب",
+      "type": "mechanism",
+      "engine": "blender",
+      "durationSec": 50,
+      "visualDescription": "LTc تلتصق بخلية مصابة وتغرز البرفورين: ثقوب تُدخل الماء فتنفجر",
+      "animationNotes": "تكبير الثقوب؛ مقارنة قبل/بعد الانفجار",
+      "assets": [
+        "svt-immunite-lymphocyte-t"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "التلقيح: استباق بالذاكرة",
+      "type": "application",
+      "engine": "remotion",
+      "durationSec": 55,
+      "visualDescription": "منحنى الأجسام المضادة بعد جرعتين: أولى بطيئة، ثانية صاروخية — ذاكرة جاهزة قبل العدوى",
+      "animationNotes": "LineChart لمنحنيين؛ بطاقة الذاكرة",
+      "assets": [
+        "svt-immunite-reponse-deux-voies"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "خلاصة الفصل",
+      "type": "recap",
+      "engine": "remotion",
+      "durationSec": 25,
+      "visualDescription": "خط زمني للاستجابة: تعريف ← تعاون ← مساران ← صفاء وذاكرة",
+      "animationNotes": "KineticText؛ شاشة ختام",
+      "assets": []
+    }
+  ],
+  "quiz": [
+    {
+      "question": "تُعرض ببتيدات المستضد للـLT4 على:",
+      "options": [
+        "CMH-I لخلية مصابة",
+        "CMH-II لخلية عارضة",
+        "الزمرة الدموية",
+        "مستقبل BCR"
+      ],
+      "answer": 1,
+      "explanation": "الخلايا العارضة تعرض على CMH-II — وهذا ما يربطه مستقبل TCR لـLT4."
+    },
+    {
+      "question": "يتولى المسار الخلطي القضاء على:",
+      "options": [
+        "الخلايا المصابة بالفيروس",
+        "المستضدات الحرة المتداولة",
+        "الخلايا السرطانية",
+        "الطعوم"
+      ],
+      "answer": 1,
+      "explanation": "الأجسام المضادة المتداولة تحيّد المستضدات الحرة؛ أما الخلايا المصابة فشأن المسار الخلووي."
+    },
+    {
+      "question": "جوهر التلقيح هو:",
+      "options": [
+        "إعطاء مناعة جاهزة بالأجسام المضادة (مصلة)",
+        "تحفيز استجابة أولى تخلق ذاكرة",
+        "قتل الميكروبات مباشرة",
+        "إضعاف المريض"
+      ],
+      "answer": 1,
+      "explanation": "اللقاح مستضد غير ممرض: استجابة أولى + لمفاويات ذاكرة = استجابة ثانية سريعة عند العدوى الحقيقية (المصل وحده مناعة جاهزة مؤقتة)."
+    }
+  ],
+  "assets": {
+    "recommended": [
+      "svt-immunite-reponse-deux-voies",
+      "svt-immunite-phagocytose",
+      "svt-immunite-lymphocyte-t",
+      "svt-immunite-lymphocyte-b",
+      "svt-immunite-anticorps",
+      "svt-immunite-marqueurs-soi"
+    ],
+    "gaps": []
+  },
+  "misconceptions": [
+    {
+      "wrong": "الظن أن المصل والتلقيح شيء واحد",
+      "correct": "المصل مناعة جاهزة مؤقتة والتلقيح ذاكرة دائمة"
+    },
+    {
+      "wrong": "الظن أن الأجسام المضادة تُذيب الخلايا",
+      "correct": "ذاك وظيفة LTc بالبرفورين"
+    }
+  ],
+  "references": [
+    "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010"
+  ]
+}

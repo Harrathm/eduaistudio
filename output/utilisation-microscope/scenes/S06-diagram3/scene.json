@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "المرآة بوجهيها",
+  "durationSeconds": 17.0,
+  "durationFrames": 510,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S06-diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S06-diagram ../../output/utilisation-microscope/previews/utilisation-microscope-S06-diagram.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S06-diagram ../../output/utilisation-microscope/render/scenes/S06.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel",
+    "Icon"
+  ],
+  "status": "draft",
+  "notes": "حقيقة F05 مدرسية عامة — توضيح بصري للوجهين يمنع الخلط أثناء الممارسة.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S06-diagram"
+  }
+}

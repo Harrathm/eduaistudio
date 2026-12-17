@@ -1,0 +1,456 @@
+{
+  "chapter": "t2-c2-genetique-humaine",
+  "count": 25,
+  "images": [
+    {
+      "id": "p113-0503-photo",
+      "file": "images/p113-0503-photo.jpg",
+      "page": 113,
+      "pages": [
+        113
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Enfants albinos jouant au football",
+        "ar": "أطفال مصابون بالقحبة يلعبون كرة القدم"
+      },
+      "size": [
+        279,
+        355
+      ]
+    },
+    {
+      "id": "p113-0504-photo",
+      "file": "images/p113-0504-photo.jpg",
+      "page": 113,
+      "pages": [
+        113
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Mère et fille pour arbre généalogique",
+        "ar": "أم وابنة لشجرة عائلية"
+      },
+      "size": [
+        283,
+        379
+      ]
+    },
+    {
+      "id": "p113-0505-photo",
+      "file": "images/p113-0505-photo.jpg",
+      "page": 113,
+      "pages": [
+        113
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Trois générations de femmes apparentées",
+        "ar": "ثلاثة أجيال من النساء قرابات"
+      },
+      "size": [
+        706,
+        454
+      ]
+    },
+    {
+      "id": "p115-0512-photo",
+      "file": "images/p115-0512-photo.jpg",
+      "page": 115,
+      "pages": [
+        115
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Équipe sportive de personnes trisomiques",
+        "ar": "فريق رياضي من المصابين بمتلازمة داون"
+      },
+      "size": [
+        444,
+        497
+      ]
+    },
+    {
+      "id": "p117-0519-schema",
+      "file": "images/p117-0519-schema.jpg",
+      "page": 117,
+      "pages": [
+        117
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Clonage d'un gène dans un plasmide",
+        "ar": "استنساج جين في بلازميد"
+      },
+      "size": [
+        742,
+        540
+      ]
+    },
+    {
+      "id": "p119-0523-schema",
+      "file": "images/p119-0523-schema.jpg",
+      "page": 119,
+      "pages": [
+        119
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbres généalogiques de transmission héréditaire",
+        "ar": "أشجار عائلية لانتقال الوراثة"
+      },
+      "size": [
+        567,
+        406
+      ]
+    },
+    {
+      "id": "p119-0528-schema",
+      "file": "images/p119-0528-schema.jpg",
+      "page": 119,
+      "pages": [
+        119
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique avec consanguinité",
+        "ar": "شجرة عائلية مع قرابة الدم"
+      },
+      "size": [
+        222,
+        121
+      ]
+    },
+    {
+      "id": "p119-0527-photo",
+      "file": "images/p119-0527-photo.jpg",
+      "page": 119,
+      "pages": [
+        119
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Mère africaine et enfant albinos",
+        "ar": "أم أفريقية وطفل مصاب بالقحافة"
+      },
+      "size": [
+        361,
+        287
+      ]
+    },
+    {
+      "id": "p121-0533-schema",
+      "file": "images/p121-0533-schema.jpg",
+      "page": 121,
+      "pages": [
+        121
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique d'une maladie héréditaire récessive",
+        "ar": "شجرة عائلية لمرض وراثي متنحي"
+      },
+      "size": [
+        188,
+        104
+      ]
+    },
+    {
+      "id": "p121-0538-schema",
+      "file": "images/p121-0538-schema.jpg",
+      "page": 121,
+      "pages": [
+        121
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique d'une maladie héréditaire dominante",
+        "ar": "شجرة عائلية لمرض وراثي سائد"
+      },
+      "size": [
+        498,
+        333
+      ]
+    },
+    {
+      "id": "p121-0542-schema",
+      "file": "images/p121-0542-schema.jpg",
+      "page": 121,
+      "pages": [
+        121
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique avec légende des symboles",
+        "ar": "شجرة عائلية مع شرح الرموز"
+      },
+      "size": [
+        230,
+        174
+      ]
+    },
+    {
+      "id": "p121-0546-schema",
+      "file": "images/p121-0546-schema.jpg",
+      "page": 121,
+      "pages": [
+        121
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique étendu d'une maladie héréditaire",
+        "ar": "شجرة عائلية موسعة لمرض وراثي"
+      },
+      "size": [
+        591,
+        355
+      ]
+    },
+    {
+      "id": "p121-0550-schema",
+      "file": "images/p121-0550-schema.jpg",
+      "page": 121,
+      "pages": [
+        121
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Échiquier de croisement génétique avec accolades",
+        "ar": "مربع التهجين الوراثي مع الأقواس"
+      },
+      "size": [
+        283,
+        193
+      ]
+    },
+    {
+      "id": "p121-0551-schema",
+      "file": "images/p121-0551-schema.jpg",
+      "page": 121,
+      "pages": [
+        121
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Arbre généalogique avec mariage consanguin",
+        "ar": "شجرة عائلية مع زواج قرابة"
+      },
+      "size": [
+        628,
+        345
+      ]
+    },
+    {
+      "id": "p121-0532-photo",
+      "file": "images/p121-0532-photo.jpg",
+      "page": 121,
+      "pages": [
+        121
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Personne en marche sur les mains",
+        "ar": "شخص يمشي على يديه"
+      },
+      "size": [
+        376,
+        319
+      ]
+    },
+    {
+      "id": "p121-0537-photo",
+      "file": "images/p121-0537-photo.jpg",
+      "page": 121,
+      "pages": [
+        121
+      ],
+      "type": "photo",
+      "typeAr": "صورة",
+      "desc": {
+        "fr": "Polydactylie, doigts surnuméraires chez deux mains",
+        "ar": "التعدد الأصابع، أصابع زائدة في اليدين"
+      },
+      "size": [
+        422,
+        314
+      ]
+    },
+    {
+      "id": "p125-0555-schema",
+      "file": "images/p125-0555-schema.jpg",
+      "page": 125,
+      "pages": [
+        125
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Amniocentèse, prélèvement de liquide amniotique",
+        "ar": "بزل السائل السلوي، سحب السائل السلوي"
+      },
+      "size": [
+        466,
+        331
+      ]
+    },
+    {
+      "id": "p125-0556-schema",
+      "file": "images/p125-0556-schema.jpg",
+      "page": 125,
+      "pages": [
+        125
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Prélèvement de sang foetal par cordocentèse",
+        "ar": "سحب دم الجنين بالحبل السري"
+      },
+      "size": [
+        476,
+        435
+      ]
+    },
+    {
+      "id": "p125-0557-schema",
+      "file": "images/p125-0557-schema.jpg",
+      "page": 125,
+      "pages": [
+        125
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Biopsie de trophoblaste (choriocentèse)",
+        "ar": "خزعة المشيمة (الخريزونية)"
+      },
+      "size": [
+        423,
+        356
+      ]
+    },
+    {
+      "id": "p126-0561-schema",
+      "file": "images/p126-0561-schema.jpg",
+      "page": 126,
+      "pages": [
+        126
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Technique de culture cellulaire et caryotype",
+        "ar": "تقنية زراعة الخلايا والكاريوتيب"
+      },
+      "size": [
+        664,
+        413
+      ]
+    },
+    {
+      "id": "p127-0565-micrographie",
+      "file": "images/p127-0565-micrographie.jpg",
+      "page": 127,
+      "pages": [
+        127
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Caryotype humain coloré, 46 chromosomes",
+        "ar": "كاريوتيب بشري ملون، 46 صبغي"
+      },
+      "size": [
+        422,
+        384
+      ]
+    },
+    {
+      "id": "p127-0566-micrographie",
+      "file": "images/p127-0566-micrographie.jpg",
+      "page": 127,
+      "pages": [
+        127
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Caryotype humain, chromosomes colorés en bandes",
+        "ar": "كاريوتيب بشري، صبغيات ملونة بحزم"
+      },
+      "size": [
+        422,
+        384
+      ]
+    },
+    {
+      "id": "p127-0567-micrographie",
+      "file": "images/p127-0567-micrographie.jpg",
+      "page": 127,
+      "pages": [
+        127
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Caryotype masculin normal 46,XY",
+        "ar": "كاريوتيب ذكوري طبيعي 46,XY"
+      },
+      "size": [
+        198,
+        130
+      ]
+    },
+    {
+      "id": "p127-0568-micrographie",
+      "file": "images/p127-0568-micrographie.jpg",
+      "page": 127,
+      "pages": [
+        127
+      ],
+      "type": "micrographie",
+      "typeAr": "صورة مجهرية",
+      "desc": {
+        "fr": "Caryotype masculin avec trisomie 21",
+        "ar": "كاريوتيب ذكوري بمتلازمة داون"
+      },
+      "size": [
+        198,
+        130
+      ]
+    },
+    {
+      "id": "p133-0590-schema",
+      "file": "images/p133-0590-schema.jpg",
+      "page": 133,
+      "pages": [
+        133
+      ],
+      "type": "schema",
+      "typeAr": "مخطط",
+      "desc": {
+        "fr": "Schéma de ségrégation des chromosomes et gamètes",
+        "ar": "مخطط انفصال الصبغيات والامصال"
+      },
+      "size": [
+        894,
+        796
+      ]
+    }
+  ]
+}

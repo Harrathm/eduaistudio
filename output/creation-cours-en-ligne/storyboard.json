@@ -1,0 +1,883 @@
+{
+  "$schema": "schemas/storyboard.schema.json",
+  "lessonId": "eduai-ped-01",
+  "slug": "creation-cours-en-ligne",
+  "title": "Création de cours en ligne — ingénierie pédagogique pour enseignants",
+  "format": "brand-standard",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDuration": 121.0,
+  "voiceoverLanguage": "fr",
+  "voiceoverWordsTotal": 217,
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "engine": "remotion",
+      "plan": 1,
+      "start": 0.0,
+      "duration": 3.0,
+      "chapter": null,
+      "title": "Générique d'ouverture",
+      "visualDescription": "Fond Navy #0D1B2A plat, trame hexagonale discrète (≤ 15 %) qui s'estompe ; logo EDUAI Learning centré, titre « Création de cours en ligne » en Playfair Display blanc 72 px, coiffe de diplômé avec nœud orange #FF6B2B, aucun halo ni dégradé décoratif ; panneau opaque.",
+      "animationNotes": "Apparition du logo puis du titre par fondu croisé 8 images, ease-out-expo, pas de rebond ; générique ≤ 90 images (3 s) conformément à la charte anti-slop v3.8.",
+      "onScreenText": {
+        "fr": "Création de cours en ligne",
+        "terms": [
+          "Ingénierie pédagogique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Concevoir un cours en ligne.",
+        "words": 4
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "graduation-cap"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Carte titre générique — Remotion suffit, aucun moteur 3D nécessaire"
+    },
+    {
+      "id": "S02",
+      "type": "hook",
+      "engine": "remotion",
+      "plan": 2,
+      "start": 3.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Problème : le PDF ne suffit pas",
+      "visualDescription": "Carte centrale Navy : texte « Un PDF en ligne n'est pas un cours » en blanc 72 px souligné d'un trait orange #FF6B2B 3 px ; badge « Programme officiel tunisien » en haut à gauche (panneau Navy 85, filet orange 30) ; cluster latéral enseignante/élève vecteur plat avec bulle de réponse.",
+      "animationNotes": "Entrée du badge par fondu 8 images puis texte avec décalage stagger 6 images, ease-out-expo, zoom progressif ≤ 110 %, coupe nette à 6 s.",
+      "onScreenText": {
+        "fr": "Un PDF en ligne n'est pas un cours",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Mettre un PDF en ligne ne suffit pas : les apprenants décrochent.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Accroche problème par contraste visuel — carte titre Remotion, aucun mécanisme précis"
+    },
+    {
+      "id": "S03",
+      "type": "hook",
+      "engine": "remotion",
+      "plan": 2,
+      "start": 9.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Promesse : l'ingénierie pédagogique",
+      "visualDescription": "Carte promesse Navy : texte « L'ingénierie pédagogique transforme votre support en parcours structuré pour vos apprenants » en blanc ; icône boussole à gauche ; puces orange apparaissant mot-clé par mot-clé, stagger 6 images, fond opaque sans halo.",
+      "animationNotes": "Apparition séquentielle des puces par groupes de 6 images, easing ease-out-expo, aucun rebond, lecture gauche vers droite (LTR).",
+      "onScreenText": {
+        "fr": "Ingénierie pédagogique = parcours structuré",
+        "terms": [
+          "Ingénierie pédagogique"
+        ]
+      },
+      "voiceover": {
+        "fr": "L'ingénierie pédagogique transforme votre support en parcours structuré pour vos apprenants.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "compass"
+        },
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Promesse de valeur par texte animé — Remotion, pas d'animation de mécanisme scientifique"
+    },
+    {
+      "id": "S04",
+      "type": "hook",
+      "engine": "remotion",
+      "plan": 2,
+      "start": 15.0,
+      "duration": 5.0,
+      "chapter": null,
+      "title": "Annonce des cinq piliers",
+      "visualDescription": "Titre « Les cinq piliers du cours en ligne » en Playfair Display blanc 72 px ; cinq cases numérotées (conception, production, accès, tutorat, déploiement) apparaissent l'une après l'autre sur fond Navy, puces Navy 85, détails crème.",
+      "animationNotes": "Entrée des cinq cases avec décalage 6 images chacune, ease-out-expo, pas de rebond ; coupes toutes les 3-5 s sur le rythme de la voix.",
+      "onScreenText": {
+        "fr": "Les cinq piliers du cours en ligne",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Découvrez les cinq piliers de votre cours en ligne.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Annonce du plan par liste numérotée — Remotion ComparisonSplit/ChipRow"
+    },
+    {
+      "id": "S05",
+      "type": "concept",
+      "engine": "remotion",
+      "plan": 3,
+      "start": 20.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Définition du cours en ligne (e-learning)",
+      "visualDescription": "Définition : puce « Formation en ligne (e-learning) » puis texte « Enseignement totalement ou partiellement à distance via Internet et outils numériques » ; deux pastilles « Synchrone » et « Asynchrone » reliées au titre par leader lines avec ancres orange Ø 6 px, fond Navy opaque.",
+      "animationNotes": "Apparition du terme puis des deux pastilles par décalage stagger 6 images ; leader lines tracées à l'ease-out-expo, flèche vers la droite (LTR).",
+      "onScreenText": {
+        "fr": "Cours en ligne = enseignement à distance",
+        "terms": [
+          "Formation en ligne (e-learning)"
+        ]
+      },
+      "voiceover": {
+        "fr": "Un cours en ligne se donne totalement ou partiellement à distance.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "users"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Définition conceptuelle avec étiquettes — SmartArrow + DiagramLabel en Remotion"
+    },
+    {
+      "id": "S06",
+      "type": "concept",
+      "engine": "remotion",
+      "plan": 3,
+      "start": 26.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Synchrone vs asynchrone",
+      "visualDescription": "Comparaison deux colonnes : gauche « Synchrone : enseignant et apprenants ensemble, en direct », droite « Asynchrone : chacun avance à son rythme, différé » ; flèche orange entre les deux, icônes horloge et calendrier, texte crème sur Navy.",
+      "animationNotes": "Apparition colonne gauche puis droite avec décalage 6 images ; curseur de progression animé sur la flèche, ease-out-expo, pas de rebond.",
+      "onScreenText": {
+        "fr": "Synchrone / asynchrone : deux modalités",
+        "terms": [
+          "Synchrone et asynchrone"
+        ]
+      },
+      "voiceover": {
+        "fr": "Synchrone : le monde ensemble en direct. Asynchrone : chacun à son rythme.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "clock"
+        },
+        {
+          "type": "icon",
+          "ref": "calendar"
+        },
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F01"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Comparaison binaire structurelle — Remotion ComparisonSplit suffit, pas de Manim"
+    },
+    {
+      "id": "S07",
+      "type": "concept",
+      "engine": "remotion",
+      "plan": 3,
+      "start": 32.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "L'enseignant devient concepteur",
+      "visualDescription": "Texte « L'enseignant devient concepteur de cours en ligne » puis trois nœuds numérotés « Analyse », « Conception », « Production » reliés par flèches courbes orange #FF6B2B tracées à la voix, un nœud orange par nouvelle notion, fond Navy conservé.",
+      "animationNotes": "Dessin des flèches courbes à 400 ms, nœuds apparaissant séquentiellement stagger 6 images, ease-out-expo, flèche orientée vers la droite (LTR).",
+      "onScreenText": {
+        "fr": "L'enseignant = concepteur de cours",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "L'enseignant devient concepteur de cours en ligne : analyse, conception, puis production.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Flux séquentiel abstrait — Remotion flowArrow, pas de précision mathématique Manim requise"
+    },
+    {
+      "id": "S08",
+      "type": "concept",
+      "engine": "remotion",
+      "plan": 3,
+      "start": 38.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Objectif opérationnel observable et évaluable",
+      "visualDescription": "Carte « Objectif opérationnel : observable, mesurable, évaluable » avec référence Mager 1962 en petit en bas ; exemple d'énoncé à verbe d'action observable dessous, texte blanc sur Navy, puce orange 100 avec texte Navy 100 (contraste net).",
+      "animationNotes": "Apparition du titre puis de l'exemple par fondu enchaîné 8 images ; aucun effet élastique, lecture LTR.",
+      "onScreenText": {
+        "fr": "Objectif opérationnel : observable et évaluable",
+        "terms": [
+          "Objectif opérationnel"
+        ]
+      },
+      "voiceover": {
+        "fr": "L'objectif opérationnel dit ce que l'apprenant réalisera à l'issue du cours.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        },
+        {
+          "type": "icon",
+          "ref": "check"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F02"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Définition de terme avec référence — carte titre Remotion, pas d'animation de processus"
+    },
+    {
+      "id": "S09",
+      "type": "concept",
+      "engine": "remotion",
+      "plan": 3,
+      "start": 44.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Les cinq phases du modèle ADDIE",
+      "visualDescription": "Cinq nœuds horizontaux « Analyse, Conception, Développement, Mise en œuvre, Évaluation » reliés par flèche orange, nœud courant mis en surbrillance séquentielle, repères orange 100 sur les étapes clés, fond Navy 100 conservé.",
+      "animationNotes": "Parcours de la flèche à travers les cinq nœuds avec stagger 6 images, surbrillance orange 100, pas de rebond, easing ease-out-expo.",
+      "onScreenText": {
+        "fr": "ADDIE : les 5 phases de l'ingénierie",
+        "terms": [
+          "Ingénierie pédagogique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Analyse, conception, développement, mise en œuvre et évaluation : le modèle ADDIE.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F03"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Schéma des phases ADDIE — Remotion DiagramLabel + SmartArrow, aucun modèle 3D"
+    },
+    {
+      "id": "S10",
+      "type": "process",
+      "engine": "remotion",
+      "plan": 4,
+      "start": 50.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Storyboard pédagogique avant production",
+      "visualDescription": "Bande dessinée simplifiée, quatre cases représentant écrans du cours (titre, contenu, média, activité) avec flèches de navigation numérotées de 1 à 4, label « Plan avant production », icônes écran et texte, fond Navy opaque.",
+      "animationNotes": "Défilement des cases de gauche à droite, apparition des flèches de navigation stagger 6 images, ease-out-expo, pas de rebond.",
+      "onScreenText": {
+        "fr": "Storyboard pédagogique : plan avant production",
+        "terms": [
+          "Storyboard pédagogique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Le storyboard pédagogique ordonne écrans, textes et médias avant la production.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "icon",
+          "ref": "document"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Schéma de planification écran par écran — Remotion, pas de modélisation 3D"
+    },
+    {
+      "id": "S11",
+      "type": "process",
+      "engine": "remotion",
+      "plan": 4,
+      "start": 56.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Scénario, puis supports texte-image-vidéo",
+      "visualDescription": "Trois panneaux « Scénario », « Supports (texte, image, vidéo) », « Médias » avec icônes caméra, micro et sous-titres ; chaque panneau s'allume à la voix, couleur orange #FF6B2B sur fond Navy, texte crème.",
+      "animationNotes": "Allumage séquentiel des panneaux avec décalage 6 images, ease-out-expo, aucun halo ni ombre lumineuse, panneaux opaques.",
+      "onScreenText": {
+        "fr": "Supports : texte, image, vidéo",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Scénario, puis supports : texte, image, vidéo — chaque élément a un rôle.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "play"
+        },
+        {
+          "type": "icon",
+          "ref": "microphone"
+        },
+        {
+          "type": "component",
+          "ref": "ComparisonSplit"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Énumération des médias de production — Remotion panneaux opaques, pas de 3D"
+    },
+    {
+      "id": "S12",
+      "type": "process",
+      "engine": "remotion",
+      "plan": 4,
+      "start": 62.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Accessibilité numérique WCAG 2.1",
+      "visualDescription": "Quatre pastilles « Percevable », « Utilisable », « Compréhensible », « Robuste » avec label « WCAG 2.1 — W3C » ; contrastes vérifiés ≥ 4.5, texte crème sur Navy, pastilles orange 100 avec texte Navy 100, aucun dégradé décoratif.",
+      "animationNotes": "Apparition des quatre pastilles l'une après l'autre avec stagger 6 images, ease-out-expo, pas de lueur ni halo, lecture LTR.",
+      "onScreenText": {
+        "fr": "Accessibilité : WCAG 2.1, percevable et robuste",
+        "terms": [
+          "Accessibilité numérique"
+        ]
+      },
+      "voiceover": {
+        "fr": "Les WCAG 2.1 exigent un contenu numérique percevable, utilisable, compréhensible, robuste.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        },
+        {
+          "type": "icon",
+          "ref": "check"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F05"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Quatre critères d'accessibilité — Remotion ChipRow, pas d'animation mécanique"
+    },
+    {
+      "id": "S13",
+      "type": "process",
+      "engine": "remotion",
+      "plan": 4,
+      "start": 68.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Droit d'auteur et licences Creative Commons",
+      "visualDescription": "Badge « Licences Creative Commons » avec les quatre conditions « Attribution », « Partage à l'identique », « Pas d'usage commercial », « Pas de modification » sous forme de puces numérotées, texte blanc sur Navy, puce orange par condition.",
+      "animationNotes": "Entrée du badge puis liste des conditions par décalage stagger 6 images, ease-out-expo, aucun rebond, fond opaque.",
+      "onScreenText": {
+        "fr": "Licences Creative Commons : partager légalement",
+        "terms": [
+          "Droit d'auteur et licence libre"
+        ]
+      },
+      "voiceover": {
+        "fr": "Les licences Creative Commons précisent attribution, partage et conditions de réutilisation.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        },
+        {
+          "type": "icon",
+          "ref": "creative-commons"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F06"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Liste des conditions de licence — Remotion, aucun mécanisme scientifique"
+    },
+    {
+      "id": "S14",
+      "type": "process",
+      "engine": "remotion",
+      "plan": 4,
+      "start": 74.0,
+      "duration": 6.0,
+      "chapter": null,
+      "title": "Tutorat : forums, retour, suivi",
+      "visualDescription": "Icône chef d'orchestre au centre donnant le rythme ; trois bulles autour « Forums », « Retour personnalisé », « Suivi de l'engagement » reliées par lignes fines leader lines ancres orange, couleur orange #FF6B2B, fond Navy opaque.",
+      "animationNotes": "Apparition des bulles séquentielle avec stagger 6 images, ease-out-expo, aucune élasticité, flèches vers la droite (LTR).",
+      "onScreenText": {
+        "fr": "Tutorat : forums, retour, suivi",
+        "terms": [
+          "Tutorat en ligne"
+        ]
+      },
+      "voiceover": {
+        "fr": "Le tuteur anime les forums, donne un retour et suit l'engagement.",
+        "words": 11
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "users"
+        },
+        {
+          "type": "component",
+          "ref": "DiagramLabel"
+        },
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Schéma régulation communauté — Remotion leader lines + DiagramLabel"
+    },
+    {
+      "id": "S15",
+      "type": "process",
+      "engine": "remotion",
+      "plan": 4,
+      "start": 80.0,
+      "duration": 5.0,
+      "chapter": null,
+      "title": "Évaluation formative pendant le cours",
+      "visualDescription": "Puce « Évaluation formative » puis texte « Un retour pendant le cours pour faire progresser l'apprenant » ; distinction visuelle avec l'évaluation sommative affichée en grisé à droite, fond Navy, mise en évidence orange du mot « pendant ».",
+      "animationNotes": "Apparition du texte par fondu enchaîné 8 images ; mise en évidence orange du mot « pendant » à la voix, pas de rebond.",
+      "onScreenText": {
+        "fr": "Évaluation formative : retour et progrès",
+        "terms": [
+          "Évaluation formative"
+        ]
+      },
+      "voiceover": {
+        "fr": "L'évaluation formative donne un retour pour faire progresser l'apprenant.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        },
+        {
+          "type": "icon",
+          "ref": "check"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F08"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Définition de l'évaluation formative — carte texte Remotion, pas de processus animé"
+    },
+    {
+      "id": "S16",
+      "type": "process",
+      "engine": "remotion",
+      "plan": 4,
+      "start": 85.0,
+      "duration": 5.5,
+      "chapter": null,
+      "title": "Déploiement sur LMS",
+      "visualDescription": "Carte « LMS » avec logos Moodle, Google Classroom, Microsoft Teams et texte « Héberge le cours, inscrit les apprenants, suit leur progression » ; puces orange par plateforme, texte crème sur Navy 100.",
+      "animationNotes": "Apparition des trois logos les uns après les autres avec stagger 6 images, ease-out-expo, pas de halo, lecture gauche vers droite (LTR).",
+      "onScreenText": {
+        "fr": "LMS : Moodle • Google Classroom • Teams",
+        "terms": [
+          "LMS (Learning Management System)"
+        ]
+      },
+      "voiceover": {
+        "fr": "Un LMS héberge, inscrit et suit : Moodle, Teams, Classroom.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "icon",
+          "ref": "lms"
+        },
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [
+        "F07"
+      ],
+      "reviewStatus": "approved",
+      "rationale": "Présentation des plateformes LMS — Remotion ChipRow, pas de modélisation"
+    },
+    {
+      "id": "S17",
+      "type": "summary",
+      "engine": "remotion",
+      "plan": 5,
+      "start": 90.5,
+      "duration": 5.0,
+      "chapter": null,
+      "title": "Synthèse : ingénierie et tutorat",
+      "visualDescription": "Carte récapitulative Navy avec trois puces orange « Ingénierie », « Production », « Tutorat » et titre « Retenir : un cours en ligne demande ingénierie et tutorat » ; chiffres clés en orange 60, sous-titres synchronisés, un point à la fois.",
+      "animationNotes": "Apparition ordonnée d'une puce à la fois, aucun effet élastique, fond Navy, pose posée entre les points.",
+      "onScreenText": {
+        "fr": "Retenir : ingénierie, production, tutorat, déploiement",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Retenir : un cours en ligne demande ingénierie et tutorat.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ScoreCard"
+        },
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Carte de synthèse récapitulative — Remotion ScoreCard"
+    },
+    {
+      "id": "S18",
+      "type": "summary",
+      "engine": "remotion",
+      "plan": 5,
+      "start": 95.5,
+      "duration": 5.5,
+      "chapter": null,
+      "title": "Synthèse : objectifs, accès, droits",
+      "visualDescription": "Quatre badges « Objectifs clairs », « Séquençage rigoureux », « Accessibilité », « Droit d'auteur respecté » sur fond Navy, texte crème, badges orange 100 avec texte Navy 100 (contraste net), aucun halo.",
+      "animationNotes": "Apparition des badges l'un après l'autre avec décalage 6 images, ease-out-expo, aucun effet élastique, lecture LTR.",
+      "onScreenText": {
+        "fr": "Objectifs clairs, accessibilité, droits respectés",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Objectifs clairs, séquençage rigoureux, accessibilité et droit d'auteur respectés.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "ChipRow"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Récapitulatif des quatre exigences — Remotion badges, pas d'animation complexe"
+    },
+    {
+      "id": "S19",
+      "type": "summary",
+      "engine": "remotion",
+      "plan": 5,
+      "start": 101.0,
+      "duration": 5.0,
+      "chapter": null,
+      "title": "Boucle métriques et itération",
+      "visualDescription": "Schéma boucle « Métriques d'usage → Itération → Amélioration du cours » avec flèche circulaire orange #FF6B2B, label « Le cours évolue dans le temps », fond Navy, flèche tracée à 400 ms.",
+      "animationNotes": "Dessin de la flèche circulaire à 400 ms, texte apparaissant à la fin, ease-out-expo, aucun rebond, pas de dégradé décoratif.",
+      "onScreenText": {
+        "fr": "Métriques et itération améliorent le cours",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Les métriques d'usage guident l'itération et améliorent le cours.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "SmartArrow"
+        },
+        {
+          "type": "icon",
+          "ref": "graph"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Boucle de rétroaction itérative — Remotion SmartArrow, pas de précision Manim requise"
+    },
+    {
+      "id": "S20",
+      "type": "summary",
+      "engine": "remotion",
+      "plan": 5,
+      "start": 106.0,
+      "duration": 5.0,
+      "chapter": null,
+      "title": "Appel à l'action synthèse",
+      "visualDescription": "Trois appels à l'action en gras « Concevez, produisez, déployez » avec sous-titre « Votre cours en ligne commence maintenant » en crème, fond Navy 100, polices Playfair Display / Inter, aucun dégradé ni ombre lumineuse.",
+      "animationNotes": "Apparition des trois verbes successivement avec stagger 6 images, puis le sous-titre, pas de rebond, fondu propre en sortie.",
+      "onScreenText": {
+        "fr": "Concevez, produisez, déployez",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Concevez, produisez, déployez : votre cours en ligne commence maintenant.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Triptyque d'action finale — Remotion AnimatedTitle, pas de moteur externe"
+    },
+    {
+      "id": "S21",
+      "type": "outro",
+      "engine": "remotion",
+      "plan": 6,
+      "start": 111.0,
+      "duration": 5.0,
+      "chapter": null,
+      "title": "Ressources en description",
+      "visualDescription": "Bandeau « Exercice pratique et fiche méthode en description de cette vidéo » avec icône document, fond Navy, logo EDUAI Learning en petit en haut à gauche, texte crème sur panneau opaque, aucun halo.",
+      "animationNotes": "Entrée du bandeau par glissement fluide 8 images, puis stabilité jusqu'à la scène suivante, ease-out-expo.",
+      "onScreenText": {
+        "fr": "Exercice pratique et fiche méthode en description",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "L'exercice pratique et la fiche méthode sont en description.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "LowerThird"
+        },
+        {
+          "type": "icon",
+          "ref": "document"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "fade"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "Pointeur vers ressources — Remotion LowerThird, pas d'animation 3D"
+    },
+    {
+      "id": "S22",
+      "type": "outro",
+      "engine": "remotion",
+      "plan": 6,
+      "start": 116.0,
+      "duration": 5.0,
+      "chapter": null,
+      "title": "Écran de fin et abonnement",
+      "visualDescription": "Écran de fin EDUAI Learning, logo blanc complet + rappel du chapitre, pastille CTA orange #FF6B2B pleine « Abonnez-vous » avec texte Navy 100 (contraste net), bandeau de pied « Sciences de la vie et de la Terre » et URL eduai.learning (hauteur ≤ 12 %), fond Navy.",
+      "animationNotes": "Fondu propre et arrêt net sur l'écran de fin, pas de halo, pas de dégradé décoratif, fin nette à 120 s.",
+      "onScreenText": {
+        "fr": "Abonnez-vous — EDUAI Learning",
+        "terms": []
+      },
+      "voiceover": {
+        "fr": "Abonnez-vous à EDUAI Learning pour tous les prochains chapitres.",
+        "words": 9
+      },
+      "assets": [
+        {
+          "type": "component",
+          "ref": "EndCard"
+        },
+        {
+          "type": "component",
+          "ref": "AnimatedTitle"
+        }
+      ],
+      "transitions": {
+        "in": "fade",
+        "out": "none"
+      },
+      "factsUsed": [],
+      "reviewStatus": "approved",
+      "rationale": "EndCard CTA — Remotion, pas de Blender (aucune pièce 3D requise)"
+    }
+  ]
+}

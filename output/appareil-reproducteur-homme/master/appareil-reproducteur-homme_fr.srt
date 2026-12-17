@@ -1,0 +1,668 @@
+1
+00:00:00,750 --> 00:00:03,063
+EDUAI Learning Sciences de la vie et
+
+2
+00:00:03,105 --> 00:00:05,898
+de la Terre 4e année secondaire Aujourd'hui
+
+3
+00:00:05,941 --> 00:00:08,442
+la fonction reproductrice chez l'homme
+
+4
+00:00:10,250 --> 00:00:12,131
+Un organe produit des gamètes
+
+5
+00:00:12,171 --> 00:00:15,038
+et une hormone hors du corps Voilà une énigme
+
+6
+00:00:15,077 --> 00:00:17,824
+Deux testicules quatre voies trois glandes
+
+7
+00:00:17,864 --> 00:00:19,430
+Que produit chaque pièce
+
+8
+00:00:21,750 --> 00:00:24,364
+À la fin de cette leçon tu sauras nommer
+
+9
+00:00:24,406 --> 00:00:26,687
+les organes internes et externes Tu
+
+10
+00:00:26,729 --> 00:00:29,133
+décriras l'organisation du testicule
+
+11
+00:00:29,175 --> 00:00:31,663
+de l'albuginée au tubule séminifère Tu
+
+12
+00:00:31,705 --> 00:00:34,082
+distingueras les cellules de Sertoli
+
+13
+00:00:34,124 --> 00:00:35,562
+des cellules de Leydig
+
+14
+00:00:36,750 --> 00:00:39,188
+Voici une coupe sagittale du petit bassin
+
+15
+00:00:39,227 --> 00:00:41,679
+La vessie en avant et le rectum en arrière
+
+16
+00:00:41,718 --> 00:00:43,967
+servent de repères Sous la vessie deux
+
+17
+00:00:44,006 --> 00:00:46,216
+testicules sont logés dans le scrotum
+
+18
+00:00:46,255 --> 00:00:47,883
+Chaque testicule est coiffé
+
+19
+00:00:47,922 --> 00:00:50,612
+par l'épididyme un conduit pelotonné Le canal
+
+20
+00:00:50,651 --> 00:00:52,861
+déférent monte ensuite vers le bassin
+
+21
+00:00:52,900 --> 00:00:55,425
+Derrière la vessie les vésicules séminales
+
+22
+00:00:55,464 --> 00:00:57,219
+rejoignent la prostate placée
+
+23
+00:00:57,257 --> 00:00:59,923
+sous la vessie Leur confluence forme le canal
+
+24
+00:00:59,962 --> 00:01:02,322
+éjaculateur Repère le trajet production
+
+25
+00:01:02,361 --> 00:01:04,266
+maturation transport sécrétions
+
+26
+00:01:07,250 --> 00:01:09,129
+Deux organes restent visibles
+
+27
+00:01:09,170 --> 00:01:11,511
+à l'extérieur le scrotum et le pénis
+
+28
+00:01:11,552 --> 00:01:14,392
+Le scrotum est une enveloppe musculo-cutanée
+
+29
+00:01:14,433 --> 00:01:16,732
+qui contient les testicules Le pénis
+
+30
+00:01:16,773 --> 00:01:19,031
+est l'organe de copulation traversé
+
+31
+00:01:19,072 --> 00:01:21,886
+par l'urètre Retiens ce point les testicules
+
+32
+00:01:21,927 --> 00:01:24,267
+ne sont pas restés dans l'abdomen Ils
+
+33
+00:01:24,308 --> 00:01:26,499
+descendent dans le scrotum pendant
+
+34
+00:01:26,540 --> 00:01:29,462
+les deux derniers mois de la vie intra-utérine
+
+35
+00:01:31,750 --> 00:01:34,054
+Entrons dans un testicule Autour de lui
+
+36
+00:01:34,093 --> 00:01:36,623
+la peau du scrotum Puis une capsule blanche
+
+37
+00:01:36,662 --> 00:01:38,888
+et résistante l'albuginée Elle envoie
+
+38
+00:01:38,927 --> 00:01:41,506
+vers l'intérieur des cloisons qui découpent
+
+39
+00:01:41,544 --> 00:01:43,708
+l'organe en lobules Chaque testicule
+
+40
+00:01:43,746 --> 00:01:46,214
+en compte deux à trois cents soit environ
+
+41
+00:01:46,253 --> 00:01:48,518
+deux cent cinquante Dans chaque lobule
+
+42
+00:01:48,557 --> 00:01:50,681
+s'enroulent les tubules séminifères
+
+43
+00:01:50,720 --> 00:01:52,836
+Ce sont des mètres de tube pelotonné
+
+44
+00:01:52,875 --> 00:01:55,656
+dans un petit volume Un testicule adulte mesure
+
+45
+00:01:55,695 --> 00:01:57,984
+quinze à vingt-cinq millilitres C'est
+
+46
+00:01:58,023 --> 00:01:59,747
+dans ces tubules que naissent
+
+47
+00:01:59,786 --> 00:02:02,340
+les spermatozoïdes Entre eux reste un tissu
+
+48
+00:02:02,379 --> 00:02:04,378
+interstitiel mince et vascularisé
+
+49
+00:02:07,750 --> 00:02:10,208
+Coupe microscopique d'un tubule séminifère
+
+50
+00:02:10,249 --> 00:02:12,487
+Sa paroi est un épithélium stratifié où
+
+51
+00:02:12,528 --> 00:02:14,744
+les cellules germinales se multiplient
+
+52
+00:02:14,785 --> 00:02:17,325
+De grandes cellules de soutien les encadrent
+
+53
+00:02:17,365 --> 00:02:19,743
+les cellules de Sertoli Elles nourrissent
+
+54
+00:02:19,784 --> 00:02:22,001
+protègent et accompagnent les cellules
+
+55
+00:02:22,042 --> 00:02:24,439
+qui deviennent des spermatozoïdes Regarde
+
+56
+00:02:24,480 --> 00:02:26,839
+la lumière du tube les spermatozoïdes s'y
+
+57
+00:02:26,880 --> 00:02:28,814
+détachent Le spermatozoïde mesure
+
+58
+00:02:28,854 --> 00:02:30,788
+cinquante à soixante micromètres
+
+59
+00:02:30,829 --> 00:02:32,927
+Son flagelle est long sa tête ne fait
+
+60
+00:02:32,968 --> 00:02:34,378
+que quelques micromètres
+
+61
+00:02:36,250 --> 00:02:37,953
+Entre les tubules dans le tissu
+
+62
+00:02:37,991 --> 00:02:40,294
+interstitiel circulent les capillaires Là
+
+63
+00:02:40,333 --> 00:02:42,539
+se trouvent les cellules de Leydig Elles
+
+64
+00:02:42,578 --> 00:02:44,881
+fabriquent la testostérone l'hormone mâle
+
+65
+00:02:44,919 --> 00:02:47,164
+Chez l'adulte la testostéronémie atteint
+
+66
+00:02:47,203 --> 00:02:49,157
+environ sept cents nanogrammes Cela
+
+67
+00:02:49,196 --> 00:02:51,421
+correspond à cent millilitres de plasma
+
+68
+00:02:51,460 --> 00:02:53,898
+Le testicule a donc deux fonctions Exocrine
+
+69
+00:02:53,937 --> 00:02:56,007
+par les tubules séminifères endocrine
+
+70
+00:02:56,046 --> 00:02:57,478
+par les cellules de Leydig
+
+71
+00:03:00,250 --> 00:03:02,100
+Pourquoi cette position externe
+
+72
+00:03:02,141 --> 00:03:04,464
+La spermatogenèse exige une température
+
+73
+00:03:04,504 --> 00:03:06,970
+fraîche Dans le scrotum elle est d'environ
+
+74
+00:03:07,010 --> 00:03:09,209
+trente-cinq degrés Celsius C'est deux
+
+75
+00:03:09,250 --> 00:03:11,385
+à trois degrés de moins que le corps
+
+76
+00:03:11,425 --> 00:03:12,905
+Au-dessus de cette valeur
+
+77
+00:03:12,945 --> 00:03:15,494
+la spermatogenèse s'arrête Le muscle dartos
+
+78
+00:03:15,534 --> 00:03:17,898
+et le crémaster rapprochent ou éloignent
+
+79
+00:03:17,938 --> 00:03:20,014
+les testicules un thermostat vivant
+
+80
+00:03:22,750 --> 00:03:25,015
+Suivons un spermatozoïde Il quitte
+
+81
+00:03:25,057 --> 00:03:27,867
+le tubule séminifère par le tube droit puis
+
+82
+00:03:27,909 --> 00:03:30,607
+gagne le rete testis Les canaux efférents
+
+83
+00:03:30,649 --> 00:03:33,459
+le mènent à la tête de l'épididyme Premier
+
+84
+00:03:33,501 --> 00:03:35,627
+segment l'épididyme où il achève
+
+85
+00:03:35,668 --> 00:03:38,255
+sa maturation Deuxième segment le canal
+
+86
+00:03:38,297 --> 00:03:40,450
+déférent long d'environ quarante
+
+87
+00:03:40,492 --> 00:03:42,799
+centimètres Il monte dans le cordon
+
+88
+00:03:42,841 --> 00:03:45,386
+spermatique Troisième segment le canal
+
+89
+00:03:45,427 --> 00:03:48,014
+éjaculateur court formé avec le conduit
+
+90
+00:03:48,056 --> 00:03:50,782
+de la vésicule séminale Quatrième segment
+
+91
+00:03:50,824 --> 00:03:53,229
+l'urètre conduit commun qui traverse
+
+92
+00:03:53,271 --> 00:03:55,969
+la prostate puis le pénis Quatre stations
+
+93
+00:03:56,011 --> 00:03:58,919
+un seul trajet Les spermatozoïdes ne passent
+
+94
+00:03:58,961 --> 00:04:01,282
+ni par les uretères ni par la vessie
+
+95
+00:04:03,250 --> 00:04:05,574
+Arrêtons-nous sur l'épididyme C'est
+
+96
+00:04:05,616 --> 00:04:08,300
+un long conduit pelotonné appliqué contre
+
+97
+00:04:08,342 --> 00:04:10,999
+la face postérieure du testicule Une fois
+
+98
+00:04:11,041 --> 00:04:13,614
+déroulé il atteindrait plusieurs mètres
+
+99
+00:04:13,656 --> 00:04:16,424
+Sa tête et son corps assurent la maturation
+
+100
+00:04:16,466 --> 00:04:18,584
+les spermatozoïdes y acquièrent
+
+101
+00:04:18,626 --> 00:04:21,505
+leur mobilité Sa queue sert de réserve ils y
+
+102
+00:04:21,548 --> 00:04:24,231
+restent stockés Contrairement à une idée
+
+103
+00:04:24,273 --> 00:04:27,358
+reçue le stockage n'a pas lieu dans le testicule
+
+104
+00:04:28,750 --> 00:04:30,826
+Le canal déférent quitte le scrotum
+
+105
+00:04:30,865 --> 00:04:32,941
+traverse le canal inguinal et gagne
+
+106
+00:04:32,980 --> 00:04:35,611
+le bassin Il s'unit au conduit de la vésicule
+
+107
+00:04:35,650 --> 00:04:37,789
+séminale Ce confluent forme le canal
+
+108
+00:04:37,828 --> 00:04:40,115
+éjaculateur qui débouche dans l'urètre
+
+109
+00:04:40,154 --> 00:04:42,692
+prostatique L'urètre masculin mesure seize
+
+110
+00:04:42,731 --> 00:04:44,995
+à vingt centimètres Il comporte trois
+
+111
+00:04:45,034 --> 00:04:46,930
+parties prostatique membraneuse
+
+112
+00:04:46,969 --> 00:04:49,233
+et pénienne Urine et sperme empruntent
+
+113
+00:04:49,272 --> 00:04:51,802
+ce conduit commun mais jamais en même temps
+
+114
+00:04:54,750 --> 00:04:56,741
+Trois glandes annexes complètent
+
+115
+00:04:56,781 --> 00:04:59,070
+le dispositif Les vésicules séminales
+
+116
+00:04:59,110 --> 00:05:01,648
+en arrière de la vessie versent un liquide
+
+117
+00:05:01,688 --> 00:05:04,017
+visqueux riche en fructose Ce fructose
+
+118
+00:05:04,057 --> 00:05:06,217
+est le carburant des spermatozoïdes
+
+119
+00:05:06,257 --> 00:05:08,988
+La prostate sous la vessie pèse environ vingt
+
+120
+00:05:09,028 --> 00:05:11,422
+grammes comme une châtaigne Son liquide
+
+121
+00:05:11,462 --> 00:05:13,880
+alcalin et laiteux neutralise l'acidité
+
+122
+00:05:13,920 --> 00:05:16,378
+vaginale Les glandes de Cowper sécrètent
+
+123
+00:05:16,418 --> 00:05:18,811
+avant l'éjaculation un liquide clair Il
+
+124
+00:05:18,851 --> 00:05:21,398
+lubrifie l'urètre et neutralise l'acidité
+
+125
+00:05:21,438 --> 00:05:24,065
+de l'urine qui y séjourne Leurs sécrétions
+
+126
+00:05:24,105 --> 00:05:26,627
+forment l'essentiel du sperme Un éjaculat
+
+127
+00:05:26,667 --> 00:05:29,012
+fait deux à cinq millilitres Son pH se
+
+128
+00:05:29,052 --> 00:05:31,292
+situe entre sept virgule deux et huit
+
+129
+00:05:31,332 --> 00:05:32,782
+Aucune de ces glandes ne
+
+130
+00:05:32,822 --> 00:05:34,386
+produit de spermatozoïdes
+
+131
+00:05:36,250 --> 00:05:38,460
+Le pénis réunit deux corps caverneux
+
+132
+00:05:38,498 --> 00:05:40,773
+dorsaux et un corps spongieux ventral
+
+133
+00:05:40,811 --> 00:05:43,048
+L'urètre traverse le corps spongieux
+
+134
+00:05:43,086 --> 00:05:45,399
+et s'ouvre au méat Le prépuce recouvre
+
+135
+00:05:45,437 --> 00:05:47,723
+le gland Le scrotum lui réunit la peau
+
+136
+00:05:47,761 --> 00:05:50,307
+le muscle dartos et le muscle crémaster Il
+
+137
+00:05:50,345 --> 00:05:52,257
+protège les testicules et règle
+
+138
+00:05:52,295 --> 00:05:54,662
+leur température Deux organes externes
+
+139
+00:05:54,700 --> 00:05:56,014
+deux rôles différents
+
+140
+00:05:58,750 --> 00:06:01,443
+À toi de jouer Question quelle structure
+
+141
+00:06:01,486 --> 00:06:04,066
+produit la testostérone Une les tubules
+
+142
+00:06:04,109 --> 00:06:06,758
+séminifères Deux les cellules de Sertoli
+
+143
+00:06:06,802 --> 00:06:09,495
+Trois les cellules de Leydig Prends trois
+
+144
+00:06:09,538 --> 00:06:12,300
+secondes La bonne réponse est la troisième
+
+145
+00:06:12,344 --> 00:06:14,689
+les cellules de Leydig dans le tissu
+
+146
+00:06:14,733 --> 00:06:17,338
+interstitiel Les tubules eux produisent
+
+147
+00:06:17,382 --> 00:06:20,126
+les spermatozoïdes Retiens la distinction
+
+148
+00:06:20,170 --> 00:06:21,898
+deux tissus deux fonctions
+
+149
+00:06:24,750 --> 00:06:26,945
+Récapitulons Un le testicule associe
+
+150
+00:06:26,988 --> 00:06:29,120
+une capsule l'albuginée des lobules
+
+151
+00:06:29,162 --> 00:06:32,055
+et des tubules séminifères pelotonnés Deux il a
+
+152
+00:06:32,098 --> 00:06:34,462
+deux fonctions Exocrine par les tubules
+
+153
+00:06:34,505 --> 00:06:36,827
+séminifères endocrine par les cellules
+
+154
+00:06:36,870 --> 00:06:39,044
+de Leydig Trois sa position scrotale
+
+155
+00:06:39,087 --> 00:06:41,239
+maintient une température d'environ
+
+156
+00:06:41,282 --> 00:06:43,075
+trente-cinq degrés nécessaire
+
+157
+00:06:43,118 --> 00:06:45,356
+à la spermatogenèse Quatre les voies
+
+158
+00:06:45,399 --> 00:06:47,677
+spermatiques alignent épididyme canal
+
+159
+00:06:47,720 --> 00:06:50,211
+déférent canal éjaculateur et urètre Cinq
+
+160
+00:06:50,254 --> 00:06:52,386
+trois glandes annexes Les vésicules
+
+161
+00:06:52,428 --> 00:06:54,603
+séminales la prostate et les glandes
+
+162
+00:06:54,646 --> 00:06:57,010
+de Cowper forment l'essentiel du sperme
+
+163
+00:06:57,053 --> 00:06:59,946
+La structure explique la fonction retiens ce fil
+
+164
+00:07:01,750 --> 00:07:03,700
+Tu peux maintenant nommer chaque pièce
+
+165
+00:07:03,739 --> 00:07:06,074
+de l'appareil reproducteur masculin Prochaine
+
+166
+00:07:06,114 --> 00:07:08,116
+leçon la spermatogenèse et son contrôle
+
+167
+00:07:08,156 --> 00:07:10,066
+hormonal Abonne-toi à EDUAI Learning
+

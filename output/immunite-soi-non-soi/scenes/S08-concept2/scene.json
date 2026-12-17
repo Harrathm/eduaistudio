@@ -1,0 +1,32 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "عامل الريسوس",
+  "durationSeconds": 26.0,
+  "durationFrames": 780,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S08_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S08-concept ../../output/immunite-soi-non-soi/scenes/S08-concept2/preview.mp4 --scale=0.5 --frames=0-45",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S08-concept ../../output/immunite-soi-non-soi/render/scenes/S08.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [
+    "cell",
+    "alert-triangle",
+    "check-circle"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "ChapterCard",
+    "CounterStat",
+    "CalloutBadge",
+    "SmartArrow",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "مفهوم تسويق قاعدة + عدّاد + شارة تصحيح → Remotion؛ F04 الرقم الموثق؛ تصحيح التصور الشائع",
+  "engineSpecific": {
+    "compositionId": "immunite-S08-concept"
+  }
+}

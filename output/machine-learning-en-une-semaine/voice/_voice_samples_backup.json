@@ -1,0 +1,495 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "machine-learning-en-une-semaine",
+  "language": "fr-FR",
+  "languageKey": "fr",
+  "provider": "edge-tts",
+  "voiceId": "fr-FR-DeniseNeural",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "Et si vous pouviez maîtriser le machine learning en sept jours ? Sept chapitres, un par jour, et tout commence maintenant.",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "durationSeconds": 8.3,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Et",
+          "start": 0.75,
+          "end": 0.879
+        },
+        {
+          "w": "si",
+          "start": 0.915,
+          "end": 1.044
+        },
+        {
+          "w": "vous",
+          "start": 1.081,
+          "end": 1.338
+        },
+        {
+          "w": "pouviez",
+          "start": 1.375,
+          "end": 1.825
+        },
+        {
+          "w": "maîtriser",
+          "start": 1.862,
+          "end": 2.44
+        },
+        {
+          "w": "le",
+          "start": 2.477,
+          "end": 2.606
+        },
+        {
+          "w": "machine",
+          "start": 2.642,
+          "end": 3.092
+        },
+        {
+          "w": "learning",
+          "start": 3.129,
+          "end": 3.644
+        },
+        {
+          "w": "en",
+          "start": 3.68,
+          "end": 3.809
+        },
+        {
+          "w": "sept",
+          "start": 3.846,
+          "end": 4.103
+        },
+        {
+          "w": "jours",
+          "start": 4.14,
+          "end": 4.461
+        },
+        {
+          "w": "Sept",
+          "start": 4.498,
+          "end": 4.755
+        },
+        {
+          "w": "chapitres",
+          "start": 4.792,
+          "end": 5.371
+        },
+        {
+          "w": "un",
+          "start": 5.408,
+          "end": 5.536
+        },
+        {
+          "w": "par",
+          "start": 5.573,
+          "end": 5.766
+        },
+        {
+          "w": "jour",
+          "start": 5.803,
+          "end": 6.06
+        },
+        {
+          "w": "et",
+          "start": 6.097,
+          "end": 6.225
+        },
+        {
+          "w": "tout",
+          "start": 6.262,
+          "end": 6.519
+        },
+        {
+          "w": "commence",
+          "start": 6.556,
+          "end": 7.07
+        },
+        {
+          "w": "maintenant",
+          "start": 7.107,
+          "end": 7.75
+        }
+      ],
+      "wordsCount": 20
+    },
+    {
+      "sceneId": "S06",
+      "type": "process",
+      "text": "La fonction coût, ou Loss, mesure l'erreur moyenne au carré entre la prédiction et la valeur attendue sur m points. La descente de gradient minimise cette erreur en avançant pas à pas dans la pente descendante. Chaque pas réduit légèrement l'erreur, jusqu'à atteindre le fond de la courbe. Dans l'exemple du livre, la vitesse d'apprentissage η vaut 1. C'est un randonneur dans le brouillard qui rejoint le fond de la vallée.",
+      "textFile": "voice/S06.txt",
+      "audioFile": "voice/S06.mp3",
+      "durationSeconds": 25.85,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "La",
+          "start": 0.75,
+          "end": 0.878
+        },
+        {
+          "w": "fonction",
+          "start": 0.914,
+          "end": 1.426
+        },
+        {
+          "w": "coût",
+          "start": 1.462,
+          "end": 1.718
+        },
+        {
+          "w": "ou",
+          "start": 1.754,
+          "end": 1.882
+        },
+        {
+          "w": "Loss",
+          "start": 1.917,
+          "end": 2.174
+        },
+        {
+          "w": "mesure",
+          "start": 2.209,
+          "end": 2.594
+        },
+        {
+          "w": "l'erreur",
+          "start": 2.629,
+          "end": 3.142
+        },
+        {
+          "w": "moyenne",
+          "start": 3.177,
+          "end": 3.626
+        },
+        {
+          "w": "au",
+          "start": 3.661,
+          "end": 3.79
+        },
+        {
+          "w": "carré",
+          "start": 3.825,
+          "end": 4.145
+        },
+        {
+          "w": "entre",
+          "start": 4.181,
+          "end": 4.501
+        },
+        {
+          "w": "la",
+          "start": 4.537,
+          "end": 4.665
+        },
+        {
+          "w": "prédiction",
+          "start": 4.701,
+          "end": 5.341
+        },
+        {
+          "w": "et",
+          "start": 5.377,
+          "end": 5.505
+        },
+        {
+          "w": "la",
+          "start": 5.541,
+          "end": 5.669
+        },
+        {
+          "w": "valeur",
+          "start": 5.704,
+          "end": 6.089
+        },
+        {
+          "w": "attendue",
+          "start": 6.124,
+          "end": 6.637
+        },
+        {
+          "w": "sur",
+          "start": 6.672,
+          "end": 6.865
+        },
+        {
+          "w": "m",
+          "start": 6.9,
+          "end": 7.028
+        },
+        {
+          "w": "points",
+          "start": 7.064,
+          "end": 7.448
+        },
+        {
+          "w": "La",
+          "start": 7.484,
+          "end": 7.612
+        },
+        {
+          "w": "descente",
+          "start": 7.647,
+          "end": 8.16
+        },
+        {
+          "w": "de",
+          "start": 8.196,
+          "end": 8.324
+        },
+        {
+          "w": "gradient",
+          "start": 8.359,
+          "end": 8.872
+        },
+        {
+          "w": "minimise",
+          "start": 8.907,
+          "end": 9.42
+        },
+        {
+          "w": "cette",
+          "start": 9.456,
+          "end": 9.776
+        },
+        {
+          "w": "erreur",
+          "start": 9.812,
+          "end": 10.196
+        },
+        {
+          "w": "en",
+          "start": 10.232,
+          "end": 10.36
+        },
+        {
+          "w": "avançant",
+          "start": 10.395,
+          "end": 10.908
+        },
+        {
+          "w": "pas",
+          "start": 10.943,
+          "end": 11.136
+        },
+        {
+          "w": "à",
+          "start": 11.171,
+          "end": 11.299
+        },
+        {
+          "w": "pas",
+          "start": 11.335,
+          "end": 11.527
+        },
+        {
+          "w": "dans",
+          "start": 11.563,
+          "end": 11.819
+        },
+        {
+          "w": "la",
+          "start": 11.854,
+          "end": 11.983
+        },
+        {
+          "w": "pente",
+          "start": 12.018,
+          "end": 12.338
+        },
+        {
+          "w": "descendante",
+          "start": 12.374,
+          "end": 13.079
+        },
+        {
+          "w": "Chaque",
+          "start": 13.114,
+          "end": 13.499
+        },
+        {
+          "w": "pas",
+          "start": 13.534,
+          "end": 13.727
+        },
+        {
+          "w": "réduit",
+          "start": 13.762,
+          "end": 14.147
+        },
+        {
+          "w": "légèrement",
+          "start": 14.182,
+          "end": 14.823
+        },
+        {
+          "w": "l'erreur",
+          "start": 14.858,
+          "end": 15.371
+        },
+        {
+          "w": "jusqu'à",
+          "start": 15.407,
+          "end": 15.855
+        },
+        {
+          "w": "atteindre",
+          "start": 15.891,
+          "end": 16.467
+        },
+        {
+          "w": "le",
+          "start": 16.503,
+          "end": 16.631
+        },
+        {
+          "w": "fond",
+          "start": 16.667,
+          "end": 16.923
+        },
+        {
+          "w": "de",
+          "start": 16.958,
+          "end": 17.087
+        },
+        {
+          "w": "la",
+          "start": 17.122,
+          "end": 17.25
+        },
+        {
+          "w": "courbe",
+          "start": 17.286,
+          "end": 17.67
+        },
+        {
+          "w": "Dans",
+          "start": 17.706,
+          "end": 17.962
+        },
+        {
+          "w": "l'exemple",
+          "start": 17.998,
+          "end": 18.574
+        },
+        {
+          "w": "du",
+          "start": 18.61,
+          "end": 18.738
+        },
+        {
+          "w": "livre",
+          "start": 18.774,
+          "end": 19.094
+        },
+        {
+          "w": "la",
+          "start": 19.129,
+          "end": 19.258
+        },
+        {
+          "w": "vitesse",
+          "start": 19.293,
+          "end": 19.742
+        },
+        {
+          "w": "d'apprentissage",
+          "start": 19.777,
+          "end": 20.738
+        },
+        {
+          "w": "η",
+          "start": 20.774,
+          "end": 20.902
+        },
+        {
+          "w": "vaut",
+          "start": 20.938,
+          "end": 21.194
+        },
+        {
+          "w": "1",
+          "start": 21.229,
+          "end": 21.358
+        },
+        {
+          "w": "C'est",
+          "start": 21.393,
+          "end": 21.714
+        },
+        {
+          "w": "un",
+          "start": 21.749,
+          "end": 21.877
+        },
+        {
+          "w": "randonneur",
+          "start": 21.913,
+          "end": 22.554
+        },
+        {
+          "w": "dans",
+          "start": 22.589,
+          "end": 22.845
+        },
+        {
+          "w": "le",
+          "start": 22.881,
+          "end": 23.009
+        },
+        {
+          "w": "brouillard",
+          "start": 23.045,
+          "end": 23.685
+        },
+        {
+          "w": "qui",
+          "start": 23.721,
+          "end": 23.913
+        },
+        {
+          "w": "rejoint",
+          "start": 23.949,
+          "end": 24.397
+        },
+        {
+          "w": "le",
+          "start": 24.433,
+          "end": 24.561
+        },
+        {
+          "w": "fond",
+          "start": 24.596,
+          "end": 24.853
+        },
+        {
+          "w": "de",
+          "start": 24.888,
+          "end": 25.016
+        },
+        {
+          "w": "la",
+          "start": 25.052,
+          "end": 25.18
+        },
+        {
+          "w": "vallée",
+          "start": 25.216,
+          "end": 25.6
+        }
+      ],
+      "wordsCount": 71
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 2,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Scénario, puis supports texte-image-vidéo",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S11_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s11-process2 ../../output/creation-cours-en-ligne/scenes/S11-process2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s11-process2 ../../output/creation-cours-en-ligne/render/scenes/S11.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [
+    "assets/icons/play.svg",
+    "assets/icons/heart-pulse.svg",
+    "assets/icons/video.svg"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Process supports : 3 panneaux opaques (Scénario/play, Supports/heart-pulse, Médias/video) allumage séquentiel stagger 6, titre Playfair 72 blanc centré, fondu croisé 8 frames ease-out-expo, sortie fondu.",
+  "inputHash": "140a89cc95b5a8bb",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s11-process2"
+  }
+}

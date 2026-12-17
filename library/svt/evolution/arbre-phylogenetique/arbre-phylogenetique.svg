@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Tajawal, 'Noto Sans Arabic', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="f-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF8C42"/></marker>
+    <marker id="f-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFB347"/></marker>
+    <marker id="f-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFCF8D"/></marker>
+    <marker id="f-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker>
+  </defs>
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+  <text x="1860" y="104" text-anchor="end" font-size="52" font-weight="700" fill="#FFFFFF">الشجرة التطورية — القرب التطوري والتنوّع النوعي</text>
+  <text x="1860" y="148" text-anchor="end" font-size="25" fill="#C4B5A5">Arbre phylogénétique — parentés, homologies et spéciation</text>
+  <line x1="1660" y1="480" x2="1520" y2="480" stroke="#FFFFFF" stroke-width="5" opacity="0.85"/>
+  <line x1="1520" y1="480" x2="1520" y2="260" stroke="#FFFFFF" stroke-width="4" opacity="0.85"/>
+  <line x1="1520" y1="260" x2="340" y2="260" stroke="#FF6B2B" stroke-width="4" opacity="0.9"/>
+  <circle cx="1520" cy="480" r="9" fill="#FFFFFF" opacity="1.0"/>
+  <line x1="1520" y1="480" x2="1180" y2="480" stroke="#FFFFFF" stroke-width="4" opacity="0.85"/>
+  <line x1="1180" y1="480" x2="1180" y2="400" stroke="#FFFFFF" stroke-width="4" opacity="0.85"/>
+  <line x1="1180" y1="400" x2="340" y2="400" stroke="#FF6B2B" stroke-width="4" opacity="0.9"/>
+  <circle cx="1180" cy="480" r="9" fill="#FFFFFF" opacity="1.0"/>
+  <line x1="1180" y1="480" x2="980" y2="480" stroke="#FFFFFF" stroke-width="4" opacity="0.85"/>
+  <line x1="980" y1="480" x2="980" y2="560" stroke="#FFFFFF" stroke-width="4" opacity="0.85"/>
+  <line x1="980" y1="560" x2="340" y2="560" stroke="#FF8C42" stroke-width="4" opacity="0.9"/>
+  <circle cx="980" cy="480" r="9" fill="#FFFFFF" opacity="1.0"/>
+  <line x1="980" y1="480" x2="800" y2="480" stroke="#FFFFFF" stroke-width="4" opacity="0.85"/>
+  <line x1="800" y1="480" x2="800" y2="700" stroke="#FFFFFF" stroke-width="4" opacity="0.85"/>
+  <line x1="800" y1="700" x2="340" y2="700" stroke="#FFB347" stroke-width="4" opacity="0.9"/>
+  <circle cx="800" cy="480" r="9" fill="#FFFFFF" opacity="1.0"/>
+  <line x1="800" y1="480" x2="700" y2="480" stroke="#FFFFFF" stroke-width="4" opacity="0.85"/>
+  <line x1="700" y1="480" x2="700" y2="840" stroke="#FFFFFF" stroke-width="4" opacity="0.85"/>
+  <line x1="700" y1="840" x2="340" y2="840" stroke="#FF6B2B" stroke-width="4" opacity="0.9"/>
+  <circle cx="700" cy="480" r="9" fill="#FFFFFF" opacity="1.0"/>
+  <line x1="1660" y1="480" x2="1720" y2="480" stroke="#FFFFFF" stroke-width="5" opacity="0.95"/>
+  <text x="1740" y="428" text-anchor="start" font-size="23" font-weight="700" fill="#FFFFFF" opacity="1.0">سلف مشترك</text>
+  <text x="1740" y="460" text-anchor="start" font-size="18" font-weight="400" fill="#C4B5A5" opacity="1.0">Ancêtre commun</text>
+  <circle cx="180" cy="260" r="7" fill="#FF6B2B" opacity="1.0"/>
+  <text x="156" y="268" text-anchor="end" font-size="26" font-weight="700" fill="#FF6B2B" opacity="1.0">الأسماك</text>
+  <circle cx="180" cy="400" r="7" fill="#FF6B2B" opacity="1.0"/>
+  <text x="156" y="408" text-anchor="end" font-size="26" font-weight="700" fill="#FF6B2B" opacity="1.0">البرمائيات</text>
+  <circle cx="180" cy="560" r="7" fill="#FF8C42" opacity="1.0"/>
+  <text x="156" y="568" text-anchor="end" font-size="26" font-weight="700" fill="#FF8C42" opacity="1.0">الزواحف</text>
+  <circle cx="180" cy="700" r="7" fill="#FFB347" opacity="1.0"/>
+  <text x="156" y="708" text-anchor="end" font-size="26" font-weight="700" fill="#FFB347" opacity="1.0">الطيور</text>
+  <circle cx="180" cy="840" r="7" fill="#FF6B2B" opacity="1.0"/>
+  <text x="156" y="848" text-anchor="end" font-size="26" font-weight="700" fill="#FF6B2B" opacity="1.0">الثدييات</text>
+  <text x="1350" y="545" text-anchor="middle" font-size="19" font-weight="600" fill="#FFFFFF" opacity="1.0">عمود فقري</text>
+  <text x="1080" y="545" text-anchor="middle" font-size="19" font-weight="600" fill="#FFFFFF" opacity="1.0">أطراف رباعية</text>
+  <text x="890" y="545" text-anchor="middle" font-size="19" font-weight="600" fill="#FFFFFF" opacity="1.0">بيض بسلّة</text>
+  <text x="920" y="755" text-anchor="middle" font-size="19" font-weight="600" fill="#FFB347" opacity="1.0">ريش (الطيور)</text>
+  <text x="430" y="798" text-anchor="middle" font-size="19" font-weight="600" fill="#FF6B2B" opacity="1.0">شعر وإرضاع</text>
+  <line x1="560" y1="240" x2="560" y2="880" stroke="#C4B5A5" stroke-width="1" opacity="0.25" stroke-dasharray="6 8"/>
+  <text x="560" y="900" text-anchor="middle" font-size="20" font-weight="400" fill="#C4B5A5" opacity="1.0">الزمن ← التقدّم</text>
+  <rect x="1100" y="920" width="760" height="84" rx="14" fill="#1A2E4A" stroke="#FF6B2B" stroke-width="2" opacity="0.95"/>
+  <text x="1830" y="954" text-anchor="end" font-size="21" font-weight="400" fill="#FFFFFF" opacity="1.0">التماثل: نفس البنية بأصل مشترك — ساعد أمامي: زعنفة/جَناح/طرف</text>
+  <text x="1830" y="984" text-anchor="end" font-size="18" font-weight="400" fill="#C4B5A5" opacity="1.0">La comparaison d'organes homologues argumente l'évolution</text>
+  <text x="1860" y="1032" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">كل عقدة = حدث تطوري جديد → تنوّع نوعي بالانتقاء الطبيعي — الكتاب ص 141-160</text>
+  <line x1="60" y1="1002" x2="1860" y2="1002" stroke="#C4B5A5" stroke-width="1" opacity="0.25"/>
+</svg>

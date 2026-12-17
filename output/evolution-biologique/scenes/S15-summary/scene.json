@@ -1,0 +1,27 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S15",
+  "lessonSlug": "evolution-biologique",
+  "engine": "remotion",
+  "title": "Synthèse — points clés (1)",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/evolution-biologique/S15_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s15-summary ../../output/evolution-biologique/scenes/S15-summary/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx evolution-biologique-s15-summary ../../output/evolution-biologique/scenes/S15-summary/render.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S15.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "HexLattice",
+    "scoreCard",
+    "ChipRow",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "S15 synthèse points clés 1/2 (6,0 s, fr, LTR) : scoreCard navy avec 3 points synthèse (ancêtre commun, organes homologues, cœur complexifié). ChipRow 3 puces avec staggered 6 images. Chiffres clés Orange 60 en bas. Fond navy plat + HexLattice ≤ 15 %, transitions fade/fade.",
+  "inputHash": "1a7af63abb3f860a",
+  "engineSpecific": {
+    "compositionId": "evolution-biologique-s15-summary"
+  }
+}

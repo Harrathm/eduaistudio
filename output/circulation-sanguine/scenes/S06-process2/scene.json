@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "circulation-sanguine",
+  "engine": "manim",
+  "title": "آلية تبادل الغازات",
+  "durationSeconds": 45.0,
+  "durationFrames": 1350,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/circulation-sanguine/render/media output/circulation-sanguine/scenes/S06-process2/scene.py S06ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/circulation-sanguine/render/media output/circulation-sanguine/scenes/S06-process2/scene.py S06ProcessScene",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py"
+  ],
+  "status": "draft",
+  "notes": "محرك Manim للدقة في الحركة العلمية",
+  "engineSpecific": {
+    "sceneClass": "S06ProcessScene"
+  }
+}

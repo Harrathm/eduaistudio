@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "la-meiose-capsule-fr",
+  "engine": "remotion",
+  "title": "Quatre cellules haploïdes",
+  "durationSeconds": 10.5,
+  "durationFrames": 315,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-meiose-capsule-fr/S04-concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx meiose-S04-concept ../../output/la-meiose-capsule-fr/render/scenes/S04.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx meiose-S04-concept ../../output/la-meiose-capsule-fr/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [
+    "gamete"
+  ],
+  "componentsUsed": [
+    "LowerThird",
+    "CalloutBadge"
+  ],
+  "status": "final",
+  "notes": "Lien direct entre méiose et gamètes — concept clé pour la reproduction sexuée au programme SVT",
+  "engineSpecific": {
+    "compositionId": "meiose-S04-concept"
+  }
+}

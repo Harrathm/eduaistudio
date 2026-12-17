@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S29",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "الخاتمة ودعوة الاشتراك",
+  "durationSeconds": 11.0,
+  "durationFrames": 330,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S29-outro.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S29-outro ../../output/utilisation-microscope/previews/utilisation-microscope-S29-outro.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S29-outro ../../output/utilisation-microscope/render/scenes/S29.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S29.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "EndCard",
+    "LowerThird",
+    "Icon"
+  ],
+  "status": "draft",
+  "notes": "خاتمة قياسية بمكونات الهوية الرسمية.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S29-outro"
+  }
+}

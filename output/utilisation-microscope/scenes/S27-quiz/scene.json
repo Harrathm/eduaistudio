@@ -1,0 +1,22 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S27",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "اختبار الفهم",
+  "durationSeconds": 25.0,
+  "durationFrames": 750,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S27-quiz.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S27-quiz ../../output/utilisation-microscope/previews/utilisation-microscope-S27-quiz.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S27-quiz ../../output/utilisation-microscope/render/scenes/S27.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S27.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "QuizCard"
+  ],
+  "status": "draft",
+  "notes": "مشهد Quiz واحد إلزامي قبل الملخص — يعالج التصورين الخاطئين الثاني والثالث.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S27-quiz"
+  }
+}

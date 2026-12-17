@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S17",
+  "lessonSlug": "composantes-du-sol-7e-annee",
+  "engine": "remotion",
+  "title": "خريطة الملخص",
+  "durationSeconds": 26.5,
+  "durationFrames": 795,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/composantes-du-sol-7e-annee/S17_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s17-summary ../../output/composantes-du-sol-7e-annee/render/scenes/S17.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s17-summary ../../output/composantes-du-sol-7e-annee/render/scenes/S17.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S17.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LabShell",
+    "LeaderLabel",
+    "IndicatorVial",
+    "SpeedBadge"
+  ],
+  "status": "previewed",
+  "notes": "خريطة مفاهيم مرئية تجمع الدرس كاملًا — SummaryMap في Remotion مصممة لهذا الدور. | Built manually (Science Lab, RTL): composantes-du-sol-s17-summary",
+  "inputHash": "094b9ab27563f0a6",
+  "engineSpecific": {
+    "compositionId": "composantes-du-sol-s17-summary"
+  }
+}

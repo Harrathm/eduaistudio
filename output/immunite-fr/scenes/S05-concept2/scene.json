@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "Greffe, HLA et histocompatibilité",
+  "durationSeconds": 27.5,
+  "durationFrames": 825,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/S05_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S05-concept ../../output/immunite-fr/render/scenes/S05.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S05-concept ../../output/immunite-fr/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [
+    "layers",
+    "membrane"
+  ],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "BarChart",
+    "DiagramLabel",
+    "SmartArrow"
+  ],
+  "status": "previewed",
+  "notes": "Le BarChart reprend le tableau documenté du manuel p.267 ; les HLA sont la seule vraie étiquette de compatibilité tissulaire.",
+  "engineSpecific": {
+    "compositionId": "S05-concept"
+  }
+}

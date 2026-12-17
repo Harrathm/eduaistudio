@@ -1,0 +1,180 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EDUAI,Inter,54,&H00FFFFFF,&H002B6BFF,&H004A2E1A,&H802A1B0D,0,0,0,0,100,100,0,0,1,2.4,1.2,2,90,90,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.75,0:00:03.06,EDUAI,,0,0,0,,EDUAI Learning Sciences de la vie et
+Dialogue: 0,0:00:03.10,0:00:05.89,EDUAI,,0,0,0,,de la Terre 4e année secondaire Aujourd'hui
+Dialogue: 0,0:00:05.94,0:00:08.44,EDUAI,,0,0,0,,la fonction reproductrice chez l'homme
+Dialogue: 0,0:00:10.25,0:00:12.13,EDUAI,,0,0,0,,Un organe produit des gamètes
+Dialogue: 0,0:00:12.17,0:00:15.03,EDUAI,,0,0,0,,et une hormone hors du corps Voilà une énigme
+Dialogue: 0,0:00:15.07,0:00:17.82,EDUAI,,0,0,0,,Deux testicules quatre voies trois glandes
+Dialogue: 0,0:00:17.86,0:00:19.43,EDUAI,,0,0,0,,Que produit chaque pièce
+Dialogue: 0,0:00:21.75,0:00:24.36,EDUAI,,0,0,0,,À la fin de cette leçon tu sauras nommer
+Dialogue: 0,0:00:24.40,0:00:26.68,EDUAI,,0,0,0,,les organes internes et externes Tu
+Dialogue: 0,0:00:26.72,0:00:29.13,EDUAI,,0,0,0,,décriras l'organisation du testicule
+Dialogue: 0,0:00:29.17,0:00:31.66,EDUAI,,0,0,0,,de l'albuginée au tubule séminifère Tu
+Dialogue: 0,0:00:31.70,0:00:34.08,EDUAI,,0,0,0,,distingueras les cellules de Sertoli
+Dialogue: 0,0:00:34.12,0:00:35.56,EDUAI,,0,0,0,,des cellules de Leydig
+Dialogue: 0,0:00:36.75,0:00:39.18,EDUAI,,0,0,0,,Voici une coupe sagittale du petit bassin
+Dialogue: 0,0:00:39.22,0:00:41.67,EDUAI,,0,0,0,,La vessie en avant et le rectum en arrière
+Dialogue: 0,0:00:41.71,0:00:43.96,EDUAI,,0,0,0,,servent de repères Sous la vessie deux
+Dialogue: 0,0:00:44.00,0:00:46.21,EDUAI,,0,0,0,,testicules sont logés dans le scrotum
+Dialogue: 0,0:00:46.25,0:00:47.88,EDUAI,,0,0,0,,Chaque testicule est coiffé
+Dialogue: 0,0:00:47.92,0:00:50.61,EDUAI,,0,0,0,,par l'épididyme un conduit pelotonné Le canal
+Dialogue: 0,0:00:50.65,0:00:52.86,EDUAI,,0,0,0,,déférent monte ensuite vers le bassin
+Dialogue: 0,0:00:52.90,0:00:55.42,EDUAI,,0,0,0,,Derrière la vessie les vésicules séminales
+Dialogue: 0,0:00:55.46,0:00:57.21,EDUAI,,0,0,0,,rejoignent la prostate placée
+Dialogue: 0,0:00:57.25,0:00:59.92,EDUAI,,0,0,0,,sous la vessie Leur confluence forme le canal
+Dialogue: 0,0:00:59.96,0:01:02.32,EDUAI,,0,0,0,,éjaculateur Repère le trajet production
+Dialogue: 0,0:01:02.36,0:01:04.26,EDUAI,,0,0,0,,maturation transport sécrétions
+Dialogue: 0,0:01:07.25,0:01:09.12,EDUAI,,0,0,0,,Deux organes restent visibles
+Dialogue: 0,0:01:09.17,0:01:11.51,EDUAI,,0,0,0,,à l'extérieur le scrotum et le pénis
+Dialogue: 0,0:01:11.55,0:01:14.39,EDUAI,,0,0,0,,Le scrotum est une enveloppe musculo-cutanée
+Dialogue: 0,0:01:14.43,0:01:16.73,EDUAI,,0,0,0,,qui contient les testicules Le pénis
+Dialogue: 0,0:01:16.77,0:01:19.03,EDUAI,,0,0,0,,est l'organe de copulation traversé
+Dialogue: 0,0:01:19.07,0:01:21.88,EDUAI,,0,0,0,,par l'urètre Retiens ce point les testicules
+Dialogue: 0,0:01:21.92,0:01:24.26,EDUAI,,0,0,0,,ne sont pas restés dans l'abdomen Ils
+Dialogue: 0,0:01:24.30,0:01:26.49,EDUAI,,0,0,0,,descendent dans le scrotum pendant
+Dialogue: 0,0:01:26.54,0:01:29.46,EDUAI,,0,0,0,,les deux derniers mois de la vie intra-utérine
+Dialogue: 0,0:01:31.75,0:01:34.05,EDUAI,,0,0,0,,Entrons dans un testicule Autour de lui
+Dialogue: 0,0:01:34.09,0:01:36.62,EDUAI,,0,0,0,,la peau du scrotum Puis une capsule blanche
+Dialogue: 0,0:01:36.66,0:01:38.88,EDUAI,,0,0,0,,et résistante l'albuginée Elle envoie
+Dialogue: 0,0:01:38.92,0:01:41.50,EDUAI,,0,0,0,,vers l'intérieur des cloisons qui découpent
+Dialogue: 0,0:01:41.54,0:01:43.70,EDUAI,,0,0,0,,l'organe en lobules Chaque testicule
+Dialogue: 0,0:01:43.74,0:01:46.21,EDUAI,,0,0,0,,en compte deux à trois cents soit environ
+Dialogue: 0,0:01:46.25,0:01:48.51,EDUAI,,0,0,0,,deux cent cinquante Dans chaque lobule
+Dialogue: 0,0:01:48.55,0:01:50.68,EDUAI,,0,0,0,,s'enroulent les tubules séminifères
+Dialogue: 0,0:01:50.72,0:01:52.83,EDUAI,,0,0,0,,Ce sont des mètres de tube pelotonné
+Dialogue: 0,0:01:52.87,0:01:55.65,EDUAI,,0,0,0,,dans un petit volume Un testicule adulte mesure
+Dialogue: 0,0:01:55.69,0:01:57.98,EDUAI,,0,0,0,,quinze à vingt-cinq millilitres C'est
+Dialogue: 0,0:01:58.02,0:01:59.74,EDUAI,,0,0,0,,dans ces tubules que naissent
+Dialogue: 0,0:01:59.78,0:02:02.34,EDUAI,,0,0,0,,les spermatozoïdes Entre eux reste un tissu
+Dialogue: 0,0:02:02.37,0:02:04.37,EDUAI,,0,0,0,,interstitiel mince et vascularisé
+Dialogue: 0,0:02:07.75,0:02:10.20,EDUAI,,0,0,0,,Coupe microscopique d'un tubule séminifère
+Dialogue: 0,0:02:10.24,0:02:12.48,EDUAI,,0,0,0,,Sa paroi est un épithélium stratifié où
+Dialogue: 0,0:02:12.52,0:02:14.74,EDUAI,,0,0,0,,les cellules germinales se multiplient
+Dialogue: 0,0:02:14.78,0:02:17.32,EDUAI,,0,0,0,,De grandes cellules de soutien les encadrent
+Dialogue: 0,0:02:17.36,0:02:19.74,EDUAI,,0,0,0,,les cellules de Sertoli Elles nourrissent
+Dialogue: 0,0:02:19.78,0:02:22.00,EDUAI,,0,0,0,,protègent et accompagnent les cellules
+Dialogue: 0,0:02:22.04,0:02:24.43,EDUAI,,0,0,0,,qui deviennent des spermatozoïdes Regarde
+Dialogue: 0,0:02:24.48,0:02:26.83,EDUAI,,0,0,0,,la lumière du tube les spermatozoïdes s'y
+Dialogue: 0,0:02:26.88,0:02:28.81,EDUAI,,0,0,0,,détachent Le spermatozoïde mesure
+Dialogue: 0,0:02:28.85,0:02:30.78,EDUAI,,0,0,0,,cinquante à soixante micromètres
+Dialogue: 0,0:02:30.82,0:02:32.92,EDUAI,,0,0,0,,Son flagelle est long sa tête ne fait
+Dialogue: 0,0:02:32.96,0:02:34.37,EDUAI,,0,0,0,,que quelques micromètres
+Dialogue: 0,0:02:36.25,0:02:37.95,EDUAI,,0,0,0,,Entre les tubules dans le tissu
+Dialogue: 0,0:02:37.99,0:02:40.29,EDUAI,,0,0,0,,interstitiel circulent les capillaires Là
+Dialogue: 0,0:02:40.33,0:02:42.53,EDUAI,,0,0,0,,se trouvent les cellules de Leydig Elles
+Dialogue: 0,0:02:42.57,0:02:44.88,EDUAI,,0,0,0,,fabriquent la testostérone l'hormone mâle
+Dialogue: 0,0:02:44.91,0:02:47.16,EDUAI,,0,0,0,,Chez l'adulte la testostéronémie atteint
+Dialogue: 0,0:02:47.20,0:02:49.15,EDUAI,,0,0,0,,environ sept cents nanogrammes Cela
+Dialogue: 0,0:02:49.19,0:02:51.42,EDUAI,,0,0,0,,correspond à cent millilitres de plasma
+Dialogue: 0,0:02:51.46,0:02:53.89,EDUAI,,0,0,0,,Le testicule a donc deux fonctions Exocrine
+Dialogue: 0,0:02:53.93,0:02:56.00,EDUAI,,0,0,0,,par les tubules séminifères endocrine
+Dialogue: 0,0:02:56.04,0:02:57.47,EDUAI,,0,0,0,,par les cellules de Leydig
+Dialogue: 0,0:03:00.25,0:03:02.10,EDUAI,,0,0,0,,Pourquoi cette position externe
+Dialogue: 0,0:03:02.14,0:03:04.46,EDUAI,,0,0,0,,La spermatogenèse exige une température
+Dialogue: 0,0:03:04.50,0:03:06.97,EDUAI,,0,0,0,,fraîche Dans le scrotum elle est d'environ
+Dialogue: 0,0:03:07.01,0:03:09.20,EDUAI,,0,0,0,,trente-cinq degrés Celsius C'est deux
+Dialogue: 0,0:03:09.25,0:03:11.38,EDUAI,,0,0,0,,à trois degrés de moins que le corps
+Dialogue: 0,0:03:11.42,0:03:12.90,EDUAI,,0,0,0,,Au-dessus de cette valeur
+Dialogue: 0,0:03:12.94,0:03:15.49,EDUAI,,0,0,0,,la spermatogenèse s'arrête Le muscle dartos
+Dialogue: 0,0:03:15.53,0:03:17.89,EDUAI,,0,0,0,,et le crémaster rapprochent ou éloignent
+Dialogue: 0,0:03:17.93,0:03:20.01,EDUAI,,0,0,0,,les testicules un thermostat vivant
+Dialogue: 0,0:03:22.75,0:03:25.01,EDUAI,,0,0,0,,Suivons un spermatozoïde Il quitte
+Dialogue: 0,0:03:25.05,0:03:27.86,EDUAI,,0,0,0,,le tubule séminifère par le tube droit puis
+Dialogue: 0,0:03:27.90,0:03:30.60,EDUAI,,0,0,0,,gagne le rete testis Les canaux efférents
+Dialogue: 0,0:03:30.64,0:03:33.45,EDUAI,,0,0,0,,le mènent à la tête de l'épididyme Premier
+Dialogue: 0,0:03:33.50,0:03:35.62,EDUAI,,0,0,0,,segment l'épididyme où il achève
+Dialogue: 0,0:03:35.66,0:03:38.25,EDUAI,,0,0,0,,sa maturation Deuxième segment le canal
+Dialogue: 0,0:03:38.29,0:03:40.45,EDUAI,,0,0,0,,déférent long d'environ quarante
+Dialogue: 0,0:03:40.49,0:03:42.79,EDUAI,,0,0,0,,centimètres Il monte dans le cordon
+Dialogue: 0,0:03:42.84,0:03:45.38,EDUAI,,0,0,0,,spermatique Troisième segment le canal
+Dialogue: 0,0:03:45.42,0:03:48.01,EDUAI,,0,0,0,,éjaculateur court formé avec le conduit
+Dialogue: 0,0:03:48.05,0:03:50.78,EDUAI,,0,0,0,,de la vésicule séminale Quatrième segment
+Dialogue: 0,0:03:50.82,0:03:53.22,EDUAI,,0,0,0,,l'urètre conduit commun qui traverse
+Dialogue: 0,0:03:53.27,0:03:55.96,EDUAI,,0,0,0,,la prostate puis le pénis Quatre stations
+Dialogue: 0,0:03:56.01,0:03:58.91,EDUAI,,0,0,0,,un seul trajet Les spermatozoïdes ne passent
+Dialogue: 0,0:03:58.96,0:04:01.28,EDUAI,,0,0,0,,ni par les uretères ni par la vessie
+Dialogue: 0,0:04:03.25,0:04:05.57,EDUAI,,0,0,0,,Arrêtons-nous sur l'épididyme C'est
+Dialogue: 0,0:04:05.61,0:04:08.30,EDUAI,,0,0,0,,un long conduit pelotonné appliqué contre
+Dialogue: 0,0:04:08.34,0:04:10.99,EDUAI,,0,0,0,,la face postérieure du testicule Une fois
+Dialogue: 0,0:04:11.04,0:04:13.61,EDUAI,,0,0,0,,déroulé il atteindrait plusieurs mètres
+Dialogue: 0,0:04:13.65,0:04:16.42,EDUAI,,0,0,0,,Sa tête et son corps assurent la maturation
+Dialogue: 0,0:04:16.46,0:04:18.58,EDUAI,,0,0,0,,les spermatozoïdes y acquièrent
+Dialogue: 0,0:04:18.62,0:04:21.50,EDUAI,,0,0,0,,leur mobilité Sa queue sert de réserve ils y
+Dialogue: 0,0:04:21.54,0:04:24.23,EDUAI,,0,0,0,,restent stockés Contrairement à une idée
+Dialogue: 0,0:04:24.27,0:04:27.35,EDUAI,,0,0,0,,reçue le stockage n'a pas lieu dans le testicule
+Dialogue: 0,0:04:28.75,0:04:30.82,EDUAI,,0,0,0,,Le canal déférent quitte le scrotum
+Dialogue: 0,0:04:30.86,0:04:32.94,EDUAI,,0,0,0,,traverse le canal inguinal et gagne
+Dialogue: 0,0:04:32.98,0:04:35.61,EDUAI,,0,0,0,,le bassin Il s'unit au conduit de la vésicule
+Dialogue: 0,0:04:35.65,0:04:37.78,EDUAI,,0,0,0,,séminale Ce confluent forme le canal
+Dialogue: 0,0:04:37.82,0:04:40.11,EDUAI,,0,0,0,,éjaculateur qui débouche dans l'urètre
+Dialogue: 0,0:04:40.15,0:04:42.69,EDUAI,,0,0,0,,prostatique L'urètre masculin mesure seize
+Dialogue: 0,0:04:42.73,0:04:44.99,EDUAI,,0,0,0,,à vingt centimètres Il comporte trois
+Dialogue: 0,0:04:45.03,0:04:46.93,EDUAI,,0,0,0,,parties prostatique membraneuse
+Dialogue: 0,0:04:46.96,0:04:49.23,EDUAI,,0,0,0,,et pénienne Urine et sperme empruntent
+Dialogue: 0,0:04:49.27,0:04:51.80,EDUAI,,0,0,0,,ce conduit commun mais jamais en même temps
+Dialogue: 0,0:04:54.75,0:04:56.74,EDUAI,,0,0,0,,Trois glandes annexes complètent
+Dialogue: 0,0:04:56.78,0:04:59.07,EDUAI,,0,0,0,,le dispositif Les vésicules séminales
+Dialogue: 0,0:04:59.11,0:05:01.64,EDUAI,,0,0,0,,en arrière de la vessie versent un liquide
+Dialogue: 0,0:05:01.68,0:05:04.01,EDUAI,,0,0,0,,visqueux riche en fructose Ce fructose
+Dialogue: 0,0:05:04.05,0:05:06.21,EDUAI,,0,0,0,,est le carburant des spermatozoïdes
+Dialogue: 0,0:05:06.25,0:05:08.98,EDUAI,,0,0,0,,La prostate sous la vessie pèse environ vingt
+Dialogue: 0,0:05:09.02,0:05:11.42,EDUAI,,0,0,0,,grammes comme une châtaigne Son liquide
+Dialogue: 0,0:05:11.46,0:05:13.88,EDUAI,,0,0,0,,alcalin et laiteux neutralise l'acidité
+Dialogue: 0,0:05:13.92,0:05:16.37,EDUAI,,0,0,0,,vaginale Les glandes de Cowper sécrètent
+Dialogue: 0,0:05:16.41,0:05:18.81,EDUAI,,0,0,0,,avant l'éjaculation un liquide clair Il
+Dialogue: 0,0:05:18.85,0:05:21.39,EDUAI,,0,0,0,,lubrifie l'urètre et neutralise l'acidité
+Dialogue: 0,0:05:21.43,0:05:24.06,EDUAI,,0,0,0,,de l'urine qui y séjourne Leurs sécrétions
+Dialogue: 0,0:05:24.10,0:05:26.62,EDUAI,,0,0,0,,forment l'essentiel du sperme Un éjaculat
+Dialogue: 0,0:05:26.66,0:05:29.01,EDUAI,,0,0,0,,fait deux à cinq millilitres Son pH se
+Dialogue: 0,0:05:29.05,0:05:31.29,EDUAI,,0,0,0,,situe entre sept virgule deux et huit
+Dialogue: 0,0:05:31.33,0:05:32.78,EDUAI,,0,0,0,,Aucune de ces glandes ne
+Dialogue: 0,0:05:32.82,0:05:34.38,EDUAI,,0,0,0,,produit de spermatozoïdes
+Dialogue: 0,0:05:36.25,0:05:38.46,EDUAI,,0,0,0,,Le pénis réunit deux corps caverneux
+Dialogue: 0,0:05:38.49,0:05:40.77,EDUAI,,0,0,0,,dorsaux et un corps spongieux ventral
+Dialogue: 0,0:05:40.81,0:05:43.04,EDUAI,,0,0,0,,L'urètre traverse le corps spongieux
+Dialogue: 0,0:05:43.08,0:05:45.39,EDUAI,,0,0,0,,et s'ouvre au méat Le prépuce recouvre
+Dialogue: 0,0:05:45.43,0:05:47.72,EDUAI,,0,0,0,,le gland Le scrotum lui réunit la peau
+Dialogue: 0,0:05:47.76,0:05:50.30,EDUAI,,0,0,0,,le muscle dartos et le muscle crémaster Il
+Dialogue: 0,0:05:50.34,0:05:52.25,EDUAI,,0,0,0,,protège les testicules et règle
+Dialogue: 0,0:05:52.29,0:05:54.66,EDUAI,,0,0,0,,leur température Deux organes externes
+Dialogue: 0,0:05:54.70,0:05:56.01,EDUAI,,0,0,0,,deux rôles différents
+Dialogue: 0,0:05:58.75,0:06:01.44,EDUAI,,0,0,0,,À toi de jouer Question quelle structure
+Dialogue: 0,0:06:01.48,0:06:04.06,EDUAI,,0,0,0,,produit la testostérone Une les tubules
+Dialogue: 0,0:06:04.10,0:06:06.75,EDUAI,,0,0,0,,séminifères Deux les cellules de Sertoli
+Dialogue: 0,0:06:06.80,0:06:09.49,EDUAI,,0,0,0,,Trois les cellules de Leydig Prends trois
+Dialogue: 0,0:06:09.53,0:06:12.30,EDUAI,,0,0,0,,secondes La bonne réponse est la troisième
+Dialogue: 0,0:06:12.34,0:06:14.68,EDUAI,,0,0,0,,les cellules de Leydig dans le tissu
+Dialogue: 0,0:06:14.73,0:06:17.33,EDUAI,,0,0,0,,interstitiel Les tubules eux produisent
+Dialogue: 0,0:06:17.38,0:06:20.12,EDUAI,,0,0,0,,les spermatozoïdes Retiens la distinction
+Dialogue: 0,0:06:20.17,0:06:21.89,EDUAI,,0,0,0,,deux tissus deux fonctions
+Dialogue: 0,0:06:24.75,0:06:26.94,EDUAI,,0,0,0,,Récapitulons Un le testicule associe
+Dialogue: 0,0:06:26.98,0:06:29.12,EDUAI,,0,0,0,,une capsule l'albuginée des lobules
+Dialogue: 0,0:06:29.16,0:06:32.05,EDUAI,,0,0,0,,et des tubules séminifères pelotonnés Deux il a
+Dialogue: 0,0:06:32.09,0:06:34.46,EDUAI,,0,0,0,,deux fonctions Exocrine par les tubules
+Dialogue: 0,0:06:34.50,0:06:36.82,EDUAI,,0,0,0,,séminifères endocrine par les cellules
+Dialogue: 0,0:06:36.87,0:06:39.04,EDUAI,,0,0,0,,de Leydig Trois sa position scrotale
+Dialogue: 0,0:06:39.08,0:06:41.23,EDUAI,,0,0,0,,maintient une température d'environ
+Dialogue: 0,0:06:41.28,0:06:43.07,EDUAI,,0,0,0,,trente-cinq degrés nécessaire
+Dialogue: 0,0:06:43.11,0:06:45.35,EDUAI,,0,0,0,,à la spermatogenèse Quatre les voies
+Dialogue: 0,0:06:45.39,0:06:47.67,EDUAI,,0,0,0,,spermatiques alignent épididyme canal
+Dialogue: 0,0:06:47.72,0:06:50.21,EDUAI,,0,0,0,,déférent canal éjaculateur et urètre Cinq
+Dialogue: 0,0:06:50.25,0:06:52.38,EDUAI,,0,0,0,,trois glandes annexes Les vésicules
+Dialogue: 0,0:06:52.42,0:06:54.60,EDUAI,,0,0,0,,séminales la prostate et les glandes
+Dialogue: 0,0:06:54.64,0:06:57.01,EDUAI,,0,0,0,,de Cowper forment l'essentiel du sperme
+Dialogue: 0,0:06:57.05,0:06:59.94,EDUAI,,0,0,0,,La structure explique la fonction retiens ce fil
+Dialogue: 0,0:07:01.75,0:07:03.70,EDUAI,,0,0,0,,Tu peux maintenant nommer chaque pièce
+Dialogue: 0,0:07:03.73,0:07:06.07,EDUAI,,0,0,0,,de l'appareil reproducteur masculin Prochaine
+Dialogue: 0,0:07:06.11,0:07:08.11,EDUAI,,0,0,0,,leçon la spermatogenèse et son contrôle
+Dialogue: 0,0:07:08.15,0:07:10.06,EDUAI,,0,0,0,,hormonal Abonne-toi à EDUAI Learning

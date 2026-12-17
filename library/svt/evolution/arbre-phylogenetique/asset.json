@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-evolution-phylogenie",
+  "title": {
+    "fr": "Arbre phylogénétique — parentés, homologies et spéciation",
+    "ar": "الشجرة التطورية — القرب التطوري والتماثلات والتنوع النوعي"
+  },
+  "domain": "svt",
+  "chapter": "evolution-biologique",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — evolution biologique",
+  "tags": [
+    "phylogenie",
+    "arbre",
+    "homologie",
+    "speciation",
+    "selection-naturelle"
+  ],
+  "asset": {
+    "file": "arbre-phylogenetique.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "arbre-phylogenetique.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "evolution-biologique",
+      "roles": [
+        "le thème 3 complet en un schéma : ancêtre commun → espèces"
+      ]
+    },
+    {
+      "video": "anatomie-comparee",
+      "roles": [
+        "membre antérieur des vertébrés — homologie de structure"
+      ]
+    },
+    {
+      "video": "selection-naturelle",
+      "roles": [
+        "mécanisme de la spéciation — illustration"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, ch.18 Evolution and the Origin of Species",
+      "url": "https://openstax.org/books/biology-2e/pages/18-introduction",
+      "publisher": "OpenStax"
+    },
+    {
+      "title": "OpenStax — Biology 2e, ch.20 Phylogenies and the History of Life",
+      "url": "https://openstax.org/books/biology-2e/pages/20-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "evolution-biologique",
+    "harvested": "2026-12-02"
+  },
+  "notes": "شجرة متفرعة من سلف مشترك مع عقد أحداث (اشتراك صفة/تنوع نوعي) — أقصى اليمين الزمن الحالي. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Thème 3 : L'évolution biologique، ص 141-160"
+}

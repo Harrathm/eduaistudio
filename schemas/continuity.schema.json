@@ -1,0 +1,243 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "schemas/continuity.schema.json",
+  "title": "Continuity — artefact du EDUAI Continuity Engine (v3.9)",
+  "description": "Graphe de dépendances inter-scènes, contextes entrant/sortant calculés et contraintes de continuité. Produit par scripts/continuity_engine.py. Tous les champs sont optionnels : rétrocompatibilité totale si le fichier est absent.",
+  "type": "object",
+  "required": [
+    "$schema", "kind", "version", "slug", "generatedAt", "sceneCount"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/continuity.schema.json" },
+    "kind": { "type": "string", "const": "eduai-continuity" },
+    "version": { "type": "integer", "minimum": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "sourceStoryboardHash": {
+      "type": "string",
+      "description": "Hash du storyboard.json source — permet de détecter la péremption (stale)"
+    },
+    "sceneCount": { "type": "integer", "minimum": 0 },
+    "dag": {
+      "type": "object",
+      "description": "Graphe de dépendances : chaque scène pointe vers ses scènes précédentes (dependsOn)",
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^S[0-9]{2}$" },
+              "dependsOn": {
+                "type": "array",
+                "items": { "type": "string", "pattern": "^S[0-9]{2}$" },
+                "description": "Scènes dont celle-ci dépend (prérequis pédagogiques)"
+              },
+              "learningObjective": { "type": "string", "minLength": 10 },
+              "concepts": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 3 },
+                "description": "Concepts scientifiques mobilisés (liés à lesson.json → concepts/facts)"
+              },
+              "narrativeRole": { "type": "string", "minLength": 5 },
+              "visualRefs": {
+                "type": "array",
+                "items": { "type": "string", "pattern": "^V[0-9]{2}" },
+                "description": "Éléments visuels récurrents de la bible visuelle (V01…)"
+              },
+              "addressesMisconceptions": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 3 },
+                "description": "Conceptions erronées ciblées par cette scène"
+              }
+            }
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["from", "to"],
+            "properties": {
+              "from": { "type": "string", "pattern": "^S[0-9]{2}$" },
+              "to": { "type": "string", "pattern": "^S[0-9]{2}$" },
+              "label": { "type": "string", "description": "Nature du lien (prerequisite / concept relay / visual carry-over)" }
+            }
+          }
+        },
+        "acyclic": { "type": "boolean" },
+        "topologicalOrder": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^S[0-9]{2}$" }
+        },
+        "coverage": {
+          "type": "object",
+          "description": "Vérification que tout concept déclaré dans lesson.json est couvert par au moins une scène",
+          "properties": {
+            "totalConcepts": { "type": "integer", "minimum": 0 },
+            "coveredConcepts": { "type": "integer", "minimum": 0 },
+            "uncoveredConcepts": {
+              "type": "array",
+              "items": { "type": "string", "minLength": 3 }
+            },
+            "sceneConceptsDeclared": {
+              "type": "array",
+              "items": { "type": "string", "minLength": 3 },
+              "description": "Concepts déclarés par les scènes (dans l'ordre)"
+            },
+            "sceneConceptsUndeclared": {
+              "type": "array",
+              "items": { "type": "string", "minLength": 3 },
+              "description": "Concepts déclarés dans les scènes mais absents de lesson.json → erreur"
+            }
+          }
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "description": "Un entrée par scène du storyboard, enrichie par le Continuity Engine",
+      "items": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^S[0-9]{2}$" },
+          "incoming_context": {
+            "type": "object",
+            "description": "Ce que la scène reçoit de l'amont (notions établies, éléments visuels en vigueur, question ouverte, dernière transition)",
+            "properties": {
+              "establishedConcepts": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 3 },
+                "description": "Union des concepts des ancêtres du DAG — déjà établis pour l'élève"
+              },
+              "activeVisualRefs": {
+                "type": "array",
+                "items": { "type": "string", "pattern": "^V[0-9]{2}$" },
+                "description": "Conventions visuelles en vigueur (couleurs, positions, styles) héritées des ancêtres"
+              },
+              "openNarrativeQuestion": { "type": "string", "minLength": 5 },
+              "lastTransition": {
+                "type": "object",
+                "properties": {
+                  "type": { "type": "string", "enum": ["fade", "slide", "pop", "none", "cut", "zoom", "wipe"] },
+                  "justification": { "type": "string", "minLength": 5 }
+                }
+              },
+              "scienceDefinitions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["term", "definition"],
+                  "properties": {
+                    "term": { "type": "string", "minLength": 2 },
+                    "fr": { "type": "string", "minLength": 2 },
+                    "definition": { "type": "string", "minLength": 10 }
+                  }
+                },
+                "description": "Définitions lesson.json des termes/faits utilisés par cette scène (P1)"
+              },
+              "factsUsed": {
+                "type": "array",
+                "items": { "type": "string", "pattern": "^F[0-9]{2}$" },
+                "description": "Faits de lesson.json mobilisés par cette scène"
+              },
+              "misconceptionsAddressed": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 3 }
+              },
+              "budget": {
+                "type": "object",
+                "properties": {
+                  "durationSeconds": { "type": "number", "exclusiveMinimum": 0 },
+                  "words": { "type": "integer", "minimum": 0 },
+                  "wpm": { "type": "number", "minimum": 0 },
+                  "breathingSeconds": { "type": "number", "minimum": 0 },
+                  "description": "Budget timing de la scène (durée, mots, wpm, respiration après concept difficile)"
+                }
+              }
+            }
+          },
+          "outgoing_context": {
+            "type": "object",
+            "description": "Ce que la scène établit pour l'aval",
+            "properties": {
+              "newConcepts": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 3 },
+                "description": "Concepts établis par cette scène pour les scènes suivantes"
+              },
+              "newVisualRefs": {
+                "type": "array",
+                "items": { "type": "string", "pattern": "^V[0-9]{2}$" },
+                "description": "Conventions visuelles introduites et à conserver"
+              },
+              "preparesNextScene": { "type": "string", "minLength": 5 },
+              "narrativeHook": { "type": "string", "minLength": 5 },
+              "continuityConstraints": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["type", "description"],
+                  "properties": {
+                    "type": { "type": "string", "enum": ["scientific", "pedagogical", "narrative", "visual", "temporal"] },
+                    "description": { "type": "string", "minLength": 5 },
+                    "enforced_by": { "type": "string", "enum": ["Continuity Engine", "Scientific Pedagogical QC", "human", "Visual Continuity Director"] }
+                  }
+                }
+              }
+            }
+          },
+          "neighbors": {
+            "type": "object",
+            "description": "Voisins immédiats complets (Sxx-1 et Sxx+1) pour l'enchaînement",
+            "properties": {
+              "previous": {
+                "type": "object",
+                "properties": {
+                  "id": { "type": "string", "pattern": "^S[0-9]{2}$" },
+                  "title": { "type": "string" },
+                  "voiceover": { "type": "string" },
+                  "visualDescription": { "type": "string" },
+                  "animationNotes": { "type": "string" },
+                  "onScreenText": { "type": "object" },
+                  "transitions": { "type": "object" }
+                }
+              },
+              "next": {
+                "type": "object",
+                "properties": {
+                  "id": { "type": "string", "pattern": "^S[0-9]{2}$" },
+                  "title": { "type": "string" },
+                  "voiceover": { "type": "string" },
+                  "visualDescription": { "type": "string" },
+                  "animationNotes": { "type": "string" },
+                  "onScreenText": { "type": "object" },
+                  "transitions": { "type": "object" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "transitions": {
+      "type": "array",
+      "description": "Contrats de transition entre scènes consécutives (miroir in/out)",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "inType", "outType"],
+        "properties": {
+          "from": { "type": "string", "pattern": "^S[0-9]{2}$" },
+          "to": { "type": "string", "pattern": "^S[0-9]{2}$" },
+          "inType": { "type": "string", "enum": ["fade", "slide", "pop", "none", "cut", "zoom", "wipe"] },
+          "outType": { "type": "string", "enum": ["fade", "slide", "pop", "none", "cut", "zoom", "wipe"] },
+          "inJustification": { "type": "string", "minLength": 5 },
+          "outJustification": { "type": "string", "minLength": 5 },
+          "mirrorOk": { "type": "boolean", "description": "true si inType(Sn+1) == outType(Sn)" }
+        }
+      }
+    }
+  }
+}

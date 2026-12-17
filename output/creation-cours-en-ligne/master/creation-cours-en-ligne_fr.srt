@@ -1,0 +1,180 @@
+1
+00:00:00,750 --> 00:00:02,500
+Concevoir un cours en ligne
+
+2
+00:00:03,750 --> 00:00:05,952
+Mettre un PDF en ligne ne suffit pas
+
+3
+00:00:05,990 --> 00:00:07,600
+les apprenants décrochent
+
+4
+00:00:09,750 --> 00:00:11,568
+L'ingénierie pédagogique transforme votre
+
+5
+00:00:11,608 --> 00:00:13,283
+support en parcours structuré pour vos
+
+6
+00:00:13,323 --> 00:00:13,923
+apprenants
+
+7
+00:00:15,750 --> 00:00:17,972
+Découvrez les cinq piliers de votre
+
+8
+00:00:18,011 --> 00:00:18,900
+cours en ligne
+
+9
+00:00:20,750 --> 00:00:22,899
+Un cours en ligne se donne totalement
+
+10
+00:00:22,938 --> 00:00:24,600
+ou partiellement à distance
+
+11
+00:00:26,750 --> 00:00:29,546
+Synchrone le monde ensemble en direct
+
+12
+00:00:29,598 --> 00:00:31,946
+Asynchrone chacun à son rythme
+
+13
+00:00:32,750 --> 00:00:35,026
+L'enseignant devient concepteur de cours
+
+14
+00:00:35,074 --> 00:00:37,514
+en ligne analyse conception puis production
+
+15
+00:00:38,750 --> 00:00:40,139
+L'objectif opérationnel dit
+
+16
+00:00:40,178 --> 00:00:42,600
+ce que l'apprenant réalisera à l'issue du cours
+
+17
+00:00:44,750 --> 00:00:47,256
+Analyse conception développement mise
+
+18
+00:00:47,306 --> 00:00:49,826
+en œuvre et évaluation le modèle ADDIE
+
+19
+00:00:50,750 --> 00:00:52,805
+Le storyboard pédagogique ordonne écrans
+
+20
+00:00:52,844 --> 00:00:54,674
+textes et médias avant la production
+
+21
+00:00:56,750 --> 00:00:59,844
+Scénario puis supports texte image vidéo
+
+22
+00:00:59,895 --> 00:01:01,802
+chaque élément a un rôle
+
+23
+00:01:02,750 --> 00:01:05,813
+Les WCAG 2 1 exigent un contenu numérique
+
+24
+00:01:05,871 --> 00:01:09,074
+percevable utilisable compréhensible robuste
+
+25
+00:01:08,750 --> 00:01:10,691
+Les licences Creative Commons précisent
+
+26
+00:01:10,736 --> 00:01:11,833
+attribution partage et
+
+27
+00:01:11,878 --> 00:01:13,226
+conditions de réutilisation
+
+28
+00:01:14,750 --> 00:01:17,308
+Le tuteur anime les forums donne un retour
+
+29
+00:01:17,346 --> 00:01:18,600
+et suit l'engagement
+
+30
+00:01:20,750 --> 00:01:22,505
+L'évaluation formative donne un retour
+
+31
+00:01:22,547 --> 00:01:24,074
+pour faire progresser l'apprenant
+
+32
+00:01:25,750 --> 00:01:28,173
+Un LMS héberge inscrit et suit
+
+33
+00:01:28,227 --> 00:01:30,058
+Moodle Teams Classroom
+
+34
+00:01:31,250 --> 00:01:33,136
+Retenir un cours en ligne demande
+
+35
+00:01:33,175 --> 00:01:34,400
+ingénierie et tutorat
+
+36
+00:01:36,250 --> 00:01:38,471
+Objectifs clairs séquençage rigoureux
+
+37
+00:01:38,530 --> 00:01:40,990
+accessibilité et droit d'auteur respectés
+
+38
+00:01:41,750 --> 00:01:43,781
+Les métriques d'usage guident l'itération
+
+39
+00:01:43,820 --> 00:01:44,900
+et améliorent le cours
+
+40
+00:01:46,750 --> 00:01:49,158
+Concevez produisez déployez votre cours
+
+41
+00:01:49,210 --> 00:01:50,938
+en ligne commence maintenant
+
+42
+00:01:51,750 --> 00:01:53,837
+L'exercice pratique et la fiche méthode
+
+43
+00:01:53,876 --> 00:01:54,900
+sont en description
+
+44
+00:01:56,750 --> 00:01:58,719
+Abonnez-vous à EDUAI Learning pour tous
+
+45
+00:01:58,758 --> 00:01:59,900
+les prochains chapitres
+

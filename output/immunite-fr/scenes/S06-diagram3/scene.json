@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S06",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "بنية الجسم المضاد",
+  "durationSeconds": 27.5,
+  "durationFrames": 825,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/immunite-fr-S06-diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S06-diagram ../../output/immunite-fr/render/scenes/S06.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S06-diagram ../../output/immunite-fr/render/scenes/S06.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S06.mp4",
+  "assetsUsed": [
+    "atom"
+  ],
+  "componentsUsed": [
+    "DiagramLabel",
+    "KineticText"
+  ],
+  "status": "draft",
+  "notes": "مخطط بنية جزيء بتسميات موصولة وعلاقة بنية-وظيفة → Remotion؛ F02 (4 سلاسل ببتيدية) الرقم الموثق",
+  "engineSpecific": {
+    "compositionId": "immunite-fr-S06-diagram"
+  }
+}

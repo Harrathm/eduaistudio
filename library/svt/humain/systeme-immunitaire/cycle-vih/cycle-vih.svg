@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Tajawal, 'Noto Sans Arabic', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="f-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF8C42"/></marker>
+    <marker id="f-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFB347"/></marker>
+    <marker id="f-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/></marker>
+    <marker id="f-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFCF8D"/></marker>
+    <marker id="f-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker>
+  </defs>
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+  <text x="1860" y="104" text-anchor="end" font-size="52" font-weight="700" fill="#FFFFFF">دورة VIH داخل الخلية الهدف</text>
+  <text x="1860" y="148" text-anchor="end" font-size="25" fill="#C4B5A5">Cycle du VIH — fixation CD4, transcriptase inverse, provirus, bourgeonnement</text>
+  <circle cx="960" cy="540" r="280" fill="#1A2E4A" stroke="#C4B5A5" stroke-width="5" opacity="1.0"/>
+  <circle cx="960" cy="540" r="225" fill="none" stroke="#C4B5A5" stroke-width="2" opacity="0.5"/>
+  <circle cx="1040" cy="505" r="82" fill="none" stroke="#FF6B2B" stroke-width="3" opacity="1.0"/>
+  <text x="1040" y="513" text-anchor="middle" font-size="22" font-weight="700" fill="#FF6B2B" opacity="1.0">النواة</text>
+  <text x="960" y="650" text-anchor="middle" font-size="30" font-weight="800" fill="#FFFFFF" opacity="1.0">اللمفاوية T4 (CD4)</text>
+  <text x="960" y="686" text-anchor="middle" font-size="19" font-weight="400" fill="#C4B5A5" opacity="1.0">الخلية الهدف — Cellule cible</text>
+  <line x1="732.2353188046926" y1="408.5" x2="696.7282772495306" y2="388.0" stroke="#C4B5A5" stroke-width="5" opacity="0.5"/>
+  <line x1="828.5" y1="312.2353188046926" x2="808.0" y2="276.7282772495306" stroke="#C4B5A5" stroke-width="5" opacity="0.5"/>
+  <line x1="1091.5" y1="312.23531880469267" x2="1112.0" y2="276.72827724953066" stroke="#C4B5A5" stroke-width="5" opacity="0.5"/>
+  <line x1="1187.7646811953073" y1="408.5" x2="1223.2717227504693" y2="388.0" stroke="#C4B5A5" stroke-width="5" opacity="0.5"/>
+  <text x="770" y="296" text-anchor="end" font-size="21" font-weight="600" fill="#C4B5A5" opacity="1.0">مستقبل CD4</text>
+  <circle cx="1700" cy="260" r="34" fill="#FF6B2B" opacity="1.0"/>
+  <text x="1700" y="270" text-anchor="middle" font-size="30" font-weight="800" fill="#0D1B2A" opacity="1.0">1</text>
+  <text x="1700" y="204" text-anchor="middle" font-size="24" font-weight="700" fill="#FF6B2B" opacity="1.0">التثبّت</text>
+  <text x="1700" y="334" text-anchor="middle" font-size="18" font-weight="400" fill="#C4B5A5" opacity="1.0">gp120 يرتبط بـ CD4</text>
+  <circle cx="1580" cy="620" r="34" fill="#FF6B2B" opacity="1.0"/>
+  <text x="1580" y="630" text-anchor="middle" font-size="30" font-weight="800" fill="#0D1B2A" opacity="1.0">2</text>
+  <text x="1580" y="564" text-anchor="middle" font-size="24" font-weight="700" fill="#FF6B2B" opacity="1.0">الاندماج والدخول</text>
+  <text x="1580" y="694" text-anchor="middle" font-size="18" font-weight="400" fill="#C4B5A5" opacity="1.0">الغلاف يندمج بالغشاء — تحرير ARN</text>
+  <circle cx="1300" cy="820" r="34" fill="#FFB347" opacity="1.0"/>
+  <text x="1300" y="830" text-anchor="middle" font-size="30" font-weight="800" fill="#0D1B2A" opacity="1.0">3</text>
+  <text x="1300" y="764" text-anchor="middle" font-size="24" font-weight="700" fill="#FFB347" opacity="1.0">النسخ العكسي</text>
+  <text x="1300" y="894" text-anchor="middle" font-size="18" font-weight="400" fill="#C4B5A5" opacity="1.0">الإنزيم transcriptase inverse: ARN ← ADN</text>
+  <circle cx="830" cy="880" r="34" fill="#FF6B2B" opacity="1.0"/>
+  <text x="830" y="890" text-anchor="middle" font-size="30" font-weight="800" fill="#0D1B2A" opacity="1.0">4</text>
+  <text x="830" y="824" text-anchor="middle" font-size="24" font-weight="700" fill="#FF6B2B" opacity="1.0">التكامل (البروفيروس)</text>
+  <text x="830" y="954" text-anchor="middle" font-size="18" font-weight="400" fill="#C4B5A5" opacity="1.0">ADN الفيروسي يدخل النواة ويتكامل</text>
+  <circle cx="420" cy="820" r="34" fill="#FFCF8D" opacity="1.0"/>
+  <text x="420" y="830" text-anchor="middle" font-size="30" font-weight="800" fill="#0D1B2A" opacity="1.0">5</text>
+  <text x="420" y="764" text-anchor="middle" font-size="24" font-weight="700" fill="#FFCF8D" opacity="1.0">النسخ والترجمة</text>
+  <text x="420" y="894" text-anchor="middle" font-size="18" font-weight="400" fill="#C4B5A5" opacity="1.0">ADN الخلية تنسخ ARNm فيروسياً ← بروتينات</text>
+  <circle cx="330" cy="620" r="34" fill="#FF6B2B" opacity="1.0"/>
+  <text x="330" y="630" text-anchor="middle" font-size="30" font-weight="800" fill="#0D1B2A" opacity="1.0">6</text>
+  <text x="330" y="564" text-anchor="middle" font-size="24" font-weight="700" fill="#FF6B2B" opacity="1.0">التجميع</text>
+  <text x="330" y="694" text-anchor="middle" font-size="18" font-weight="400" fill="#C4B5A5" opacity="1.0">تجميع القفيصة والبروتينات عند الغشاء</text>
+  <circle cx="150" cy="300" r="34" fill="#FF6B2B" opacity="1.0"/>
+  <text x="150" y="310" text-anchor="middle" font-size="30" font-weight="800" fill="#0D1B2A" opacity="1.0">7</text>
+  <text x="150" y="244" text-anchor="middle" font-size="24" font-weight="700" fill="#FF6B2B" opacity="1.0">التبرعم</text>
+  <text x="150" y="374" text-anchor="middle" font-size="18" font-weight="400" fill="#C4B5A5" opacity="1.0">فيروسات جديدة تتبرعم — LT4 تتحلل</text>
+  <line x1="1714.5464772367745" y1="222.05266807797943" x2="1563.5561561671245" y2="576.3605682896764" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85" stroke-dasharray="10 8"/>
+  <line x1="1617.4317396755098" y1="596.7504722512361" x2="1257.6858594972498" y2="793.2630430889216" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85" stroke-dasharray="10 8"/>
+  <line x1="1345.629689861777" y1="814.9347245296825" x2="778.4186114605999" y2="874.1749332091348" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85" stroke-dasharray="10 8"/>
+  <line x1="875.5152089501687" y1="885.7919672046875" x2="368.5480246650267" y2="826.6607622853905" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85" stroke-dasharray="10 8"/>
+  <line x1="438.8767751571247" y1="856.4768602070043" x2="308.6610367789025" y2="661.9483892380549" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85" stroke-dasharray="10 8"/>
+  <line x1="352.55201702309773" y1="654.863021484982" x2="124.50641553910694" y2="340.09247470772925" stroke="#FFFFFF" stroke-width="4" marker-end="url(#f-white)" opacity="0.85" stroke-dasharray="10 8"/>
+  <text x="560" y="200" text-anchor="middle" font-size="22" font-weight="700" fill="#FF6B2B" opacity="1.0">8 · الانتشار: فيروسات جديدة تصيب LT4 أخرى (SIDA)</text>
+  <rect x="1280" y="916" width="580" height="80" rx="14" fill="#1A2E4A" stroke="#FF6B2B" stroke-width="2" opacity="0.95"/>
+  <text x="1830" y="948" text-anchor="end" font-size="20" font-weight="400" fill="#FFFFFF" opacity="1.0">الحامل السليم: قد تمرّ سنوات قبل ظهور SIDA</text>
+  <text x="1830" y="978" text-anchor="end" font-size="19" font-weight="400" fill="#FF8C42" opacity="1.0">الوقاية: واقٍ · سرنجات معقّمة · فحص الدم قبل النقل</text>
+  <text x="1860" y="1032" text-anchor="end" font-size="22" font-weight="400" fill="#C4B5A5" opacity="1.0">الفيروس رجعي (rétrovirus): ARN → ADN عكس الاتجاه المألوف — الوثيقة 5 من الكتاب ص 333</text>
+  <line x1="60" y1="1002" x2="1860" y2="1002" stroke="#C4B5A5" stroke-width="1" opacity="0.25"/>
+</svg>

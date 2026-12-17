@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-cycle-sexuel",
+  "title": {
+    "fr": "Cycle sexuel féminin — courbes hormonales, follicule et endomètre (28 j)",
+    "ar": "الدورة الجنسية عند المرأة — منحنيات الهرمونات والجريب وبطانة الرحم (28 يوماً)"
+  },
+  "domain": "svt",
+  "chapter": "fonction-reproductrice-femme",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — fonction reproductrice femme",
+  "tags": [
+    "cycle",
+    "lh",
+    "fsh",
+    "oestrogenes",
+    "progesterone",
+    "endometre",
+    "ovulation"
+  ],
+  "asset": {
+    "file": "cycle-sexuel-feminin.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "cycle-sexuel-feminin.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "fonction-reproductrice-femme",
+      "roles": [
+        "le diagramme de synthèse du double cycle ovarien/utérin"
+      ]
+    },
+    {
+      "video": "regulation-cycle",
+      "roles": [
+        "pic LH au 14ème jour — lien de causalité"
+      ]
+    },
+    {
+      "video": "contraception",
+      "roles": [
+        "où agit la pilule sur ce cycle"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, ch.43 Animal Reproduction and Development",
+      "url": "https://openstax.org/books/biology-2e/pages/43-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "fonction-reproductrice-femme",
+    "harvested": "2026-12-02"
+  },
+  "notes": "مخطط موسوم RTL بالعربية مع عناوين فرعية فرنسية — منحنيات LH/FSH/الإستروجينات/البروجسترون فوق شريط بطانة الرحم وتعاقب الجريبات. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 2 : La fonction reproductrice chez la femme، ص 34-46"
+}

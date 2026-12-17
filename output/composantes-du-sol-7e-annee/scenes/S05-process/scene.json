@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "composantes-du-sol-7e-annee",
+  "engine": "remotion",
+  "title": "الكشف عن الرمل والطين",
+  "durationSeconds": 27.0,
+  "durationFrames": 810,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/composantes-du-sol-7e-annee/S05_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s05-process ../../output/composantes-du-sol-7e-annee/render/scenes/S05.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s05-process ../../output/composantes-du-sol-7e-annee/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LabShell",
+    "LeaderLabel",
+    "IndicatorVial",
+    "SpeedBadge"
+  ],
+  "status": "previewed",
+  "notes": "سلسلة تجربتين متتابعتين بدقة توقيت التعليق — Remotion يكفي لتنفيذهما بصريًا بلا آلية دقيقة تستدعي Manim. | Built manually (Science Lab, RTL): composantes-du-sol-s05-process",
+  "inputHash": "b198ecef275cf4ad",
+  "engineSpecific": {
+    "compositionId": "composantes-du-sol-s05-process"
+  }
+}

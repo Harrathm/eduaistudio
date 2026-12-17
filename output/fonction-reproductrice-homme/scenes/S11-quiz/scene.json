@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "fonction-reproductrice-homme",
+  "engine": "remotion",
+  "title": "سؤال تقييمي قبل الملخص",
+  "durationSeconds": 24.5,
+  "durationFrames": 735,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/fonction-reproductrice-homme/S11-quiz.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S11-quiz ../../output/fonction-reproductrice-homme/render/scenes/S11.mp4 --codec=h264 --crf=18",
+  "renderCommand": "Blender render",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [
+    "check-circle",
+    "alert-triangle"
+  ],
+  "componentsUsed": [
+    "QuizCard",
+    "SceneShell"
+  ],
+  "status": "final",
+  "notes": "Preview rendered OK via npx remotion render src/index.tsx S11-quiz ../../output/fonction-reproductrice-homme/render/scenes/S11.mp4 --codec=h264 --crf=18 | Integrated into final video 238s | Rendered",
+  "engineSpecific": {
+    "compositionId": "S11-quiz"
+  }
+}

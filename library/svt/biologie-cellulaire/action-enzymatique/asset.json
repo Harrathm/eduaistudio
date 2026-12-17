@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/asset.manifest.schema.json",
+  "id": "svt-cellule-enzyme",
+  "title": {
+    "fr": "Action enzymatique — modèle clé-serrure en trois états",
+    "ar": "الفعل الأنزيمي — نموذج المفتاح والقفل في ثلاث حالات"
+  },
+  "domain": "svt",
+  "chapter": "activite-enzymatique",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "3eme-sciences-experimentales",
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT (Tunisie) — Métabolisme et catalyse enzymatique (3ème et 4ème Sciences expérimentales)",
+  "tags": [
+    "enzyme",
+    "substrat",
+    "site-actif",
+    "catalyse",
+    "cle-serrure"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/molecular.py",
+    "function": "build_enzyme_reaction",
+    "params": {
+      "stage": "complex",
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview --stage complex"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "action-enzymatique.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "activite-enzymatique",
+      "roles": [
+        "acteur principal : le complexe ES au cœur de la leçon"
+      ]
+    },
+    {
+      "video": "catalyse",
+      "roles": [
+        "comparaison avec l'énergie d'activation"
+      ]
+    },
+    {
+      "video": "digestion-enzymatique",
+      "roles": [
+        "spécificité du site actif illustrée"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, §6.5 Enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "activite-enzymatique",
+    "harvested": "2026-12-01"
+  },
+  "notes": "ثلاث وضعيات (--stage free|complex|products) + animate_reaction(t) تمثّل الدورة كاملة: اقتراب → معقد ES → انقسام → نواتج."
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schemas/asset.manifest.schema.json",
+  "id": "svt-cellule-microscope-optique",
+  "title": { "fr": "Microscope optique — schéma étiqueté et réglage (composant Remotion)", "ar": "المجهر الضوئي — مخطط موسوم وقابل للضبط (مكوّن Remotion)" },
+  "domain": "svt",
+  "chapter": "observation-microscopique",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "validated",
+  "style": "hybrid",
+  "level": ["7eme-annee-de-base", "4eme-sciences-experimentales"],
+  "curriculum": "SVT 7ème année de base (Tunisie) — التنوع البيولوجي: الكائنات الدقيقة والملاحظة المجهرية (استعمال المجهر الضوئي)",
+  "tags": ["microscope", "optique", "observation-cellulaire", "grossissement", "rtl"],
+  "asset": {
+    "file": "microscope-optique.tsx",
+    "format": "tsx",
+    "rtl": true
+  },
+  "files": { "build": "microscope-optique.tsx", "preview": "preview.png" },
+  "reuseFor": [
+    { "video": "types-microorganismes", "roles": ["ouverture : présenter l'instrument avant les micro-organismes"] },
+    { "video": "observation-cellules-vegetales", "roles": ["amorce : réglage et mise au point avant l'observation"] },
+    { "video": "preparation-microscopique", "roles": ["démo : tourelle, miroir et faisceau pour la préparation"] }
+  ],
+  "sources": [
+    { "title": "OpenStax — Biology 2e, §4.1 Studying Cells (microscopy, magnification)", "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells", "publisher": "OpenStax" }
+  ],
+  "review": {
+    "status": "approved",
+    "reviewer": "scientific-reviewer",
+    "date": "2026-12-12",
+    "checklist": [
+      "مطابقة التسميات الثمانية للوثيقة ص114 (عينية، ضابطان، قرص معدني، شيئية، ماسك، مائدة، مرآة) دون أي مصطلح مستبدل",
+      "تخطيط المخطط مطابق للوثيقة (عينية فوق الأنبوب، ضابطان جانبيان، قرص معدني بثلاث عدسات، مائدة وماسكان، مرآة تحت المائدة)",
+      "خصائص قابلة للضبط مُجرّبة إنتاجياً في الدرس المصدر (دوران القرص، الضابطان، وجه المرآة، الشعاع)",
+      "مصدر موثّق: OpenStax Biology 2e §4.1 (تم التحقق من الرابط) + الكتاب المدرسي التونسي ص114 في الملاحظات",
+      "library.py validate ناجح (59/59) واعتماد المستخدم الصريح للنشر"
+    ]
+  },
+  "origin": { "lesson": "utilisation-microscope", "harvested": "2026-12-12" },
+  "notes": "حُصد من درس utilisation-microscope (السابع أساسي، مقبول بعد المراجعة). المكوّن Microscope (SVG مسطح بهوية القناة 2026) مع مسامير دوّارة ومِرآة قابلة للتوجيه وشعاع ضوئي، ومساعدات RTL (expo/Fade/Headline/Card/Chip). المصدر البيداغوجي: الكتاب المدرسي التونسي ص114 (assets/Docs/microscope.pdf) — التسميات الحرفية: عدسة عينية، ضابط كبير/صغير، قرص معدني، عدسة شيئية، ماسك، مائدة، مرآة. الاستيرادات (../../theme و../../components/Icon) نسبية إلى موضع الملف داخل src/scenes/<slug>/ عند التصدير."
+}

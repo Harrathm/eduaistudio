@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Annonce des cinq piliers",
+  "durationSeconds": 5.0,
+  "durationFrames": 150,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S04_hook.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s04-hook3 ../../output/creation-cours-en-ligne/scenes/S04-hook3/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s04-hook3 ../../output/creation-cours-en-ligne/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "ChipRow",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Hook cinq piliers : titre Playfair 72 blanc centré + 5 puces numérotées ChipRow stagger 6, fondu croisé 8 frames ease-out-expo, sortie fondu.",
+  "inputHash": "842a8a3be3929135",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s04-hook3"
+  }
+}

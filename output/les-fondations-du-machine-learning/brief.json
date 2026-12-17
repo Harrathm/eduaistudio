@@ -1,0 +1,229 @@
+{
+ "$schema": "schemas/brief.schema.json",
+ "kind": "eduai-project-brief",
+ "version": 1,
+ "generatedAt": "2026-12-12",
+ "slug": "les-fondations-du-machine-learning",
+ "language": {
+  "key": "fr",
+  "direction": "ltr",
+  "voiceTag": "fr-FR",
+  "wpm": 150
+ },
+ "format": {
+  "name": "lesson-full",
+  "totalDuration": {
+   "min": 360,
+   "max": 480
+  },
+  "sceneBounds": {
+   "min": 4,
+   "max": 45
+  },
+  "voiceoverWords": {
+   "ar": {
+    "min": 780,
+    "max": 1000
+   },
+   "fr": {
+    "min": 900,
+    "max": 1150
+   },
+   "en": {
+    "min": 900,
+    "max": 1150
+   }
+  },
+  "quizScenes": null,
+  "plans": []
+ },
+ "motion": {
+  "easingName": "ease-out-expo",
+  "staggerFrames": 6,
+  "zoomMax": 1.1,
+  "cutCadenceSeconds": {
+   "min": 3,
+   "max": 5
+  },
+  "genericMaxFrames": 90
+ },
+ "brand": {
+  "bgDeep": "#0D1B2A",
+  "bgSurface": "#1A2E4A",
+  "primary": "#FF6B2B",
+  "primarySoft": "#FF8C42",
+  "textPrimary": "#FFFFFF",
+  "textSecondary": "#FFF8F0",
+  "typography": {
+   "heading": {
+    "family": "Playfair Display",
+    "weights": [
+     700,
+     800
+    ],
+    "letterSpacingEm": -0.005
+   },
+   "body": {
+    "family": "Inter",
+    "weights": [
+     400,
+     500,
+     600,
+     800
+    ]
+   },
+   "direction": "rtl",
+   "directionNote": "La direction suit la langue du cours (RTL arabe / LTR fr-en) — charte 2026, typographie latine Playfair + Inter avec repli arabe Cairo + Tajawal",
+   "sizes": {
+    "hero": 96,
+    "title": 72,
+    "subtitle": 44,
+    "label": 38,
+    "caption": 30,
+    "chip": 26
+   }
+  }
+ },
+ "lessonReady": true,
+ "storyboardReady": true,
+ "sceneIndex": [
+  {
+   "id": "S01",
+   "type": "intro",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 14.5,
+   "words": 33,
+   "chapter": "",
+   "title": "Ouverture — Les fondations du machine learning"
+  },
+  {
+   "id": "S02",
+   "type": "hook",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 31.0,
+   "words": 74,
+   "chapter": "",
+   "title": "Hook : une machine peut-elle apprendre seule ?"
+  },
+  {
+   "id": "S03",
+   "type": "objectives",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 36.5,
+   "words": 87,
+   "chapter": "",
+   "title": "Objectifs de la leçon"
+  },
+  {
+   "id": "S04",
+   "type": "comparison",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 35.5,
+   "words": 85,
+   "chapter": "Les 3 types d'apprentissage automatique",
+   "title": "Comparaison des 3 paradigmes"
+  },
+  {
+   "id": "S05",
+   "type": "diagram",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 39.5,
+   "words": 95,
+   "chapter": "Les 3 types d'apprentissage automatique",
+   "title": "Données d'entraînement : Features et Labels"
+  },
+  {
+   "id": "S06",
+   "type": "process",
+   "engine": "manim",
+   "plan": null,
+   "duration": 41.0,
+   "words": 99,
+   "chapter": "Apprentissage Supervisé : Classification et Régression",
+   "title": "Classification supervisée : la droite séparatrice"
+  },
+  {
+   "id": "S07",
+   "type": "process",
+   "engine": "manim",
+   "plan": null,
+   "duration": 43.5,
+   "words": 105,
+   "chapter": "Apprentissage Supervisé : Classification et Régression",
+   "title": "Régression linéaire : prédire un prix continu"
+  },
+  {
+   "id": "S08",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 39.5,
+   "words": 83,
+   "chapter": "Apprentissage Non-Supervisé et Visualisation",
+   "title": "Apprentissage non-supervisé : regroupement (clustering)"
+  },
+  {
+   "id": "S09",
+   "type": "diagram",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 41.5,
+   "words": 100,
+   "chapter": "Apprentissage Non-Supervisé et Visualisation",
+   "title": "Visualisation : frontière de décision et clusters"
+  },
+  {
+   "id": "S10",
+   "type": "process",
+   "engine": "manim",
+   "plan": null,
+   "duration": 41.5,
+   "words": 100,
+   "chapter": "Apprentissage par Renforcement",
+   "title": "Boucle agent-environnement (RL)"
+  },
+  {
+   "id": "S11",
+   "type": "quiz",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 39.0,
+   "words": 80,
+   "chapter": "",
+   "title": "Quiz : Vérification des acquis"
+  },
+  {
+   "id": "S12",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 37.0,
+   "words": 89,
+   "chapter": "",
+   "title": "Synthèse : carte récapitulative des 3 types"
+  },
+  {
+   "id": "S13",
+   "type": "outro",
+   "engine": "remotion",
+   "plan": null,
+   "duration": 23.0,
+   "words": 54,
+   "chapter": "",
+   "title": "Outro : EndCard"
+  }
+ ],
+ "totals": {
+  "scenes": 13,
+  "approved": 13,
+  "durationSeconds": 463.0,
+  "words": 1084
+ },
+ "storyboardHash": "ff7c600083c0190d",
+ "stale": false
+}

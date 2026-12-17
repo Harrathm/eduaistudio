@@ -1,0 +1,82 @@
+# Curriculum Blueprint — {slug}
+
+> Produit par : Curriculum Analyst (Étape 1-3 du workflow 14 étapes)
+> Date : {date}
+> Slug : {slug}
+> Langue : {langue} | Niveau : {niveau} | Pays : Tunisie
+
+## 1. Informations générales
+
+| Champ | Valeur |
+|-------|--------|
+| Titre du cours | {titre} |
+| Titre (FR) | {titre_fr} |
+| Slug | {slug} |
+| Niveau | 4ème Sciences Expérimentales (Tunisie) |
+| Matière | SVT (Sciences de la Vie et de la Terre) |
+| Thème du programme | {theme_programme} |
+| Pages du manuel | {pages_manuel} |
+| Durée cible | {duree_min} - {duree_max} secondes |
+| Langue de diffusion | {langue} |
+
+## 2. Objectifs pédagogiques
+
+Chaque objectif est formulé de manière comportementale (« l'élève sait... », « l'élève peut... ») et aligné sur le programme officiel tunisien.
+
+1. {objectif_1}
+2. {objectif_2}
+3. {objectif_3}
+4. {objectif_4}
+5. {objectif_5}
+
+## 3. Compétences à développer
+
+- {competence_1}
+- {competence_2}
+- {competence_3}
+
+## 4. Prérequis identifiés
+
+- {prerequis_1} (niveau 3ème SE)
+- {prerequis_2}
+
+## 5. Notions essentielles et secondaires
+
+### Notions essentielles (à traiter absolument)
+
+| Notion | Référence manuel (page) | Objectif associé |
+|--------|------------------------|------------------|
+| {notion_essentielle_1} | p.{page} | {objectif_lie} |
+| {notion_essentielle_2} | p.{page} | {objectif_lie} |
+
+### Notions secondaires (approfondissement optionnel)
+
+| Notion | Référence manuel (page) |
+|--------|------------------------|
+| {notion_secondaire_1} | p.{page} |
+
+## 6. Alignement avec le programme officiel tunisien
+
+Le contenu de ce cours est aligné sur le programme SVT 4ème Sciences Expérimentales, thème « {theme_programme} », pages {pages_manuel} du manuel scolaire.
+
+- [ ] Notions essentielles couvertes
+- [ ] Prérequis identifiés
+- [ ] Compétences du programme adressées
+
+## 7. Documents sources exploités
+
+| Source | Type | Pages | Utilisation |
+|--------|------|-------|-------------|
+| Manuel scolaire SVT 4ème SE | Manuel officiel | p.{pages} | Notions de base |
+| {source_2} | {type} | {pages} | {utilisation} |
+
+## 8. Décisions du Curriculum Analyst
+
+- Niveau retenu : {niveau}
+- Langue du cours : {langue} (décision : défaut ar, ou fr/en sur demande explicite)
+- Notions exclues (hors programme) : {exclusions}
+- Points nécessitant validation utilisateur : {points_validation}
+
+---
+*Généré par : Curriculum Analyst — EDUAI Motion Studio v3.9*
+*Statut : {statut}*

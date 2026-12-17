@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "la-mitose",
+  "engine": "remotion",
+  "title": "Carte des objectifs du lesson",
+  "durationSeconds": 14.0,
+  "durationFrames": 420,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-mitose/S02_objectives.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S02_objectives ../../output/la-mitose/render/scenes/S02.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S02_objectives ../../output/la-mitose/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [
+    "cell",
+    "chromosome",
+    "microscope"
+  ],
+  "componentsUsed": [
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "Cartes d'objectifs avec icônes donnent au lycéen la carte du voyage avant le départ — principe d'anticipation pédagogique.",
+  "engineSpecific": {
+    "compositionId": "S02_objectives"
+  }
+}

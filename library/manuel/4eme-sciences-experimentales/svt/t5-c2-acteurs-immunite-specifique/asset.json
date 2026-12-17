@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "manuel-t5c2-images",
+  "title": {
+    "fr": "Images du manuel — Les acteurs de l'immunité spécifique (T5·C2)",
+    "ar": "صور الكتاب المدرسي — فعلة المناعة النوعية"
+  },
+  "domain": "manuel",
+  "chapter": "t5-c2-acteurs-immunite-specifique",
+  "type": "reference-image",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — Les acteurs de l'immunité spécifique",
+  "tags": [
+    "manuel-scolaire",
+    "reference-visuelle",
+    "acteurs-immunite-specifique",
+    "schema",
+    "photo",
+    "graphique"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/plates.py",
+    "function": "build_reference_plate",
+    "params": {
+      "plate_width": 10.0,
+      "emission_strength": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview --engine cycles"
+  },
+  "files": {
+    "build": "build.py",
+    "manifest": "images.json"
+  },
+  "images": {
+    "manifest": "images.json",
+    "dir": "images",
+    "count": 59,
+    "types": {
+      "schema": 37,
+      "photo": 10,
+      "graphique": 6,
+      "micrographie": 5,
+      "objet": 1
+    },
+    "pages": [
+      282,
+      305
+    ]
+  },
+  "reuseFor": [
+    {
+      "video": "acteurs-immunite-specifique",
+      "roles": [
+        "plaque document — montrer la figure du manuel à l'écran",
+        "référence de vérité pour reconstruire le schéma en 3D",
+        "comparaison avant/après : manuel ↔ animation EDUAI"
+      ]
+    },
+    {
+      "video": "revision-acteurs-immunite-specifique",
+      "roles": [
+        "support de révision fidèle au manuel (Bac)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manuel scolaire SVT 4ème année secondaire — Sciences expérimentales, CNP Tunisie 2010 (images extraites, pages 282–305)",
+      "url": "https://www.cnp.tn/",
+      "publisher": "Centre National Pédagogique, Tunisie"
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "reviewer": "scientific-reviewer"
+  },
+  "origin": {
+    "lesson": "acteurs-immunite-specifique",
+    "harvested": "2026-12-04",
+    "pipeline": "extraction iLovePDF → rattachement aux pages (empreinte perceptive + corrélation croisée sur pages rendues) → classification VLM (type + description FR) → traduction AR"
+  },
+  "notes": "59 images rattachées à ce chapitre, vérifiées page par page. Types : schema=37, photo=10, graphique=6, micrographie=5, objet=1. Les images p.5/81/161/264 (pages d'ouverture d'axe) sont rattachées au premier chapitre de l'axe."
+}

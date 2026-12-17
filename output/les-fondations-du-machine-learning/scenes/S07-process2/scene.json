@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S07",
+  "lessonSlug": "les-fondations-du-machine-learning",
+  "engine": "manim",
+  "title": "Régression linéaire : prédire un prix continu",
+  "durationSeconds": 43.5,
+  "durationFrames": 1305,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/les-fondations-du-machine-learning/render/media output/les-fondations-du-machine-learning/scenes/S07-process2/scene.py S07ProcessScene",
+  "renderCommand": "manim -qh --format=mp4 --media_dir output/les-fondations-du-machine-learning/render/media output/les-fondations-du-machine-learning/scenes/S07-process2/scene.py S07ProcessScene",
+  "output": "render/scenes/S07.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "engines/manim/templates/formula_scene.py"
+  ],
+  "status": "previewed",
+  "notes": "Régression linéaire sourcée (100 m² → 252 k€, 105 m² → 288 k€) — Manim pour la droite, les résidus et la projection",
+  "inputHash": "153d67b5b9bc64f0",
+  "engineSpecific": {
+    "sceneClass": "S07ProcessScene"
+  }
+}

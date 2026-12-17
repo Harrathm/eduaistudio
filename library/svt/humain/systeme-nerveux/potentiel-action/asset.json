@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-nerveux-potentiel-action",
+  "title": {
+    "fr": "Potentiel d'action — les 4 phases de la dépolarisation au retour au repos",
+    "ar": "كمون العمل — المراحل الأربع من الاستقطاب إلى العودة للراحة"
+  },
+  "domain": "svt",
+  "chapter": "tissu-nerveux",
+  "type": "chart",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — tissu nerveux",
+  "tags": [
+    "potentiel-action",
+    "depolarisation",
+    "repolarisation",
+    "canaux-na",
+    "canaux-k"
+  ],
+  "asset": {
+    "file": "potentiel-action.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "potentiel-action.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "tissu-nerveux",
+      "roles": [
+        "enregistrement du PA — les 4 phases du manuel ch.1 thème 4"
+      ]
+    },
+    {
+      "video": "message-nerveux",
+      "roles": [
+        "codage en fréquence — loi tout ou rien"
+      ]
+    },
+    {
+      "video": "anesthesie",
+      "roles": [
+        "blocage des canaux Na — extension"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, ch.12 Nervous Tissue",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "tissu-nerveux",
+    "harvested": "2026-12-02"
+  },
+  "notes": "منحنى mV/ ms بأربع مناطق ملونة مع عتبة −55 mV وكمون راحة −70 mV — قيم مطابقة للكتاب. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 1 : Le tissu nerveux، ص 168-172"
+}

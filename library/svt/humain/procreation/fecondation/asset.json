@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-fecondation",
+  "title": {
+    "fr": "Fécondation — 4 étapes de l'approche à la réaction corticale",
+    "ar": "الإلقاح — أربع مراحل من الاقتراب إلى الردّ القشري"
+  },
+  "domain": "svt",
+  "chapter": "procreation",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — procreation",
+  "tags": [
+    "fecondation",
+    "ovocyte-ii",
+    "zone-pellucide",
+    "corona-radiata",
+    "reaction-corticale"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/reproduction.py",
+    "function": "build_fertilization",
+    "params": {},
+    "buildCommand": "blender --background --python build.py -- --preview --stage approach"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "fecondation.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "procreation",
+      "roles": [
+        "séquence complète de la fécondation en 4 plans successifs (40 s)"
+      ]
+    },
+    {
+      "video": "fecondation-in-vitro",
+      "roles": [
+        "micro-manipulation ICSI — l'ovocyte vu de près"
+      ]
+    },
+    {
+      "video": "contraception",
+      "roles": [
+        "ce que empêchent les contraceptifs — le point de blocage"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, ch.43 Animal Reproduction and Development",
+      "url": "https://openstax.org/books/biology-2e/pages/43-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "procreation",
+    "harvested": "2026-12-02"
+  },
+  "notes": "المرحلة القشرية تعرض الحبيبات القشرية المتوهجة وهي تصدّ النطاف الفائضة — مفتاح شرح أحادية الإلقاح. animate_fertilize(t) متاح للتحريك المتصل. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 3 : La procréation، ص 57-64"
+}

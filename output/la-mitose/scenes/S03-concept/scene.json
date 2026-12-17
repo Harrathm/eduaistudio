@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "la-mitose",
+  "engine": "remotion",
+  "title": "Qu'est-ce que la mitose ?",
+  "durationSeconds": 41.5,
+  "durationFrames": 1245,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-mitose/S03_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03_concept ../../output/la-mitose/render/scenes/S03.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03_concept ../../output/la-mitose/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [
+    "cell",
+    "microscope"
+  ],
+  "componentsUsed": [
+    "KineticText",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "Définition mot à mot et contraste mitose/amitose : le texte à l'écran soutient la compréhension sans la dupliquer.",
+  "engineSpecific": {
+    "compositionId": "S03_concept"
+  }
+}

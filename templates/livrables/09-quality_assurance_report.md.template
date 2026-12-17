@@ -1,0 +1,68 @@
+# Quality Assurance Report — {slug}
+
+> Produit par : Scientific Pedagogical QC (Étape 14 du workflow 14 étapes)
+> Date : {date}
+> Slug : {slug}
+> Langue : {langue}
+
+## 1. Décision finale
+
+**Décision** : {decision}  (« مقبول » / « يحتاج تعديلات »)
+
+## 2. Scoring qualité (sur 100)
+
+| Critère | Points obtenus | Points max | Justification (avec références scènes) |
+|---------|---------------|------------|----------------------------------------|
+| Exactitude scientifique | {score_science} / 25 | 25 | {justification_science} |
+| Cohérence pédagogique | {score_pedago} / 20 | 20 | {justification_pedago} |
+| Continuité narrative | {score_narratif} / 20 | 20 | {justification_narratif} |
+| Correspondance narration/animation | {score_sync} / 15 | 15 | {justification_sync} |
+| Continuité visuelle | {score_visuel} / 10 | 10 | {justification_visuel} |
+| Qualité du rythme audiovisuel | {score_rythme} / 10 | 10 | {justification_rythme} |
+| **TOTAL** | **{score_total} / 100** | **100** | |
+
+## 3. Seuils et décision
+
+| Score | Statut | Action |
+|-------|--------|--------|
+| 90-100 | Validation | Vidéo prête pour export |
+| 80-89 | Validation conditionnelle | Corrections mineures requises |
+| < 80 | Révision obligatoire | Reprise des étapes concernées |
+
+**Score obtenu** : {score_total} → {statut_seuil}
+
+## 4. Règle de rejet impératif
+
+{regle_refus}
+
+Aucune erreur scientifique majeure ou contradiction pédagogique fondamentale n'a été détectée → la vidéo n'est pas rejetée automatiquement.
+OU
+Une erreur scientifique majeure a été détectée : {erreur_majeure} → **REJET AUTOMATIQUE** quel que soit le score.
+
+## 5. Tableau des observations par scène
+
+| Scène | Élément | Gravité | Description précise | Correction proposée |
+|-------|---------|---------|---------------------|---------------------|
+| S01 | {element} | {gravite} | {description} | {correction} |
+| S02 | {element} | {gravite} | {description} | {correction} |
+| ... | ... | ... | ... | ... |
+
+## 6. Statistiques
+
+- Scènes inspectées : {nombre_scenes}
+- Faits scientifiques traçés : {faits_traces} / {faits_total}
+- Transitions justifiées : {transitions_justifiees} / {transitions_total}
+- Erreurs bloquantes : {erreurs_bloquantes}
+- Avertissements : {avertissements}
+
+## 7. Note pour le maitre d'ouvrage (humain)
+
+Trois points à vérifier avant publication :
+
+1. {point_1}
+2. {point_2}
+3. {point_3}
+
+---
+*Généré par : Scientific Pedagogical QC — EDUAI Motion Studio v3.9*
+*Statut : {statut}*

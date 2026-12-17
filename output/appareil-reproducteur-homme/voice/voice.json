@@ -1,0 +1,5157 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "appareil-reproducteur-homme",
+  "language": "fr-FR",
+  "languageKey": "fr",
+  "provider": "edge-tts",
+  "voiceId": "fr-FR-DeniseNeural",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "EDUAI Learning. Sciences de la vie et de la Terre, 4e année secondaire. Aujourd'hui : la fonction reproductrice chez l'homme.",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "textHash": "42c379a3097d",
+      "durationSeconds": 9.19,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "EDUAI",
+          "start": 0.75,
+          "end": 1.093
+        },
+        {
+          "w": "Learning",
+          "start": 1.135,
+          "end": 1.684
+        },
+        {
+          "w": "Sciences",
+          "start": 1.727,
+          "end": 2.275
+        },
+        {
+          "w": "de",
+          "start": 2.318,
+          "end": 2.455
+        },
+        {
+          "w": "la",
+          "start": 2.497,
+          "end": 2.634
+        },
+        {
+          "w": "vie",
+          "start": 2.677,
+          "end": 2.883
+        },
+        {
+          "w": "et",
+          "start": 2.926,
+          "end": 3.063
+        },
+        {
+          "w": "de",
+          "start": 3.105,
+          "end": 3.242
+        },
+        {
+          "w": "la",
+          "start": 3.285,
+          "end": 3.422
+        },
+        {
+          "w": "Terre",
+          "start": 3.465,
+          "end": 3.808
+        },
+        {
+          "w": "4e",
+          "start": 3.85,
+          "end": 3.988
+        },
+        {
+          "w": "année",
+          "start": 4.03,
+          "end": 4.373
+        },
+        {
+          "w": "secondaire",
+          "start": 4.416,
+          "end": 5.101
+        },
+        {
+          "w": "Aujourd'hui",
+          "start": 5.144,
+          "end": 5.898
+        },
+        {
+          "w": "la",
+          "start": 5.941,
+          "end": 6.078
+        },
+        {
+          "w": "fonction",
+          "start": 6.12,
+          "end": 6.669
+        },
+        {
+          "w": "reproductrice",
+          "start": 6.712,
+          "end": 7.603
+        },
+        {
+          "w": "chez",
+          "start": 7.645,
+          "end": 7.919
+        },
+        {
+          "w": "l'homme",
+          "start": 7.962,
+          "end": 8.442
+        }
+      ],
+      "wordsCount": 19
+    },
+    {
+      "sceneId": "S02",
+      "type": "hook",
+      "text": "Un organe produit des gamètes et une hormone, hors du corps. Voilà une énigme. Deux testicules, quatre voies, trois glandes. Que produit chaque pièce ?",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "textHash": "5d096149ddfd",
+      "durationSeconds": 10.68,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Un",
+          "start": 0.75,
+          "end": 0.888
+        },
+        {
+          "w": "organe",
+          "start": 0.928,
+          "end": 1.341
+        },
+        {
+          "w": "produit",
+          "start": 1.381,
+          "end": 1.863
+        },
+        {
+          "w": "des",
+          "start": 1.902,
+          "end": 2.109
+        },
+        {
+          "w": "gamètes",
+          "start": 2.149,
+          "end": 2.631
+        },
+        {
+          "w": "et",
+          "start": 2.671,
+          "end": 2.809
+        },
+        {
+          "w": "une",
+          "start": 2.848,
+          "end": 3.055
+        },
+        {
+          "w": "hormone",
+          "start": 3.095,
+          "end": 3.577
+        },
+        {
+          "w": "hors",
+          "start": 3.617,
+          "end": 3.892
+        },
+        {
+          "w": "du",
+          "start": 3.932,
+          "end": 4.07
+        },
+        {
+          "w": "corps",
+          "start": 4.11,
+          "end": 4.454
+        },
+        {
+          "w": "Voilà",
+          "start": 4.494,
+          "end": 4.838
+        },
+        {
+          "w": "une",
+          "start": 4.878,
+          "end": 5.085
+        },
+        {
+          "w": "énigme",
+          "start": 5.124,
+          "end": 5.538
+        },
+        {
+          "w": "Deux",
+          "start": 5.577,
+          "end": 5.853
+        },
+        {
+          "w": "testicules",
+          "start": 5.893,
+          "end": 6.581
+        },
+        {
+          "w": "quatre",
+          "start": 6.621,
+          "end": 7.034
+        },
+        {
+          "w": "voies",
+          "start": 7.074,
+          "end": 7.418
+        },
+        {
+          "w": "trois",
+          "start": 7.458,
+          "end": 7.803
+        },
+        {
+          "w": "glandes",
+          "start": 7.843,
+          "end": 8.324
+        },
+        {
+          "w": "Que",
+          "start": 8.364,
+          "end": 8.571
+        },
+        {
+          "w": "produit",
+          "start": 8.611,
+          "end": 9.093
+        },
+        {
+          "w": "chaque",
+          "start": 9.133,
+          "end": 9.546
+        },
+        {
+          "w": "pièce",
+          "start": 9.586,
+          "end": 9.93
+        }
+      ],
+      "wordsCount": 24
+    },
+    {
+      "sceneId": "S03",
+      "type": "objectives",
+      "text": "À la fin de cette leçon, tu sauras nommer les organes internes et externes. Tu décriras l'organisation du testicule, de l'albuginée au tubule séminifère. Tu distingueras les cellules de Sertoli des cellules de Leydig.",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "textHash": "a004762d925f",
+      "durationSeconds": 15.31,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "À",
+          "start": 0.75,
+          "end": 0.888
+        },
+        {
+          "w": "la",
+          "start": 0.93,
+          "end": 1.068
+        },
+        {
+          "w": "fin",
+          "start": 1.11,
+          "end": 1.317
+        },
+        {
+          "w": "de",
+          "start": 1.359,
+          "end": 1.497
+        },
+        {
+          "w": "cette",
+          "start": 1.539,
+          "end": 1.884
+        },
+        {
+          "w": "leçon",
+          "start": 1.926,
+          "end": 2.271
+        },
+        {
+          "w": "tu",
+          "start": 2.313,
+          "end": 2.451
+        },
+        {
+          "w": "sauras",
+          "start": 2.493,
+          "end": 2.908
+        },
+        {
+          "w": "nommer",
+          "start": 2.949,
+          "end": 3.364
+        },
+        {
+          "w": "les",
+          "start": 3.406,
+          "end": 3.613
+        },
+        {
+          "w": "organes",
+          "start": 3.655,
+          "end": 4.138
+        },
+        {
+          "w": "internes",
+          "start": 4.18,
+          "end": 4.732
+        },
+        {
+          "w": "et",
+          "start": 4.774,
+          "end": 4.912
+        },
+        {
+          "w": "externes",
+          "start": 4.954,
+          "end": 5.507
+        },
+        {
+          "w": "Tu",
+          "start": 5.549,
+          "end": 5.687
+        },
+        {
+          "w": "décriras",
+          "start": 5.729,
+          "end": 6.281
+        },
+        {
+          "w": "l'organisation",
+          "start": 6.323,
+          "end": 7.29
+        },
+        {
+          "w": "du",
+          "start": 7.332,
+          "end": 7.47
+        },
+        {
+          "w": "testicule",
+          "start": 7.512,
+          "end": 8.133
+        },
+        {
+          "w": "de",
+          "start": 8.175,
+          "end": 8.313
+        },
+        {
+          "w": "l'albuginée",
+          "start": 8.355,
+          "end": 9.115
+        },
+        {
+          "w": "au",
+          "start": 9.156,
+          "end": 9.295
+        },
+        {
+          "w": "tubule",
+          "start": 9.336,
+          "end": 9.751
+        },
+        {
+          "w": "séminifère",
+          "start": 9.793,
+          "end": 10.483
+        },
+        {
+          "w": "Tu",
+          "start": 10.525,
+          "end": 10.663
+        },
+        {
+          "w": "distingueras",
+          "start": 10.705,
+          "end": 11.534
+        },
+        {
+          "w": "les",
+          "start": 11.576,
+          "end": 11.783
+        },
+        {
+          "w": "cellules",
+          "start": 11.825,
+          "end": 12.377
+        },
+        {
+          "w": "de",
+          "start": 12.419,
+          "end": 12.557
+        },
+        {
+          "w": "Sertoli",
+          "start": 12.599,
+          "end": 13.082
+        },
+        {
+          "w": "des",
+          "start": 13.124,
+          "end": 13.331
+        },
+        {
+          "w": "cellules",
+          "start": 13.373,
+          "end": 13.926
+        },
+        {
+          "w": "de",
+          "start": 13.968,
+          "end": 14.106
+        },
+        {
+          "w": "Leydig",
+          "start": 14.148,
+          "end": 14.562
+        }
+      ],
+      "wordsCount": 34
+    },
+    {
+      "sceneId": "S04",
+      "type": "diagram",
+      "text": "Voici une coupe sagittale du petit bassin. La vessie, en avant, et le rectum, en arrière, servent de repères. Sous la vessie, deux testicules sont logés dans le scrotum. Chaque testicule est coiffé par l'épididyme, un conduit pelotonné. Le canal déférent monte ensuite vers le bassin. Derrière la vessie, les vésicules séminales rejoignent la prostate, placée sous la vessie. Leur confluence forme le canal éjaculateur. Repère le trajet : production, maturation, transport, sécrétions.",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "textHash": "ecadb3240c1f",
+      "durationSeconds": 29.02,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Voici",
+          "start": 0.75,
+          "end": 1.065
+        },
+        {
+          "w": "une",
+          "start": 1.104,
+          "end": 1.293
+        },
+        {
+          "w": "coupe",
+          "start": 1.332,
+          "end": 1.647
+        },
+        {
+          "w": "sagittale",
+          "start": 1.685,
+          "end": 2.253
+        },
+        {
+          "w": "du",
+          "start": 2.291,
+          "end": 2.417
+        },
+        {
+          "w": "petit",
+          "start": 2.456,
+          "end": 2.771
+        },
+        {
+          "w": "bassin",
+          "start": 2.81,
+          "end": 3.188
+        },
+        {
+          "w": "La",
+          "start": 3.227,
+          "end": 3.353
+        },
+        {
+          "w": "vessie",
+          "start": 3.392,
+          "end": 3.77
+        },
+        {
+          "w": "en",
+          "start": 3.808,
+          "end": 3.934
+        },
+        {
+          "w": "avant",
+          "start": 3.973,
+          "end": 4.288
+        },
+        {
+          "w": "et",
+          "start": 4.327,
+          "end": 4.453
+        },
+        {
+          "w": "le",
+          "start": 4.492,
+          "end": 4.618
+        },
+        {
+          "w": "rectum",
+          "start": 4.657,
+          "end": 5.035
+        },
+        {
+          "w": "en",
+          "start": 5.073,
+          "end": 5.199
+        },
+        {
+          "w": "arrière",
+          "start": 5.238,
+          "end": 5.679
+        },
+        {
+          "w": "servent",
+          "start": 5.718,
+          "end": 6.159
+        },
+        {
+          "w": "de",
+          "start": 6.198,
+          "end": 6.324
+        },
+        {
+          "w": "repères",
+          "start": 6.363,
+          "end": 6.804
+        },
+        {
+          "w": "Sous",
+          "start": 6.843,
+          "end": 7.095
+        },
+        {
+          "w": "la",
+          "start": 7.133,
+          "end": 7.259
+        },
+        {
+          "w": "vessie",
+          "start": 7.298,
+          "end": 7.676
+        },
+        {
+          "w": "deux",
+          "start": 7.715,
+          "end": 7.967
+        },
+        {
+          "w": "testicules",
+          "start": 8.006,
+          "end": 8.636
+        },
+        {
+          "w": "sont",
+          "start": 8.675,
+          "end": 8.927
+        },
+        {
+          "w": "logés",
+          "start": 8.965,
+          "end": 9.281
+        },
+        {
+          "w": "dans",
+          "start": 9.319,
+          "end": 9.571
+        },
+        {
+          "w": "le",
+          "start": 9.61,
+          "end": 9.736
+        },
+        {
+          "w": "scrotum",
+          "start": 9.775,
+          "end": 10.216
+        },
+        {
+          "w": "Chaque",
+          "start": 10.255,
+          "end": 10.633
+        },
+        {
+          "w": "testicule",
+          "start": 10.672,
+          "end": 11.239
+        },
+        {
+          "w": "est",
+          "start": 11.277,
+          "end": 11.466
+        },
+        {
+          "w": "coiffé",
+          "start": 11.505,
+          "end": 11.883
+        },
+        {
+          "w": "par",
+          "start": 11.922,
+          "end": 12.111
+        },
+        {
+          "w": "l'épididyme",
+          "start": 12.15,
+          "end": 12.843
+        },
+        {
+          "w": "un",
+          "start": 12.882,
+          "end": 13.008
+        },
+        {
+          "w": "conduit",
+          "start": 13.047,
+          "end": 13.488
+        },
+        {
+          "w": "pelotonné",
+          "start": 13.526,
+          "end": 14.094
+        },
+        {
+          "w": "Le",
+          "start": 14.132,
+          "end": 14.258
+        },
+        {
+          "w": "canal",
+          "start": 14.297,
+          "end": 14.612
+        },
+        {
+          "w": "déférent",
+          "start": 14.651,
+          "end": 15.155
+        },
+        {
+          "w": "monte",
+          "start": 15.194,
+          "end": 15.509
+        },
+        {
+          "w": "ensuite",
+          "start": 15.548,
+          "end": 15.989
+        },
+        {
+          "w": "vers",
+          "start": 16.027,
+          "end": 16.279
+        },
+        {
+          "w": "le",
+          "start": 16.318,
+          "end": 16.444
+        },
+        {
+          "w": "bassin",
+          "start": 16.483,
+          "end": 16.861
+        },
+        {
+          "w": "Derrière",
+          "start": 16.9,
+          "end": 17.404
+        },
+        {
+          "w": "la",
+          "start": 17.443,
+          "end": 17.569
+        },
+        {
+          "w": "vessie",
+          "start": 17.608,
+          "end": 17.986
+        },
+        {
+          "w": "les",
+          "start": 18.024,
+          "end": 18.213
+        },
+        {
+          "w": "vésicules",
+          "start": 18.252,
+          "end": 18.819
+        },
+        {
+          "w": "séminales",
+          "start": 18.858,
+          "end": 19.425
+        },
+        {
+          "w": "rejoignent",
+          "start": 19.464,
+          "end": 20.094
+        },
+        {
+          "w": "la",
+          "start": 20.133,
+          "end": 20.259
+        },
+        {
+          "w": "prostate",
+          "start": 20.298,
+          "end": 20.802
+        },
+        {
+          "w": "placée",
+          "start": 20.84,
+          "end": 21.219
+        },
+        {
+          "w": "sous",
+          "start": 21.257,
+          "end": 21.509
+        },
+        {
+          "w": "la",
+          "start": 21.548,
+          "end": 21.674
+        },
+        {
+          "w": "vessie",
+          "start": 21.713,
+          "end": 22.091
+        },
+        {
+          "w": "Leur",
+          "start": 22.13,
+          "end": 22.382
+        },
+        {
+          "w": "confluence",
+          "start": 22.421,
+          "end": 23.051
+        },
+        {
+          "w": "forme",
+          "start": 23.089,
+          "end": 23.404
+        },
+        {
+          "w": "le",
+          "start": 23.443,
+          "end": 23.569
+        },
+        {
+          "w": "canal",
+          "start": 23.608,
+          "end": 23.923
+        },
+        {
+          "w": "éjaculateur",
+          "start": 23.962,
+          "end": 24.655
+        },
+        {
+          "w": "Repère",
+          "start": 24.694,
+          "end": 25.072
+        },
+        {
+          "w": "le",
+          "start": 25.111,
+          "end": 25.237
+        },
+        {
+          "w": "trajet",
+          "start": 25.275,
+          "end": 25.653
+        },
+        {
+          "w": "production",
+          "start": 25.692,
+          "end": 26.322
+        },
+        {
+          "w": "maturation",
+          "start": 26.361,
+          "end": 26.991
+        },
+        {
+          "w": "transport",
+          "start": 27.03,
+          "end": 27.597
+        },
+        {
+          "w": "sécrétions",
+          "start": 27.636,
+          "end": 28.266
+        }
+      ],
+      "wordsCount": 72
+    },
+    {
+      "sceneId": "S05",
+      "type": "diagram",
+      "text": "Deux organes restent visibles à l'extérieur : le scrotum et le pénis. Le scrotum est une enveloppe musculo-cutanée qui contient les testicules. Le pénis est l'organe de copulation, traversé par l'urètre. Retiens ce point : les testicules ne sont pas restés dans l'abdomen. Ils descendent dans le scrotum pendant les deux derniers mois de la vie intra-utérine.",
+      "textFile": "voice/S05.txt",
+      "audioFile": "voice/S05.mp3",
+      "textHash": "76d1d073c404",
+      "durationSeconds": 23.71,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Deux",
+          "start": 0.75,
+          "end": 1.02
+        },
+        {
+          "w": "organes",
+          "start": 1.061,
+          "end": 1.534
+        },
+        {
+          "w": "restent",
+          "start": 1.575,
+          "end": 2.048
+        },
+        {
+          "w": "visibles",
+          "start": 2.089,
+          "end": 2.629
+        },
+        {
+          "w": "à",
+          "start": 2.67,
+          "end": 2.806
+        },
+        {
+          "w": "l'extérieur",
+          "start": 2.847,
+          "end": 3.59
+        },
+        {
+          "w": "le",
+          "start": 3.631,
+          "end": 3.766
+        },
+        {
+          "w": "scrotum",
+          "start": 3.807,
+          "end": 4.28
+        },
+        {
+          "w": "et",
+          "start": 4.321,
+          "end": 4.456
+        },
+        {
+          "w": "le",
+          "start": 4.497,
+          "end": 4.632
+        },
+        {
+          "w": "pénis",
+          "start": 4.673,
+          "end": 5.011
+        },
+        {
+          "w": "Le",
+          "start": 5.052,
+          "end": 5.187
+        },
+        {
+          "w": "scrotum",
+          "start": 5.228,
+          "end": 5.701
+        },
+        {
+          "w": "est",
+          "start": 5.742,
+          "end": 5.945
+        },
+        {
+          "w": "une",
+          "start": 5.986,
+          "end": 6.188
+        },
+        {
+          "w": "enveloppe",
+          "start": 6.23,
+          "end": 6.837
+        },
+        {
+          "w": "musculo-cutanée",
+          "start": 6.879,
+          "end": 7.892
+        },
+        {
+          "w": "qui",
+          "start": 7.933,
+          "end": 8.135
+        },
+        {
+          "w": "contient",
+          "start": 8.177,
+          "end": 8.717
+        },
+        {
+          "w": "les",
+          "start": 8.758,
+          "end": 8.961
+        },
+        {
+          "w": "testicules",
+          "start": 9.002,
+          "end": 9.677
+        },
+        {
+          "w": "Le",
+          "start": 9.718,
+          "end": 9.853
+        },
+        {
+          "w": "pénis",
+          "start": 9.894,
+          "end": 10.232
+        },
+        {
+          "w": "est",
+          "start": 10.273,
+          "end": 10.476
+        },
+        {
+          "w": "l'organe",
+          "start": 10.517,
+          "end": 11.057
+        },
+        {
+          "w": "de",
+          "start": 11.098,
+          "end": 11.233
+        },
+        {
+          "w": "copulation",
+          "start": 11.275,
+          "end": 11.95
+        },
+        {
+          "w": "traversé",
+          "start": 11.991,
+          "end": 12.531
+        },
+        {
+          "w": "par",
+          "start": 12.572,
+          "end": 12.775
+        },
+        {
+          "w": "l'urètre",
+          "start": 12.816,
+          "end": 13.357
+        },
+        {
+          "w": "Retiens",
+          "start": 13.398,
+          "end": 13.87
+        },
+        {
+          "w": "ce",
+          "start": 13.912,
+          "end": 14.047
+        },
+        {
+          "w": "point",
+          "start": 14.088,
+          "end": 14.425
+        },
+        {
+          "w": "les",
+          "start": 14.467,
+          "end": 14.669
+        },
+        {
+          "w": "testicules",
+          "start": 14.71,
+          "end": 15.386
+        },
+        {
+          "w": "ne",
+          "start": 15.427,
+          "end": 15.562
+        },
+        {
+          "w": "sont",
+          "start": 15.603,
+          "end": 15.873
+        },
+        {
+          "w": "pas",
+          "start": 15.914,
+          "end": 16.117
+        },
+        {
+          "w": "restés",
+          "start": 16.158,
+          "end": 16.563
+        },
+        {
+          "w": "dans",
+          "start": 16.604,
+          "end": 16.875
+        },
+        {
+          "w": "l'abdomen",
+          "start": 16.916,
+          "end": 17.524
+        },
+        {
+          "w": "Ils",
+          "start": 17.565,
+          "end": 17.767
+        },
+        {
+          "w": "descendent",
+          "start": 17.808,
+          "end": 18.484
+        },
+        {
+          "w": "dans",
+          "start": 18.525,
+          "end": 18.795
+        },
+        {
+          "w": "le",
+          "start": 18.836,
+          "end": 18.971
+        },
+        {
+          "w": "scrotum",
+          "start": 19.012,
+          "end": 19.485
+        },
+        {
+          "w": "pendant",
+          "start": 19.526,
+          "end": 19.999
+        },
+        {
+          "w": "les",
+          "start": 20.04,
+          "end": 20.243
+        },
+        {
+          "w": "deux",
+          "start": 20.284,
+          "end": 20.554
+        },
+        {
+          "w": "derniers",
+          "start": 20.595,
+          "end": 21.135
+        },
+        {
+          "w": "mois",
+          "start": 21.177,
+          "end": 21.447
+        },
+        {
+          "w": "de",
+          "start": 21.488,
+          "end": 21.623
+        },
+        {
+          "w": "la",
+          "start": 21.664,
+          "end": 21.799
+        },
+        {
+          "w": "vie",
+          "start": 21.84,
+          "end": 22.043
+        },
+        {
+          "w": "intra-utérine",
+          "start": 22.084,
+          "end": 22.962
+        }
+      ],
+      "wordsCount": 55
+    },
+    {
+      "sceneId": "S06",
+      "type": "3d",
+      "text": "Entrons dans un testicule. Autour de lui, la peau du scrotum. Puis une capsule blanche et résistante : l'albuginée. Elle envoie vers l'intérieur des cloisons qui découpent l'organe en lobules. Chaque testicule en compte deux à trois cents, soit environ deux cent cinquante. Dans chaque lobule s'enroulent les tubules séminifères. Ce sont des mètres de tube pelotonné dans un petit volume. Un testicule adulte mesure quinze à vingt-cinq millilitres. C'est dans ces tubules que naissent les spermatozoïdes. Entre eux reste un tissu interstitiel, mince et vascularisé.",
+      "textFile": "voice/S06.txt",
+      "audioFile": "voice/S06.mp3",
+      "textHash": "7ecad07cdede",
+      "durationSeconds": 34.13,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Entrons",
+          "start": 0.75,
+          "end": 1.189
+        },
+        {
+          "w": "dans",
+          "start": 1.228,
+          "end": 1.479
+        },
+        {
+          "w": "un",
+          "start": 1.518,
+          "end": 1.643
+        },
+        {
+          "w": "testicule",
+          "start": 1.682,
+          "end": 2.247
+        },
+        {
+          "w": "Autour",
+          "start": 2.286,
+          "end": 2.662
+        },
+        {
+          "w": "de",
+          "start": 2.701,
+          "end": 2.827
+        },
+        {
+          "w": "lui",
+          "start": 2.865,
+          "end": 3.054
+        },
+        {
+          "w": "la",
+          "start": 3.093,
+          "end": 3.218
+        },
+        {
+          "w": "peau",
+          "start": 3.257,
+          "end": 3.508
+        },
+        {
+          "w": "du",
+          "start": 3.547,
+          "end": 3.672
+        },
+        {
+          "w": "scrotum",
+          "start": 3.711,
+          "end": 4.15
+        },
+        {
+          "w": "Puis",
+          "start": 4.189,
+          "end": 4.44
+        },
+        {
+          "w": "une",
+          "start": 4.479,
+          "end": 4.667
+        },
+        {
+          "w": "capsule",
+          "start": 4.706,
+          "end": 5.145
+        },
+        {
+          "w": "blanche",
+          "start": 5.184,
+          "end": 5.623
+        },
+        {
+          "w": "et",
+          "start": 5.662,
+          "end": 5.788
+        },
+        {
+          "w": "résistante",
+          "start": 5.826,
+          "end": 6.454
+        },
+        {
+          "w": "l'albuginée",
+          "start": 6.493,
+          "end": 7.183
+        },
+        {
+          "w": "Elle",
+          "start": 7.222,
+          "end": 7.473
+        },
+        {
+          "w": "envoie",
+          "start": 7.512,
+          "end": 7.888
+        },
+        {
+          "w": "vers",
+          "start": 7.927,
+          "end": 8.178
+        },
+        {
+          "w": "l'intérieur",
+          "start": 8.217,
+          "end": 8.907
+        },
+        {
+          "w": "des",
+          "start": 8.946,
+          "end": 9.134
+        },
+        {
+          "w": "cloisons",
+          "start": 9.173,
+          "end": 9.675
+        },
+        {
+          "w": "qui",
+          "start": 9.714,
+          "end": 9.902
+        },
+        {
+          "w": "découpent",
+          "start": 9.941,
+          "end": 10.506
+        },
+        {
+          "w": "l'organe",
+          "start": 10.544,
+          "end": 11.046
+        },
+        {
+          "w": "en",
+          "start": 11.085,
+          "end": 11.211
+        },
+        {
+          "w": "lobules",
+          "start": 11.25,
+          "end": 11.689
+        },
+        {
+          "w": "Chaque",
+          "start": 11.728,
+          "end": 12.104
+        },
+        {
+          "w": "testicule",
+          "start": 12.143,
+          "end": 12.708
+        },
+        {
+          "w": "en",
+          "start": 12.746,
+          "end": 12.872
+        },
+        {
+          "w": "compte",
+          "start": 12.911,
+          "end": 13.287
+        },
+        {
+          "w": "deux",
+          "start": 13.326,
+          "end": 13.577
+        },
+        {
+          "w": "à",
+          "start": 13.616,
+          "end": 13.741
+        },
+        {
+          "w": "trois",
+          "start": 13.78,
+          "end": 14.094
+        },
+        {
+          "w": "cents",
+          "start": 14.133,
+          "end": 14.447
+        },
+        {
+          "w": "soit",
+          "start": 14.485,
+          "end": 14.736
+        },
+        {
+          "w": "environ",
+          "start": 14.775,
+          "end": 15.214
+        },
+        {
+          "w": "deux",
+          "start": 15.253,
+          "end": 15.504
+        },
+        {
+          "w": "cent",
+          "start": 15.543,
+          "end": 15.794
+        },
+        {
+          "w": "cinquante",
+          "start": 15.833,
+          "end": 16.398
+        },
+        {
+          "w": "Dans",
+          "start": 16.437,
+          "end": 16.688
+        },
+        {
+          "w": "chaque",
+          "start": 16.726,
+          "end": 17.103
+        },
+        {
+          "w": "lobule",
+          "start": 17.142,
+          "end": 17.518
+        },
+        {
+          "w": "s'enroulent",
+          "start": 17.557,
+          "end": 18.247
+        },
+        {
+          "w": "les",
+          "start": 18.286,
+          "end": 18.474
+        },
+        {
+          "w": "tubules",
+          "start": 18.513,
+          "end": 18.952
+        },
+        {
+          "w": "séminifères",
+          "start": 18.991,
+          "end": 19.681
+        },
+        {
+          "w": "Ce",
+          "start": 19.72,
+          "end": 19.846
+        },
+        {
+          "w": "sont",
+          "start": 19.885,
+          "end": 20.136
+        },
+        {
+          "w": "des",
+          "start": 20.174,
+          "end": 20.363
+        },
+        {
+          "w": "mètres",
+          "start": 20.401,
+          "end": 20.778
+        },
+        {
+          "w": "de",
+          "start": 20.817,
+          "end": 20.942
+        },
+        {
+          "w": "tube",
+          "start": 20.981,
+          "end": 21.232
+        },
+        {
+          "w": "pelotonné",
+          "start": 21.271,
+          "end": 21.836
+        },
+        {
+          "w": "dans",
+          "start": 21.875,
+          "end": 22.126
+        },
+        {
+          "w": "un",
+          "start": 22.164,
+          "end": 22.29
+        },
+        {
+          "w": "petit",
+          "start": 22.329,
+          "end": 22.642
+        },
+        {
+          "w": "volume",
+          "start": 22.681,
+          "end": 23.058
+        },
+        {
+          "w": "Un",
+          "start": 23.097,
+          "end": 23.222
+        },
+        {
+          "w": "testicule",
+          "start": 23.261,
+          "end": 23.826
+        },
+        {
+          "w": "adulte",
+          "start": 23.864,
+          "end": 24.241
+        },
+        {
+          "w": "mesure",
+          "start": 24.28,
+          "end": 24.656
+        },
+        {
+          "w": "quinze",
+          "start": 24.695,
+          "end": 25.072
+        },
+        {
+          "w": "à",
+          "start": 25.11,
+          "end": 25.236
+        },
+        {
+          "w": "vingt-cinq",
+          "start": 25.275,
+          "end": 25.902
+        },
+        {
+          "w": "millilitres",
+          "start": 25.941,
+          "end": 26.631
+        },
+        {
+          "w": "C'est",
+          "start": 26.67,
+          "end": 26.984
+        },
+        {
+          "w": "dans",
+          "start": 27.023,
+          "end": 27.274
+        },
+        {
+          "w": "ces",
+          "start": 27.313,
+          "end": 27.501
+        },
+        {
+          "w": "tubules",
+          "start": 27.54,
+          "end": 27.979
+        },
+        {
+          "w": "que",
+          "start": 28.018,
+          "end": 28.206
+        },
+        {
+          "w": "naissent",
+          "start": 28.245,
+          "end": 28.747
+        },
+        {
+          "w": "les",
+          "start": 28.786,
+          "end": 28.974
+        },
+        {
+          "w": "spermatozoïdes",
+          "start": 29.013,
+          "end": 29.891
+        },
+        {
+          "w": "Entre",
+          "start": 29.93,
+          "end": 30.244
+        },
+        {
+          "w": "eux",
+          "start": 30.283,
+          "end": 30.471
+        },
+        {
+          "w": "reste",
+          "start": 30.51,
+          "end": 30.823
+        },
+        {
+          "w": "un",
+          "start": 30.862,
+          "end": 30.988
+        },
+        {
+          "w": "tissu",
+          "start": 31.027,
+          "end": 31.34
+        },
+        {
+          "w": "interstitiel",
+          "start": 31.379,
+          "end": 32.132
+        },
+        {
+          "w": "mince",
+          "start": 32.171,
+          "end": 32.485
+        },
+        {
+          "w": "et",
+          "start": 32.523,
+          "end": 32.649
+        },
+        {
+          "w": "vascularisé",
+          "start": 32.688,
+          "end": 33.378
+        }
+      ],
+      "wordsCount": 85
+    },
+    {
+      "sceneId": "S07",
+      "type": "diagram",
+      "text": "Coupe microscopique d'un tubule séminifère. Sa paroi est un épithélium stratifié où les cellules germinales se multiplient. De grandes cellules de soutien les encadrent : les cellules de Sertoli. Elles nourrissent, protègent et accompagnent les cellules qui deviennent des spermatozoïdes. Regarde la lumière du tube : les spermatozoïdes s'y détachent. Le spermatozoïde mesure cinquante à soixante micromètres. Son flagelle est long, sa tête ne fait que quelques micromètres.",
+      "textFile": "voice/S07.txt",
+      "audioFile": "voice/S07.mp3",
+      "textHash": "b603d0dec35b",
+      "durationSeconds": 28.13,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Coupe",
+          "start": 0.75,
+          "end": 1.052
+        },
+        {
+          "w": "microscopique",
+          "start": 1.093,
+          "end": 1.878
+        },
+        {
+          "w": "d'un",
+          "start": 1.919,
+          "end": 2.16
+        },
+        {
+          "w": "tubule",
+          "start": 2.201,
+          "end": 2.563
+        },
+        {
+          "w": "séminifère",
+          "start": 2.604,
+          "end": 3.208
+        },
+        {
+          "w": "Sa",
+          "start": 3.249,
+          "end": 3.369
+        },
+        {
+          "w": "paroi",
+          "start": 3.41,
+          "end": 3.712
+        },
+        {
+          "w": "est",
+          "start": 3.753,
+          "end": 3.934
+        },
+        {
+          "w": "un",
+          "start": 3.975,
+          "end": 4.096
+        },
+        {
+          "w": "épithélium",
+          "start": 4.137,
+          "end": 4.741
+        },
+        {
+          "w": "stratifié",
+          "start": 4.782,
+          "end": 5.325
+        },
+        {
+          "w": "où",
+          "start": 5.366,
+          "end": 5.487
+        },
+        {
+          "w": "les",
+          "start": 5.528,
+          "end": 5.709
+        },
+        {
+          "w": "cellules",
+          "start": 5.75,
+          "end": 6.233
+        },
+        {
+          "w": "germinales",
+          "start": 6.274,
+          "end": 6.877
+        },
+        {
+          "w": "se",
+          "start": 6.918,
+          "end": 7.039
+        },
+        {
+          "w": "multiplient",
+          "start": 7.08,
+          "end": 7.744
+        },
+        {
+          "w": "De",
+          "start": 7.785,
+          "end": 7.906
+        },
+        {
+          "w": "grandes",
+          "start": 7.947,
+          "end": 8.369
+        },
+        {
+          "w": "cellules",
+          "start": 8.41,
+          "end": 8.893
+        },
+        {
+          "w": "de",
+          "start": 8.934,
+          "end": 9.055
+        },
+        {
+          "w": "soutien",
+          "start": 9.096,
+          "end": 9.518
+        },
+        {
+          "w": "les",
+          "start": 9.559,
+          "end": 9.74
+        },
+        {
+          "w": "encadrent",
+          "start": 9.781,
+          "end": 10.325
+        },
+        {
+          "w": "les",
+          "start": 10.365,
+          "end": 10.547
+        },
+        {
+          "w": "cellules",
+          "start": 10.588,
+          "end": 11.07
+        },
+        {
+          "w": "de",
+          "start": 11.111,
+          "end": 11.232
+        },
+        {
+          "w": "Sertoli",
+          "start": 11.273,
+          "end": 11.696
+        },
+        {
+          "w": "Elles",
+          "start": 11.737,
+          "end": 12.038
+        },
+        {
+          "w": "nourrissent",
+          "start": 12.079,
+          "end": 12.743
+        },
+        {
+          "w": "protègent",
+          "start": 12.784,
+          "end": 13.328
+        },
+        {
+          "w": "et",
+          "start": 13.369,
+          "end": 13.489
+        },
+        {
+          "w": "accompagnent",
+          "start": 13.53,
+          "end": 14.255
+        },
+        {
+          "w": "les",
+          "start": 14.296,
+          "end": 14.477
+        },
+        {
+          "w": "cellules",
+          "start": 14.518,
+          "end": 15.001
+        },
+        {
+          "w": "qui",
+          "start": 15.042,
+          "end": 15.223
+        },
+        {
+          "w": "deviennent",
+          "start": 15.264,
+          "end": 15.867
+        },
+        {
+          "w": "des",
+          "start": 15.908,
+          "end": 16.09
+        },
+        {
+          "w": "spermatozoïdes",
+          "start": 16.13,
+          "end": 16.976
+        },
+        {
+          "w": "Regarde",
+          "start": 17.017,
+          "end": 17.439
+        },
+        {
+          "w": "la",
+          "start": 17.48,
+          "end": 17.601
+        },
+        {
+          "w": "lumière",
+          "start": 17.642,
+          "end": 18.064
+        },
+        {
+          "w": "du",
+          "start": 18.105,
+          "end": 18.226
+        },
+        {
+          "w": "tube",
+          "start": 18.267,
+          "end": 18.508
+        },
+        {
+          "w": "les",
+          "start": 18.549,
+          "end": 18.731
+        },
+        {
+          "w": "spermatozoïdes",
+          "start": 18.771,
+          "end": 19.617
+        },
+        {
+          "w": "s'y",
+          "start": 19.658,
+          "end": 19.839
+        },
+        {
+          "w": "détachent",
+          "start": 19.88,
+          "end": 20.423
+        },
+        {
+          "w": "Le",
+          "start": 20.464,
+          "end": 20.585
+        },
+        {
+          "w": "spermatozoïde",
+          "start": 20.626,
+          "end": 21.41
+        },
+        {
+          "w": "mesure",
+          "start": 21.451,
+          "end": 21.814
+        },
+        {
+          "w": "cinquante",
+          "start": 21.854,
+          "end": 22.398
+        },
+        {
+          "w": "à",
+          "start": 22.439,
+          "end": 22.559
+        },
+        {
+          "w": "soixante",
+          "start": 22.6,
+          "end": 23.083
+        },
+        {
+          "w": "micromètres",
+          "start": 23.124,
+          "end": 23.788
+        },
+        {
+          "w": "Son",
+          "start": 23.829,
+          "end": 24.01
+        },
+        {
+          "w": "flagelle",
+          "start": 24.051,
+          "end": 24.534
+        },
+        {
+          "w": "est",
+          "start": 24.575,
+          "end": 24.756
+        },
+        {
+          "w": "long",
+          "start": 24.797,
+          "end": 25.039
+        },
+        {
+          "w": "sa",
+          "start": 25.08,
+          "end": 25.2
+        },
+        {
+          "w": "tête",
+          "start": 25.241,
+          "end": 25.483
+        },
+        {
+          "w": "ne",
+          "start": 25.524,
+          "end": 25.645
+        },
+        {
+          "w": "fait",
+          "start": 25.686,
+          "end": 25.927
+        },
+        {
+          "w": "que",
+          "start": 25.968,
+          "end": 26.149
+        },
+        {
+          "w": "quelques",
+          "start": 26.19,
+          "end": 26.673
+        },
+        {
+          "w": "micromètres",
+          "start": 26.714,
+          "end": 27.378
+        }
+      ],
+      "wordsCount": 66
+    },
+    {
+      "sceneId": "S08",
+      "type": "concept",
+      "text": "Entre les tubules, dans le tissu interstitiel, circulent les capillaires. Là se trouvent les cellules de Leydig. Elles fabriquent la testostérone, l'hormone mâle. Chez l'adulte, la testostéronémie atteint environ sept cents nanogrammes. Cela correspond à cent millilitres de plasma. Le testicule a donc deux fonctions. Exocrine par les tubules séminifères, endocrine par les cellules de Leydig.",
+      "textFile": "voice/S08.txt",
+      "audioFile": "voice/S08.mp3",
+      "textHash": "f99b53867b14",
+      "durationSeconds": 22.73,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Entre",
+          "start": 0.75,
+          "end": 1.04
+        },
+        {
+          "w": "les",
+          "start": 1.079,
+          "end": 1.253
+        },
+        {
+          "w": "tubules",
+          "start": 1.292,
+          "end": 1.698
+        },
+        {
+          "w": "dans",
+          "start": 1.737,
+          "end": 1.969
+        },
+        {
+          "w": "le",
+          "start": 2.008,
+          "end": 2.124
+        },
+        {
+          "w": "tissu",
+          "start": 2.162,
+          "end": 2.453
+        },
+        {
+          "w": "interstitiel",
+          "start": 2.491,
+          "end": 3.188
+        },
+        {
+          "w": "circulent",
+          "start": 3.227,
+          "end": 3.749
+        },
+        {
+          "w": "les",
+          "start": 3.788,
+          "end": 3.962
+        },
+        {
+          "w": "capillaires",
+          "start": 4.001,
+          "end": 4.64
+        },
+        {
+          "w": "Là",
+          "start": 4.678,
+          "end": 4.794
+        },
+        {
+          "w": "se",
+          "start": 4.833,
+          "end": 4.949
+        },
+        {
+          "w": "trouvent",
+          "start": 4.988,
+          "end": 5.452
+        },
+        {
+          "w": "les",
+          "start": 5.491,
+          "end": 5.665
+        },
+        {
+          "w": "cellules",
+          "start": 5.704,
+          "end": 6.168
+        },
+        {
+          "w": "de",
+          "start": 6.207,
+          "end": 6.323
+        },
+        {
+          "w": "Leydig",
+          "start": 6.362,
+          "end": 6.71
+        },
+        {
+          "w": "Elles",
+          "start": 6.749,
+          "end": 7.039
+        },
+        {
+          "w": "fabriquent",
+          "start": 7.078,
+          "end": 7.658
+        },
+        {
+          "w": "la",
+          "start": 7.697,
+          "end": 7.813
+        },
+        {
+          "w": "testostérone",
+          "start": 7.852,
+          "end": 8.548
+        },
+        {
+          "w": "l'hormone",
+          "start": 8.587,
+          "end": 9.11
+        },
+        {
+          "w": "mâle",
+          "start": 9.148,
+          "end": 9.381
+        },
+        {
+          "w": "Chez",
+          "start": 9.419,
+          "end": 9.651
+        },
+        {
+          "w": "l'adulte",
+          "start": 9.69,
+          "end": 10.155
+        },
+        {
+          "w": "la",
+          "start": 10.193,
+          "end": 10.309
+        },
+        {
+          "w": "testostéronémie",
+          "start": 10.348,
+          "end": 11.219
+        },
+        {
+          "w": "atteint",
+          "start": 11.258,
+          "end": 11.664
+        },
+        {
+          "w": "environ",
+          "start": 11.703,
+          "end": 12.109
+        },
+        {
+          "w": "sept",
+          "start": 12.148,
+          "end": 12.38
+        },
+        {
+          "w": "cents",
+          "start": 12.419,
+          "end": 12.709
+        },
+        {
+          "w": "nanogrammes",
+          "start": 12.748,
+          "end": 13.386
+        },
+        {
+          "w": "Cela",
+          "start": 13.425,
+          "end": 13.657
+        },
+        {
+          "w": "correspond",
+          "start": 13.696,
+          "end": 14.277
+        },
+        {
+          "w": "à",
+          "start": 14.315,
+          "end": 14.431
+        },
+        {
+          "w": "cent",
+          "start": 14.47,
+          "end": 14.702
+        },
+        {
+          "w": "millilitres",
+          "start": 14.741,
+          "end": 15.38
+        },
+        {
+          "w": "de",
+          "start": 15.418,
+          "end": 15.534
+        },
+        {
+          "w": "plasma",
+          "start": 15.573,
+          "end": 15.921
+        },
+        {
+          "w": "Le",
+          "start": 15.96,
+          "end": 16.076
+        },
+        {
+          "w": "testicule",
+          "start": 16.115,
+          "end": 16.637
+        },
+        {
+          "w": "a",
+          "start": 16.676,
+          "end": 16.792
+        },
+        {
+          "w": "donc",
+          "start": 16.831,
+          "end": 17.063
+        },
+        {
+          "w": "deux",
+          "start": 17.101,
+          "end": 17.334
+        },
+        {
+          "w": "fonctions",
+          "start": 17.372,
+          "end": 17.895
+        },
+        {
+          "w": "Exocrine",
+          "start": 17.934,
+          "end": 18.398
+        },
+        {
+          "w": "par",
+          "start": 18.437,
+          "end": 18.611
+        },
+        {
+          "w": "les",
+          "start": 18.65,
+          "end": 18.824
+        },
+        {
+          "w": "tubules",
+          "start": 18.862,
+          "end": 19.269
+        },
+        {
+          "w": "séminifères",
+          "start": 19.307,
+          "end": 19.946
+        },
+        {
+          "w": "endocrine",
+          "start": 19.985,
+          "end": 20.507
+        },
+        {
+          "w": "par",
+          "start": 20.546,
+          "end": 20.72
+        },
+        {
+          "w": "les",
+          "start": 20.759,
+          "end": 20.933
+        },
+        {
+          "w": "cellules",
+          "start": 20.972,
+          "end": 21.436
+        },
+        {
+          "w": "de",
+          "start": 21.475,
+          "end": 21.591
+        },
+        {
+          "w": "Leydig",
+          "start": 21.63,
+          "end": 21.978
+        }
+      ],
+      "wordsCount": 56
+    },
+    {
+      "sceneId": "S09",
+      "type": "concept",
+      "text": "Pourquoi cette position externe ? La spermatogenèse exige une température fraîche. Dans le scrotum, elle est d'environ trente-cinq degrés Celsius. C'est deux à trois degrés de moins que le corps. Au-dessus de cette valeur, la spermatogenèse s'arrête. Le muscle dartos et le crémaster rapprochent ou éloignent les testicules : un thermostat vivant.",
+      "textFile": "voice/S09.txt",
+      "audioFile": "voice/S09.mp3",
+      "textHash": "14c5a001af45",
+      "durationSeconds": 21.26,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Pourquoi",
+          "start": 0.75,
+          "end": 1.244
+        },
+        {
+          "w": "cette",
+          "start": 1.284,
+          "end": 1.593
+        },
+        {
+          "w": "position",
+          "start": 1.634,
+          "end": 2.128
+        },
+        {
+          "w": "externe",
+          "start": 2.168,
+          "end": 2.6
+        },
+        {
+          "w": "La",
+          "start": 2.641,
+          "end": 2.764
+        },
+        {
+          "w": "spermatogenèse",
+          "start": 2.805,
+          "end": 3.669
+        },
+        {
+          "w": "exige",
+          "start": 3.71,
+          "end": 4.018
+        },
+        {
+          "w": "une",
+          "start": 4.059,
+          "end": 4.244
+        },
+        {
+          "w": "température",
+          "start": 4.284,
+          "end": 4.964
+        },
+        {
+          "w": "fraîche",
+          "start": 5.004,
+          "end": 5.436
+        },
+        {
+          "w": "Dans",
+          "start": 5.477,
+          "end": 5.724
+        },
+        {
+          "w": "le",
+          "start": 5.764,
+          "end": 5.888
+        },
+        {
+          "w": "scrotum",
+          "start": 5.928,
+          "end": 6.36
+        },
+        {
+          "w": "elle",
+          "start": 6.401,
+          "end": 6.648
+        },
+        {
+          "w": "est",
+          "start": 6.688,
+          "end": 6.873
+        },
+        {
+          "w": "d'environ",
+          "start": 6.914,
+          "end": 7.47
+        },
+        {
+          "w": "trente-cinq",
+          "start": 7.51,
+          "end": 8.189
+        },
+        {
+          "w": "degrés",
+          "start": 8.23,
+          "end": 8.6
+        },
+        {
+          "w": "Celsius",
+          "start": 8.64,
+          "end": 9.073
+        },
+        {
+          "w": "C'est",
+          "start": 9.113,
+          "end": 9.422
+        },
+        {
+          "w": "deux",
+          "start": 9.462,
+          "end": 9.709
+        },
+        {
+          "w": "à",
+          "start": 9.75,
+          "end": 9.873
+        },
+        {
+          "w": "trois",
+          "start": 9.914,
+          "end": 10.222
+        },
+        {
+          "w": "degrés",
+          "start": 10.263,
+          "end": 10.633
+        },
+        {
+          "w": "de",
+          "start": 10.674,
+          "end": 10.797
+        },
+        {
+          "w": "moins",
+          "start": 10.837,
+          "end": 11.146
+        },
+        {
+          "w": "que",
+          "start": 11.187,
+          "end": 11.372
+        },
+        {
+          "w": "le",
+          "start": 11.412,
+          "end": 11.536
+        },
+        {
+          "w": "corps",
+          "start": 11.576,
+          "end": 11.885
+        },
+        {
+          "w": "Au-dessus",
+          "start": 11.925,
+          "end": 12.481
+        },
+        {
+          "w": "de",
+          "start": 12.521,
+          "end": 12.645
+        },
+        {
+          "w": "cette",
+          "start": 12.685,
+          "end": 12.994
+        },
+        {
+          "w": "valeur",
+          "start": 13.034,
+          "end": 13.405
+        },
+        {
+          "w": "la",
+          "start": 13.445,
+          "end": 13.569
+        },
+        {
+          "w": "spermatogenèse",
+          "start": 13.609,
+          "end": 14.474
+        },
+        {
+          "w": "s'arrête",
+          "start": 14.514,
+          "end": 15.008
+        },
+        {
+          "w": "Le",
+          "start": 15.049,
+          "end": 15.172
+        },
+        {
+          "w": "muscle",
+          "start": 15.213,
+          "end": 15.583
+        },
+        {
+          "w": "dartos",
+          "start": 15.623,
+          "end": 15.994
+        },
+        {
+          "w": "et",
+          "start": 16.034,
+          "end": 16.158
+        },
+        {
+          "w": "le",
+          "start": 16.198,
+          "end": 16.322
+        },
+        {
+          "w": "crémaster",
+          "start": 16.362,
+          "end": 16.918
+        },
+        {
+          "w": "rapprochent",
+          "start": 16.958,
+          "end": 17.638
+        },
+        {
+          "w": "ou",
+          "start": 17.678,
+          "end": 17.801
+        },
+        {
+          "w": "éloignent",
+          "start": 17.842,
+          "end": 18.398
+        },
+        {
+          "w": "les",
+          "start": 18.438,
+          "end": 18.623
+        },
+        {
+          "w": "testicules",
+          "start": 18.664,
+          "end": 19.281
+        },
+        {
+          "w": "un",
+          "start": 19.322,
+          "end": 19.445
+        },
+        {
+          "w": "thermostat",
+          "start": 19.485,
+          "end": 20.103
+        },
+        {
+          "w": "vivant",
+          "start": 20.143,
+          "end": 20.514
+        }
+      ],
+      "wordsCount": 50
+    },
+    {
+      "sceneId": "S10",
+      "type": "process",
+      "text": "Suivons un spermatozoïde. Il quitte le tubule séminifère par le tube droit, puis gagne le rete testis. Les canaux efférents le mènent à la tête de l'épididyme. Premier segment : l'épididyme, où il achève sa maturation. Deuxième segment : le canal déférent, long d'environ quarante centimètres. Il monte dans le cordon spermatique. Troisième segment : le canal éjaculateur, court, formé avec le conduit de la vésicule séminale. Quatrième segment : l'urètre, conduit commun, qui traverse la prostate puis le pénis. Quatre stations, un seul trajet. Les spermatozoïdes ne passent ni par les uretères ni par la vessie.",
+      "textFile": "voice/S10.txt",
+      "audioFile": "voice/S10.mp3",
+      "textHash": "da48a92ba5cc",
+      "durationSeconds": 40.03,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Suivons",
+          "start": 0.75,
+          "end": 1.239
+        },
+        {
+          "w": "un",
+          "start": 1.281,
+          "end": 1.421
+        },
+        {
+          "w": "spermatozoïde",
+          "start": 1.463,
+          "end": 2.372
+        },
+        {
+          "w": "Il",
+          "start": 2.414,
+          "end": 2.554
+        },
+        {
+          "w": "quitte",
+          "start": 2.596,
+          "end": 3.015
+        },
+        {
+          "w": "le",
+          "start": 3.057,
+          "end": 3.197
+        },
+        {
+          "w": "tubule",
+          "start": 3.239,
+          "end": 3.658
+        },
+        {
+          "w": "séminifère",
+          "start": 3.7,
+          "end": 4.399
+        },
+        {
+          "w": "par",
+          "start": 4.441,
+          "end": 4.651
+        },
+        {
+          "w": "le",
+          "start": 4.693,
+          "end": 4.833
+        },
+        {
+          "w": "tube",
+          "start": 4.874,
+          "end": 5.154
+        },
+        {
+          "w": "droit",
+          "start": 5.196,
+          "end": 5.546
+        },
+        {
+          "w": "puis",
+          "start": 5.587,
+          "end": 5.867
+        },
+        {
+          "w": "gagne",
+          "start": 5.909,
+          "end": 6.259
+        },
+        {
+          "w": "le",
+          "start": 6.3,
+          "end": 6.44
+        },
+        {
+          "w": "rete",
+          "start": 6.482,
+          "end": 6.762
+        },
+        {
+          "w": "testis",
+          "start": 6.804,
+          "end": 7.223
+        },
+        {
+          "w": "Les",
+          "start": 7.265,
+          "end": 7.475
+        },
+        {
+          "w": "canaux",
+          "start": 7.517,
+          "end": 7.936
+        },
+        {
+          "w": "efférents",
+          "start": 7.978,
+          "end": 8.607
+        },
+        {
+          "w": "le",
+          "start": 8.649,
+          "end": 8.789
+        },
+        {
+          "w": "mènent",
+          "start": 8.831,
+          "end": 9.25
+        },
+        {
+          "w": "à",
+          "start": 9.292,
+          "end": 9.432
+        },
+        {
+          "w": "la",
+          "start": 9.474,
+          "end": 9.614
+        },
+        {
+          "w": "tête",
+          "start": 9.656,
+          "end": 9.935
+        },
+        {
+          "w": "de",
+          "start": 9.977,
+          "end": 10.117
+        },
+        {
+          "w": "l'épididyme",
+          "start": 10.159,
+          "end": 10.928
+        },
+        {
+          "w": "Premier",
+          "start": 10.97,
+          "end": 11.459
+        },
+        {
+          "w": "segment",
+          "start": 11.501,
+          "end": 11.991
+        },
+        {
+          "w": "l'épididyme",
+          "start": 12.033,
+          "end": 12.802
+        },
+        {
+          "w": "où",
+          "start": 12.844,
+          "end": 12.983
+        },
+        {
+          "w": "il",
+          "start": 13.025,
+          "end": 13.165
+        },
+        {
+          "w": "achève",
+          "start": 13.207,
+          "end": 13.627
+        },
+        {
+          "w": "sa",
+          "start": 13.668,
+          "end": 13.808
+        },
+        {
+          "w": "maturation",
+          "start": 13.85,
+          "end": 14.549
+        },
+        {
+          "w": "Deuxième",
+          "start": 14.591,
+          "end": 15.151
+        },
+        {
+          "w": "segment",
+          "start": 15.192,
+          "end": 15.682
+        },
+        {
+          "w": "le",
+          "start": 15.724,
+          "end": 15.864
+        },
+        {
+          "w": "canal",
+          "start": 15.905,
+          "end": 16.255
+        },
+        {
+          "w": "déférent",
+          "start": 16.297,
+          "end": 16.856
+        },
+        {
+          "w": "long",
+          "start": 16.898,
+          "end": 17.178
+        },
+        {
+          "w": "d'environ",
+          "start": 17.22,
+          "end": 17.849
+        },
+        {
+          "w": "quarante",
+          "start": 17.891,
+          "end": 18.45
+        },
+        {
+          "w": "centimètres",
+          "start": 18.492,
+          "end": 19.261
+        },
+        {
+          "w": "Il",
+          "start": 19.303,
+          "end": 19.443
+        },
+        {
+          "w": "monte",
+          "start": 19.485,
+          "end": 19.834
+        },
+        {
+          "w": "dans",
+          "start": 19.876,
+          "end": 20.156
+        },
+        {
+          "w": "le",
+          "start": 20.198,
+          "end": 20.338
+        },
+        {
+          "w": "cordon",
+          "start": 20.379,
+          "end": 20.799
+        },
+        {
+          "w": "spermatique",
+          "start": 20.841,
+          "end": 21.61
+        },
+        {
+          "w": "Troisième",
+          "start": 21.652,
+          "end": 22.281
+        },
+        {
+          "w": "segment",
+          "start": 22.323,
+          "end": 22.812
+        },
+        {
+          "w": "le",
+          "start": 22.854,
+          "end": 22.994
+        },
+        {
+          "w": "canal",
+          "start": 23.036,
+          "end": 23.386
+        },
+        {
+          "w": "éjaculateur",
+          "start": 23.427,
+          "end": 24.196
+        },
+        {
+          "w": "court",
+          "start": 24.238,
+          "end": 24.588
+        },
+        {
+          "w": "formé",
+          "start": 24.63,
+          "end": 24.979
+        },
+        {
+          "w": "avec",
+          "start": 25.021,
+          "end": 25.301
+        },
+        {
+          "w": "le",
+          "start": 25.343,
+          "end": 25.483
+        },
+        {
+          "w": "conduit",
+          "start": 25.525,
+          "end": 26.014
+        },
+        {
+          "w": "de",
+          "start": 26.056,
+          "end": 26.196
+        },
+        {
+          "w": "la",
+          "start": 26.238,
+          "end": 26.377
+        },
+        {
+          "w": "vésicule",
+          "start": 26.419,
+          "end": 26.979
+        },
+        {
+          "w": "séminale",
+          "start": 27.021,
+          "end": 27.58
+        },
+        {
+          "w": "Quatrième",
+          "start": 27.622,
+          "end": 28.251
+        },
+        {
+          "w": "segment",
+          "start": 28.293,
+          "end": 28.782
+        },
+        {
+          "w": "l'urètre",
+          "start": 28.824,
+          "end": 29.384
+        },
+        {
+          "w": "conduit",
+          "start": 29.425,
+          "end": 29.915
+        },
+        {
+          "w": "commun",
+          "start": 29.957,
+          "end": 30.376
+        },
+        {
+          "w": "qui",
+          "start": 30.418,
+          "end": 30.628
+        },
+        {
+          "w": "traverse",
+          "start": 30.67,
+          "end": 31.229
+        },
+        {
+          "w": "la",
+          "start": 31.271,
+          "end": 31.411
+        },
+        {
+          "w": "prostate",
+          "start": 31.453,
+          "end": 32.012
+        },
+        {
+          "w": "puis",
+          "start": 32.054,
+          "end": 32.334
+        },
+        {
+          "w": "le",
+          "start": 32.375,
+          "end": 32.515
+        },
+        {
+          "w": "pénis",
+          "start": 32.557,
+          "end": 32.907
+        },
+        {
+          "w": "Quatre",
+          "start": 32.949,
+          "end": 33.368
+        },
+        {
+          "w": "stations",
+          "start": 33.41,
+          "end": 33.969
+        },
+        {
+          "w": "un",
+          "start": 34.011,
+          "end": 34.151
+        },
+        {
+          "w": "seul",
+          "start": 34.193,
+          "end": 34.473
+        },
+        {
+          "w": "trajet",
+          "start": 34.514,
+          "end": 34.934
+        },
+        {
+          "w": "Les",
+          "start": 34.976,
+          "end": 35.186
+        },
+        {
+          "w": "spermatozoïdes",
+          "start": 35.227,
+          "end": 36.206
+        },
+        {
+          "w": "ne",
+          "start": 36.248,
+          "end": 36.388
+        },
+        {
+          "w": "passent",
+          "start": 36.43,
+          "end": 36.919
+        },
+        {
+          "w": "ni",
+          "start": 36.961,
+          "end": 37.101
+        },
+        {
+          "w": "par",
+          "start": 37.143,
+          "end": 37.353
+        },
+        {
+          "w": "les",
+          "start": 37.395,
+          "end": 37.604
+        },
+        {
+          "w": "uretères",
+          "start": 37.646,
+          "end": 38.206
+        },
+        {
+          "w": "ni",
+          "start": 38.247,
+          "end": 38.387
+        },
+        {
+          "w": "par",
+          "start": 38.429,
+          "end": 38.639
+        },
+        {
+          "w": "la",
+          "start": 38.681,
+          "end": 38.821
+        },
+        {
+          "w": "vessie",
+          "start": 38.862,
+          "end": 39.282
+        }
+      ],
+      "wordsCount": 93
+    },
+    {
+      "sceneId": "S11",
+      "type": "concept",
+      "text": "Arrêtons-nous sur l'épididyme. C'est un long conduit pelotonné, appliqué contre la face postérieure du testicule. Une fois déroulé, il atteindrait plusieurs mètres. Sa tête et son corps assurent la maturation : les spermatozoïdes y acquièrent leur mobilité. Sa queue sert de réserve : ils y restent stockés. Contrairement à une idée reçue, le stockage n'a pas lieu dans le testicule.",
+      "textFile": "voice/S11.txt",
+      "audioFile": "voice/S11.mp3",
+      "textHash": "01901f1d5b63",
+      "durationSeconds": 25.61,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Arrêtons-nous",
+          "start": 0.75,
+          "end": 1.643
+        },
+        {
+          "w": "sur",
+          "start": 1.685,
+          "end": 1.891
+        },
+        {
+          "w": "l'épididyme",
+          "start": 1.933,
+          "end": 2.688
+        },
+        {
+          "w": "C'est",
+          "start": 2.731,
+          "end": 3.074
+        },
+        {
+          "w": "un",
+          "start": 3.116,
+          "end": 3.254
+        },
+        {
+          "w": "long",
+          "start": 3.296,
+          "end": 3.571
+        },
+        {
+          "w": "conduit",
+          "start": 3.613,
+          "end": 4.094
+        },
+        {
+          "w": "pelotonné",
+          "start": 4.136,
+          "end": 4.754
+        },
+        {
+          "w": "appliqué",
+          "start": 4.796,
+          "end": 5.345
+        },
+        {
+          "w": "contre",
+          "start": 5.388,
+          "end": 5.8
+        },
+        {
+          "w": "la",
+          "start": 5.842,
+          "end": 5.979
+        },
+        {
+          "w": "face",
+          "start": 6.022,
+          "end": 6.296
+        },
+        {
+          "w": "postérieure",
+          "start": 6.339,
+          "end": 7.094
+        },
+        {
+          "w": "du",
+          "start": 7.136,
+          "end": 7.273
+        },
+        {
+          "w": "testicule",
+          "start": 7.316,
+          "end": 7.934
+        },
+        {
+          "w": "Une",
+          "start": 7.976,
+          "end": 8.182
+        },
+        {
+          "w": "fois",
+          "start": 8.224,
+          "end": 8.499
+        },
+        {
+          "w": "déroulé",
+          "start": 8.541,
+          "end": 9.022
+        },
+        {
+          "w": "il",
+          "start": 9.064,
+          "end": 9.201
+        },
+        {
+          "w": "atteindrait",
+          "start": 9.244,
+          "end": 9.999
+        },
+        {
+          "w": "plusieurs",
+          "start": 10.041,
+          "end": 10.659
+        },
+        {
+          "w": "mètres",
+          "start": 10.702,
+          "end": 11.114
+        },
+        {
+          "w": "Sa",
+          "start": 11.156,
+          "end": 11.293
+        },
+        {
+          "w": "tête",
+          "start": 11.335,
+          "end": 11.61
+        },
+        {
+          "w": "et",
+          "start": 11.652,
+          "end": 11.79
+        },
+        {
+          "w": "son",
+          "start": 11.832,
+          "end": 12.038
+        },
+        {
+          "w": "corps",
+          "start": 12.08,
+          "end": 12.424
+        },
+        {
+          "w": "assurent",
+          "start": 12.466,
+          "end": 13.015
+        },
+        {
+          "w": "la",
+          "start": 13.058,
+          "end": 13.195
+        },
+        {
+          "w": "maturation",
+          "start": 13.237,
+          "end": 13.924
+        },
+        {
+          "w": "les",
+          "start": 13.966,
+          "end": 14.172
+        },
+        {
+          "w": "spermatozoïdes",
+          "start": 14.214,
+          "end": 15.176
+        },
+        {
+          "w": "y",
+          "start": 15.218,
+          "end": 15.355
+        },
+        {
+          "w": "acquièrent",
+          "start": 15.397,
+          "end": 16.084
+        },
+        {
+          "w": "leur",
+          "start": 16.126,
+          "end": 16.401
+        },
+        {
+          "w": "mobilité",
+          "start": 16.443,
+          "end": 16.993
+        },
+        {
+          "w": "Sa",
+          "start": 17.035,
+          "end": 17.172
+        },
+        {
+          "w": "queue",
+          "start": 17.215,
+          "end": 17.558
+        },
+        {
+          "w": "sert",
+          "start": 17.6,
+          "end": 17.875
+        },
+        {
+          "w": "de",
+          "start": 17.917,
+          "end": 18.054
+        },
+        {
+          "w": "réserve",
+          "start": 18.097,
+          "end": 18.577
+        },
+        {
+          "w": "ils",
+          "start": 18.62,
+          "end": 18.826
+        },
+        {
+          "w": "y",
+          "start": 18.868,
+          "end": 19.005
+        },
+        {
+          "w": "restent",
+          "start": 19.048,
+          "end": 19.528
+        },
+        {
+          "w": "stockés",
+          "start": 19.57,
+          "end": 20.051
+        },
+        {
+          "w": "Contrairement",
+          "start": 20.093,
+          "end": 20.986
+        },
+        {
+          "w": "à",
+          "start": 21.028,
+          "end": 21.166
+        },
+        {
+          "w": "une",
+          "start": 21.208,
+          "end": 21.414
+        },
+        {
+          "w": "idée",
+          "start": 21.456,
+          "end": 21.731
+        },
+        {
+          "w": "reçue",
+          "start": 21.773,
+          "end": 22.116
+        },
+        {
+          "w": "le",
+          "start": 22.159,
+          "end": 22.296
+        },
+        {
+          "w": "stockage",
+          "start": 22.338,
+          "end": 22.888
+        },
+        {
+          "w": "n'a",
+          "start": 22.93,
+          "end": 23.136
+        },
+        {
+          "w": "pas",
+          "start": 23.178,
+          "end": 23.384
+        },
+        {
+          "w": "lieu",
+          "start": 23.427,
+          "end": 23.701
+        },
+        {
+          "w": "dans",
+          "start": 23.743,
+          "end": 24.018
+        },
+        {
+          "w": "le",
+          "start": 24.06,
+          "end": 24.198
+        },
+        {
+          "w": "testicule",
+          "start": 24.24,
+          "end": 24.858
+        }
+      ],
+      "wordsCount": 58
+    },
+    {
+      "sceneId": "S12",
+      "type": "diagram",
+      "text": "Le canal déférent quitte le scrotum, traverse le canal inguinal et gagne le bassin. Il s'unit au conduit de la vésicule séminale. Ce confluent forme le canal éjaculateur, qui débouche dans l'urètre prostatique. L'urètre masculin mesure seize à vingt centimètres. Il comporte trois parties : prostatique, membraneuse et pénienne. Urine et sperme empruntent ce conduit commun, mais jamais en même temps.",
+      "textFile": "voice/S12.txt",
+      "audioFile": "voice/S12.mp3",
+      "textHash": "46c05a653449",
+      "durationSeconds": 24.55,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Le",
+          "start": 0.75,
+          "end": 0.875
+        },
+        {
+          "w": "canal",
+          "start": 0.914,
+          "end": 1.228
+        },
+        {
+          "w": "déférent",
+          "start": 1.267,
+          "end": 1.768
+        },
+        {
+          "w": "quitte",
+          "start": 1.807,
+          "end": 2.183
+        },
+        {
+          "w": "le",
+          "start": 2.223,
+          "end": 2.348
+        },
+        {
+          "w": "scrotum",
+          "start": 2.387,
+          "end": 2.826
+        },
+        {
+          "w": "traverse",
+          "start": 2.865,
+          "end": 3.366
+        },
+        {
+          "w": "le",
+          "start": 3.405,
+          "end": 3.531
+        },
+        {
+          "w": "canal",
+          "start": 3.57,
+          "end": 3.883
+        },
+        {
+          "w": "inguinal",
+          "start": 3.922,
+          "end": 4.424
+        },
+        {
+          "w": "et",
+          "start": 4.463,
+          "end": 4.588
+        },
+        {
+          "w": "gagne",
+          "start": 4.627,
+          "end": 4.941
+        },
+        {
+          "w": "le",
+          "start": 4.98,
+          "end": 5.105
+        },
+        {
+          "w": "bassin",
+          "start": 5.144,
+          "end": 5.52
+        },
+        {
+          "w": "Il",
+          "start": 5.559,
+          "end": 5.685
+        },
+        {
+          "w": "s'unit",
+          "start": 5.724,
+          "end": 6.1
+        },
+        {
+          "w": "au",
+          "start": 6.139,
+          "end": 6.264
+        },
+        {
+          "w": "conduit",
+          "start": 6.303,
+          "end": 6.742
+        },
+        {
+          "w": "de",
+          "start": 6.781,
+          "end": 6.906
+        },
+        {
+          "w": "la",
+          "start": 6.945,
+          "end": 7.071
+        },
+        {
+          "w": "vésicule",
+          "start": 7.11,
+          "end": 7.611
+        },
+        {
+          "w": "séminale",
+          "start": 7.65,
+          "end": 8.152
+        },
+        {
+          "w": "Ce",
+          "start": 8.191,
+          "end": 8.316
+        },
+        {
+          "w": "confluent",
+          "start": 8.355,
+          "end": 8.919
+        },
+        {
+          "w": "forme",
+          "start": 8.958,
+          "end": 9.272
+        },
+        {
+          "w": "le",
+          "start": 9.311,
+          "end": 9.436
+        },
+        {
+          "w": "canal",
+          "start": 9.475,
+          "end": 9.789
+        },
+        {
+          "w": "éjaculateur",
+          "start": 9.828,
+          "end": 10.517
+        },
+        {
+          "w": "qui",
+          "start": 10.556,
+          "end": 10.744
+        },
+        {
+          "w": "débouche",
+          "start": 10.784,
+          "end": 11.285
+        },
+        {
+          "w": "dans",
+          "start": 11.324,
+          "end": 11.575
+        },
+        {
+          "w": "l'urètre",
+          "start": 11.614,
+          "end": 12.115
+        },
+        {
+          "w": "prostatique",
+          "start": 12.154,
+          "end": 12.844
+        },
+        {
+          "w": "L'urètre",
+          "start": 12.883,
+          "end": 13.384
+        },
+        {
+          "w": "masculin",
+          "start": 13.423,
+          "end": 13.925
+        },
+        {
+          "w": "mesure",
+          "start": 13.964,
+          "end": 14.34
+        },
+        {
+          "w": "seize",
+          "start": 14.379,
+          "end": 14.692
+        },
+        {
+          "w": "à",
+          "start": 14.731,
+          "end": 14.857
+        },
+        {
+          "w": "vingt",
+          "start": 14.896,
+          "end": 15.209
+        },
+        {
+          "w": "centimètres",
+          "start": 15.248,
+          "end": 15.938
+        },
+        {
+          "w": "Il",
+          "start": 15.977,
+          "end": 16.102
+        },
+        {
+          "w": "comporte",
+          "start": 16.141,
+          "end": 16.643
+        },
+        {
+          "w": "trois",
+          "start": 16.682,
+          "end": 16.995
+        },
+        {
+          "w": "parties",
+          "start": 17.034,
+          "end": 17.473
+        },
+        {
+          "w": "prostatique",
+          "start": 17.512,
+          "end": 18.202
+        },
+        {
+          "w": "membraneuse",
+          "start": 18.241,
+          "end": 18.93
+        },
+        {
+          "w": "et",
+          "start": 18.969,
+          "end": 19.095
+        },
+        {
+          "w": "pénienne",
+          "start": 19.134,
+          "end": 19.635
+        },
+        {
+          "w": "Urine",
+          "start": 19.674,
+          "end": 19.988
+        },
+        {
+          "w": "et",
+          "start": 20.027,
+          "end": 20.152
+        },
+        {
+          "w": "sperme",
+          "start": 20.191,
+          "end": 20.567
+        },
+        {
+          "w": "empruntent",
+          "start": 20.606,
+          "end": 21.233
+        },
+        {
+          "w": "ce",
+          "start": 21.272,
+          "end": 21.397
+        },
+        {
+          "w": "conduit",
+          "start": 21.436,
+          "end": 21.875
+        },
+        {
+          "w": "commun",
+          "start": 21.914,
+          "end": 22.29
+        },
+        {
+          "w": "mais",
+          "start": 22.329,
+          "end": 22.58
+        },
+        {
+          "w": "jamais",
+          "start": 22.619,
+          "end": 22.995
+        },
+        {
+          "w": "en",
+          "start": 23.034,
+          "end": 23.16
+        },
+        {
+          "w": "même",
+          "start": 23.199,
+          "end": 23.45
+        },
+        {
+          "w": "temps",
+          "start": 23.489,
+          "end": 23.802
+        }
+      ],
+      "wordsCount": 60
+    },
+    {
+      "sceneId": "S13",
+      "type": "comparison",
+      "text": "Trois glandes annexes complètent le dispositif. Les vésicules séminales, en arrière de la vessie, versent un liquide visqueux riche en fructose. Ce fructose est le carburant des spermatozoïdes. La prostate, sous la vessie, pèse environ vingt grammes, comme une châtaigne. Son liquide alcalin et laiteux neutralise l'acidité vaginale. Les glandes de Cowper sécrètent avant l'éjaculation un liquide clair. Il lubrifie l'urètre et neutralise l'acidité de l'urine qui y séjourne. Leurs sécrétions forment l'essentiel du sperme. Un éjaculat fait deux à cinq millilitres. Son pH se situe entre sept virgule deux et huit. Aucune de ces glandes ne produit de spermatozoïdes.",
+      "textFile": "voice/S13.txt",
+      "audioFile": "voice/S13.mp3",
+      "textHash": "eaf01cc95b3e",
+      "durationSeconds": 41.14,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Trois",
+          "start": 0.75,
+          "end": 1.073
+        },
+        {
+          "w": "glandes",
+          "start": 1.113,
+          "end": 1.564
+        },
+        {
+          "w": "annexes",
+          "start": 1.604,
+          "end": 2.056
+        },
+        {
+          "w": "complètent",
+          "start": 2.096,
+          "end": 2.741
+        },
+        {
+          "w": "le",
+          "start": 2.781,
+          "end": 2.91
+        },
+        {
+          "w": "dispositif",
+          "start": 2.95,
+          "end": 3.595
+        },
+        {
+          "w": "Les",
+          "start": 3.635,
+          "end": 3.829
+        },
+        {
+          "w": "vésicules",
+          "start": 3.869,
+          "end": 4.449
+        },
+        {
+          "w": "séminales",
+          "start": 4.489,
+          "end": 5.07
+        },
+        {
+          "w": "en",
+          "start": 5.11,
+          "end": 5.239
+        },
+        {
+          "w": "arrière",
+          "start": 5.279,
+          "end": 5.73
+        },
+        {
+          "w": "de",
+          "start": 5.77,
+          "end": 5.899
+        },
+        {
+          "w": "la",
+          "start": 5.939,
+          "end": 6.068
+        },
+        {
+          "w": "vessie",
+          "start": 6.109,
+          "end": 6.496
+        },
+        {
+          "w": "versent",
+          "start": 6.536,
+          "end": 6.987
+        },
+        {
+          "w": "un",
+          "start": 7.027,
+          "end": 7.156
+        },
+        {
+          "w": "liquide",
+          "start": 7.196,
+          "end": 7.648
+        },
+        {
+          "w": "visqueux",
+          "start": 7.688,
+          "end": 8.204
+        },
+        {
+          "w": "riche",
+          "start": 8.244,
+          "end": 8.566
+        },
+        {
+          "w": "en",
+          "start": 8.606,
+          "end": 8.735
+        },
+        {
+          "w": "fructose",
+          "start": 8.776,
+          "end": 9.292
+        },
+        {
+          "w": "Ce",
+          "start": 9.332,
+          "end": 9.461
+        },
+        {
+          "w": "fructose",
+          "start": 9.501,
+          "end": 10.017
+        },
+        {
+          "w": "est",
+          "start": 10.057,
+          "end": 10.25
+        },
+        {
+          "w": "le",
+          "start": 10.29,
+          "end": 10.419
+        },
+        {
+          "w": "carburant",
+          "start": 10.459,
+          "end": 11.04
+        },
+        {
+          "w": "des",
+          "start": 11.08,
+          "end": 11.273
+        },
+        {
+          "w": "spermatozoïdes",
+          "start": 11.314,
+          "end": 12.217
+        },
+        {
+          "w": "La",
+          "start": 12.257,
+          "end": 12.386
+        },
+        {
+          "w": "prostate",
+          "start": 12.426,
+          "end": 12.942
+        },
+        {
+          "w": "sous",
+          "start": 12.982,
+          "end": 13.24
+        },
+        {
+          "w": "la",
+          "start": 13.28,
+          "end": 13.409
+        },
+        {
+          "w": "vessie",
+          "start": 13.449,
+          "end": 13.836
+        },
+        {
+          "w": "pèse",
+          "start": 13.876,
+          "end": 14.134
+        },
+        {
+          "w": "environ",
+          "start": 14.174,
+          "end": 14.626
+        },
+        {
+          "w": "vingt",
+          "start": 14.666,
+          "end": 14.988
+        },
+        {
+          "w": "grammes",
+          "start": 15.028,
+          "end": 15.48
+        },
+        {
+          "w": "comme",
+          "start": 15.52,
+          "end": 15.842
+        },
+        {
+          "w": "une",
+          "start": 15.882,
+          "end": 16.076
+        },
+        {
+          "w": "châtaigne",
+          "start": 16.116,
+          "end": 16.696
+        },
+        {
+          "w": "Son",
+          "start": 16.737,
+          "end": 16.93
+        },
+        {
+          "w": "liquide",
+          "start": 16.97,
+          "end": 17.422
+        },
+        {
+          "w": "alcalin",
+          "start": 17.462,
+          "end": 17.913
+        },
+        {
+          "w": "et",
+          "start": 17.953,
+          "end": 18.082
+        },
+        {
+          "w": "laiteux",
+          "start": 18.122,
+          "end": 18.574
+        },
+        {
+          "w": "neutralise",
+          "start": 18.614,
+          "end": 19.259
+        },
+        {
+          "w": "l'acidité",
+          "start": 19.299,
+          "end": 19.88
+        },
+        {
+          "w": "vaginale",
+          "start": 19.92,
+          "end": 20.436
+        },
+        {
+          "w": "Les",
+          "start": 20.476,
+          "end": 20.669
+        },
+        {
+          "w": "glandes",
+          "start": 20.709,
+          "end": 21.161
+        },
+        {
+          "w": "de",
+          "start": 21.201,
+          "end": 21.33
+        },
+        {
+          "w": "Cowper",
+          "start": 21.37,
+          "end": 21.757
+        },
+        {
+          "w": "sécrètent",
+          "start": 21.797,
+          "end": 22.378
+        },
+        {
+          "w": "avant",
+          "start": 22.418,
+          "end": 22.74
+        },
+        {
+          "w": "l'éjaculation",
+          "start": 22.78,
+          "end": 23.619
+        },
+        {
+          "w": "un",
+          "start": 23.659,
+          "end": 23.788
+        },
+        {
+          "w": "liquide",
+          "start": 23.828,
+          "end": 24.279
+        },
+        {
+          "w": "clair",
+          "start": 24.319,
+          "end": 24.642
+        },
+        {
+          "w": "Il",
+          "start": 24.682,
+          "end": 24.811
+        },
+        {
+          "w": "lubrifie",
+          "start": 24.851,
+          "end": 25.367
+        },
+        {
+          "w": "l'urètre",
+          "start": 25.407,
+          "end": 25.923
+        },
+        {
+          "w": "et",
+          "start": 25.963,
+          "end": 26.092
+        },
+        {
+          "w": "neutralise",
+          "start": 26.132,
+          "end": 26.777
+        },
+        {
+          "w": "l'acidité",
+          "start": 26.817,
+          "end": 27.398
+        },
+        {
+          "w": "de",
+          "start": 27.438,
+          "end": 27.567
+        },
+        {
+          "w": "l'urine",
+          "start": 27.607,
+          "end": 28.059
+        },
+        {
+          "w": "qui",
+          "start": 28.099,
+          "end": 28.292
+        },
+        {
+          "w": "y",
+          "start": 28.332,
+          "end": 28.461
+        },
+        {
+          "w": "séjourne",
+          "start": 28.501,
+          "end": 29.017
+        },
+        {
+          "w": "Leurs",
+          "start": 29.057,
+          "end": 29.38
+        },
+        {
+          "w": "sécrétions",
+          "start": 29.42,
+          "end": 30.065
+        },
+        {
+          "w": "forment",
+          "start": 30.105,
+          "end": 30.557
+        },
+        {
+          "w": "l'essentiel",
+          "start": 30.597,
+          "end": 31.306
+        },
+        {
+          "w": "du",
+          "start": 31.346,
+          "end": 31.475
+        },
+        {
+          "w": "sperme",
+          "start": 31.515,
+          "end": 31.902
+        },
+        {
+          "w": "Un",
+          "start": 31.942,
+          "end": 32.071
+        },
+        {
+          "w": "éjaculat",
+          "start": 32.111,
+          "end": 32.627
+        },
+        {
+          "w": "fait",
+          "start": 32.667,
+          "end": 32.925
+        },
+        {
+          "w": "deux",
+          "start": 32.966,
+          "end": 33.224
+        },
+        {
+          "w": "à",
+          "start": 33.264,
+          "end": 33.393
+        },
+        {
+          "w": "cinq",
+          "start": 33.433,
+          "end": 33.691
+        },
+        {
+          "w": "millilitres",
+          "start": 33.731,
+          "end": 34.44
+        },
+        {
+          "w": "Son",
+          "start": 34.48,
+          "end": 34.674
+        },
+        {
+          "w": "pH",
+          "start": 34.714,
+          "end": 34.843
+        },
+        {
+          "w": "se",
+          "start": 34.883,
+          "end": 35.012
+        },
+        {
+          "w": "situe",
+          "start": 35.052,
+          "end": 35.375
+        },
+        {
+          "w": "entre",
+          "start": 35.415,
+          "end": 35.737
+        },
+        {
+          "w": "sept",
+          "start": 35.777,
+          "end": 36.035
+        },
+        {
+          "w": "virgule",
+          "start": 36.075,
+          "end": 36.527
+        },
+        {
+          "w": "deux",
+          "start": 36.567,
+          "end": 36.825
+        },
+        {
+          "w": "et",
+          "start": 36.865,
+          "end": 36.994
+        },
+        {
+          "w": "huit",
+          "start": 37.034,
+          "end": 37.292
+        },
+        {
+          "w": "Aucune",
+          "start": 37.332,
+          "end": 37.719
+        },
+        {
+          "w": "de",
+          "start": 37.759,
+          "end": 37.888
+        },
+        {
+          "w": "ces",
+          "start": 37.928,
+          "end": 38.122
+        },
+        {
+          "w": "glandes",
+          "start": 38.162,
+          "end": 38.613
+        },
+        {
+          "w": "ne",
+          "start": 38.653,
+          "end": 38.782
+        },
+        {
+          "w": "produit",
+          "start": 38.822,
+          "end": 39.274
+        },
+        {
+          "w": "de",
+          "start": 39.314,
+          "end": 39.443
+        },
+        {
+          "w": "spermatozoïdes",
+          "start": 39.483,
+          "end": 40.386
+        }
+      ],
+      "wordsCount": 100
+    },
+    {
+      "sceneId": "S14",
+      "type": "diagram",
+      "text": "Le pénis réunit deux corps caverneux dorsaux et un corps spongieux ventral. L'urètre traverse le corps spongieux et s'ouvre au méat. Le prépuce recouvre le gland. Le scrotum, lui, réunit la peau, le muscle dartos et le muscle crémaster. Il protège les testicules et règle leur température. Deux organes externes, deux rôles différents.",
+      "textFile": "voice/S14.txt",
+      "audioFile": "voice/S14.mp3",
+      "textHash": "5906904bd38d",
+      "durationSeconds": 21.26,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Le",
+          "start": 0.75,
+          "end": 0.88
+        },
+        {
+          "w": "pénis",
+          "start": 0.918,
+          "end": 1.244
+        },
+        {
+          "w": "réunit",
+          "start": 1.282,
+          "end": 1.673
+        },
+        {
+          "w": "deux",
+          "start": 1.711,
+          "end": 1.972
+        },
+        {
+          "w": "corps",
+          "start": 2.01,
+          "end": 2.335
+        },
+        {
+          "w": "caverneux",
+          "start": 2.373,
+          "end": 2.96
+        },
+        {
+          "w": "dorsaux",
+          "start": 2.998,
+          "end": 3.454
+        },
+        {
+          "w": "et",
+          "start": 3.492,
+          "end": 3.622
+        },
+        {
+          "w": "un",
+          "start": 3.66,
+          "end": 3.791
+        },
+        {
+          "w": "corps",
+          "start": 3.829,
+          "end": 4.154
+        },
+        {
+          "w": "spongieux",
+          "start": 4.192,
+          "end": 4.779
+        },
+        {
+          "w": "ventral",
+          "start": 4.817,
+          "end": 5.273
+        },
+        {
+          "w": "L'urètre",
+          "start": 5.311,
+          "end": 5.832
+        },
+        {
+          "w": "traverse",
+          "start": 5.87,
+          "end": 6.391
+        },
+        {
+          "w": "le",
+          "start": 6.429,
+          "end": 6.56
+        },
+        {
+          "w": "corps",
+          "start": 6.598,
+          "end": 6.924
+        },
+        {
+          "w": "spongieux",
+          "start": 6.962,
+          "end": 7.548
+        },
+        {
+          "w": "et",
+          "start": 7.586,
+          "end": 7.716
+        },
+        {
+          "w": "s'ouvre",
+          "start": 7.754,
+          "end": 8.21
+        },
+        {
+          "w": "au",
+          "start": 8.248,
+          "end": 8.379
+        },
+        {
+          "w": "méat",
+          "start": 8.417,
+          "end": 8.677
+        },
+        {
+          "w": "Le",
+          "start": 8.715,
+          "end": 8.846
+        },
+        {
+          "w": "prépuce",
+          "start": 8.884,
+          "end": 9.34
+        },
+        {
+          "w": "recouvre",
+          "start": 9.378,
+          "end": 9.899
+        },
+        {
+          "w": "le",
+          "start": 9.937,
+          "end": 10.067
+        },
+        {
+          "w": "gland",
+          "start": 10.105,
+          "end": 10.431
+        },
+        {
+          "w": "Le",
+          "start": 10.469,
+          "end": 10.599
+        },
+        {
+          "w": "scrotum",
+          "start": 10.637,
+          "end": 11.094
+        },
+        {
+          "w": "lui",
+          "start": 11.132,
+          "end": 11.327
+        },
+        {
+          "w": "réunit",
+          "start": 11.365,
+          "end": 11.756
+        },
+        {
+          "w": "la",
+          "start": 11.794,
+          "end": 11.924
+        },
+        {
+          "w": "peau",
+          "start": 11.962,
+          "end": 12.223
+        },
+        {
+          "w": "le",
+          "start": 12.261,
+          "end": 12.391
+        },
+        {
+          "w": "muscle",
+          "start": 12.429,
+          "end": 12.82
+        },
+        {
+          "w": "dartos",
+          "start": 12.858,
+          "end": 13.249
+        },
+        {
+          "w": "et",
+          "start": 13.287,
+          "end": 13.417
+        },
+        {
+          "w": "le",
+          "start": 13.455,
+          "end": 13.586
+        },
+        {
+          "w": "muscle",
+          "start": 13.624,
+          "end": 14.015
+        },
+        {
+          "w": "crémaster",
+          "start": 14.053,
+          "end": 14.639
+        },
+        {
+          "w": "Il",
+          "start": 14.677,
+          "end": 14.807
+        },
+        {
+          "w": "protège",
+          "start": 14.845,
+          "end": 15.302
+        },
+        {
+          "w": "les",
+          "start": 15.34,
+          "end": 15.535
+        },
+        {
+          "w": "testicules",
+          "start": 15.573,
+          "end": 16.225
+        },
+        {
+          "w": "et",
+          "start": 16.263,
+          "end": 16.393
+        },
+        {
+          "w": "règle",
+          "start": 16.431,
+          "end": 16.757
+        },
+        {
+          "w": "leur",
+          "start": 16.795,
+          "end": 17.055
+        },
+        {
+          "w": "température",
+          "start": 17.093,
+          "end": 17.81
+        },
+        {
+          "w": "Deux",
+          "start": 17.848,
+          "end": 18.109
+        },
+        {
+          "w": "organes",
+          "start": 18.147,
+          "end": 18.603
+        },
+        {
+          "w": "externes",
+          "start": 18.641,
+          "end": 19.162
+        },
+        {
+          "w": "deux",
+          "start": 19.2,
+          "end": 19.461
+        },
+        {
+          "w": "rôles",
+          "start": 19.499,
+          "end": 19.824
+        },
+        {
+          "w": "différents",
+          "start": 19.862,
+          "end": 20.514
+        }
+      ],
+      "wordsCount": 53
+    },
+    {
+      "sceneId": "S15",
+      "type": "quiz",
+      "text": "À toi de jouer. Question : quelle structure produit la testostérone ? Une : les tubules séminifères. Deux : les cellules de Sertoli. Trois : les cellules de Leydig. Prends trois secondes. La bonne réponse est la troisième : les cellules de Leydig, dans le tissu interstitiel. Les tubules, eux, produisent les spermatozoïdes. Retiens la distinction : deux tissus, deux fonctions.",
+      "textFile": "voice/S15.txt",
+      "audioFile": "voice/S15.mp3",
+      "textHash": "f1e582bcb824",
+      "durationSeconds": 24.65,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "À",
+          "start": 0.75,
+          "end": 0.889
+        },
+        {
+          "w": "toi",
+          "start": 0.933,
+          "end": 1.141
+        },
+        {
+          "w": "de",
+          "start": 1.185,
+          "end": 1.323
+        },
+        {
+          "w": "jouer",
+          "start": 1.367,
+          "end": 1.714
+        },
+        {
+          "w": "Question",
+          "start": 1.758,
+          "end": 2.314
+        },
+        {
+          "w": "quelle",
+          "start": 2.357,
+          "end": 2.774
+        },
+        {
+          "w": "structure",
+          "start": 2.818,
+          "end": 3.443
+        },
+        {
+          "w": "produit",
+          "start": 3.486,
+          "end": 3.972
+        },
+        {
+          "w": "la",
+          "start": 4.016,
+          "end": 4.155
+        },
+        {
+          "w": "testostérone",
+          "start": 4.199,
+          "end": 5.032
+        },
+        {
+          "w": "Une",
+          "start": 5.076,
+          "end": 5.284
+        },
+        {
+          "w": "les",
+          "start": 5.328,
+          "end": 5.536
+        },
+        {
+          "w": "tubules",
+          "start": 5.58,
+          "end": 6.066
+        },
+        {
+          "w": "séminifères",
+          "start": 6.109,
+          "end": 6.873
+        },
+        {
+          "w": "Deux",
+          "start": 6.917,
+          "end": 7.195
+        },
+        {
+          "w": "les",
+          "start": 7.238,
+          "end": 7.447
+        },
+        {
+          "w": "cellules",
+          "start": 7.49,
+          "end": 8.046
+        },
+        {
+          "w": "de",
+          "start": 8.09,
+          "end": 8.229
+        },
+        {
+          "w": "Sertoli",
+          "start": 8.272,
+          "end": 8.758
+        },
+        {
+          "w": "Trois",
+          "start": 8.802,
+          "end": 9.149
+        },
+        {
+          "w": "les",
+          "start": 9.193,
+          "end": 9.401
+        },
+        {
+          "w": "cellules",
+          "start": 9.445,
+          "end": 10.0
+        },
+        {
+          "w": "de",
+          "start": 10.044,
+          "end": 10.183
+        },
+        {
+          "w": "Leydig",
+          "start": 10.227,
+          "end": 10.643
+        },
+        {
+          "w": "Prends",
+          "start": 10.687,
+          "end": 11.104
+        },
+        {
+          "w": "trois",
+          "start": 11.147,
+          "end": 11.495
+        },
+        {
+          "w": "secondes",
+          "start": 11.538,
+          "end": 12.094
+        },
+        {
+          "w": "La",
+          "start": 12.138,
+          "end": 12.276
+        },
+        {
+          "w": "bonne",
+          "start": 12.32,
+          "end": 12.667
+        },
+        {
+          "w": "réponse",
+          "start": 12.711,
+          "end": 13.197
+        },
+        {
+          "w": "est",
+          "start": 13.241,
+          "end": 13.449
+        },
+        {
+          "w": "la",
+          "start": 13.493,
+          "end": 13.632
+        },
+        {
+          "w": "troisième",
+          "start": 13.675,
+          "end": 14.3
+        },
+        {
+          "w": "les",
+          "start": 14.344,
+          "end": 14.552
+        },
+        {
+          "w": "cellules",
+          "start": 14.596,
+          "end": 15.152
+        },
+        {
+          "w": "de",
+          "start": 15.195,
+          "end": 15.334
+        },
+        {
+          "w": "Leydig",
+          "start": 15.378,
+          "end": 15.794
+        },
+        {
+          "w": "dans",
+          "start": 15.838,
+          "end": 16.116
+        },
+        {
+          "w": "le",
+          "start": 16.16,
+          "end": 16.298
+        },
+        {
+          "w": "tissu",
+          "start": 16.342,
+          "end": 16.689
+        },
+        {
+          "w": "interstitiel",
+          "start": 16.733,
+          "end": 17.566
+        },
+        {
+          "w": "Les",
+          "start": 17.61,
+          "end": 17.818
+        },
+        {
+          "w": "tubules",
+          "start": 17.862,
+          "end": 18.348
+        },
+        {
+          "w": "eux",
+          "start": 18.392,
+          "end": 18.6
+        },
+        {
+          "w": "produisent",
+          "start": 18.644,
+          "end": 19.338
+        },
+        {
+          "w": "les",
+          "start": 19.382,
+          "end": 19.59
+        },
+        {
+          "w": "spermatozoïdes",
+          "start": 19.634,
+          "end": 20.606
+        },
+        {
+          "w": "Retiens",
+          "start": 20.65,
+          "end": 21.136
+        },
+        {
+          "w": "la",
+          "start": 21.18,
+          "end": 21.319
+        },
+        {
+          "w": "distinction",
+          "start": 21.362,
+          "end": 22.126
+        },
+        {
+          "w": "deux",
+          "start": 22.17,
+          "end": 22.448
+        },
+        {
+          "w": "tissus",
+          "start": 22.491,
+          "end": 22.908
+        },
+        {
+          "w": "deux",
+          "start": 22.952,
+          "end": 23.229
+        },
+        {
+          "w": "fonctions",
+          "start": 23.273,
+          "end": 23.898
+        }
+      ],
+      "wordsCount": 54
+    },
+    {
+      "sceneId": "S16",
+      "type": "summary",
+      "text": "Récapitulons. Un : le testicule associe une capsule, l'albuginée, des lobules et des tubules séminifères pelotonnés. Deux : il a deux fonctions. Exocrine par les tubules séminifères, endocrine par les cellules de Leydig. Trois : sa position scrotale maintient une température d'environ trente-cinq degrés, nécessaire à la spermatogenèse. Quatre : les voies spermatiques alignent épididyme, canal déférent, canal éjaculateur et urètre. Cinq : trois glandes annexes. Les vésicules séminales, la prostate et les glandes de Cowper forment l'essentiel du sperme. La structure explique la fonction : retiens ce fil.",
+      "textFile": "voice/S16.txt",
+      "audioFile": "voice/S16.mp3",
+      "textHash": "fff59e0a3617",
+      "durationSeconds": 36.7,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Récapitulons",
+          "start": 0.75,
+          "end": 1.509
+        },
+        {
+          "w": "Un",
+          "start": 1.552,
+          "end": 1.678
+        },
+        {
+          "w": "le",
+          "start": 1.721,
+          "end": 1.847
+        },
+        {
+          "w": "testicule",
+          "start": 1.89,
+          "end": 2.459
+        },
+        {
+          "w": "associe",
+          "start": 2.502,
+          "end": 2.945
+        },
+        {
+          "w": "une",
+          "start": 2.988,
+          "end": 3.178
+        },
+        {
+          "w": "capsule",
+          "start": 3.22,
+          "end": 3.663
+        },
+        {
+          "w": "l'albuginée",
+          "start": 3.706,
+          "end": 4.401
+        },
+        {
+          "w": "des",
+          "start": 4.444,
+          "end": 4.634
+        },
+        {
+          "w": "lobules",
+          "start": 4.677,
+          "end": 5.12
+        },
+        {
+          "w": "et",
+          "start": 5.162,
+          "end": 5.289
+        },
+        {
+          "w": "des",
+          "start": 5.332,
+          "end": 5.522
+        },
+        {
+          "w": "tubules",
+          "start": 5.564,
+          "end": 6.007
+        },
+        {
+          "w": "séminifères",
+          "start": 6.05,
+          "end": 6.745
+        },
+        {
+          "w": "pelotonnés",
+          "start": 6.788,
+          "end": 7.421
+        },
+        {
+          "w": "Deux",
+          "start": 7.464,
+          "end": 7.716
+        },
+        {
+          "w": "il",
+          "start": 7.759,
+          "end": 7.886
+        },
+        {
+          "w": "a",
+          "start": 7.929,
+          "end": 8.055
+        },
+        {
+          "w": "deux",
+          "start": 8.098,
+          "end": 8.351
+        },
+        {
+          "w": "fonctions",
+          "start": 8.394,
+          "end": 8.963
+        },
+        {
+          "w": "Exocrine",
+          "start": 9.006,
+          "end": 9.512
+        },
+        {
+          "w": "par",
+          "start": 9.555,
+          "end": 9.744
+        },
+        {
+          "w": "les",
+          "start": 9.787,
+          "end": 9.977
+        },
+        {
+          "w": "tubules",
+          "start": 10.02,
+          "end": 10.462
+        },
+        {
+          "w": "séminifères",
+          "start": 10.505,
+          "end": 11.201
+        },
+        {
+          "w": "endocrine",
+          "start": 11.244,
+          "end": 11.813
+        },
+        {
+          "w": "par",
+          "start": 11.856,
+          "end": 12.045
+        },
+        {
+          "w": "les",
+          "start": 12.088,
+          "end": 12.278
+        },
+        {
+          "w": "cellules",
+          "start": 12.321,
+          "end": 12.827
+        },
+        {
+          "w": "de",
+          "start": 12.87,
+          "end": 12.996
+        },
+        {
+          "w": "Leydig",
+          "start": 13.039,
+          "end": 13.418
+        },
+        {
+          "w": "Trois",
+          "start": 13.461,
+          "end": 13.777
+        },
+        {
+          "w": "sa",
+          "start": 13.82,
+          "end": 13.947
+        },
+        {
+          "w": "position",
+          "start": 13.99,
+          "end": 14.496
+        },
+        {
+          "w": "scrotale",
+          "start": 14.538,
+          "end": 15.044
+        },
+        {
+          "w": "maintient",
+          "start": 15.087,
+          "end": 15.656
+        },
+        {
+          "w": "une",
+          "start": 15.699,
+          "end": 15.889
+        },
+        {
+          "w": "température",
+          "start": 15.932,
+          "end": 16.627
+        },
+        {
+          "w": "d'environ",
+          "start": 16.67,
+          "end": 17.239
+        },
+        {
+          "w": "trente-cinq",
+          "start": 17.282,
+          "end": 17.978
+        },
+        {
+          "w": "degrés",
+          "start": 18.021,
+          "end": 18.4
+        },
+        {
+          "w": "nécessaire",
+          "start": 18.443,
+          "end": 19.075
+        },
+        {
+          "w": "à",
+          "start": 19.118,
+          "end": 19.244
+        },
+        {
+          "w": "la",
+          "start": 19.287,
+          "end": 19.414
+        },
+        {
+          "w": "spermatogenèse",
+          "start": 19.457,
+          "end": 20.342
+        },
+        {
+          "w": "Quatre",
+          "start": 20.385,
+          "end": 20.764
+        },
+        {
+          "w": "les",
+          "start": 20.807,
+          "end": 20.997
+        },
+        {
+          "w": "voies",
+          "start": 21.04,
+          "end": 21.356
+        },
+        {
+          "w": "spermatiques",
+          "start": 21.399,
+          "end": 22.158
+        },
+        {
+          "w": "alignent",
+          "start": 22.2,
+          "end": 22.706
+        },
+        {
+          "w": "épididyme",
+          "start": 22.749,
+          "end": 23.318
+        },
+        {
+          "w": "canal",
+          "start": 23.361,
+          "end": 23.677
+        },
+        {
+          "w": "déférent",
+          "start": 23.72,
+          "end": 24.226
+        },
+        {
+          "w": "canal",
+          "start": 24.269,
+          "end": 24.585
+        },
+        {
+          "w": "éjaculateur",
+          "start": 24.628,
+          "end": 25.323
+        },
+        {
+          "w": "et",
+          "start": 25.366,
+          "end": 25.493
+        },
+        {
+          "w": "urètre",
+          "start": 25.536,
+          "end": 25.915
+        },
+        {
+          "w": "Cinq",
+          "start": 25.958,
+          "end": 26.211
+        },
+        {
+          "w": "trois",
+          "start": 26.254,
+          "end": 26.57
+        },
+        {
+          "w": "glandes",
+          "start": 26.613,
+          "end": 27.056
+        },
+        {
+          "w": "annexes",
+          "start": 27.098,
+          "end": 27.541
+        },
+        {
+          "w": "Les",
+          "start": 27.584,
+          "end": 27.774
+        },
+        {
+          "w": "vésicules",
+          "start": 27.817,
+          "end": 28.386
+        },
+        {
+          "w": "séminales",
+          "start": 28.428,
+          "end": 28.998
+        },
+        {
+          "w": "la",
+          "start": 29.04,
+          "end": 29.167
+        },
+        {
+          "w": "prostate",
+          "start": 29.21,
+          "end": 29.716
+        },
+        {
+          "w": "et",
+          "start": 29.759,
+          "end": 29.885
+        },
+        {
+          "w": "les",
+          "start": 29.928,
+          "end": 30.118
+        },
+        {
+          "w": "glandes",
+          "start": 30.161,
+          "end": 30.603
+        },
+        {
+          "w": "de",
+          "start": 30.646,
+          "end": 30.772
+        },
+        {
+          "w": "Cowper",
+          "start": 30.815,
+          "end": 31.195
+        },
+        {
+          "w": "forment",
+          "start": 31.238,
+          "end": 31.68
+        },
+        {
+          "w": "l'essentiel",
+          "start": 31.723,
+          "end": 32.419
+        },
+        {
+          "w": "du",
+          "start": 32.462,
+          "end": 32.588
+        },
+        {
+          "w": "sperme",
+          "start": 32.631,
+          "end": 33.01
+        },
+        {
+          "w": "La",
+          "start": 33.053,
+          "end": 33.18
+        },
+        {
+          "w": "structure",
+          "start": 33.223,
+          "end": 33.792
+        },
+        {
+          "w": "explique",
+          "start": 33.835,
+          "end": 34.34
+        },
+        {
+          "w": "la",
+          "start": 34.383,
+          "end": 34.51
+        },
+        {
+          "w": "fonction",
+          "start": 34.553,
+          "end": 35.059
+        },
+        {
+          "w": "retiens",
+          "start": 35.101,
+          "end": 35.544
+        },
+        {
+          "w": "ce",
+          "start": 35.587,
+          "end": 35.713
+        },
+        {
+          "w": "fil",
+          "start": 35.756,
+          "end": 35.946
+        }
+      ],
+      "wordsCount": 83
+    },
+    {
+      "sceneId": "S17",
+      "type": "outro",
+      "text": "Tu peux maintenant nommer chaque pièce de l'appareil reproducteur masculin. Prochaine leçon : la spermatogenèse et son contrôle hormonal. Abonne-toi à EDUAI Learning.",
+      "textFile": "voice/S17.txt",
+      "audioFile": "voice/S17.mp3",
+      "textHash": "0b5b0ce7e28e",
+      "durationSeconds": 9.82,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Tu",
+          "start": 0.75,
+          "end": 0.856
+        },
+        {
+          "w": "peux",
+          "start": 0.896,
+          "end": 1.108
+        },
+        {
+          "w": "maintenant",
+          "start": 1.148,
+          "end": 1.678
+        },
+        {
+          "w": "nommer",
+          "start": 1.718,
+          "end": 2.037
+        },
+        {
+          "w": "chaque",
+          "start": 2.076,
+          "end": 2.395
+        },
+        {
+          "w": "pièce",
+          "start": 2.434,
+          "end": 2.7
+        },
+        {
+          "w": "de",
+          "start": 2.739,
+          "end": 2.845
+        },
+        {
+          "w": "l'appareil",
+          "start": 2.885,
+          "end": 3.416
+        },
+        {
+          "w": "reproducteur",
+          "start": 3.455,
+          "end": 4.092
+        },
+        {
+          "w": "masculin",
+          "start": 4.132,
+          "end": 4.557
+        },
+        {
+          "w": "Prochaine",
+          "start": 4.596,
+          "end": 5.074
+        },
+        {
+          "w": "leçon",
+          "start": 5.114,
+          "end": 5.379
+        },
+        {
+          "w": "la",
+          "start": 5.419,
+          "end": 5.525
+        },
+        {
+          "w": "spermatogenèse",
+          "start": 5.564,
+          "end": 6.307
+        },
+        {
+          "w": "et",
+          "start": 6.347,
+          "end": 6.453
+        },
+        {
+          "w": "son",
+          "start": 6.493,
+          "end": 6.652
+        },
+        {
+          "w": "contrôle",
+          "start": 6.692,
+          "end": 7.116
+        },
+        {
+          "w": "hormonal",
+          "start": 7.156,
+          "end": 7.581
+        },
+        {
+          "w": "Abonne-toi",
+          "start": 7.62,
+          "end": 8.151
+        },
+        {
+          "w": "à",
+          "start": 8.191,
+          "end": 8.297
+        },
+        {
+          "w": "EDUAI",
+          "start": 8.336,
+          "end": 8.602
+        },
+        {
+          "w": "Learning",
+          "start": 8.641,
+          "end": 9.066
+        }
+      ],
+      "wordsCount": 22
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 17,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "$schema": "schemas/scene_instructions.schema.json",
+  "scene_id": "S07",
+  "lesson_slug": "la-structure-du-sol",
+  "learning_objective": "التعرف على الماء في مسام التربة",
+  "scientific_concepts": [
+    "الماء",
+    "البخار"
+  ],
+  "prerequisites": [
+    "S06"
+  ],
+  "incoming_context": "الهوموس identified كمادة organique",
+  "narration": {
+    "text": "في التربة ماء. نسخن العينة فتبخر الماء.",
+    "essential_message": "الماء موجود في مسام التربة",
+    "language": "ar",
+    "word_count": 10,
+    "estimated_duration": 6.0
+  },
+  "visual_elements": [
+    {
+      "element_id": "elem_1",
+      "type": "diagram",
+      "role": "إظهار بخار الماء من عينة التربة",
+      "visual_identity": {
+        "color": "#FF6B2B",
+        "size": "moyen",
+        "position": "centre"
+      },
+      "continuity": {
+        "same_as_scene": "S03",
+        "evolution": "من عينة التربة الخام إلى بخار الماء المتصاعد"
+      }
+    },
+    {
+      "element_id": "elem_2",
+      "type": "label",
+      "role": "تسمية بخار الماء",
+      "visual_identity": {
+        "color": "#FFFFFF",
+        "size": "petit",
+        "position": " haut droit"
+      },
+      "continuity": {
+        "same_as_scene": "S06",
+        "evolution": "من تسمية الدخان الأسود إلى تسمية بخار الماء"
+      }
+    }
+  ],
+  "animation_instructions": {
+    "engine_specific": {
+      "remotion": {
+        "components": [
+          "NodeFlow",
+          "MicroCamera"
+        ],
+        "motifs": [],
+        "easing": "ease-out-expo",
+        "staggerFrames": 6
+      },
+      "manim": null,
+      "blender": null
+    },
+    "sync_with_voiceover": {
+      "word_timings": [
+        {
+          "word": "في",
+          "start": 0.75,
+          "end": 1.0,
+          "visual_event": "عرض عينة التربة"
+        },
+        {
+          "word": "التربة",
+          "start": 1.05,
+          "end": 1.5,
+          "visual_event": "تسليط الضوء على مسام التربة"
+        },
+        {
+          "word": "ماء",
+          "start": 1.55,
+          "end": 2.0,
+          "visual_event": "ظهور قطرات ماء"
+        },
+        {
+          "word": "نسخن",
+          "start": 2.1,
+          "end": 2.6,
+          "visual_event": "إظهار مصدر حرارة"
+        },
+        {
+          "word": "العينة",
+          "start": 2.65,
+          "end": 3.1,
+          "visual_event": "تسخين عينة التربة"
+        },
+        {
+          "word": "فتبخر",
+          "start": 3.2,
+          "end": 3.8,
+          "visual_event": "تصاعد بخار الماء"
+        },
+        {
+          "word": "الماء",
+          "start": 3.85,
+          "end": 4.4,
+          "visual_event": "تسمية بخار الماء"
+        }
+      ],
+      "visual_events": [
+        {
+          "time": 0.75,
+          "event": "عرض عينة التربة",
+          "linked_word": "في"
+        },
+        {
+          "time": 2.1,
+          "event": "إظهار مصدر حرارة",
+          "linked_word": "نسخن"
+        },
+        {
+          "time": 3.2,
+          "event": "تصاعد بخار الماء",
+          "linked_word": "فتبخر"
+        }
+      ]
+    },
+    "motion_primitive": "NodeFlow"
+  },
+  "transition_in": {
+    "type": "cut",
+    "justification": "من الهوموس إلى الماء — اختبار مباشر على نفس العينة",
+    "duration_seconds": 0.4,
+    "visual_continuity": "أنبوب الاختبار محفوظ من S06"
+  },
+  "transition_out": {
+    "type": "cut",
+    "justification": "من الماء إلى الأملاح — نفس الجهاز، مركب مختلف",
+    "prepares_next_scene": "اختبار الأملاح المعدنية مع الحمض",
+    "duration_seconds": 0.4,
+    "visual_continuity": "أنبوب الاختبار conservé vers S08"
+  },
+  "outgoing_context": "الماء identified في المسام",
+  "duration": 6.0,
+  "continuity_constraints": [
+    {
+      "type": "visual",
+      "description": "أنبوب الاختبار identique à S06 et S08",
+      "enforced_by": "Visual Continuity Director"
+    },
+    {
+      "type": "temporal",
+      "description": "دقة المدة ±0.5 ثانية",
+      "enforced_by": "Continuity Engine"
+    }
+  ],
+  "engine": "remotion",
+  "voiceover_sync": {
+    "scene_id_in_voice": "S07",
+    "word_count": 10,
+    "duration_match": true
+  },
+  "review_status": "pending",
+  "source_facts": [
+    "F06"
+  ]
+}

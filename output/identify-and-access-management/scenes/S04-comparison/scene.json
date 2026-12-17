@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S04",
+  "lessonSlug": "identify-and-access-management",
+  "engine": "remotion",
+  "title": "Authentication vs. authorization — separate steps",
+  "durationSeconds": 45.0,
+  "durationFrames": 1350,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/identify-and-access-management/S04_comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s04-comparison ../../output/identify-and-access-management/render/scenes/S04.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s04-comparison ../../output/identify-and-access-management/render/scenes/S04.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S04.mp4",
+  "assetsUsed": [
+    "badge",
+    "keycard"
+  ],
+  "componentsUsed": [
+    "ComparisonSplit"
+  ],
+  "status": "draft",
+  "notes": "A structural comparison of two models is exactly what ComparisonSplit was built for in Remotion.",
+  "inputHash": "be198c103368ca8a",
+  "engineSpecific": {
+    "compositionId": "identify-and-access-management-s04-comparison"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-humain-voies-spermatiques",
+  "title": { "fr": "Voies spermatiques — déférent, ampoule, jonction urétrale", "ar": "الطرق المنوية — الأسهر والأمبولة والالتحام بالإحليل" },
+  "domain": "svt",
+  "chapter": "reproduction-humaine",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": ["4eme-sciences-experimentales"],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La fonction reproductrice chez l'homme",
+  "tags": ["vas-deferens", "ampoule", "uretre", "trajet-spermatozoides"],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/organs.py",
+    "function": "build_spermatic_pathway",
+    "params": { "scale": 1.0 },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": { "build": "build.py", "model": "voies-spermatiques.blend", "preview": "preview.png" },
+  "reuseFor": [
+    { "video": "trajet-des-spermatozoides", "roles": ["acteur principal 3D (25-40 s)", "animation du flux le long du déférent"] },
+    { "video": "structure-du-testicule", "roles": ["sortie du tractus (vue d'ensemble)"] },
+    { "video": "fonction-endocrine-du-testicule", "roles": ["repère spatial du compartiment excréteur"] }
+  ],
+  "sources": [
+    { "title": "OpenStax — Anatomy and Physiology 2e, §27.1 Anatomy and Physiology of the Testicular Reproductive System", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system", "publisher": "OpenStax" },
+    { "title": "OpenStax — Biology 2e, §43.3 Human Reproductive Anatomy and Gametogenesis", "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis", "publisher": "OpenStax" }
+  ],
+  "review": { "status": "pending", "reviewer": "scientific-reviewer" },
+  "origin": { "lesson": "fonction-reproductrice-homme", "harvested": "2026-11-28" },
+  "notes": "نقطتا Pathway_Start/Pathway_End مضيئتان تسمحان بربط الأصل ببربخ بنّاء آخر أو بنموذج الخصية في المشهد نفسه عبر تحويل بسيط. المسار تشريحي دلالي (صعود، حلقة، أمبولة، نزول) وليس إحداثيات قياسية."
+}

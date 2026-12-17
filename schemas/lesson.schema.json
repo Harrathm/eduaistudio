@@ -1,0 +1,152 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "lesson.schema.json",
+  "title": "Lesson — ناتج SVT Intelligence Engine",
+  "description": "البنية المعرفية الكاملة للدرس قبل تحويله إلى ستوري بورد",
+  "type": "object",
+  "required": [
+    "$schema", "id", "slug", "title", "titleFr", "subject", "level", "country",
+    "objectives", "keyTerms", "concepts", "facts", "sections", "misconceptions",
+    "references", "durationTarget"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/lesson.schema.json" },
+    "id": { "type": "string", "minLength": 3 },
+    "language": {
+      "type": "string",
+      "enum": ["ar", "fr", "en"],
+      "description": "لغة الفيديو النهائي (تعليق صوتي ونص على الشاشة) — الافتراضي ar، وتنقلها كما هي إلى storyboard.voiceoverLanguage (v2.3)"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "فرنسي مختصر بحروف صغيرة — يطابق اسم مجلد الدرس"
+    },
+    "title": { "type": "string", "minLength": 5 },
+    "titleFr": { "type": "string", "minLength": 5 },
+    "subject": { "type": "string", "enum": ["biology", "geology", "computer_science"] },
+    "level": { "type": "string" },
+    "country": { "type": "string", "const": "Tunisia" },
+    "durationTarget": {
+      "type": "object",
+      "required": ["min", "max"],
+      "properties": {
+        "min": { "type": "number", "minimum": 60 },
+        "max": { "type": "number", "minimum": 120 }
+      }
+    },
+    "objectives": {
+      "type": "array", "minItems": 3,
+      "items": { "type": "string", "minLength": 10 }
+    },
+    "prerequisites": { "type": "array", "items": { "type": "string" } },
+    "keyTerms": {
+      "type": "array", "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["ar", "fr", "definition"],
+        "properties": {
+          "ar": { "type": "string", "minLength": 2 },
+          "fr": { "type": "string", "minLength": 2 },
+          "en": { "type": "string", "description": "اختياري — يضاف عند درس إنجليزي" },
+          "definition": { "type": "string", "minLength": 20, "description": "بلغغة الدرس (language)" }
+        }
+      }
+    },
+    "concepts": {
+      "type": "array", "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "visualMetaphor", "engineSuggestion", "domain"],
+        "properties": {
+          "name": { "type": "string", "minLength": 3 },
+          "type": {
+            "type": "string",
+            "enum": ["structure", "process", "regulation", "cycle", "comparison", "function"]
+          },
+          "visualMetaphor": { "type": "string", "minLength": 10 },
+          "engineSuggestion": {
+            "type": "string",
+            "enum": ["remotion", "manim", "blender"]
+          },
+          "domain": {
+            "type": "string",
+            "enum": ["biology", "geology", "hormone", "genetics", "anatomy", "computer_science"]
+          }
+        }
+      }
+    },
+    "facts": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "value", "source", "confidence"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^F[0-9]{2}$" },
+          "value": { "type": "string", "minLength": 1 },
+          "unit": { "type": "string" },
+          "statementAr": { "type": "string", "minLength": 10, "description": "صياغة الحقيقة بالعربية — إلزامية دلالياً لدروس ar (يتحقق validate.py)" },
+          "statementFr": { "type": "string", "minLength": 10, "description": "صياغة الحقيقة بالفرنسية — لدروس fr" },
+          "statementEn": { "type": "string", "minLength": 10, "description": "صياغة الحقيقة بالإنجليزية — لدروس en" },
+          "source": { "type": "string", "minLength": 3 },
+          "sourceType": {
+            "type": "string",
+            "enum": ["manuel", "programme", "academique"],
+            "description": "v3.9 — Type de source du fait (optionnel)"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["etabli", "hypothese", "modele"],
+            "description": "v3.9 — Statut scientifique du fait (optionnel): établi / hypothèse / modèle explicatif"
+          },
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"] }
+        }
+      }
+    },
+    "sections": {
+      "type": "array", "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["heading", "summary"],
+        "properties": {
+          "heading": { "type": "string", "minLength": 3 },
+          "summary": { "type": "string", "minLength": 20 },
+          "relatedConcepts": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "misconceptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["wrong", "correct"],
+        "properties": {
+          "wrong": { "type": "string", "minLength": 5 },
+          "correct": { "type": "string", "minLength": 5 },
+          "source": {
+            "type": "string",
+            "minLength": 3,
+            "description": "v3.9 — Source de la correction (manuel / programme / académique, optionnel)"
+          }
+        }
+      }
+    },
+    "references": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["title", "source"],
+        "properties": {
+          "title": { "type": "string", "minLength": 3 },
+          "source": { "type": "string", "minLength": 3 },
+          "sourceType": {
+            "type": "string",
+            "enum": ["manuel", "programme", "academique"],
+            "description": "v3.9 — Type de source (optionnel)"
+          },
+          "url": { "type": "string" }
+        }
+      }
+    }
+  }
+}

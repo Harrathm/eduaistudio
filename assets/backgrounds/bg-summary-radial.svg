@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- EDUAI Motion — خلفية الملخص (charte 2026 · v3.8 anti-slop): كحلي إلى تماماً + حلقتان مسطحتان — لا توهج مركزي ولا تدرج -->
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+  <circle cx="960" cy="540" r="420" fill="none" stroke="#FF6B2B" stroke-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="960" cy="540" r="560" fill="none" stroke="#FFB347" stroke-opacity="0.05" stroke-width="1.5"/>
+  <circle cx="1380" cy="540" r="5" fill="#FF6B2B" opacity="0.5"/>
+</svg>

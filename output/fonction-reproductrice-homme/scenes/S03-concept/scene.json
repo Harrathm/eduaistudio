@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "fonction-reproductrice-homme",
+  "engine": "remotion",
+  "title": "البلوغ والصفات الجنسية",
+  "durationSeconds": 40.5,
+  "durationFrames": 1215,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/fonction-reproductrice-homme/S03-concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx S03-concept ../../output/fonction-reproductrice-homme/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "renderCommand": "Blender render",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [
+    "clock",
+    "brain",
+    "testis"
+  ],
+  "componentsUsed": [
+    "ChapterCard",
+    "SmartArrow",
+    "CalloutBadge",
+    "SceneShell"
+  ],
+  "status": "final",
+  "notes": "Preview rendered OK via npx remotion render src/index.tsx S03-concept ../../output/fonction-reproductrice-homme/render/scenes/S03.mp4 --codec=h264 --crf=18 | Integrated into final video 238s | Rendered",
+  "engineSpecific": {
+    "compositionId": "S03-concept"
+  }
+}

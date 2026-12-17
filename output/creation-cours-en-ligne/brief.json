@@ -1,0 +1,404 @@
+{
+ "$schema": "schemas/brief.schema.json",
+ "kind": "eduai-project-brief",
+ "version": 1,
+ "generatedAt": "2026-12-15",
+ "slug": "creation-cours-en-ligne",
+ "language": {
+  "key": "fr",
+  "direction": "ltr",
+  "voiceTag": "fr-FR",
+  "wpm": 150
+ },
+ "format": {
+  "name": "brand-standard",
+  "totalDuration": {
+   "min": 100,
+   "max": 125,
+   "target": 120
+  },
+  "sceneBounds": {
+   "min": 2.5,
+   "max": 6
+  },
+  "voiceoverWords": {
+   "ar": {
+    "min": 150,
+    "max": 225
+   },
+   "fr": {
+    "min": 175,
+    "max": 260
+   },
+   "en": {
+    "min": 175,
+    "max": 260
+   }
+  },
+  "quizScenes": {
+   "enabled": false,
+   "comment": "لا تقييم في صيغة الدقيقتين — التقييم يذهب إلى التمرين المرافق"
+  },
+  "plans": [
+   {
+    "plan": 1,
+    "sceneType": "intro",
+    "window": {
+     "start": 0,
+     "end": 3
+    },
+    "duration": {
+     "min": 2.5,
+     "max": 3
+    }
+   },
+   {
+    "plan": 2,
+    "sceneType": "hook",
+    "window": {
+     "start": 3,
+     "end": 20
+    },
+    "duration": {
+     "min": 12,
+     "max": 17
+    }
+   },
+   {
+    "plan": 3,
+    "sceneType": [
+     "concept",
+     "diagram"
+    ],
+    "window": {
+     "start": 20,
+     "end": 50
+    },
+    "duration": {
+     "min": 25,
+     "max": 30
+    }
+   },
+   {
+    "plan": 4,
+    "sceneType": [
+     "process",
+     "formula",
+     "comparison",
+     "3d"
+    ],
+    "window": {
+     "start": 50,
+     "end": 90
+    },
+    "duration": {
+     "min": 35,
+     "max": 40
+    }
+   },
+   {
+    "plan": 5,
+    "sceneType": "summary",
+    "window": {
+     "start": 90,
+     "end": 110
+    },
+    "duration": {
+     "min": 15,
+     "max": 20
+    }
+   },
+   {
+    "plan": 6,
+    "sceneType": "outro",
+    "window": {
+     "start": 110,
+     "end": 120
+    },
+    "duration": {
+     "min": 8,
+     "max": 10
+    }
+   }
+  ]
+ },
+ "motion": {
+  "easingName": "ease-out-expo",
+  "staggerFrames": 6,
+  "zoomMax": 1.1,
+  "cutCadenceSeconds": {
+   "min": 3,
+   "max": 5
+  },
+  "genericMaxFrames": 90
+ },
+ "brand": {
+  "bgDeep": "#0D1B2A",
+  "bgSurface": "#1A2E4A",
+  "primary": "#FF6B2B",
+  "primarySoft": "#FF8C42",
+  "textPrimary": "#FFFFFF",
+  "textSecondary": "#FFF8F0",
+  "typography": {
+   "heading": {
+    "family": "Playfair Display",
+    "weights": [
+     700,
+     800
+    ],
+    "letterSpacingEm": -0.005
+   },
+   "body": {
+    "family": "Inter",
+    "weights": [
+     400,
+     500,
+     600,
+     800
+    ]
+   },
+   "direction": "rtl",
+   "directionNote": "La direction suit la langue du cours (RTL arabe / LTR fr-en) — charte 2026, typographie latine Playfair + Inter avec repli arabe Cairo + Tajawal",
+   "sizes": {
+    "hero": 96,
+    "title": 72,
+    "subtitle": 44,
+    "label": 38,
+    "caption": 30,
+    "chip": 26
+   }
+  }
+ },
+ "lessonReady": true,
+ "storyboardReady": true,
+ "sceneIndex": [
+  {
+   "id": "S01",
+   "type": "intro",
+   "engine": "remotion",
+   "plan": 1,
+   "duration": 3.0,
+   "words": 5,
+   "chapter": "",
+   "title": "Générique d'ouverture"
+  },
+  {
+   "id": "S02",
+   "type": "hook",
+   "engine": "remotion",
+   "plan": 2,
+   "duration": 6.0,
+   "words": 12,
+   "chapter": "",
+   "title": "Problème : le PDF ne suffit pas"
+  },
+  {
+   "id": "S03",
+   "type": "hook",
+   "engine": "remotion",
+   "plan": 2,
+   "duration": 6.0,
+   "words": 11,
+   "chapter": "",
+   "title": "Promesse : l'ingénierie pédagogique"
+  },
+  {
+   "id": "S04",
+   "type": "hook",
+   "engine": "remotion",
+   "plan": 2,
+   "duration": 5.0,
+   "words": 9,
+   "chapter": "",
+   "title": "Annonce des cinq piliers"
+  },
+  {
+   "id": "S05",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 11,
+   "chapter": "",
+   "title": "Définition du cours en ligne (e-learning)"
+  },
+  {
+   "id": "S06",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 13,
+   "chapter": "",
+   "title": "Synchrone vs asynchrone"
+  },
+  {
+   "id": "S07",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 12,
+   "chapter": "",
+   "title": "L'enseignant devient concepteur"
+  },
+  {
+   "id": "S08",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 11,
+   "chapter": "",
+   "title": "Objectif opérationnel observable et évaluable"
+  },
+  {
+   "id": "S09",
+   "type": "concept",
+   "engine": "remotion",
+   "plan": 3,
+   "duration": 6.0,
+   "words": 12,
+   "chapter": "",
+   "title": "Les cinq phases du modèle ADDIE"
+  },
+  {
+   "id": "S10",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 11,
+   "chapter": "",
+   "title": "Storyboard pédagogique avant production"
+  },
+  {
+   "id": "S11",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 13,
+   "chapter": "",
+   "title": "Scénario, puis supports texte-image-vidéo"
+  },
+  {
+   "id": "S12",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 8.0,
+   "words": 11,
+   "chapter": "",
+   "title": "Accessibilité numérique WCAG 2.1"
+  },
+  {
+   "id": "S13",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 11,
+   "chapter": "",
+   "title": "Droit d'auteur et licences Creative Commons"
+  },
+  {
+   "id": "S14",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 6.0,
+   "words": 11,
+   "chapter": "",
+   "title": "Tutorat : forums, retour, suivi"
+  },
+  {
+   "id": "S15",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 5.0,
+   "words": 9,
+   "chapter": "",
+   "title": "Évaluation formative pendant le cours"
+  },
+  {
+   "id": "S16",
+   "type": "process",
+   "engine": "remotion",
+   "plan": 4,
+   "duration": 5.5,
+   "words": 10,
+   "chapter": "",
+   "title": "Déploiement sur LMS"
+  },
+  {
+   "id": "S17",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": 5,
+   "duration": 5.0,
+   "words": 10,
+   "chapter": "",
+   "title": "Synthèse : ingénierie et tutorat"
+  },
+  {
+   "id": "S18",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": 5,
+   "duration": 5.5,
+   "words": 9,
+   "chapter": "",
+   "title": "Synthèse : objectifs, accès, droits"
+  },
+  {
+   "id": "S19",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": 5,
+   "duration": 5.0,
+   "words": 9,
+   "chapter": "",
+   "title": "Boucle métriques et itération"
+  },
+  {
+   "id": "S20",
+   "type": "summary",
+   "engine": "remotion",
+   "plan": 5,
+   "duration": 5.0,
+   "words": 10,
+   "chapter": "",
+   "title": "Appel à l'action synthèse"
+  },
+  {
+   "id": "S21",
+   "type": "outro",
+   "engine": "remotion",
+   "plan": 6,
+   "duration": 5.0,
+   "words": 9,
+   "chapter": "",
+   "title": "Ressources en description"
+  },
+  {
+   "id": "S22",
+   "type": "outro",
+   "engine": "remotion",
+   "plan": 6,
+   "duration": 5.0,
+   "words": 9,
+   "chapter": "",
+   "title": "Écran de fin et abonnement"
+  }
+ ],
+ "totals": {
+  "scenes": 22,
+  "approved": 22,
+  "durationSeconds": 123.0,
+  "words": 228
+ },
+ "storyboardHash": "872d89bb2371b3e3",
+ "stale": true
+}

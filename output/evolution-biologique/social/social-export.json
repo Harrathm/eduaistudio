@@ -1,0 +1,13 @@
+{
+  "$schema": "schemas/social-export.schema.json",
+  "lessonSlug": "evolution-biologique",
+  "source": "master\\evolution-biologique_youtube-1080p.mp4",
+  "exports": {
+    "youtube": "social\\evolution-biologique_youtube.mp4",
+    "facebook": "social\\evolution-biologique_facebook.mp4",
+    "reels": "social\\evolution-biologique_reels.mp4",
+    "tiktok": "social\\evolution-biologique_tiktok.mp4"
+  },
+  "thumbnails": "شغّل engines/social-export/thumbnails.py لتوليد المصغرات",
+  "status": "exported"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "la-meiose-capsule-fr",
+  "engine": "remotion",
+  "title": "Définition de la méiose",
+  "durationSeconds": 13.5,
+  "durationFrames": 405,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/la-meiose-capsule-fr/S02-concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx meiose-S02-concept ../../output/la-meiose-capsule-fr/render/scenes/S02.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx meiose-S02-concept ../../output/la-meiose-capsule-fr/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "AnimatedTitle",
+    "SmartArrow",
+    "CalloutBadge"
+  ],
+  "status": "final",
+  "notes": "Définition claire avec symboles chromosomiques 2n → n, cœur du concept de division réductionnelle",
+  "engineSpecific": {
+    "compositionId": "meiose-S02-concept"
+  }
+}

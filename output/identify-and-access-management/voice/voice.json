@@ -1,0 +1,4624 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "identify-and-access-management",
+  "language": "en-GB",
+  "languageKey": "en",
+  "provider": "edge-tts",
+  "voiceId": "en-GB-SoniaNeural",
+  "wpm": 150,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "hook",
+      "text": "Ninety percent of breaches today start with stolen credentials. Who are you — and what exactly are you allowed to do in any system at all?",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "textHash": "d88866b6240b",
+      "durationSeconds": 10.08,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Ninety",
+          "start": 0.75,
+          "end": 1.18
+        },
+        {
+          "w": "percent",
+          "start": 1.216,
+          "end": 1.717
+        },
+        {
+          "w": "of",
+          "start": 1.754,
+          "end": 1.897
+        },
+        {
+          "w": "breaches",
+          "start": 1.933,
+          "end": 2.506
+        },
+        {
+          "w": "today",
+          "start": 2.542,
+          "end": 2.9
+        },
+        {
+          "w": "start",
+          "start": 2.937,
+          "end": 3.295
+        },
+        {
+          "w": "with",
+          "start": 3.331,
+          "end": 3.618
+        },
+        {
+          "w": "stolen",
+          "start": 3.654,
+          "end": 4.084
+        },
+        {
+          "w": "credentials",
+          "start": 4.12,
+          "end": 4.908
+        },
+        {
+          "w": "Who",
+          "start": 4.944,
+          "end": 5.159
+        },
+        {
+          "w": "are",
+          "start": 5.195,
+          "end": 5.41
+        },
+        {
+          "w": "you",
+          "start": 5.446,
+          "end": 5.661
+        },
+        {
+          "w": "and",
+          "start": 5.698,
+          "end": 5.912
+        },
+        {
+          "w": "what",
+          "start": 5.949,
+          "end": 6.235
+        },
+        {
+          "w": "exactly",
+          "start": 6.272,
+          "end": 6.773
+        },
+        {
+          "w": "are",
+          "start": 6.809,
+          "end": 7.024
+        },
+        {
+          "w": "you",
+          "start": 7.061,
+          "end": 7.275
+        },
+        {
+          "w": "allowed",
+          "start": 7.312,
+          "end": 7.813
+        },
+        {
+          "w": "to",
+          "start": 7.849,
+          "end": 7.993
+        },
+        {
+          "w": "do",
+          "start": 8.029,
+          "end": 8.172
+        },
+        {
+          "w": "in",
+          "start": 8.209,
+          "end": 8.352
+        },
+        {
+          "w": "any",
+          "start": 8.388,
+          "end": 8.603
+        },
+        {
+          "w": "system",
+          "start": 8.64,
+          "end": 9.069
+        },
+        {
+          "w": "at",
+          "start": 9.106,
+          "end": 9.249
+        },
+        {
+          "w": "all",
+          "start": 9.285,
+          "end": 9.5
+        }
+      ],
+      "wordsCount": 25
+    },
+    {
+      "sceneId": "S02",
+      "type": "objectives",
+      "text": "In this lesson you will define identity and access management, separate authentication from authorization, and compare MFA, RBAC, least privilege and single sign-on. You will see how one login opens many services, and why least privilege protects accounts. You will see how access reviews catch privilege creep early.",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "textHash": "3aa1c63defdb",
+      "durationSeconds": 22.9,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "In",
+          "start": 0.75,
+          "end": 0.897
+        },
+        {
+          "w": "this",
+          "start": 0.943,
+          "end": 1.237
+        },
+        {
+          "w": "lesson",
+          "start": 1.282,
+          "end": 1.723
+        },
+        {
+          "w": "you",
+          "start": 1.769,
+          "end": 1.989
+        },
+        {
+          "w": "will",
+          "start": 2.035,
+          "end": 2.329
+        },
+        {
+          "w": "define",
+          "start": 2.374,
+          "end": 2.815
+        },
+        {
+          "w": "identity",
+          "start": 2.861,
+          "end": 3.449
+        },
+        {
+          "w": "and",
+          "start": 3.494,
+          "end": 3.715
+        },
+        {
+          "w": "access",
+          "start": 3.76,
+          "end": 4.201
+        },
+        {
+          "w": "management",
+          "start": 4.247,
+          "end": 4.982
+        },
+        {
+          "w": "separate",
+          "start": 5.027,
+          "end": 5.615
+        },
+        {
+          "w": "authentication",
+          "start": 5.661,
+          "end": 6.69
+        },
+        {
+          "w": "from",
+          "start": 6.735,
+          "end": 7.029
+        },
+        {
+          "w": "authorization",
+          "start": 7.075,
+          "end": 8.03
+        },
+        {
+          "w": "and",
+          "start": 8.076,
+          "end": 8.296
+        },
+        {
+          "w": "compare",
+          "start": 8.342,
+          "end": 8.856
+        },
+        {
+          "w": "MFA",
+          "start": 8.902,
+          "end": 9.122
+        },
+        {
+          "w": "RBAC",
+          "start": 9.168,
+          "end": 9.462
+        },
+        {
+          "w": "least",
+          "start": 9.507,
+          "end": 9.875
+        },
+        {
+          "w": "privilege",
+          "start": 9.92,
+          "end": 10.582
+        },
+        {
+          "w": "and",
+          "start": 10.627,
+          "end": 10.848
+        },
+        {
+          "w": "single",
+          "start": 10.893,
+          "end": 11.334
+        },
+        {
+          "w": "sign-on",
+          "start": 11.38,
+          "end": 11.894
+        },
+        {
+          "w": "You",
+          "start": 11.94,
+          "end": 12.16
+        },
+        {
+          "w": "will",
+          "start": 12.206,
+          "end": 12.5
+        },
+        {
+          "w": "see",
+          "start": 12.545,
+          "end": 12.766
+        },
+        {
+          "w": "how",
+          "start": 12.811,
+          "end": 13.032
+        },
+        {
+          "w": "one",
+          "start": 13.077,
+          "end": 13.298
+        },
+        {
+          "w": "login",
+          "start": 13.343,
+          "end": 13.711
+        },
+        {
+          "w": "opens",
+          "start": 13.756,
+          "end": 14.124
+        },
+        {
+          "w": "many",
+          "start": 14.169,
+          "end": 14.463
+        },
+        {
+          "w": "services",
+          "start": 14.509,
+          "end": 15.097
+        },
+        {
+          "w": "and",
+          "start": 15.142,
+          "end": 15.363
+        },
+        {
+          "w": "why",
+          "start": 15.408,
+          "end": 15.629
+        },
+        {
+          "w": "least",
+          "start": 15.674,
+          "end": 16.042
+        },
+        {
+          "w": "privilege",
+          "start": 16.087,
+          "end": 16.749
+        },
+        {
+          "w": "protects",
+          "start": 16.794,
+          "end": 17.382
+        },
+        {
+          "w": "accounts",
+          "start": 17.428,
+          "end": 18.016
+        },
+        {
+          "w": "You",
+          "start": 18.061,
+          "end": 18.282
+        },
+        {
+          "w": "will",
+          "start": 18.327,
+          "end": 18.621
+        },
+        {
+          "w": "see",
+          "start": 18.667,
+          "end": 18.887
+        },
+        {
+          "w": "how",
+          "start": 18.933,
+          "end": 19.153
+        },
+        {
+          "w": "access",
+          "start": 19.199,
+          "end": 19.64
+        },
+        {
+          "w": "reviews",
+          "start": 19.685,
+          "end": 20.2
+        },
+        {
+          "w": "catch",
+          "start": 20.245,
+          "end": 20.613
+        },
+        {
+          "w": "privilege",
+          "start": 20.658,
+          "end": 21.32
+        },
+        {
+          "w": "creep",
+          "start": 21.365,
+          "end": 21.733
+        },
+        {
+          "w": "early",
+          "start": 21.779,
+          "end": 22.146
+        }
+      ],
+      "wordsCount": 48
+    },
+    {
+      "sceneId": "S03",
+      "type": "concept",
+      "text": "Identity and access management, IAM, controls who enters a system and what they may do once inside. It begins with identification: claiming an identity, typically by typing a username. Next comes authentication: proving the claimed identity is genuine with a password, a token, or biometric evidence. Authentication answers: who are you? Then authorization: what may an authenticated user access or do? These are two separate, sequential steps — never the same one. A digital identity is the set of attributes and credentials uniquely representing a user, device or service. Confusing them is a mistake that leaves accounts over-privileged or wrongly blocked, and it seriously weakens controls that follow.",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "textHash": "5e4f97b333ac",
+      "durationSeconds": 52.99,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Identity",
+          "start": 0.75,
+          "end": 1.384
+        },
+        {
+          "w": "and",
+          "start": 1.432,
+          "end": 1.67
+        },
+        {
+          "w": "access",
+          "start": 1.719,
+          "end": 2.194
+        },
+        {
+          "w": "management",
+          "start": 2.242,
+          "end": 3.035
+        },
+        {
+          "w": "IAM",
+          "start": 3.083,
+          "end": 3.321
+        },
+        {
+          "w": "controls",
+          "start": 3.369,
+          "end": 4.003
+        },
+        {
+          "w": "who",
+          "start": 4.052,
+          "end": 4.289
+        },
+        {
+          "w": "enters",
+          "start": 4.338,
+          "end": 4.813
+        },
+        {
+          "w": "a",
+          "start": 4.862,
+          "end": 5.02
+        },
+        {
+          "w": "system",
+          "start": 5.069,
+          "end": 5.544
+        },
+        {
+          "w": "and",
+          "start": 5.593,
+          "end": 5.83
+        },
+        {
+          "w": "what",
+          "start": 5.879,
+          "end": 6.196
+        },
+        {
+          "w": "they",
+          "start": 6.244,
+          "end": 6.561
+        },
+        {
+          "w": "may",
+          "start": 6.61,
+          "end": 6.848
+        },
+        {
+          "w": "do",
+          "start": 6.896,
+          "end": 7.055
+        },
+        {
+          "w": "once",
+          "start": 7.103,
+          "end": 7.42
+        },
+        {
+          "w": "inside",
+          "start": 7.469,
+          "end": 7.944
+        },
+        {
+          "w": "It",
+          "start": 7.993,
+          "end": 8.151
+        },
+        {
+          "w": "begins",
+          "start": 8.2,
+          "end": 8.675
+        },
+        {
+          "w": "with",
+          "start": 8.723,
+          "end": 9.04
+        },
+        {
+          "w": "identification",
+          "start": 9.089,
+          "end": 10.198
+        },
+        {
+          "w": "claiming",
+          "start": 10.246,
+          "end": 10.88
+        },
+        {
+          "w": "an",
+          "start": 10.929,
+          "end": 11.087
+        },
+        {
+          "w": "identity",
+          "start": 11.136,
+          "end": 11.77
+        },
+        {
+          "w": "typically",
+          "start": 11.818,
+          "end": 12.531
+        },
+        {
+          "w": "by",
+          "start": 12.58,
+          "end": 12.738
+        },
+        {
+          "w": "typing",
+          "start": 12.787,
+          "end": 13.262
+        },
+        {
+          "w": "a",
+          "start": 13.311,
+          "end": 13.469
+        },
+        {
+          "w": "username",
+          "start": 13.518,
+          "end": 14.151
+        },
+        {
+          "w": "Next",
+          "start": 14.2,
+          "end": 14.517
+        },
+        {
+          "w": "comes",
+          "start": 14.565,
+          "end": 14.961
+        },
+        {
+          "w": "authentication",
+          "start": 15.01,
+          "end": 16.119
+        },
+        {
+          "w": "proving",
+          "start": 16.168,
+          "end": 16.722
+        },
+        {
+          "w": "the",
+          "start": 16.771,
+          "end": 17.008
+        },
+        {
+          "w": "claimed",
+          "start": 17.057,
+          "end": 17.612
+        },
+        {
+          "w": "identity",
+          "start": 17.66,
+          "end": 18.294
+        },
+        {
+          "w": "is",
+          "start": 18.342,
+          "end": 18.501
+        },
+        {
+          "w": "genuine",
+          "start": 18.549,
+          "end": 19.104
+        },
+        {
+          "w": "with",
+          "start": 19.153,
+          "end": 19.469
+        },
+        {
+          "w": "a",
+          "start": 19.518,
+          "end": 19.676
+        },
+        {
+          "w": "password",
+          "start": 19.725,
+          "end": 20.359
+        },
+        {
+          "w": "a",
+          "start": 20.407,
+          "end": 20.566
+        },
+        {
+          "w": "token",
+          "start": 20.614,
+          "end": 21.01
+        },
+        {
+          "w": "or",
+          "start": 21.059,
+          "end": 21.218
+        },
+        {
+          "w": "biometric",
+          "start": 21.266,
+          "end": 21.979
+        },
+        {
+          "w": "evidence",
+          "start": 22.028,
+          "end": 22.661
+        },
+        {
+          "w": "Authentication",
+          "start": 22.71,
+          "end": 23.819
+        },
+        {
+          "w": "answers",
+          "start": 23.868,
+          "end": 24.422
+        },
+        {
+          "w": "who",
+          "start": 24.471,
+          "end": 24.708
+        },
+        {
+          "w": "are",
+          "start": 24.757,
+          "end": 24.995
+        },
+        {
+          "w": "you",
+          "start": 25.043,
+          "end": 25.281
+        },
+        {
+          "w": "Then",
+          "start": 25.329,
+          "end": 25.646
+        },
+        {
+          "w": "authorization",
+          "start": 25.695,
+          "end": 26.725
+        },
+        {
+          "w": "what",
+          "start": 26.773,
+          "end": 27.09
+        },
+        {
+          "w": "may",
+          "start": 27.139,
+          "end": 27.376
+        },
+        {
+          "w": "an",
+          "start": 27.425,
+          "end": 27.583
+        },
+        {
+          "w": "authenticated",
+          "start": 27.632,
+          "end": 28.662
+        },
+        {
+          "w": "user",
+          "start": 28.71,
+          "end": 29.027
+        },
+        {
+          "w": "access",
+          "start": 29.076,
+          "end": 29.551
+        },
+        {
+          "w": "or",
+          "start": 29.6,
+          "end": 29.758
+        },
+        {
+          "w": "do",
+          "start": 29.807,
+          "end": 29.965
+        },
+        {
+          "w": "These",
+          "start": 30.014,
+          "end": 30.41
+        },
+        {
+          "w": "are",
+          "start": 30.458,
+          "end": 30.696
+        },
+        {
+          "w": "two",
+          "start": 30.745,
+          "end": 30.982
+        },
+        {
+          "w": "separate",
+          "start": 31.031,
+          "end": 31.665
+        },
+        {
+          "w": "sequential",
+          "start": 31.713,
+          "end": 32.505
+        },
+        {
+          "w": "steps",
+          "start": 32.554,
+          "end": 32.95
+        },
+        {
+          "w": "never",
+          "start": 32.999,
+          "end": 33.395
+        },
+        {
+          "w": "the",
+          "start": 33.443,
+          "end": 33.681
+        },
+        {
+          "w": "same",
+          "start": 33.73,
+          "end": 34.046
+        },
+        {
+          "w": "one",
+          "start": 34.095,
+          "end": 34.333
+        },
+        {
+          "w": "A",
+          "start": 34.381,
+          "end": 34.54
+        },
+        {
+          "w": "digital",
+          "start": 34.588,
+          "end": 35.143
+        },
+        {
+          "w": "identity",
+          "start": 35.191,
+          "end": 35.825
+        },
+        {
+          "w": "is",
+          "start": 35.874,
+          "end": 36.032
+        },
+        {
+          "w": "the",
+          "start": 36.081,
+          "end": 36.318
+        },
+        {
+          "w": "set",
+          "start": 36.367,
+          "end": 36.605
+        },
+        {
+          "w": "of",
+          "start": 36.653,
+          "end": 36.812
+        },
+        {
+          "w": "attributes",
+          "start": 36.86,
+          "end": 37.652
+        },
+        {
+          "w": "and",
+          "start": 37.701,
+          "end": 37.939
+        },
+        {
+          "w": "credentials",
+          "start": 37.987,
+          "end": 38.859
+        },
+        {
+          "w": "uniquely",
+          "start": 38.907,
+          "end": 39.541
+        },
+        {
+          "w": "representing",
+          "start": 39.589,
+          "end": 40.54
+        },
+        {
+          "w": "a",
+          "start": 40.589,
+          "end": 40.747
+        },
+        {
+          "w": "user",
+          "start": 40.796,
+          "end": 41.113
+        },
+        {
+          "w": "device",
+          "start": 41.161,
+          "end": 41.636
+        },
+        {
+          "w": "or",
+          "start": 41.685,
+          "end": 41.843
+        },
+        {
+          "w": "service",
+          "start": 41.892,
+          "end": 42.447
+        },
+        {
+          "w": "Confusing",
+          "start": 42.495,
+          "end": 43.208
+        },
+        {
+          "w": "them",
+          "start": 43.257,
+          "end": 43.574
+        },
+        {
+          "w": "is",
+          "start": 43.622,
+          "end": 43.781
+        },
+        {
+          "w": "a",
+          "start": 43.829,
+          "end": 43.988
+        },
+        {
+          "w": "mistake",
+          "start": 44.036,
+          "end": 44.591
+        },
+        {
+          "w": "that",
+          "start": 44.639,
+          "end": 44.956
+        },
+        {
+          "w": "leaves",
+          "start": 45.005,
+          "end": 45.48
+        },
+        {
+          "w": "accounts",
+          "start": 45.529,
+          "end": 46.162
+        },
+        {
+          "w": "over-privileged",
+          "start": 46.211,
+          "end": 47.399
+        },
+        {
+          "w": "or",
+          "start": 47.448,
+          "end": 47.606
+        },
+        {
+          "w": "wrongly",
+          "start": 47.655,
+          "end": 48.209
+        },
+        {
+          "w": "blocked",
+          "start": 48.258,
+          "end": 48.812
+        },
+        {
+          "w": "and",
+          "start": 48.861,
+          "end": 49.099
+        },
+        {
+          "w": "it",
+          "start": 49.147,
+          "end": 49.306
+        },
+        {
+          "w": "seriously",
+          "start": 49.354,
+          "end": 50.067
+        },
+        {
+          "w": "weakens",
+          "start": 50.116,
+          "end": 50.67
+        },
+        {
+          "w": "controls",
+          "start": 50.719,
+          "end": 51.353
+        },
+        {
+          "w": "that",
+          "start": 51.401,
+          "end": 51.718
+        },
+        {
+          "w": "follow",
+          "start": 51.767,
+          "end": 52.242
+        }
+      ],
+      "wordsCount": 107
+    },
+    {
+      "sceneId": "S04",
+      "type": "comparison",
+      "text": "Authentication and authorization are often confused, but they are distinct steps. Authentication proves who you are — with a password, a token, or a fingerprint. Authorization then decides what you may access: a student may read a course, while a teacher may edit it. One step verifies identity; the next grants permission. Skipping authorization after authentication is a security gap. A badge at the gate proves identity; a keycard opens only specific doors. A student reads a course but cannot edit it; a teacher edits; an administrator manages users. Excessive privileges amplify mistakes and compromised-account damage every time. Remove rights when a role changes — no exceptions, no delays.",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "textHash": "463d84b78eaa",
+      "durationSeconds": 52.82,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Authentication",
+          "start": 0.75,
+          "end": 1.863
+        },
+        {
+          "w": "and",
+          "start": 1.911,
+          "end": 2.15
+        },
+        {
+          "w": "authorization",
+          "start": 2.198,
+          "end": 3.232
+        },
+        {
+          "w": "are",
+          "start": 3.28,
+          "end": 3.519
+        },
+        {
+          "w": "often",
+          "start": 3.567,
+          "end": 3.965
+        },
+        {
+          "w": "confused",
+          "start": 4.013,
+          "end": 4.649
+        },
+        {
+          "w": "but",
+          "start": 4.698,
+          "end": 4.936
+        },
+        {
+          "w": "they",
+          "start": 4.985,
+          "end": 5.303
+        },
+        {
+          "w": "are",
+          "start": 5.351,
+          "end": 5.59
+        },
+        {
+          "w": "distinct",
+          "start": 5.638,
+          "end": 6.274
+        },
+        {
+          "w": "steps",
+          "start": 6.322,
+          "end": 6.72
+        },
+        {
+          "w": "Authentication",
+          "start": 6.768,
+          "end": 7.881
+        },
+        {
+          "w": "proves",
+          "start": 7.93,
+          "end": 8.407
+        },
+        {
+          "w": "who",
+          "start": 8.455,
+          "end": 8.694
+        },
+        {
+          "w": "you",
+          "start": 8.742,
+          "end": 8.981
+        },
+        {
+          "w": "are",
+          "start": 9.029,
+          "end": 9.268
+        },
+        {
+          "w": "with",
+          "start": 9.316,
+          "end": 9.634
+        },
+        {
+          "w": "a",
+          "start": 9.682,
+          "end": 9.841
+        },
+        {
+          "w": "password",
+          "start": 9.89,
+          "end": 10.526
+        },
+        {
+          "w": "a",
+          "start": 10.574,
+          "end": 10.733
+        },
+        {
+          "w": "token",
+          "start": 10.782,
+          "end": 11.179
+        },
+        {
+          "w": "or",
+          "start": 11.228,
+          "end": 11.387
+        },
+        {
+          "w": "a",
+          "start": 11.435,
+          "end": 11.594
+        },
+        {
+          "w": "fingerprint",
+          "start": 11.643,
+          "end": 12.517
+        },
+        {
+          "w": "Authorization",
+          "start": 12.566,
+          "end": 13.599
+        },
+        {
+          "w": "then",
+          "start": 13.648,
+          "end": 13.966
+        },
+        {
+          "w": "decides",
+          "start": 14.014,
+          "end": 14.57
+        },
+        {
+          "w": "what",
+          "start": 14.619,
+          "end": 14.937
+        },
+        {
+          "w": "you",
+          "start": 14.985,
+          "end": 15.224
+        },
+        {
+          "w": "may",
+          "start": 15.272,
+          "end": 15.511
+        },
+        {
+          "w": "access",
+          "start": 15.559,
+          "end": 16.036
+        },
+        {
+          "w": "a",
+          "start": 16.085,
+          "end": 16.244
+        },
+        {
+          "w": "student",
+          "start": 16.292,
+          "end": 16.849
+        },
+        {
+          "w": "may",
+          "start": 16.897,
+          "end": 17.135
+        },
+        {
+          "w": "read",
+          "start": 17.184,
+          "end": 17.502
+        },
+        {
+          "w": "a",
+          "start": 17.55,
+          "end": 17.709
+        },
+        {
+          "w": "course",
+          "start": 17.758,
+          "end": 18.235
+        },
+        {
+          "w": "while",
+          "start": 18.283,
+          "end": 18.681
+        },
+        {
+          "w": "a",
+          "start": 18.729,
+          "end": 18.888
+        },
+        {
+          "w": "teacher",
+          "start": 18.937,
+          "end": 19.493
+        },
+        {
+          "w": "may",
+          "start": 19.542,
+          "end": 19.78
+        },
+        {
+          "w": "edit",
+          "start": 19.828,
+          "end": 20.146
+        },
+        {
+          "w": "it",
+          "start": 20.195,
+          "end": 20.354
+        },
+        {
+          "w": "One",
+          "start": 20.402,
+          "end": 20.641
+        },
+        {
+          "w": "step",
+          "start": 20.689,
+          "end": 21.007
+        },
+        {
+          "w": "verifies",
+          "start": 21.056,
+          "end": 21.692
+        },
+        {
+          "w": "identity",
+          "start": 21.74,
+          "end": 22.376
+        },
+        {
+          "w": "the",
+          "start": 22.425,
+          "end": 22.663
+        },
+        {
+          "w": "next",
+          "start": 22.711,
+          "end": 23.03
+        },
+        {
+          "w": "grants",
+          "start": 23.078,
+          "end": 23.555
+        },
+        {
+          "w": "permission",
+          "start": 23.603,
+          "end": 24.398
+        },
+        {
+          "w": "Skipping",
+          "start": 24.447,
+          "end": 25.083
+        },
+        {
+          "w": "authorization",
+          "start": 25.131,
+          "end": 26.165
+        },
+        {
+          "w": "after",
+          "start": 26.213,
+          "end": 26.611
+        },
+        {
+          "w": "authentication",
+          "start": 26.659,
+          "end": 27.772
+        },
+        {
+          "w": "is",
+          "start": 27.821,
+          "end": 27.98
+        },
+        {
+          "w": "a",
+          "start": 28.028,
+          "end": 28.187
+        },
+        {
+          "w": "security",
+          "start": 28.235,
+          "end": 28.872
+        },
+        {
+          "w": "gap",
+          "start": 28.92,
+          "end": 29.158
+        },
+        {
+          "w": "A",
+          "start": 29.207,
+          "end": 29.366
+        },
+        {
+          "w": "badge",
+          "start": 29.414,
+          "end": 29.812
+        },
+        {
+          "w": "at",
+          "start": 29.86,
+          "end": 30.019
+        },
+        {
+          "w": "the",
+          "start": 30.068,
+          "end": 30.306
+        },
+        {
+          "w": "gate",
+          "start": 30.355,
+          "end": 30.673
+        },
+        {
+          "w": "proves",
+          "start": 30.721,
+          "end": 31.198
+        },
+        {
+          "w": "identity",
+          "start": 31.246,
+          "end": 31.882
+        },
+        {
+          "w": "a",
+          "start": 31.931,
+          "end": 32.09
+        },
+        {
+          "w": "keycard",
+          "start": 32.138,
+          "end": 32.695
+        },
+        {
+          "w": "opens",
+          "start": 32.743,
+          "end": 33.141
+        },
+        {
+          "w": "only",
+          "start": 33.189,
+          "end": 33.507
+        },
+        {
+          "w": "specific",
+          "start": 33.556,
+          "end": 34.192
+        },
+        {
+          "w": "doors",
+          "start": 34.24,
+          "end": 34.638
+        },
+        {
+          "w": "A",
+          "start": 34.686,
+          "end": 34.845
+        },
+        {
+          "w": "student",
+          "start": 34.893,
+          "end": 35.45
+        },
+        {
+          "w": "reads",
+          "start": 35.498,
+          "end": 35.896
+        },
+        {
+          "w": "a",
+          "start": 35.944,
+          "end": 36.103
+        },
+        {
+          "w": "course",
+          "start": 36.152,
+          "end": 36.629
+        },
+        {
+          "w": "but",
+          "start": 36.677,
+          "end": 36.916
+        },
+        {
+          "w": "cannot",
+          "start": 36.964,
+          "end": 37.441
+        },
+        {
+          "w": "edit",
+          "start": 37.49,
+          "end": 37.808
+        },
+        {
+          "w": "it",
+          "start": 37.856,
+          "end": 38.015
+        },
+        {
+          "w": "a",
+          "start": 38.063,
+          "end": 38.222
+        },
+        {
+          "w": "teacher",
+          "start": 38.271,
+          "end": 38.827
+        },
+        {
+          "w": "edits",
+          "start": 38.876,
+          "end": 39.273
+        },
+        {
+          "w": "an",
+          "start": 39.322,
+          "end": 39.481
+        },
+        {
+          "w": "administrator",
+          "start": 39.529,
+          "end": 40.563
+        },
+        {
+          "w": "manages",
+          "start": 40.611,
+          "end": 41.168
+        },
+        {
+          "w": "users",
+          "start": 41.216,
+          "end": 41.614
+        },
+        {
+          "w": "Excessive",
+          "start": 41.662,
+          "end": 42.378
+        },
+        {
+          "w": "privileges",
+          "start": 42.426,
+          "end": 43.221
+        },
+        {
+          "w": "amplify",
+          "start": 43.269,
+          "end": 43.826
+        },
+        {
+          "w": "mistakes",
+          "start": 43.874,
+          "end": 44.51
+        },
+        {
+          "w": "and",
+          "start": 44.559,
+          "end": 44.797
+        },
+        {
+          "w": "compromised-account",
+          "start": 44.846,
+          "end": 46.356
+        },
+        {
+          "w": "damage",
+          "start": 46.405,
+          "end": 46.882
+        },
+        {
+          "w": "every",
+          "start": 46.93,
+          "end": 47.328
+        },
+        {
+          "w": "time",
+          "start": 47.376,
+          "end": 47.694
+        },
+        {
+          "w": "Remove",
+          "start": 47.743,
+          "end": 48.22
+        },
+        {
+          "w": "rights",
+          "start": 48.268,
+          "end": 48.745
+        },
+        {
+          "w": "when",
+          "start": 48.793,
+          "end": 49.111
+        },
+        {
+          "w": "a",
+          "start": 49.16,
+          "end": 49.319
+        },
+        {
+          "w": "role",
+          "start": 49.367,
+          "end": 49.685
+        },
+        {
+          "w": "changes",
+          "start": 49.734,
+          "end": 50.29
+        },
+        {
+          "w": "no",
+          "start": 50.339,
+          "end": 50.498
+        },
+        {
+          "w": "exceptions",
+          "start": 50.546,
+          "end": 51.341
+        },
+        {
+          "w": "no",
+          "start": 51.39,
+          "end": 51.549
+        },
+        {
+          "w": "delays",
+          "start": 51.597,
+          "end": 52.074
+        }
+      ],
+      "wordsCount": 107
+    },
+    {
+      "sceneId": "S05",
+      "type": "concept",
+      "text": "Authentication factors come in three categories. Something you know — a password or PIN. Something you have — a phone, a security token, or a smart card. Something you are — a fingerprint, face, or iris. Multi-factor authentication requires evidence from two or more independent categories. A password plus a phone code is MFA; two passwords are not. Each factor must be independent, so compromising one does not compromise the others. A strong password alone is not enough: passwords can be phished, leaked or guessed. Adding an independent second factor greatly reduces account-takeover risk, because an attacker who steals your password still lacks your phone or your fingerprint.",
+      "textFile": "voice/S05.txt",
+      "audioFile": "voice/S05.mp3",
+      "textHash": "7b0a2eba3681",
+      "durationSeconds": 51.67,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Authentication",
+          "start": 0.75,
+          "end": 1.873
+        },
+        {
+          "w": "factors",
+          "start": 1.921,
+          "end": 2.483
+        },
+        {
+          "w": "come",
+          "start": 2.531,
+          "end": 2.852
+        },
+        {
+          "w": "in",
+          "start": 2.9,
+          "end": 3.06
+        },
+        {
+          "w": "three",
+          "start": 3.108,
+          "end": 3.509
+        },
+        {
+          "w": "categories",
+          "start": 3.558,
+          "end": 4.36
+        },
+        {
+          "w": "Something",
+          "start": 4.408,
+          "end": 5.13
+        },
+        {
+          "w": "you",
+          "start": 5.178,
+          "end": 5.419
+        },
+        {
+          "w": "know",
+          "start": 5.467,
+          "end": 5.788
+        },
+        {
+          "w": "a",
+          "start": 5.836,
+          "end": 5.996
+        },
+        {
+          "w": "password",
+          "start": 6.045,
+          "end": 6.686
+        },
+        {
+          "w": "or",
+          "start": 6.735,
+          "end": 6.895
+        },
+        {
+          "w": "PIN",
+          "start": 6.943,
+          "end": 7.184
+        },
+        {
+          "w": "Something",
+          "start": 7.232,
+          "end": 7.954
+        },
+        {
+          "w": "you",
+          "start": 8.002,
+          "end": 8.243
+        },
+        {
+          "w": "have",
+          "start": 8.291,
+          "end": 8.612
+        },
+        {
+          "w": "a",
+          "start": 8.66,
+          "end": 8.82
+        },
+        {
+          "w": "phone",
+          "start": 8.869,
+          "end": 9.27
+        },
+        {
+          "w": "a",
+          "start": 9.318,
+          "end": 9.478
+        },
+        {
+          "w": "security",
+          "start": 9.527,
+          "end": 10.168
+        },
+        {
+          "w": "token",
+          "start": 10.216,
+          "end": 10.617
+        },
+        {
+          "w": "or",
+          "start": 10.666,
+          "end": 10.826
+        },
+        {
+          "w": "a",
+          "start": 10.874,
+          "end": 11.035
+        },
+        {
+          "w": "smart",
+          "start": 11.083,
+          "end": 11.484
+        },
+        {
+          "w": "card",
+          "start": 11.532,
+          "end": 11.853
+        },
+        {
+          "w": "Something",
+          "start": 11.901,
+          "end": 12.623
+        },
+        {
+          "w": "you",
+          "start": 12.671,
+          "end": 12.912
+        },
+        {
+          "w": "are",
+          "start": 12.96,
+          "end": 13.201
+        },
+        {
+          "w": "a",
+          "start": 13.249,
+          "end": 13.41
+        },
+        {
+          "w": "fingerprint",
+          "start": 13.458,
+          "end": 14.34
+        },
+        {
+          "w": "face",
+          "start": 14.388,
+          "end": 14.709
+        },
+        {
+          "w": "or",
+          "start": 14.757,
+          "end": 14.918
+        },
+        {
+          "w": "iris",
+          "start": 14.966,
+          "end": 15.287
+        },
+        {
+          "w": "Multi-factor",
+          "start": 15.335,
+          "end": 16.297
+        },
+        {
+          "w": "authentication",
+          "start": 16.346,
+          "end": 17.469
+        },
+        {
+          "w": "requires",
+          "start": 17.517,
+          "end": 18.158
+        },
+        {
+          "w": "evidence",
+          "start": 18.207,
+          "end": 18.848
+        },
+        {
+          "w": "from",
+          "start": 18.897,
+          "end": 19.217
+        },
+        {
+          "w": "two",
+          "start": 19.266,
+          "end": 19.506
+        },
+        {
+          "w": "or",
+          "start": 19.554,
+          "end": 19.715
+        },
+        {
+          "w": "more",
+          "start": 19.763,
+          "end": 20.084
+        },
+        {
+          "w": "independent",
+          "start": 20.132,
+          "end": 21.014
+        },
+        {
+          "w": "categories",
+          "start": 21.063,
+          "end": 21.865
+        },
+        {
+          "w": "A",
+          "start": 21.913,
+          "end": 22.073
+        },
+        {
+          "w": "password",
+          "start": 22.122,
+          "end": 22.763
+        },
+        {
+          "w": "plus",
+          "start": 22.811,
+          "end": 23.132
+        },
+        {
+          "w": "a",
+          "start": 23.181,
+          "end": 23.341
+        },
+        {
+          "w": "phone",
+          "start": 23.389,
+          "end": 23.79
+        },
+        {
+          "w": "code",
+          "start": 23.838,
+          "end": 24.159
+        },
+        {
+          "w": "is",
+          "start": 24.208,
+          "end": 24.368
+        },
+        {
+          "w": "MFA",
+          "start": 24.416,
+          "end": 24.657
+        },
+        {
+          "w": "two",
+          "start": 24.705,
+          "end": 24.946
+        },
+        {
+          "w": "passwords",
+          "start": 24.994,
+          "end": 25.716
+        },
+        {
+          "w": "are",
+          "start": 25.764,
+          "end": 26.005
+        },
+        {
+          "w": "not",
+          "start": 26.053,
+          "end": 26.293
+        },
+        {
+          "w": "Each",
+          "start": 26.342,
+          "end": 26.662
+        },
+        {
+          "w": "factor",
+          "start": 26.711,
+          "end": 27.192
+        },
+        {
+          "w": "must",
+          "start": 27.24,
+          "end": 27.561
+        },
+        {
+          "w": "be",
+          "start": 27.609,
+          "end": 27.77
+        },
+        {
+          "w": "independent",
+          "start": 27.818,
+          "end": 28.7
+        },
+        {
+          "w": "so",
+          "start": 28.748,
+          "end": 28.909
+        },
+        {
+          "w": "compromising",
+          "start": 28.957,
+          "end": 29.919
+        },
+        {
+          "w": "one",
+          "start": 29.968,
+          "end": 30.208
+        },
+        {
+          "w": "does",
+          "start": 30.257,
+          "end": 30.577
+        },
+        {
+          "w": "not",
+          "start": 30.626,
+          "end": 30.866
+        },
+        {
+          "w": "compromise",
+          "start": 30.914,
+          "end": 31.717
+        },
+        {
+          "w": "the",
+          "start": 31.765,
+          "end": 32.005
+        },
+        {
+          "w": "others",
+          "start": 32.054,
+          "end": 32.535
+        },
+        {
+          "w": "A",
+          "start": 32.583,
+          "end": 32.743
+        },
+        {
+          "w": "strong",
+          "start": 32.792,
+          "end": 33.273
+        },
+        {
+          "w": "password",
+          "start": 33.321,
+          "end": 33.963
+        },
+        {
+          "w": "alone",
+          "start": 34.011,
+          "end": 34.412
+        },
+        {
+          "w": "is",
+          "start": 34.46,
+          "end": 34.621
+        },
+        {
+          "w": "not",
+          "start": 34.669,
+          "end": 34.91
+        },
+        {
+          "w": "enough",
+          "start": 34.958,
+          "end": 35.439
+        },
+        {
+          "w": "passwords",
+          "start": 35.487,
+          "end": 36.209
+        },
+        {
+          "w": "can",
+          "start": 36.257,
+          "end": 36.498
+        },
+        {
+          "w": "be",
+          "start": 36.546,
+          "end": 36.707
+        },
+        {
+          "w": "phished",
+          "start": 36.755,
+          "end": 37.316
+        },
+        {
+          "w": "leaked",
+          "start": 37.365,
+          "end": 37.846
+        },
+        {
+          "w": "or",
+          "start": 37.894,
+          "end": 38.054
+        },
+        {
+          "w": "guessed",
+          "start": 38.103,
+          "end": 38.664
+        },
+        {
+          "w": "Adding",
+          "start": 38.712,
+          "end": 39.194
+        },
+        {
+          "w": "an",
+          "start": 39.242,
+          "end": 39.402
+        },
+        {
+          "w": "independent",
+          "start": 39.45,
+          "end": 40.333
+        },
+        {
+          "w": "second",
+          "start": 40.381,
+          "end": 40.862
+        },
+        {
+          "w": "factor",
+          "start": 40.91,
+          "end": 41.392
+        },
+        {
+          "w": "greatly",
+          "start": 41.44,
+          "end": 42.001
+        },
+        {
+          "w": "reduces",
+          "start": 42.05,
+          "end": 42.611
+        },
+        {
+          "w": "account-takeover",
+          "start": 42.659,
+          "end": 43.942
+        },
+        {
+          "w": "risk",
+          "start": 43.991,
+          "end": 44.312
+        },
+        {
+          "w": "because",
+          "start": 44.36,
+          "end": 44.921
+        },
+        {
+          "w": "an",
+          "start": 44.969,
+          "end": 45.13
+        },
+        {
+          "w": "attacker",
+          "start": 45.178,
+          "end": 45.82
+        },
+        {
+          "w": "who",
+          "start": 45.868,
+          "end": 46.109
+        },
+        {
+          "w": "steals",
+          "start": 46.157,
+          "end": 46.638
+        },
+        {
+          "w": "your",
+          "start": 46.686,
+          "end": 47.007
+        },
+        {
+          "w": "password",
+          "start": 47.055,
+          "end": 47.697
+        },
+        {
+          "w": "still",
+          "start": 47.745,
+          "end": 48.146
+        },
+        {
+          "w": "lacks",
+          "start": 48.194,
+          "end": 48.595
+        },
+        {
+          "w": "your",
+          "start": 48.644,
+          "end": 48.965
+        },
+        {
+          "w": "phone",
+          "start": 49.013,
+          "end": 49.414
+        },
+        {
+          "w": "or",
+          "start": 49.462,
+          "end": 49.622
+        },
+        {
+          "w": "your",
+          "start": 49.671,
+          "end": 49.992
+        },
+        {
+          "w": "fingerprint",
+          "start": 50.04,
+          "end": 50.922
+        }
+      ],
+      "wordsCount": 105
+    },
+    {
+      "sceneId": "S06",
+      "type": "process",
+      "text": "Watch MFA in action. The user types a username and password — factor one, something they know. The system then asks for a second factor: a one-time code shown on their phone. The user enters the code within the time limit. Only when both factors succeed is access granted. If the phone code is missing or wrong, the door stays closed, even with a correct password. The code expires after thirty seconds, so a stolen code is quickly useless for an attacker. The two factors travel through different channels — your computer and your phone — which is why stealing one factor is never enough every single time.",
+      "textFile": "voice/S06.txt",
+      "audioFile": "voice/S06.mp3",
+      "textHash": "a42fe366a697",
+      "durationSeconds": 43.99,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Watch",
+          "start": 0.75,
+          "end": 1.141
+        },
+        {
+          "w": "MFA",
+          "start": 1.182,
+          "end": 1.417
+        },
+        {
+          "w": "in",
+          "start": 1.457,
+          "end": 1.614
+        },
+        {
+          "w": "action",
+          "start": 1.655,
+          "end": 2.124
+        },
+        {
+          "w": "The",
+          "start": 2.165,
+          "end": 2.399
+        },
+        {
+          "w": "user",
+          "start": 2.44,
+          "end": 2.753
+        },
+        {
+          "w": "types",
+          "start": 2.794,
+          "end": 3.185
+        },
+        {
+          "w": "a",
+          "start": 3.226,
+          "end": 3.382
+        },
+        {
+          "w": "username",
+          "start": 3.423,
+          "end": 4.049
+        },
+        {
+          "w": "and",
+          "start": 4.09,
+          "end": 4.324
+        },
+        {
+          "w": "password",
+          "start": 4.365,
+          "end": 4.991
+        },
+        {
+          "w": "factor",
+          "start": 5.032,
+          "end": 5.501
+        },
+        {
+          "w": "one",
+          "start": 5.542,
+          "end": 5.776
+        },
+        {
+          "w": "something",
+          "start": 5.817,
+          "end": 6.521
+        },
+        {
+          "w": "they",
+          "start": 6.562,
+          "end": 6.875
+        },
+        {
+          "w": "know",
+          "start": 6.916,
+          "end": 7.228
+        },
+        {
+          "w": "The",
+          "start": 7.269,
+          "end": 7.504
+        },
+        {
+          "w": "system",
+          "start": 7.545,
+          "end": 8.014
+        },
+        {
+          "w": "then",
+          "start": 8.055,
+          "end": 8.368
+        },
+        {
+          "w": "asks",
+          "start": 8.408,
+          "end": 8.721
+        },
+        {
+          "w": "for",
+          "start": 8.762,
+          "end": 8.997
+        },
+        {
+          "w": "a",
+          "start": 9.038,
+          "end": 9.194
+        },
+        {
+          "w": "second",
+          "start": 9.235,
+          "end": 9.704
+        },
+        {
+          "w": "factor",
+          "start": 9.745,
+          "end": 10.214
+        },
+        {
+          "w": "a",
+          "start": 10.255,
+          "end": 10.411
+        },
+        {
+          "w": "one-time",
+          "start": 10.452,
+          "end": 11.078
+        },
+        {
+          "w": "code",
+          "start": 11.119,
+          "end": 11.432
+        },
+        {
+          "w": "shown",
+          "start": 11.473,
+          "end": 11.864
+        },
+        {
+          "w": "on",
+          "start": 11.904,
+          "end": 12.061
+        },
+        {
+          "w": "their",
+          "start": 12.102,
+          "end": 12.493
+        },
+        {
+          "w": "phone",
+          "start": 12.534,
+          "end": 12.925
+        },
+        {
+          "w": "The",
+          "start": 12.965,
+          "end": 13.2
+        },
+        {
+          "w": "user",
+          "start": 13.241,
+          "end": 13.554
+        },
+        {
+          "w": "enters",
+          "start": 13.595,
+          "end": 14.064
+        },
+        {
+          "w": "the",
+          "start": 14.105,
+          "end": 14.339
+        },
+        {
+          "w": "code",
+          "start": 14.38,
+          "end": 14.693
+        },
+        {
+          "w": "within",
+          "start": 14.734,
+          "end": 15.203
+        },
+        {
+          "w": "the",
+          "start": 15.244,
+          "end": 15.479
+        },
+        {
+          "w": "time",
+          "start": 15.519,
+          "end": 15.832
+        },
+        {
+          "w": "limit",
+          "start": 15.873,
+          "end": 16.264
+        },
+        {
+          "w": "Only",
+          "start": 16.305,
+          "end": 16.618
+        },
+        {
+          "w": "when",
+          "start": 16.659,
+          "end": 16.972
+        },
+        {
+          "w": "both",
+          "start": 17.012,
+          "end": 17.325
+        },
+        {
+          "w": "factors",
+          "start": 17.366,
+          "end": 17.913
+        },
+        {
+          "w": "succeed",
+          "start": 17.954,
+          "end": 18.502
+        },
+        {
+          "w": "is",
+          "start": 18.543,
+          "end": 18.699
+        },
+        {
+          "w": "access",
+          "start": 18.74,
+          "end": 19.209
+        },
+        {
+          "w": "granted",
+          "start": 19.25,
+          "end": 19.797
+        },
+        {
+          "w": "If",
+          "start": 19.838,
+          "end": 19.995
+        },
+        {
+          "w": "the",
+          "start": 20.036,
+          "end": 20.27
+        },
+        {
+          "w": "phone",
+          "start": 20.311,
+          "end": 20.702
+        },
+        {
+          "w": "code",
+          "start": 20.743,
+          "end": 21.056
+        },
+        {
+          "w": "is",
+          "start": 21.097,
+          "end": 21.253
+        },
+        {
+          "w": "missing",
+          "start": 21.294,
+          "end": 21.841
+        },
+        {
+          "w": "or",
+          "start": 21.882,
+          "end": 22.039
+        },
+        {
+          "w": "wrong",
+          "start": 22.079,
+          "end": 22.471
+        },
+        {
+          "w": "the",
+          "start": 22.511,
+          "end": 22.746
+        },
+        {
+          "w": "door",
+          "start": 22.787,
+          "end": 23.1
+        },
+        {
+          "w": "stays",
+          "start": 23.141,
+          "end": 23.532
+        },
+        {
+          "w": "closed",
+          "start": 23.572,
+          "end": 24.042
+        },
+        {
+          "w": "even",
+          "start": 24.082,
+          "end": 24.395
+        },
+        {
+          "w": "with",
+          "start": 24.436,
+          "end": 24.749
+        },
+        {
+          "w": "a",
+          "start": 24.79,
+          "end": 24.946
+        },
+        {
+          "w": "correct",
+          "start": 24.987,
+          "end": 25.535
+        },
+        {
+          "w": "password",
+          "start": 25.575,
+          "end": 26.201
+        },
+        {
+          "w": "The",
+          "start": 26.242,
+          "end": 26.477
+        },
+        {
+          "w": "code",
+          "start": 26.517,
+          "end": 26.83
+        },
+        {
+          "w": "expires",
+          "start": 26.871,
+          "end": 27.419
+        },
+        {
+          "w": "after",
+          "start": 27.459,
+          "end": 27.85
+        },
+        {
+          "w": "thirty",
+          "start": 27.891,
+          "end": 28.361
+        },
+        {
+          "w": "seconds",
+          "start": 28.401,
+          "end": 28.949
+        },
+        {
+          "w": "so",
+          "start": 28.99,
+          "end": 29.146
+        },
+        {
+          "w": "a",
+          "start": 29.187,
+          "end": 29.343
+        },
+        {
+          "w": "stolen",
+          "start": 29.384,
+          "end": 29.853
+        },
+        {
+          "w": "code",
+          "start": 29.894,
+          "end": 30.207
+        },
+        {
+          "w": "is",
+          "start": 30.248,
+          "end": 30.404
+        },
+        {
+          "w": "quickly",
+          "start": 30.445,
+          "end": 30.993
+        },
+        {
+          "w": "useless",
+          "start": 31.034,
+          "end": 31.581
+        },
+        {
+          "w": "for",
+          "start": 31.622,
+          "end": 31.856
+        },
+        {
+          "w": "an",
+          "start": 31.897,
+          "end": 32.054
+        },
+        {
+          "w": "attacker",
+          "start": 32.095,
+          "end": 32.72
+        },
+        {
+          "w": "The",
+          "start": 32.761,
+          "end": 32.996
+        },
+        {
+          "w": "two",
+          "start": 33.037,
+          "end": 33.271
+        },
+        {
+          "w": "factors",
+          "start": 33.312,
+          "end": 33.86
+        },
+        {
+          "w": "travel",
+          "start": 33.9,
+          "end": 34.37
+        },
+        {
+          "w": "through",
+          "start": 34.41,
+          "end": 34.958
+        },
+        {
+          "w": "different",
+          "start": 34.999,
+          "end": 35.703
+        },
+        {
+          "w": "channels",
+          "start": 35.743,
+          "end": 36.369
+        },
+        {
+          "w": "your",
+          "start": 36.41,
+          "end": 36.723
+        },
+        {
+          "w": "computer",
+          "start": 36.764,
+          "end": 37.389
+        },
+        {
+          "w": "and",
+          "start": 37.43,
+          "end": 37.665
+        },
+        {
+          "w": "your",
+          "start": 37.706,
+          "end": 38.018
+        },
+        {
+          "w": "phone",
+          "start": 38.059,
+          "end": 38.45
+        },
+        {
+          "w": "which",
+          "start": 38.491,
+          "end": 38.882
+        },
+        {
+          "w": "is",
+          "start": 38.923,
+          "end": 39.08
+        },
+        {
+          "w": "why",
+          "start": 39.12,
+          "end": 39.355
+        },
+        {
+          "w": "stealing",
+          "start": 39.396,
+          "end": 40.022
+        },
+        {
+          "w": "one",
+          "start": 40.062,
+          "end": 40.297
+        },
+        {
+          "w": "factor",
+          "start": 40.338,
+          "end": 40.807
+        },
+        {
+          "w": "is",
+          "start": 40.848,
+          "end": 41.004
+        },
+        {
+          "w": "never",
+          "start": 41.045,
+          "end": 41.436
+        },
+        {
+          "w": "enough",
+          "start": 41.477,
+          "end": 41.946
+        },
+        {
+          "w": "every",
+          "start": 41.987,
+          "end": 42.378
+        },
+        {
+          "w": "single",
+          "start": 42.419,
+          "end": 42.888
+        },
+        {
+          "w": "time",
+          "start": 42.929,
+          "end": 43.242
+        }
+      ],
+      "wordsCount": 105
+    },
+    {
+      "sceneId": "S07",
+      "type": "comparison",
+      "text": "Role-based access control, or RBAC, assigns permissions to roles, not to individuals. A student, a teacher and an administrator each hold a different role, and receive only the permissions that role needs. The principle of least privilege goes further: grant each user or process only the minimum access required for its legitimate tasks, and nothing more. Giving everyone administrator rights makes nothing easier — it amplifies mistakes and the damage of a compromised account. Permissions travel with the role. When roles change, access changes with it — no edits, no privileges. Review access rights each term to keep them aligned with each role and nothing beyond that role.",
+      "textFile": "voice/S07.txt",
+      "audioFile": "voice/S07.mp3",
+      "textHash": "9bd999370f94",
+      "durationSeconds": 47.88,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Role-based",
+          "start": 0.75,
+          "end": 1.498
+        },
+        {
+          "w": "access",
+          "start": 1.542,
+          "end": 1.991
+        },
+        {
+          "w": "control",
+          "start": 2.035,
+          "end": 2.559
+        },
+        {
+          "w": "or",
+          "start": 2.603,
+          "end": 2.753
+        },
+        {
+          "w": "RBAC",
+          "start": 2.797,
+          "end": 3.096
+        },
+        {
+          "w": "assigns",
+          "start": 3.14,
+          "end": 3.664
+        },
+        {
+          "w": "permissions",
+          "start": 3.708,
+          "end": 4.531
+        },
+        {
+          "w": "to",
+          "start": 4.575,
+          "end": 4.725
+        },
+        {
+          "w": "roles",
+          "start": 4.769,
+          "end": 5.143
+        },
+        {
+          "w": "not",
+          "start": 5.187,
+          "end": 5.412
+        },
+        {
+          "w": "to",
+          "start": 5.456,
+          "end": 5.605
+        },
+        {
+          "w": "individuals",
+          "start": 5.649,
+          "end": 6.472
+        },
+        {
+          "w": "A",
+          "start": 6.517,
+          "end": 6.666
+        },
+        {
+          "w": "student",
+          "start": 6.71,
+          "end": 7.234
+        },
+        {
+          "w": "a",
+          "start": 7.278,
+          "end": 7.428
+        },
+        {
+          "w": "teacher",
+          "start": 7.472,
+          "end": 7.996
+        },
+        {
+          "w": "and",
+          "start": 8.04,
+          "end": 8.264
+        },
+        {
+          "w": "an",
+          "start": 8.308,
+          "end": 8.458
+        },
+        {
+          "w": "administrator",
+          "start": 8.502,
+          "end": 9.475
+        },
+        {
+          "w": "each",
+          "start": 9.519,
+          "end": 9.818
+        },
+        {
+          "w": "hold",
+          "start": 9.862,
+          "end": 10.161
+        },
+        {
+          "w": "a",
+          "start": 10.206,
+          "end": 10.355
+        },
+        {
+          "w": "different",
+          "start": 10.399,
+          "end": 11.073
+        },
+        {
+          "w": "role",
+          "start": 11.117,
+          "end": 11.416
+        },
+        {
+          "w": "and",
+          "start": 11.46,
+          "end": 11.685
+        },
+        {
+          "w": "receive",
+          "start": 11.729,
+          "end": 12.252
+        },
+        {
+          "w": "only",
+          "start": 12.297,
+          "end": 12.596
+        },
+        {
+          "w": "the",
+          "start": 12.64,
+          "end": 12.864
+        },
+        {
+          "w": "permissions",
+          "start": 12.909,
+          "end": 13.731
+        },
+        {
+          "w": "that",
+          "start": 13.776,
+          "end": 14.075
+        },
+        {
+          "w": "role",
+          "start": 14.119,
+          "end": 14.418
+        },
+        {
+          "w": "needs",
+          "start": 14.462,
+          "end": 14.836
+        },
+        {
+          "w": "The",
+          "start": 14.881,
+          "end": 15.105
+        },
+        {
+          "w": "principle",
+          "start": 15.149,
+          "end": 15.822
+        },
+        {
+          "w": "of",
+          "start": 15.867,
+          "end": 16.016
+        },
+        {
+          "w": "least",
+          "start": 16.06,
+          "end": 16.434
+        },
+        {
+          "w": "privilege",
+          "start": 16.479,
+          "end": 17.152
+        },
+        {
+          "w": "goes",
+          "start": 17.196,
+          "end": 17.495
+        },
+        {
+          "w": "further",
+          "start": 17.539,
+          "end": 18.063
+        },
+        {
+          "w": "grant",
+          "start": 18.107,
+          "end": 18.481
+        },
+        {
+          "w": "each",
+          "start": 18.525,
+          "end": 18.825
+        },
+        {
+          "w": "user",
+          "start": 18.869,
+          "end": 19.168
+        },
+        {
+          "w": "or",
+          "start": 19.212,
+          "end": 19.362
+        },
+        {
+          "w": "process",
+          "start": 19.406,
+          "end": 19.93
+        },
+        {
+          "w": "only",
+          "start": 19.974,
+          "end": 20.273
+        },
+        {
+          "w": "the",
+          "start": 20.317,
+          "end": 20.542
+        },
+        {
+          "w": "minimum",
+          "start": 20.586,
+          "end": 21.109
+        },
+        {
+          "w": "access",
+          "start": 21.154,
+          "end": 21.602
+        },
+        {
+          "w": "required",
+          "start": 21.647,
+          "end": 22.245
+        },
+        {
+          "w": "for",
+          "start": 22.289,
+          "end": 22.514
+        },
+        {
+          "w": "its",
+          "start": 22.558,
+          "end": 22.782
+        },
+        {
+          "w": "legitimate",
+          "start": 22.826,
+          "end": 23.575
+        },
+        {
+          "w": "tasks",
+          "start": 23.619,
+          "end": 23.993
+        },
+        {
+          "w": "and",
+          "start": 24.037,
+          "end": 24.261
+        },
+        {
+          "w": "nothing",
+          "start": 24.305,
+          "end": 24.829
+        },
+        {
+          "w": "more",
+          "start": 24.873,
+          "end": 25.173
+        },
+        {
+          "w": "Giving",
+          "start": 25.217,
+          "end": 25.666
+        },
+        {
+          "w": "everyone",
+          "start": 25.71,
+          "end": 26.308
+        },
+        {
+          "w": "administrator",
+          "start": 26.352,
+          "end": 27.325
+        },
+        {
+          "w": "rights",
+          "start": 27.369,
+          "end": 27.818
+        },
+        {
+          "w": "makes",
+          "start": 27.862,
+          "end": 28.236
+        },
+        {
+          "w": "nothing",
+          "start": 28.28,
+          "end": 28.804
+        },
+        {
+          "w": "easier",
+          "start": 28.848,
+          "end": 29.297
+        },
+        {
+          "w": "it",
+          "start": 29.341,
+          "end": 29.491
+        },
+        {
+          "w": "amplifies",
+          "start": 29.535,
+          "end": 30.208
+        },
+        {
+          "w": "mistakes",
+          "start": 30.252,
+          "end": 30.851
+        },
+        {
+          "w": "and",
+          "start": 30.895,
+          "end": 31.119
+        },
+        {
+          "w": "the",
+          "start": 31.163,
+          "end": 31.388
+        },
+        {
+          "w": "damage",
+          "start": 31.432,
+          "end": 31.881
+        },
+        {
+          "w": "of",
+          "start": 31.925,
+          "end": 32.075
+        },
+        {
+          "w": "a",
+          "start": 32.119,
+          "end": 32.268
+        },
+        {
+          "w": "compromised",
+          "start": 32.313,
+          "end": 33.135
+        },
+        {
+          "w": "account",
+          "start": 33.18,
+          "end": 33.703
+        },
+        {
+          "w": "Permissions",
+          "start": 33.747,
+          "end": 34.57
+        },
+        {
+          "w": "travel",
+          "start": 34.615,
+          "end": 35.063
+        },
+        {
+          "w": "with",
+          "start": 35.108,
+          "end": 35.407
+        },
+        {
+          "w": "the",
+          "start": 35.451,
+          "end": 35.675
+        },
+        {
+          "w": "role",
+          "start": 35.72,
+          "end": 36.019
+        },
+        {
+          "w": "When",
+          "start": 36.063,
+          "end": 36.362
+        },
+        {
+          "w": "roles",
+          "start": 36.406,
+          "end": 36.78
+        },
+        {
+          "w": "change",
+          "start": 36.825,
+          "end": 37.273
+        },
+        {
+          "w": "access",
+          "start": 37.318,
+          "end": 37.766
+        },
+        {
+          "w": "changes",
+          "start": 37.811,
+          "end": 38.334
+        },
+        {
+          "w": "with",
+          "start": 38.378,
+          "end": 38.678
+        },
+        {
+          "w": "it",
+          "start": 38.722,
+          "end": 38.871
+        },
+        {
+          "w": "no",
+          "start": 38.916,
+          "end": 39.065
+        },
+        {
+          "w": "edits",
+          "start": 39.109,
+          "end": 39.483
+        },
+        {
+          "w": "no",
+          "start": 39.528,
+          "end": 39.677
+        },
+        {
+          "w": "privileges",
+          "start": 39.721,
+          "end": 40.469
+        },
+        {
+          "w": "Review",
+          "start": 40.514,
+          "end": 40.962
+        },
+        {
+          "w": "access",
+          "start": 41.007,
+          "end": 41.455
+        },
+        {
+          "w": "rights",
+          "start": 41.5,
+          "end": 41.948
+        },
+        {
+          "w": "each",
+          "start": 41.993,
+          "end": 42.292
+        },
+        {
+          "w": "term",
+          "start": 42.336,
+          "end": 42.635
+        },
+        {
+          "w": "to",
+          "start": 42.679,
+          "end": 42.829
+        },
+        {
+          "w": "keep",
+          "start": 42.873,
+          "end": 43.172
+        },
+        {
+          "w": "them",
+          "start": 43.217,
+          "end": 43.516
+        },
+        {
+          "w": "aligned",
+          "start": 43.56,
+          "end": 44.084
+        },
+        {
+          "w": "with",
+          "start": 44.128,
+          "end": 44.427
+        },
+        {
+          "w": "each",
+          "start": 44.471,
+          "end": 44.77
+        },
+        {
+          "w": "role",
+          "start": 44.815,
+          "end": 45.114
+        },
+        {
+          "w": "and",
+          "start": 45.158,
+          "end": 45.382
+        },
+        {
+          "w": "nothing",
+          "start": 45.427,
+          "end": 45.95
+        },
+        {
+          "w": "beyond",
+          "start": 45.994,
+          "end": 46.443
+        },
+        {
+          "w": "that",
+          "start": 46.487,
+          "end": 46.787
+        },
+        {
+          "w": "role",
+          "start": 46.831,
+          "end": 47.13
+        }
+      ],
+      "wordsCount": 106
+    },
+    {
+      "sceneId": "S08",
+      "type": "quiz",
+      "text": "Knowledge check. Which step answers the question 'what may you do?' Is it A: authentication, B: authorization, C: identification, or D: single sign-on? Take a moment — the answer comes after the pause. The correct answer is B: authorization. Authentication proves who you are; authorization decides what you may do. They are separate steps, checked in order, every time, for every user.",
+      "textFile": "voice/S08.txt",
+      "audioFile": "voice/S08.mp3",
+      "textHash": "59b7aac4e830",
+      "durationSeconds": 33.14,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Knowledge",
+          "start": 0.75,
+          "end": 1.572
+        },
+        {
+          "w": "check",
+          "start": 1.623,
+          "end": 2.08
+        },
+        {
+          "w": "Which",
+          "start": 2.132,
+          "end": 2.588
+        },
+        {
+          "w": "step",
+          "start": 2.64,
+          "end": 3.005
+        },
+        {
+          "w": "answers",
+          "start": 3.057,
+          "end": 3.696
+        },
+        {
+          "w": "the",
+          "start": 3.748,
+          "end": 4.022
+        },
+        {
+          "w": "question",
+          "start": 4.074,
+          "end": 4.804
+        },
+        {
+          "w": "'what",
+          "start": 4.856,
+          "end": 5.312
+        },
+        {
+          "w": "may",
+          "start": 5.364,
+          "end": 5.638
+        },
+        {
+          "w": "you",
+          "start": 5.69,
+          "end": 5.963
+        },
+        {
+          "w": "do",
+          "start": 6.015,
+          "end": 6.198
+        },
+        {
+          "w": "'",
+          "start": 6.25,
+          "end": 6.432
+        },
+        {
+          "w": "Is",
+          "start": 6.484,
+          "end": 6.667
+        },
+        {
+          "w": "it",
+          "start": 6.719,
+          "end": 6.901
+        },
+        {
+          "w": "A",
+          "start": 6.953,
+          "end": 7.136
+        },
+        {
+          "w": "authentication",
+          "start": 7.188,
+          "end": 8.465
+        },
+        {
+          "w": "B",
+          "start": 8.517,
+          "end": 8.7
+        },
+        {
+          "w": "authorization",
+          "start": 8.752,
+          "end": 9.938
+        },
+        {
+          "w": "C",
+          "start": 9.99,
+          "end": 10.173
+        },
+        {
+          "w": "identification",
+          "start": 10.225,
+          "end": 11.503
+        },
+        {
+          "w": "or",
+          "start": 11.555,
+          "end": 11.737
+        },
+        {
+          "w": "D",
+          "start": 11.789,
+          "end": 11.972
+        },
+        {
+          "w": "single",
+          "start": 12.023,
+          "end": 12.571
+        },
+        {
+          "w": "sign-on",
+          "start": 12.623,
+          "end": 13.262
+        },
+        {
+          "w": "Take",
+          "start": 13.314,
+          "end": 13.679
+        },
+        {
+          "w": "a",
+          "start": 13.731,
+          "end": 13.913
+        },
+        {
+          "w": "moment",
+          "start": 13.965,
+          "end": 14.513
+        },
+        {
+          "w": "the",
+          "start": 14.565,
+          "end": 14.839
+        },
+        {
+          "w": "answer",
+          "start": 14.891,
+          "end": 15.438
+        },
+        {
+          "w": "comes",
+          "start": 15.49,
+          "end": 15.947
+        },
+        {
+          "w": "after",
+          "start": 15.998,
+          "end": 16.455
+        },
+        {
+          "w": "the",
+          "start": 16.507,
+          "end": 16.78
+        },
+        {
+          "w": "pause",
+          "start": 16.832,
+          "end": 17.289
+        },
+        {
+          "w": "The",
+          "start": 17.341,
+          "end": 17.614
+        },
+        {
+          "w": "correct",
+          "start": 17.666,
+          "end": 18.305
+        },
+        {
+          "w": "answer",
+          "start": 18.357,
+          "end": 18.905
+        },
+        {
+          "w": "is",
+          "start": 18.957,
+          "end": 19.139
+        },
+        {
+          "w": "B",
+          "start": 19.191,
+          "end": 19.374
+        },
+        {
+          "w": "authorization",
+          "start": 19.426,
+          "end": 20.612
+        },
+        {
+          "w": "Authentication",
+          "start": 20.664,
+          "end": 21.942
+        },
+        {
+          "w": "proves",
+          "start": 21.994,
+          "end": 22.542
+        },
+        {
+          "w": "who",
+          "start": 22.594,
+          "end": 22.867
+        },
+        {
+          "w": "you",
+          "start": 22.919,
+          "end": 23.193
+        },
+        {
+          "w": "are",
+          "start": 23.245,
+          "end": 23.519
+        },
+        {
+          "w": "authorization",
+          "start": 23.571,
+          "end": 24.757
+        },
+        {
+          "w": "decides",
+          "start": 24.809,
+          "end": 25.448
+        },
+        {
+          "w": "what",
+          "start": 25.5,
+          "end": 25.865
+        },
+        {
+          "w": "you",
+          "start": 25.917,
+          "end": 26.191
+        },
+        {
+          "w": "may",
+          "start": 26.243,
+          "end": 26.517
+        },
+        {
+          "w": "do",
+          "start": 26.568,
+          "end": 26.751
+        },
+        {
+          "w": "They",
+          "start": 26.803,
+          "end": 27.168
+        },
+        {
+          "w": "are",
+          "start": 27.22,
+          "end": 27.494
+        },
+        {
+          "w": "separate",
+          "start": 27.546,
+          "end": 28.276
+        },
+        {
+          "w": "steps",
+          "start": 28.328,
+          "end": 28.784
+        },
+        {
+          "w": "checked",
+          "start": 28.836,
+          "end": 29.475
+        },
+        {
+          "w": "in",
+          "start": 29.527,
+          "end": 29.709
+        },
+        {
+          "w": "order",
+          "start": 29.761,
+          "end": 30.218
+        },
+        {
+          "w": "every",
+          "start": 30.27,
+          "end": 30.726
+        },
+        {
+          "w": "time",
+          "start": 30.778,
+          "end": 31.143
+        },
+        {
+          "w": "for",
+          "start": 31.195,
+          "end": 31.469
+        },
+        {
+          "w": "every",
+          "start": 31.521,
+          "end": 31.977
+        },
+        {
+          "w": "user",
+          "start": 32.029,
+          "end": 32.394
+        }
+      ],
+      "wordsCount": 62
+    },
+    {
+      "sceneId": "S09",
+      "type": "process",
+      "text": "Single sign-on, or SSO, lets you log in once at a trusted identity provider and reach several services without signing in again. The identity provider authenticates you and issues a token. Each service accepts that token as proof, so you are not asked for your password everywhere. In practice, the user opens the learning portal, is redirected to the identity provider, logs in there, and returns with a token that opens the library, the gradebook and the mailbox in one go. SSO cuts password reuse and improves security. One strong gateway replaces many weak ones, and session timeouts limit how long a stolen token stays valid for users.",
+      "textFile": "voice/S09.txt",
+      "audioFile": "voice/S09.mp3",
+      "textHash": "fd1fe99d90d2",
+      "durationSeconds": 46.27,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Single",
+          "start": 0.75,
+          "end": 1.213
+        },
+        {
+          "w": "sign-on",
+          "start": 1.255,
+          "end": 1.795
+        },
+        {
+          "w": "or",
+          "start": 1.837,
+          "end": 1.992
+        },
+        {
+          "w": "SSO",
+          "start": 2.033,
+          "end": 2.265
+        },
+        {
+          "w": "lets",
+          "start": 2.307,
+          "end": 2.616
+        },
+        {
+          "w": "you",
+          "start": 2.657,
+          "end": 2.889
+        },
+        {
+          "w": "log",
+          "start": 2.931,
+          "end": 3.162
+        },
+        {
+          "w": "in",
+          "start": 3.204,
+          "end": 3.359
+        },
+        {
+          "w": "once",
+          "start": 3.401,
+          "end": 3.709
+        },
+        {
+          "w": "at",
+          "start": 3.751,
+          "end": 3.906
+        },
+        {
+          "w": "a",
+          "start": 3.947,
+          "end": 4.102
+        },
+        {
+          "w": "trusted",
+          "start": 4.144,
+          "end": 4.684
+        },
+        {
+          "w": "identity",
+          "start": 4.726,
+          "end": 5.343
+        },
+        {
+          "w": "provider",
+          "start": 5.385,
+          "end": 6.003
+        },
+        {
+          "w": "and",
+          "start": 6.045,
+          "end": 6.276
+        },
+        {
+          "w": "reach",
+          "start": 6.318,
+          "end": 6.704
+        },
+        {
+          "w": "several",
+          "start": 6.746,
+          "end": 7.286
+        },
+        {
+          "w": "services",
+          "start": 7.328,
+          "end": 7.946
+        },
+        {
+          "w": "without",
+          "start": 7.987,
+          "end": 8.528
+        },
+        {
+          "w": "signing",
+          "start": 8.57,
+          "end": 9.11
+        },
+        {
+          "w": "in",
+          "start": 9.152,
+          "end": 9.306
+        },
+        {
+          "w": "again",
+          "start": 9.348,
+          "end": 9.734
+        },
+        {
+          "w": "The",
+          "start": 9.776,
+          "end": 10.007
+        },
+        {
+          "w": "identity",
+          "start": 10.049,
+          "end": 10.667
+        },
+        {
+          "w": "provider",
+          "start": 10.709,
+          "end": 11.326
+        },
+        {
+          "w": "authenticates",
+          "start": 11.368,
+          "end": 12.372
+        },
+        {
+          "w": "you",
+          "start": 12.413,
+          "end": 12.645
+        },
+        {
+          "w": "and",
+          "start": 12.687,
+          "end": 12.918
+        },
+        {
+          "w": "issues",
+          "start": 12.96,
+          "end": 13.423
+        },
+        {
+          "w": "a",
+          "start": 13.465,
+          "end": 13.62
+        },
+        {
+          "w": "token",
+          "start": 13.661,
+          "end": 14.047
+        },
+        {
+          "w": "Each",
+          "start": 14.089,
+          "end": 14.398
+        },
+        {
+          "w": "service",
+          "start": 14.44,
+          "end": 14.98
+        },
+        {
+          "w": "accepts",
+          "start": 15.022,
+          "end": 15.562
+        },
+        {
+          "w": "that",
+          "start": 15.604,
+          "end": 15.913
+        },
+        {
+          "w": "token",
+          "start": 15.955,
+          "end": 16.341
+        },
+        {
+          "w": "as",
+          "start": 16.383,
+          "end": 16.537
+        },
+        {
+          "w": "proof",
+          "start": 16.579,
+          "end": 16.965
+        },
+        {
+          "w": "so",
+          "start": 17.007,
+          "end": 17.161
+        },
+        {
+          "w": "you",
+          "start": 17.203,
+          "end": 17.435
+        },
+        {
+          "w": "are",
+          "start": 17.476,
+          "end": 17.708
+        },
+        {
+          "w": "not",
+          "start": 17.75,
+          "end": 17.981
+        },
+        {
+          "w": "asked",
+          "start": 18.023,
+          "end": 18.409
+        },
+        {
+          "w": "for",
+          "start": 18.451,
+          "end": 18.683
+        },
+        {
+          "w": "your",
+          "start": 18.724,
+          "end": 19.033
+        },
+        {
+          "w": "password",
+          "start": 19.075,
+          "end": 19.693
+        },
+        {
+          "w": "everywhere",
+          "start": 19.734,
+          "end": 20.506
+        },
+        {
+          "w": "In",
+          "start": 20.548,
+          "end": 20.703
+        },
+        {
+          "w": "practice",
+          "start": 20.744,
+          "end": 21.362
+        },
+        {
+          "w": "the",
+          "start": 21.404,
+          "end": 21.635
+        },
+        {
+          "w": "user",
+          "start": 21.677,
+          "end": 21.986
+        },
+        {
+          "w": "opens",
+          "start": 22.028,
+          "end": 22.414
+        },
+        {
+          "w": "the",
+          "start": 22.456,
+          "end": 22.687
+        },
+        {
+          "w": "learning",
+          "start": 22.729,
+          "end": 23.347
+        },
+        {
+          "w": "portal",
+          "start": 23.389,
+          "end": 23.852
+        },
+        {
+          "w": "is",
+          "start": 23.894,
+          "end": 24.048
+        },
+        {
+          "w": "redirected",
+          "start": 24.09,
+          "end": 24.862
+        },
+        {
+          "w": "to",
+          "start": 24.904,
+          "end": 25.058
+        },
+        {
+          "w": "the",
+          "start": 25.1,
+          "end": 25.331
+        },
+        {
+          "w": "identity",
+          "start": 25.373,
+          "end": 25.991
+        },
+        {
+          "w": "provider",
+          "start": 26.033,
+          "end": 26.65
+        },
+        {
+          "w": "logs",
+          "start": 26.692,
+          "end": 27.001
+        },
+        {
+          "w": "in",
+          "start": 27.043,
+          "end": 27.197
+        },
+        {
+          "w": "there",
+          "start": 27.239,
+          "end": 27.625
+        },
+        {
+          "w": "and",
+          "start": 27.667,
+          "end": 27.898
+        },
+        {
+          "w": "returns",
+          "start": 27.94,
+          "end": 28.48
+        },
+        {
+          "w": "with",
+          "start": 28.522,
+          "end": 28.831
+        },
+        {
+          "w": "a",
+          "start": 28.873,
+          "end": 29.027
+        },
+        {
+          "w": "token",
+          "start": 29.069,
+          "end": 29.455
+        },
+        {
+          "w": "that",
+          "start": 29.497,
+          "end": 29.806
+        },
+        {
+          "w": "opens",
+          "start": 29.847,
+          "end": 30.233
+        },
+        {
+          "w": "the",
+          "start": 30.275,
+          "end": 30.507
+        },
+        {
+          "w": "library",
+          "start": 30.549,
+          "end": 31.089
+        },
+        {
+          "w": "the",
+          "start": 31.131,
+          "end": 31.362
+        },
+        {
+          "w": "gradebook",
+          "start": 31.404,
+          "end": 32.099
+        },
+        {
+          "w": "and",
+          "start": 32.141,
+          "end": 32.372
+        },
+        {
+          "w": "the",
+          "start": 32.414,
+          "end": 32.646
+        },
+        {
+          "w": "mailbox",
+          "start": 32.688,
+          "end": 33.228
+        },
+        {
+          "w": "in",
+          "start": 33.27,
+          "end": 33.424
+        },
+        {
+          "w": "one",
+          "start": 33.466,
+          "end": 33.698
+        },
+        {
+          "w": "go",
+          "start": 33.74,
+          "end": 33.894
+        },
+        {
+          "w": "SSO",
+          "start": 33.936,
+          "end": 34.167
+        },
+        {
+          "w": "cuts",
+          "start": 34.209,
+          "end": 34.518
+        },
+        {
+          "w": "password",
+          "start": 34.56,
+          "end": 35.177
+        },
+        {
+          "w": "reuse",
+          "start": 35.219,
+          "end": 35.605
+        },
+        {
+          "w": "and",
+          "start": 35.647,
+          "end": 35.879
+        },
+        {
+          "w": "improves",
+          "start": 35.92,
+          "end": 36.538
+        },
+        {
+          "w": "security",
+          "start": 36.58,
+          "end": 37.197
+        },
+        {
+          "w": "One",
+          "start": 37.239,
+          "end": 37.471
+        },
+        {
+          "w": "strong",
+          "start": 37.513,
+          "end": 37.976
+        },
+        {
+          "w": "gateway",
+          "start": 38.018,
+          "end": 38.558
+        },
+        {
+          "w": "replaces",
+          "start": 38.6,
+          "end": 39.217
+        },
+        {
+          "w": "many",
+          "start": 39.259,
+          "end": 39.568
+        },
+        {
+          "w": "weak",
+          "start": 39.61,
+          "end": 39.919
+        },
+        {
+          "w": "ones",
+          "start": 39.96,
+          "end": 40.269
+        },
+        {
+          "w": "and",
+          "start": 40.311,
+          "end": 40.543
+        },
+        {
+          "w": "session",
+          "start": 40.585,
+          "end": 41.125
+        },
+        {
+          "w": "timeouts",
+          "start": 41.167,
+          "end": 41.784
+        },
+        {
+          "w": "limit",
+          "start": 41.826,
+          "end": 42.212
+        },
+        {
+          "w": "how",
+          "start": 42.254,
+          "end": 42.485
+        },
+        {
+          "w": "long",
+          "start": 42.527,
+          "end": 42.836
+        },
+        {
+          "w": "a",
+          "start": 42.878,
+          "end": 43.032
+        },
+        {
+          "w": "stolen",
+          "start": 43.074,
+          "end": 43.537
+        },
+        {
+          "w": "token",
+          "start": 43.579,
+          "end": 43.965
+        },
+        {
+          "w": "stays",
+          "start": 44.007,
+          "end": 44.393
+        },
+        {
+          "w": "valid",
+          "start": 44.435,
+          "end": 44.821
+        },
+        {
+          "w": "for",
+          "start": 44.863,
+          "end": 45.094
+        },
+        {
+          "w": "users",
+          "start": 45.136,
+          "end": 45.522
+        }
+      ],
+      "wordsCount": 108
+    },
+    {
+      "sceneId": "S10",
+      "type": "summary",
+      "text": "Here is what to remember. IAM manages identity and access. Identification claims who you are. Authentication proves it. Authorization decides what you may do. Multi-factor authentication asks for two independent factors — something you know, have or are. Role-based access control grants permissions through roles. Least privilege means minimum access only. Single sign-on means one login at the identity provider for many services. The risks are weak or stolen credentials and excessive privileges; the fixes are MFA, access reviews and least privilege. Review who has access each term, and remove rights when a role changes.",
+      "textFile": "voice/S10.txt",
+      "audioFile": "voice/S10.mp3",
+      "textHash": "bd9d3ee909f3",
+      "durationSeconds": 49.34,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "Here",
+          "start": 0.75,
+          "end": 1.083
+        },
+        {
+          "w": "is",
+          "start": 1.135,
+          "end": 1.301
+        },
+        {
+          "w": "what",
+          "start": 1.353,
+          "end": 1.686
+        },
+        {
+          "w": "to",
+          "start": 1.737,
+          "end": 1.904
+        },
+        {
+          "w": "remember",
+          "start": 1.955,
+          "end": 2.622
+        },
+        {
+          "w": "IAM",
+          "start": 2.673,
+          "end": 2.923
+        },
+        {
+          "w": "manages",
+          "start": 2.974,
+          "end": 3.557
+        },
+        {
+          "w": "identity",
+          "start": 3.609,
+          "end": 4.275
+        },
+        {
+          "w": "and",
+          "start": 4.326,
+          "end": 4.576
+        },
+        {
+          "w": "access",
+          "start": 4.628,
+          "end": 5.128
+        },
+        {
+          "w": "Identification",
+          "start": 5.179,
+          "end": 6.345
+        },
+        {
+          "w": "claims",
+          "start": 6.396,
+          "end": 6.896
+        },
+        {
+          "w": "who",
+          "start": 6.948,
+          "end": 7.197
+        },
+        {
+          "w": "you",
+          "start": 7.249,
+          "end": 7.499
+        },
+        {
+          "w": "are",
+          "start": 7.55,
+          "end": 7.8
+        },
+        {
+          "w": "Authentication",
+          "start": 7.852,
+          "end": 9.018
+        },
+        {
+          "w": "proves",
+          "start": 9.069,
+          "end": 9.569
+        },
+        {
+          "w": "it",
+          "start": 9.62,
+          "end": 9.787
+        },
+        {
+          "w": "Authorization",
+          "start": 9.838,
+          "end": 10.921
+        },
+        {
+          "w": "decides",
+          "start": 10.972,
+          "end": 11.555
+        },
+        {
+          "w": "what",
+          "start": 11.607,
+          "end": 11.94
+        },
+        {
+          "w": "you",
+          "start": 11.991,
+          "end": 12.241
+        },
+        {
+          "w": "may",
+          "start": 12.293,
+          "end": 12.543
+        },
+        {
+          "w": "do",
+          "start": 12.594,
+          "end": 12.761
+        },
+        {
+          "w": "Multi-factor",
+          "start": 12.812,
+          "end": 13.811
+        },
+        {
+          "w": "authentication",
+          "start": 13.863,
+          "end": 15.029
+        },
+        {
+          "w": "asks",
+          "start": 15.08,
+          "end": 15.414
+        },
+        {
+          "w": "for",
+          "start": 15.465,
+          "end": 15.715
+        },
+        {
+          "w": "two",
+          "start": 15.766,
+          "end": 16.016
+        },
+        {
+          "w": "independent",
+          "start": 16.068,
+          "end": 16.984
+        },
+        {
+          "w": "factors",
+          "start": 17.035,
+          "end": 17.618
+        },
+        {
+          "w": "something",
+          "start": 17.67,
+          "end": 18.419
+        },
+        {
+          "w": "you",
+          "start": 18.471,
+          "end": 18.721
+        },
+        {
+          "w": "know",
+          "start": 18.772,
+          "end": 19.105
+        },
+        {
+          "w": "have",
+          "start": 19.157,
+          "end": 19.49
+        },
+        {
+          "w": "or",
+          "start": 19.541,
+          "end": 19.708
+        },
+        {
+          "w": "are",
+          "start": 19.759,
+          "end": 20.009
+        },
+        {
+          "w": "Role-based",
+          "start": 20.061,
+          "end": 20.893
+        },
+        {
+          "w": "access",
+          "start": 20.945,
+          "end": 21.445
+        },
+        {
+          "w": "control",
+          "start": 21.496,
+          "end": 22.079
+        },
+        {
+          "w": "grants",
+          "start": 22.13,
+          "end": 22.63
+        },
+        {
+          "w": "permissions",
+          "start": 22.682,
+          "end": 23.598
+        },
+        {
+          "w": "through",
+          "start": 23.649,
+          "end": 24.232
+        },
+        {
+          "w": "roles",
+          "start": 24.284,
+          "end": 24.7
+        },
+        {
+          "w": "Least",
+          "start": 24.752,
+          "end": 25.168
+        },
+        {
+          "w": "privilege",
+          "start": 25.219,
+          "end": 25.969
+        },
+        {
+          "w": "means",
+          "start": 26.021,
+          "end": 26.437
+        },
+        {
+          "w": "minimum",
+          "start": 26.488,
+          "end": 27.071
+        },
+        {
+          "w": "access",
+          "start": 27.123,
+          "end": 27.623
+        },
+        {
+          "w": "only",
+          "start": 27.674,
+          "end": 28.007
+        },
+        {
+          "w": "Single",
+          "start": 28.059,
+          "end": 28.558
+        },
+        {
+          "w": "sign-on",
+          "start": 28.61,
+          "end": 29.193
+        },
+        {
+          "w": "means",
+          "start": 29.244,
+          "end": 29.661
+        },
+        {
+          "w": "one",
+          "start": 29.712,
+          "end": 29.962
+        },
+        {
+          "w": "login",
+          "start": 30.013,
+          "end": 30.43
+        },
+        {
+          "w": "at",
+          "start": 30.481,
+          "end": 30.648
+        },
+        {
+          "w": "the",
+          "start": 30.699,
+          "end": 30.949
+        },
+        {
+          "w": "identity",
+          "start": 31.001,
+          "end": 31.667
+        },
+        {
+          "w": "provider",
+          "start": 31.718,
+          "end": 32.385
+        },
+        {
+          "w": "for",
+          "start": 32.436,
+          "end": 32.686
+        },
+        {
+          "w": "many",
+          "start": 32.737,
+          "end": 33.071
+        },
+        {
+          "w": "services",
+          "start": 33.122,
+          "end": 33.788
+        },
+        {
+          "w": "The",
+          "start": 33.84,
+          "end": 34.09
+        },
+        {
+          "w": "risks",
+          "start": 34.141,
+          "end": 34.558
+        },
+        {
+          "w": "are",
+          "start": 34.609,
+          "end": 34.859
+        },
+        {
+          "w": "weak",
+          "start": 34.91,
+          "end": 35.243
+        },
+        {
+          "w": "or",
+          "start": 35.295,
+          "end": 35.461
+        },
+        {
+          "w": "stolen",
+          "start": 35.513,
+          "end": 36.013
+        },
+        {
+          "w": "credentials",
+          "start": 36.064,
+          "end": 36.98
+        },
+        {
+          "w": "and",
+          "start": 37.032,
+          "end": 37.282
+        },
+        {
+          "w": "excessive",
+          "start": 37.333,
+          "end": 38.083
+        },
+        {
+          "w": "privileges",
+          "start": 38.134,
+          "end": 38.967
+        },
+        {
+          "w": "the",
+          "start": 39.018,
+          "end": 39.268
+        },
+        {
+          "w": "fixes",
+          "start": 39.32,
+          "end": 39.736
+        },
+        {
+          "w": "are",
+          "start": 39.788,
+          "end": 40.037
+        },
+        {
+          "w": "MFA",
+          "start": 40.089,
+          "end": 40.339
+        },
+        {
+          "w": "access",
+          "start": 40.39,
+          "end": 40.89
+        },
+        {
+          "w": "reviews",
+          "start": 40.941,
+          "end": 41.524
+        },
+        {
+          "w": "and",
+          "start": 41.576,
+          "end": 41.826
+        },
+        {
+          "w": "least",
+          "start": 41.877,
+          "end": 42.294
+        },
+        {
+          "w": "privilege",
+          "start": 42.345,
+          "end": 43.095
+        },
+        {
+          "w": "Review",
+          "start": 43.146,
+          "end": 43.646
+        },
+        {
+          "w": "who",
+          "start": 43.697,
+          "end": 43.947
+        },
+        {
+          "w": "has",
+          "start": 43.998,
+          "end": 44.248
+        },
+        {
+          "w": "access",
+          "start": 44.3,
+          "end": 44.799
+        },
+        {
+          "w": "each",
+          "start": 44.851,
+          "end": 45.184
+        },
+        {
+          "w": "term",
+          "start": 45.236,
+          "end": 45.569
+        },
+        {
+          "w": "and",
+          "start": 45.62,
+          "end": 45.87
+        },
+        {
+          "w": "remove",
+          "start": 45.921,
+          "end": 46.421
+        },
+        {
+          "w": "rights",
+          "start": 46.473,
+          "end": 46.972
+        },
+        {
+          "w": "when",
+          "start": 47.024,
+          "end": 47.357
+        },
+        {
+          "w": "a",
+          "start": 47.408,
+          "end": 47.575
+        },
+        {
+          "w": "role",
+          "start": 47.626,
+          "end": 47.96
+        },
+        {
+          "w": "changes",
+          "start": 48.011,
+          "end": 48.594
+        }
+      ],
+      "wordsCount": 94
+    },
+    {
+      "sceneId": "S11",
+      "type": "outro",
+      "text": "That is IAM: know who is in, and limit what they can do. Subscribe for the next lesson on IAM risks. See you soon, all learners.",
+      "textFile": "voice/S11.txt",
+      "audioFile": "voice/S11.mp3",
+      "textHash": "fe6378662d9f",
+      "durationSeconds": 11.28,
+      "syncMethod": "audio",
+      "words": [
+        {
+          "w": "That",
+          "start": 0.75,
+          "end": 1.113
+        },
+        {
+          "w": "is",
+          "start": 1.152,
+          "end": 1.334
+        },
+        {
+          "w": "IAM",
+          "start": 1.373,
+          "end": 1.645
+        },
+        {
+          "w": "know",
+          "start": 1.684,
+          "end": 2.047
+        },
+        {
+          "w": "who",
+          "start": 2.086,
+          "end": 2.358
+        },
+        {
+          "w": "is",
+          "start": 2.397,
+          "end": 2.579
+        },
+        {
+          "w": "in",
+          "start": 2.618,
+          "end": 2.8
+        },
+        {
+          "w": "and",
+          "start": 2.839,
+          "end": 3.111
+        },
+        {
+          "w": "limit",
+          "start": 3.15,
+          "end": 3.604
+        },
+        {
+          "w": "what",
+          "start": 3.643,
+          "end": 4.006
+        },
+        {
+          "w": "they",
+          "start": 4.045,
+          "end": 4.408
+        },
+        {
+          "w": "can",
+          "start": 4.447,
+          "end": 4.719
+        },
+        {
+          "w": "do",
+          "start": 4.758,
+          "end": 4.94
+        },
+        {
+          "w": "Subscribe",
+          "start": 4.979,
+          "end": 5.796
+        },
+        {
+          "w": "for",
+          "start": 5.835,
+          "end": 6.107
+        },
+        {
+          "w": "the",
+          "start": 6.146,
+          "end": 6.418
+        },
+        {
+          "w": "next",
+          "start": 6.457,
+          "end": 6.82
+        },
+        {
+          "w": "lesson",
+          "start": 6.86,
+          "end": 7.404
+        },
+        {
+          "w": "on",
+          "start": 7.443,
+          "end": 7.625
+        },
+        {
+          "w": "IAM",
+          "start": 7.664,
+          "end": 7.936
+        },
+        {
+          "w": "risks",
+          "start": 7.975,
+          "end": 8.429
+        },
+        {
+          "w": "See",
+          "start": 8.468,
+          "end": 8.74
+        },
+        {
+          "w": "you",
+          "start": 8.779,
+          "end": 9.052
+        },
+        {
+          "w": "soon",
+          "start": 9.091,
+          "end": 9.454
+        },
+        {
+          "w": "all",
+          "start": 9.493,
+          "end": 9.765
+        },
+        {
+          "w": "learners",
+          "start": 9.804,
+          "end": 10.53
+        }
+      ],
+      "wordsCount": 26
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 11,
+    "estimatedScenes": 0,
+    "granularity": "word"
+  }
+}

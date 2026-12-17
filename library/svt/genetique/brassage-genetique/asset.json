@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-genetique-brassage",
+  "title": {
+    "fr": "Brassage génétique — crossing-over et échiquier de croisement",
+    "ar": "الخزم الوراثي — التصالب والمقعد التزاوجي (التصالب البيني والبيني)"
+  },
+  "domain": "svt",
+  "chapter": "brassage-information-genetique",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — brassage information genetique",
+  "tags": [
+    "brassage",
+    "crossing-over",
+    "meiose",
+    "echiquier",
+    "dihybridisme",
+    "drosophile"
+  ],
+  "asset": {
+    "file": "brassage-genetique.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "brassage-genetique.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "brassage-information-genetique",
+      "roles": [
+        "croisement témoin + échiquier 4x4 (ch.1 thème 2)"
+      ]
+    },
+    {
+      "video": "linkage",
+      "roles": [
+        "carte factorielle et centimorgan — recombinaison"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Biology 2e, §11.1 The Process of Meiosis",
+      "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "brassage-information-genetique",
+    "harvested": "2026-12-02"
+  },
+  "notes": "لوحتان: التصالب البيني (crossing-over خلال المرحلة الأولى) ثم مقعد تزاوجي ملون بالطرز الظاهرية والوراثية. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 1 : Le brassage de l'information génétique، ص 83-112"
+}

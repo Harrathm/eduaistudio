@@ -1,0 +1,322 @@
+{
+  "$schema": "schemas/voice.schema.json",
+  "lessonSlug": "structure-cellule",
+  "language": "ar-MSA",
+  "languageKey": "ar",
+  "provider": "edge-tts",
+  "voiceId": "ar-EG-SalmaNeural",
+  "wpm": 130,
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "type": "intro",
+      "text": "ماذا تخفي قطرة الماء هذه؟ عالم من الخلايا (Cellule)، أبعادها لا تتجاوز 100 ميكرومتر",
+      "textFile": "voice/S01.txt",
+      "audioFile": "voice/S01.mp3",
+      "durationSeconds": 8.59,
+      "syncMethod": "silence-aligned",
+      "words": [
+        {
+          "w": "ماذا",
+          "start": 0.0,
+          "end": 0.379
+        },
+        {
+          "w": "تخفي",
+          "start": 0.379,
+          "end": 0.757
+        },
+        {
+          "w": "قطرة",
+          "start": 0.757,
+          "end": 1.136
+        },
+        {
+          "w": "الماء",
+          "start": 1.136,
+          "end": 1.583
+        },
+        {
+          "w": "هذه؟",
+          "start": 1.583,
+          "end": 1.962
+        },
+        {
+          "w": "عالم",
+          "start": 2.884,
+          "end": 3.231
+        },
+        {
+          "w": "من",
+          "start": 3.231,
+          "end": 3.472
+        },
+        {
+          "w": "الخلايا",
+          "start": 3.472,
+          "end": 4.057
+        },
+        {
+          "w": "Cellule",
+          "start": 4.347,
+          "end": 4.904
+        },
+        {
+          "w": "،",
+          "start": 5.251,
+          "end": 5.461
+        },
+        {
+          "w": "أبعادها",
+          "start": 5.461,
+          "end": 6.046
+        },
+        {
+          "w": "لا",
+          "start": 6.046,
+          "end": 6.287
+        },
+        {
+          "w": "تتجاوز",
+          "start": 6.287,
+          "end": 6.803
+        },
+        {
+          "w": "100",
+          "start": 6.803,
+          "end": 7.113
+        },
+        {
+          "w": "ميكرومتر",
+          "start": 7.113,
+          "end": 7.767
+        }
+      ],
+      "wordsCount": 15
+    },
+    {
+      "sceneId": "S02",
+      "type": "concept",
+      "text": "كل خلية تتركب من غشاء بلازمي وسيتوبلازم ونواة تدير نشاطها كله",
+      "textFile": "voice/S02.txt",
+      "audioFile": "voice/S02.mp3",
+      "durationSeconds": 6.26,
+      "syncMethod": "silence-aligned",
+      "words": [
+        {
+          "w": "كل",
+          "start": 0.0,
+          "end": 0.285
+        },
+        {
+          "w": "خلية",
+          "start": 0.285,
+          "end": 0.732
+        },
+        {
+          "w": "تتركب",
+          "start": 0.732,
+          "end": 1.261
+        },
+        {
+          "w": "من",
+          "start": 1.261,
+          "end": 1.546
+        },
+        {
+          "w": "غشاء",
+          "start": 1.546,
+          "end": 1.994
+        },
+        {
+          "w": "بلازمي",
+          "start": 1.994,
+          "end": 2.604
+        },
+        {
+          "w": "وسيتوبلازم",
+          "start": 2.604,
+          "end": 3.54
+        },
+        {
+          "w": "ونواة",
+          "start": 3.54,
+          "end": 4.069
+        },
+        {
+          "w": "تدير",
+          "start": 4.069,
+          "end": 4.516
+        },
+        {
+          "w": "نشاطها",
+          "start": 4.516,
+          "end": 5.127
+        },
+        {
+          "w": "كله",
+          "start": 5.127,
+          "end": 5.493
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S03",
+      "type": "comparison",
+      "text": "الخلية النباتية وحدها تحمل جداراً خلويّاً وبلاستيدات خضراء وفجوة عصارية كبيرة",
+      "textFile": "voice/S03.txt",
+      "audioFile": "voice/S03.mp3",
+      "durationSeconds": 7.42,
+      "syncMethod": "silence-aligned",
+      "words": [
+        {
+          "w": "الخلية",
+          "start": 0.0,
+          "end": 0.615
+        },
+        {
+          "w": "النباتية",
+          "start": 0.615,
+          "end": 1.395
+        },
+        {
+          "w": "وحدها",
+          "start": 1.395,
+          "end": 1.928
+        },
+        {
+          "w": "تحمل",
+          "start": 1.928,
+          "end": 2.38
+        },
+        {
+          "w": "جداراً",
+          "start": 2.38,
+          "end": 2.913
+        },
+        {
+          "w": "خلويّاً",
+          "start": 2.913,
+          "end": 3.447
+        },
+        {
+          "w": "وبلاستيدات",
+          "start": 3.447,
+          "end": 4.39
+        },
+        {
+          "w": "خضراء",
+          "start": 4.39,
+          "end": 4.924
+        },
+        {
+          "w": "وفجوة",
+          "start": 4.924,
+          "end": 5.457
+        },
+        {
+          "w": "عصارية",
+          "start": 5.457,
+          "end": 6.073
+        },
+        {
+          "w": "كبيرة",
+          "start": 6.073,
+          "end": 6.606
+        }
+      ],
+      "wordsCount": 11
+    },
+    {
+      "sceneId": "S04",
+      "type": "outro",
+      "text": "تذكر: الخلية وحدة بناء الكائنات الحية كلها. اشترك في EDUAI Learning لمزيد من الدروس",
+      "textFile": "voice/S04.txt",
+      "audioFile": "voice/S04.mp3",
+      "durationSeconds": 8.23,
+      "syncMethod": "silence-aligned",
+      "words": [
+        {
+          "w": "تذكر",
+          "start": 0.0,
+          "end": 0.379
+        },
+        {
+          "w": "الخلية",
+          "start": 1.119,
+          "end": 1.289
+        },
+        {
+          "w": "وحدة",
+          "start": 1.289,
+          "end": 1.667
+        },
+        {
+          "w": "بناء",
+          "start": 1.667,
+          "end": 2.046
+        },
+        {
+          "w": "الكائنات",
+          "start": 2.046,
+          "end": 2.7
+        },
+        {
+          "w": "الحية",
+          "start": 2.7,
+          "end": 3.147
+        },
+        {
+          "w": "كلها",
+          "start": 3.147,
+          "end": 3.526
+        },
+        {
+          "w": "اشترك",
+          "start": 4.74,
+          "end": 4.879
+        },
+        {
+          "w": "في",
+          "start": 4.879,
+          "end": 5.12
+        },
+        {
+          "w": "EDUAI",
+          "start": 5.12,
+          "end": 5.568
+        },
+        {
+          "w": "Learning",
+          "start": 5.568,
+          "end": 6.221
+        },
+        {
+          "w": "لمزيد",
+          "start": 6.221,
+          "end": 6.669
+        },
+        {
+          "w": "من",
+          "start": 6.669,
+          "end": 6.91
+        },
+        {
+          "w": "الدروس",
+          "start": 6.91,
+          "end": 7.426
+        }
+      ],
+      "wordsCount": 14
+    }
+  ],
+  "syncSummary": {
+    "realAudioScenes": 4,
+    "asrScenes": 0,
+    "silenceScenes": 4,
+    "estimatedScenes": 0,
+    "granularity": "word",
+    "engine": "ffmpeg-silencedetect"
+  }
+}

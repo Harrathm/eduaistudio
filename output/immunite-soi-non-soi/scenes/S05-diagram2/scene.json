@@ -1,0 +1,30 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S05",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "فصائل الدم في نظام ABO",
+  "durationSeconds": 27.0,
+  "durationFrames": 810,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S05_diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S05-diagram ../../output/immunite-soi-non-soi/scenes/S05-diagram2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S05-diagram ../../output/immunite-soi-non-soi/render/scenes/S05.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S05.mp4",
+  "assetsUsed": [
+    "droplets"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "ChapterCard",
+    "CounterStat",
+    "SmartArrow",
+    "DiagramLabel",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "مقارنة بنيات جنباً إلى جنب في جدول بصري واحد → Remotion؛ الأرقام من F01 وF02 وF03. التوازن معروض كعمودين (الغشاء ثم البلازما) مع سهم هابط يفصل بينهما. معرّف التركيبة = immunite-S05-diagram.",
+  "engineSpecific": {
+    "compositionId": "immunite-S05-diagram"
+  }
+}

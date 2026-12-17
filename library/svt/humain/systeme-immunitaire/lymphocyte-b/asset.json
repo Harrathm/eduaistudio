@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-immunite-lymphocyte-b",
+  "title": {
+    "fr": "Lymphocyte B — récepteurs BCR et molécules MHC-II",
+    "ar": "اللمفاوية B — مستقبلات BCR وجزيئات MHC-II"
+  },
+  "domain": "svt",
+  "chapter": "reponse-immunitaire",
+  "type": "3d-model",
+  "engine": "blender",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — La réponse immunitaire",
+  "tags": [
+    "lymphocyte-b",
+    "bcr",
+    "mhc-ii",
+    "immunite-humorale"
+  ],
+  "builder": {
+    "file": "build.py",
+    "library": "engines/blender/library/immunity.py",
+    "function": "build_lymphocyte_b",
+    "params": {
+      "scale": 1.0
+    },
+    "buildCommand": "blender --background --python build.py -- --preview"
+  },
+  "files": {
+    "build": "build.py",
+    "model": "lymphocyte-b.blend",
+    "preview": "preview.png"
+  },
+  "reuseFor": [
+    {
+      "video": "reponse-immunitaire-specifique",
+      "roles": [
+        "acteur principal de l'immunité humorale"
+      ]
+    },
+    {
+      "video": "immunite-humorale",
+      "roles": [
+        "différenciation en plasmocytes sécréteurs d'anticorps"
+      ]
+    },
+    {
+      "video": "serotherapie",
+      "roles": [
+        "origine cellulaire des anticorps injectés"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, §21.4 The Adaptive Immune Response: B Lymphocytes and Antibodies",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+      "publisher": "OpenStax"
+    },
+    {
+      "title": "OpenStax — Biology 2e, §42.2 Adaptive Immune Response",
+      "url": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "reponse-immunitaire",
+    "harvested": "2026-12-01"
+  },
+  "notes": "مستقبلات BCR على هيئة Y مصغّر (قاعدة زرقاء + قرنان كهرمانيان) — جسر بصري مباشر مع أصل الجسم المضاد المستقل."
+}

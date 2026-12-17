@@ -1,0 +1,139 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "lsn-structure-cellule-fr-1min-v1",
+  "language": "fr",
+  "durationMode": "capsule",
+  "slug": "structure-cellule-fr-1min",
+  "title": "Structure de la cellule — unité du vivant",
+  "titleFr": "Structure de la cellule",
+  "subject": "biology",
+  "level": "7ème année de base (Tunisie)",
+  "country": "Tunisia",
+  "durationTarget": {
+    "min": 60,
+    "max": 60
+  },
+  "objectives": [
+    "Identifier la membrane plasmique, le cytoplasme et le noyau comme éléments communs aux cellules animale et végétale.",
+    "Comparer les cellules animale et végétale à partir de la paroi, de la vacuole et des chloroplastes.",
+    "Relier la cellule à l’organisation des êtres vivants, y compris les organismes unicellulaires."
+  ],
+  "prerequisites": [
+    "Distinguer un être vivant d’un objet non vivant.",
+    "Connaître l’usage du microscope optique."
+  ],
+  "keyTerms": [
+    {
+      "ar": "الخلية",
+      "fr": "Cellule",
+      "definition": "Unité vivante de base qui constitue les organismes et possède une organisation propre."
+    },
+    {
+      "ar": "الغشاء البلازمي",
+      "fr": "Membrane plasmique",
+      "definition": "Enveloppe qui délimite la cellule et sépare son contenu du milieu extérieur."
+    },
+    {
+      "ar": "السيتوبلازم",
+      "fr": "Cytoplasme",
+      "definition": "Milieu intérieur de la cellule où se trouvent les organites."
+    },
+    {
+      "ar": "النواة",
+      "fr": "Noyau",
+      "definition": "Organite qui contient l’information génétique et participe au fonctionnement cellulaire."
+    },
+    {
+      "ar": "الجدار الخلوي",
+      "fr": "Paroi cellulaire",
+      "definition": "Enveloppe rigide située à l’extérieur de la membrane des cellules végétales."
+    },
+    {
+      "ar": "البلاستيدات الخضراء",
+      "fr": "Chloroplastes",
+      "definition": "Organites présents dans les cellules végétales chlorophylliennes."
+    },
+    {
+      "ar": "الفجوة العصارية",
+      "fr": "Vacuole",
+      "definition": "Compartiment cellulaire souvent volumineux dans la cellule végétale."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Organisation commune des cellules",
+      "type": "structure",
+      "visualMetaphor": "Un espace délimité par une membrane, rempli de cytoplasme et organisé autour du noyau.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "Différences entre cellule végétale et cellule animale",
+      "type": "comparison",
+      "visualMetaphor": "Deux cellules côte à côte, avec la paroi et les organites végétaux mis en évidence.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    },
+    {
+      "name": "La cellule, unité du vivant",
+      "type": "function",
+      "visualMetaphor": "Une cellule isolée présentée comme un organisme complet, à côté d’un ensemble de cellules.",
+      "engineSuggestion": "remotion",
+      "domain": "biology"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "10–100",
+      "unit": "µm",
+      "statementAr": "أبعاد معظم الخلايا تتراوح بين 10 و100 ميكرومتر فلا تُرى إلا بالمجهر الضوئي",
+      "statementFr": "La plupart des cellules mesurent entre 10 et 100 micromètres et ne sont pas visibles à l’œil nu.",
+      "source": "Manuel tunisien de SVT — 7ème année de base, unité « La cellule » (référence de la leçon existante)",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Les éléments communs",
+      "summary": "Les cellules animale et végétale possèdent une membrane plasmique, du cytoplasme et un noyau.",
+      "relatedConcepts": [
+        "Organisation commune des cellules"
+      ]
+    },
+    {
+      "heading": "Cellule végétale et cellule animale",
+      "summary": "La paroi et la grande vacuole caractérisent la cellule végétale; les cellules chlorophylliennes possèdent aussi des chloroplastes.",
+      "relatedConcepts": [
+        "Différences entre cellule végétale et cellule animale"
+      ]
+    },
+    {
+      "heading": "La cellule et le vivant",
+      "summary": "Un organisme peut être constitué de nombreuses cellules ou d’une seule cellule.",
+      "relatedConcepts": [
+        "La cellule, unité du vivant"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Toutes les cellules possèdent une paroi cellulaire.",
+      "correct": "La paroi caractérise les cellules végétales; les cellules animales sont délimitées par leur membrane plasmique."
+    },
+    {
+      "wrong": "Toutes les cellules végétales contiennent des chloroplastes.",
+      "correct": "Les chloroplastes sont présents dans les cellules végétales chlorophylliennes."
+    }
+  ],
+  "references": [
+    {
+      "title": "Manuel de sciences de la vie et de la Terre — 7ème année de base, unité « La cellule »",
+      "source": "Ministère de l’Éducation, République tunisienne (référence citée dans le lesson.json existant)"
+    },
+    {
+      "title": "Programme officiel et document pédagogique de SVT — 7ème année de base",
+      "source": "Ministère de l’Éducation, République tunisienne (référence citée dans le lesson.json existant)"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Scientific Animation Engine — Manim CE
+# مثبت مع متطلبات النظام (Cairo/Pango/FFmpeg) وفق وثائق manim الرسمية
+manim>=0.18.0,<0.20

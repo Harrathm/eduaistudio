@@ -1,0 +1,386 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "machine-learning-en-une-semaine",
+  "language": "fr",
+  "slug": "machine-learning-en-une-semaine",
+  "title": "Apprendre le Machine Learning en une semaine",
+  "titleFr": "Apprendre le Machine Learning en une semaine",
+  "subject": "data-science",
+  "level": "Grand public débutant (francophone)",
+  "country": "Tunisia",
+  "durationTarget": { "min": 390, "max": 450 },
+  "objectives": [
+    "Distinguer le machine learning de la programmation classique et de l'intelligence artificielle.",
+    "Expliquer la différence entre apprentissage supervisé, apprentissage non supervisé et apprentissage par renforcement.",
+    "Identifier la différence entre régression (prédire une quantité) et classification (prédire une classe).",
+    "Décrire le fonctionnement d'un modèle de clustering (K-Means) et de la méthode du coude pour choisir le nombre de clusters.",
+    "Expliquer le principe de la détection d'anomalies, par exemple avec le Local Outlier Factor (LOF).",
+    "Décrire le rôle de l'agent, de l'état, de l'action et de la récompense en apprentissage par renforcement (Q-learning).",
+    "Expliquer comment les réseaux de neurones, la rétropropagation et le transformer sont à la base du deep learning et de l'IA générative (LLM)."
+  ],
+  "keyTerms": [
+    {
+      "ar": "التعلم الآلي",
+      "fr": "Machine learning (apprentissage automatique)",
+      "en": "Machine learning",
+      "definition": "Branche de l'intelligence artificielle qui permet à une machine d'apprendre à partir de données, sans être programmée instruction par instruction. C'est le cœur des systèmes dits « intelligents » tels que ChatGPT."
+    },
+    {
+      "ar": "الميزة / المتغير المدخل",
+      "fr": "Feature (caractéristique)",
+      "en": "Feature",
+      "definition": "Variable d'entrée (X) qui décrit un objet ou une situation, comme la surface d'une maison ou le nombre de liens dans un e-mail. Le modèle s'appuie sur ces caractéristiques pour faire ses prédictions."
+    },
+    {
+      "ar": "التسمية / المخرج المتوقع",
+      "fr": "Label (étiquette)",
+      "en": "Label",
+      "definition": "Valeur de sortie attendue (y) dans l'apprentissage supervisé, comme le prix d'une maison ou la classe « spam » d'un e-mail. C'est ce que le modèle cherche à prédire."
+    },
+    {
+      "ar": "النموذج",
+      "fr": "Modèle",
+      "en": "Model",
+      "definition": "Relation mathématique apprise qui relie les données d'entrée X à la sortie y (relation X → y). Une fois entraîné, le modèle sert à prédire sur de nouvelles données."
+    },
+    {
+      "ar": "التدريب",
+      "fr": "Entraînement",
+      "en": "Training",
+      "definition": "Phase durant laquelle le modèle ajuste ses paramètres pour réduire ses erreurs sur les données fournies. C'est à ce moment que la machine « apprend » vraiment."
+    },
+    {
+      "ar": "الإفراط في التخصيص",
+      "fr": "Surapprentissage (overfitting)",
+      "en": "Overfitting",
+      "definition": "Défaut où un modèle mémorise les données d'entraînement au lieu d'en extraire des règles générales. Il réussit parfaitement sur les données connues mais échoue sur des données nouvelles."
+    },
+    {
+      "ar": "الانحدار",
+      "fr": "Régression",
+      "en": "Regression",
+      "definition": "Type de problème supervisé consistant à prédire une quantité continue (un nombre), comme le prix d'une maison, la température ou la durée d'un trajet."
+    },
+    {
+      "ar": "التصنيف",
+      "fr": "Classification",
+      "en": "Classification",
+      "definition": "Type de problème supervisé consistant à prédire une classe ou catégorie discrète, comme « spam / non-spam », « chat / chien » ou « malade / sain »."
+    },
+    {
+      "ar": "التكتل / التجميع",
+      "fr": "Clustering (regroupement)",
+      "en": "Clustering",
+      "definition": "Méthode d'apprentissage non supervisé qui regroupe des données similaires entre elles, sans classe prédéfinie ni étiquette de vérité terrain."
+    },
+    {
+      "ar": "الشذوذ / القيمة الشاذة",
+      "fr": "Anomalie",
+      "en": "Anomaly",
+      "definition": "Point de données très différent de la majorité, comme une fraude bancaire ou une bouteille défectueuse sur une chaîne de production. Sa détection est non supervisée."
+    },
+    {
+      "ar": "التعلم المعزز",
+      "fr": "Apprentissage par renforcement",
+      "en": "Reinforcement learning",
+      "definition": "Branche du ML où un agent apprend par essais et erreurs dans un environnement, guidé par des récompenses (positives ou négatives) plutôt que par des exemples déjà étiquetés."
+    },
+    {
+      "ar": "الشبكة العصبية الاصطناعية",
+      "fr": "Réseau de neurones (artificiel)",
+      "en": "Neural network",
+      "definition": "Modèle du deep learning composé de nombreuses petites fonctions connectées entre elles en couches. Il peut résoudre des problèmes de régression, de classification et bien d'autres."
+    },
+    {
+      "ar": "نموذج لغوي كبير",
+      "fr": "LLM (grand modèle de langage)",
+      "en": "Large Language Model",
+      "definition": "Modèle d'IA générative entraîné sur d'énormes quantités de texte, capable de produire du langage naturel. ChatGPT et GPT-2 en sont des exemples."
+    },
+    {
+      "ar": "نزول التدرج",
+      "fr": "Descente de gradient",
+      "en": "Gradient descent",
+      "definition": "Algorithme d'optimisation qui cherche à minimiser la fonction coût en avançant pas à pas dans la direction de la pente descendante. Il sert à trouver les meilleurs paramètres du modèle."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Les trois branches du machine learning",
+      "type": "comparison",
+      "visualMetaphor": "Trois chemins distincts partant d'une même source : un professeur avec des exemples (supervisé), des objets regroupés par ressemblance (non supervisé), et un robot qui tente et se corrige (renforcement).",
+      "engineSuggestion": "remotion",
+      "domain": "data-science"
+    },
+    {
+      "name": "La relation X → y (apprentissage supervisé)",
+      "type": "process",
+      "visualMetaphor": "Une boîte noire qui reçoit des données d'entrée X d'un côté et restitue une sortie prédite y de l'autre, comme une machine qui transforme une matière première en produit.",
+      "engineSuggestion": "remotion",
+      "domain": "data-science"
+    },
+    {
+      "name": "La descente de gradient",
+      "type": "process",
+      "visualMetaphor": "Un randonneur perdu dans le brouillard sur une montagne qui descend toujours dans la direction la plus raide pour retrouver sa voiture garée au fond de la vallée.",
+      "engineSuggestion": "manim",
+      "domain": "data-science"
+    },
+    {
+      "name": "Le clustering K-Means",
+      "type": "process",
+      "visualMetaphor": "Plusieurs aimants (centroïdes) placés au hasard qui attirent les points les plus proches, puis se déplacent au centre de leur groupe jusqu'à se stabiliser.",
+      "engineSuggestion": "remotion",
+      "domain": "data-science"
+    },
+    {
+      "name": "La détection d'anomalies (LOF)",
+      "type": "process",
+      "visualMetaphor": "Un nuage de points serrés avec un seul point isolé loin du groupe, comme une pièce défectueuse qui sort du lot sur une chaîne de production.",
+      "engineSuggestion": "remotion",
+      "domain": "data-science"
+    },
+    {
+      "name": "L'agent et la récompense (Q-learning)",
+      "type": "regulation",
+      "visualMetaphor": "Un petit robot dans un labyrinthe qui reçoit +1 s'il se rapproche de la sortie et -1 à chaque déplacement, apprenant ainsi le chemin le plus court.",
+      "engineSuggestion": "remotion",
+      "domain": "data-science"
+    },
+    {
+      "name": "Le réseau de neurones artificiel",
+      "type": "structure",
+      "visualMetaphor": "Plusieurs couches de neurones interconnectés, comme un ensemble de robinets et vannes qui modulent le débit d'eau d'une entrée jusqu'à une sortie.",
+      "engineSuggestion": "remotion",
+      "domain": "data-science"
+    },
+    {
+      "name": "Le transformer (LLM)",
+      "type": "structure",
+      "visualMetaphor": "Un codeur qui transforme une phrase en vecteurs de sens et un décodeur qui reconstruit le texte mot après mot, reliés par un mécanisme d'attention qui met en lumière les mots importants.",
+      "engineSuggestion": "remotion",
+      "domain": "data-science"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "7",
+      "unit": "chapitres/jour",
+      "statementFr": "Le livre « Apprendre le Machine Learning en une semaine » est organisé en 7 chapitres, à raison d'un chapitre par jour, sur une semaine.",
+      "statementAr": "ينظم الكتاب «تعلم تعلم الآلة في أسبوع» في سبعة فصول، بمعدل فصل واحد في اليوم، على مدى أسبوع.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Introduction",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "1959",
+      "unit": "année",
+      "statementFr": "En 1959, Arthur Samuel réalise le premier programme de dames « intelligent » capable d'apprendre sans qu'aucune stratégie d'attaque ou de défense ne soit programmée.",
+      "statementAr": "في عام 1959، وضع أرثر صموئيل أول برنامج لعب دامك « ذكي » قادر على التعلم دون برمجة أي استراتيجية هجوم أو دفاع.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 1",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "150 000",
+      "unit": "abonnés",
+      "statementFr": "En 2024, la chaîne YouTube Machine Learnia compte plus de 150 000 abonnés, cinq ans après sa création en 2019 par Guillaume Saint-Cirgue.",
+      "statementAr": "في عام 2024، تضم قناة يوتيوب «ماشين ليرنينيا» أكثر من 150 ألف مشترك، بعد خمس سنوات من إنشائها عام 2019 على يد غيوم سان سيرغ.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — « Avant de commencer »",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "3",
+      "unit": "méthodes",
+      "statementFr": "Il existe trois grandes méthodes d'apprentissage en machine learning : supervisé, non supervisé et par renforcement.",
+      "statementAr": "هناك ثلاث طرق كبرى للتعلم في تعلُّم الآلة: التعلم المراقب، والتعلم غير المراقب، والتعلم المعزز.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 1",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "f(x) = wx + b",
+      "unit": "formule",
+      "statementFr": "Le modèle de régression linéaire s'écrit f(x) = wx + b, où w est l'inclinaison de la droite et b son ordonnée à l'origine.",
+      "statementAr": "يُكتب نموذج الانحدار الخطي على شكل f(x) = wx + b، حيث w هو ميل الخط المستقيم و b هو مرتبه عند المصدر.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 2",
+      "confidence": "high"
+    },
+    {
+      "id": "F06",
+      "value": "Loss = (1/2m) Σ(yᵢ − f(xᵢ))²",
+      "unit": "formule",
+      "statementFr": "La fonction coût (Loss) fait la moyenne des erreurs au carré entre la prédiction du modèle et la valeur attendue sur m points de données.",
+      "statementAr": "تحسب دالة التكلفة متوسط الأخطاء المربعة بين تنبؤ النموذج والقيمة المتوقعة عبر m نقطة بيانات.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 2",
+      "confidence": "high"
+    },
+    {
+      "id": "F07",
+      "value": "1",
+      "unit": "—",
+      "statementFr": "Dans l'exemple du livre, la vitesse d'apprentissage η de la descente de gradient vaut 1.",
+      "statementAr": "في مثال الكتاب، تبلغ سرعة التعلم η في نزول التدرج القيمة 1.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 2",
+      "confidence": "medium"
+    },
+    {
+      "id": "F08",
+      "value": "3",
+      "unit": "voisins",
+      "statementFr": "Dans l'exemple de K-Nearest Neighbors, k=3 voisins sont utilisés pour voter la classe majoritaire du nouveau point.",
+      "statementAr": "في مثال الجيران الأقرب (KNN)، يُستخدم k=3 جار للتصويت على الفئة الأغلبية للنقطة الجديدة.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 3",
+      "confidence": "high"
+    },
+    {
+      "id": "F09",
+      "value": "4",
+      "unit": "clusters",
+      "statementFr": "Dans l'exemple du livre, la méthode du coude identifie K=4 clusters optimaux pour le jeu de données.",
+      "statementAr": "في مثال الكتاب، تحدد طريقة الكوع K=4 تكتلات مثلى لمجموعة البيانات.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 4",
+      "confidence": "high"
+    },
+    {
+      "id": "F10",
+      "value": "novembre 2022",
+      "unit": "—",
+      "statementFr": "ChatGPT est sorti en novembre 2022, marquant un tournant majeur pour l'IA générative et les grands modèles de langage.",
+      "statementAr": "تم إطلاق ChatGPT في نوفمبر 2022، مما يمثل نقطة تحول رئيسية للذكاء الاصطناعي التوليدي والنماذج اللغوية الكبرى.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 7 / Conclusion",
+      "confidence": "high"
+    },
+    {
+      "id": "F11",
+      "value": "2017",
+      "unit": "année",
+      "statementFr": "L'architecture transformer a été inventée en 2017 par Google, à l'origine de ChatGPT et des grands modèles de langage (LLM).",
+      "statementAr": "تم اختراع هندسة المحول (Transformer) في عام 2017 من قبل غوغل، وهي أصل ChatGPT والنماذج اللغوية الكبرى (LLM).",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 7",
+      "confidence": "high"
+    },
+    {
+      "id": "F12",
+      "value": "1000",
+      "unit": "épisodes/pas",
+      "statementFr": "L'exemple Q-Learning du livre entraîne un vaisseau spatial sur 1000 épisodes, chacun limité à 1000 pas maximum.",
+      "statementAr": "يُدرب مثال Q-Learning في الكتاب مركبة فضائية على مدى 1000 حلقة، كل منها محدود بـ 1000 خطوة كحد أقصى.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 6",
+      "confidence": "high"
+    },
+    {
+      "id": "F13",
+      "value": "0.99",
+      "unit": "—",
+      "statementFr": "Dans l'exemple Q-Learning, le facteur de dévalorisation γ vaut 0,99 et le taux d'apprentissage α vaut 0,1.",
+      "statementAr": "في مثال Q-Learning، تبلغ قيمة عامل التناقص γ 0,99 ومعدل التعلم α 0,1.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 6",
+      "confidence": "high"
+    },
+    {
+      "id": "F14",
+      "value": "1 000 000",
+      "unit": "vues",
+      "statementFr": "La série YouTube deep learning de l'auteur a été visionnée par plus d'un million de personnes depuis sa création.",
+      "statementAr": "شاهد سلسلة يوتيوب الخاصة بالتعلم العميق للمؤلف أكثر من مليون شخص منذ إنشائها.",
+      "source": "Guillaume Saint-Cirgue, Apprendre le Machine Learning en une semaine, Machine Learnia, 2024 — Chapitre 7",
+      "confidence": "medium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Jour 1 — Les fondations du machine learning",
+      "summary": "Qu'est-ce que le machine learning, ses trois branches (supervisé, non supervisé, renforcement) et la différence fondamentale avec la programmation classique.",
+      "relatedConcepts": [
+        "Les trois branches du machine learning",
+        "La relation X → y (apprentissage supervisé)"
+      ]
+    },
+    {
+      "heading": "Jour 2 — La régression",
+      "summary": "Prédire une quantité continue avec la régression linéaire, la fonction coût et l'algorithme de la descente de gradient.",
+      "relatedConcepts": [
+        "La relation X → y (apprentissage supervisé)",
+        "La descente de gradient"
+      ]
+    },
+    {
+      "heading": "Jour 3 — La classification",
+      "summary": "Prédire une classe discrète (spam ou non) avec le plus proche voisin et les k-plus proches voisins (KNN).",
+      "relatedConcepts": [
+        "La relation X → y (apprentissage supervisé)"
+      ]
+    },
+    {
+      "heading": "Jour 4 — Le clustering",
+      "summary": "Regrouper des données similaires sans classe prédéfinie avec l'algorithme K-Means et la méthode du coude.",
+      "relatedConcepts": [
+        "Le clustering K-Means"
+      ]
+    },
+    {
+      "heading": "Jour 5 — La détection d'anomalies",
+      "summary": "Détecter les points atypiques (fraude, pièce défectueuse) sans étiquette de vérité terrain, avec le Local Outlier Factor (LOF).",
+      "relatedConcepts": [
+        "La détection d'anomalies (LOF)"
+      ]
+    },
+    {
+      "heading": "Jour 6 — L'apprentissage par renforcement",
+      "summary": "Un agent apprend par essais et erreurs via des états, des actions et des récompenses, illustré par l'algorithme Q-learning.",
+      "relatedConcepts": [
+        "L'agent et la récompense (Q-learning)"
+      ]
+    },
+    {
+      "heading": "Jour 7 — Deep learning et IA générative",
+      "summary": "Réseaux de neurones artificiels, rétropropagation (back-propagation), architecture transformer et grands modèles de langage (LLM).",
+      "relatedConcepts": [
+        "Le réseau de neurones artificiel",
+        "Le transformer (LLM)"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "Le machine learning, c'est la même chose que l'intelligence artificielle.",
+      "correct": "Le machine learning est une branche de l'intelligence artificielle ; l'IA inclut aussi d'autres approches (systèmes experts, logique, etc.)."
+    },
+    {
+      "wrong": "Plus on a de données, meilleur est toujours le modèle.",
+      "correct": "La qualité et la pertinence des données comptent autant que leur quantité ; des données bruitées ou mal représentatives peuvent dégrader le modèle."
+    },
+    {
+      "wrong": "Un modèle de langage comprend le sens des mots comme un humain.",
+      "correct": "Un LLM calcule des probabilités de tokens (fragments de texte) ; il ne « comprend » pas le sens au sens humain, il prédit le mot suivant statistiquement."
+    },
+    {
+      "wrong": "L'apprentissage non supervisé trouve des classes « correctes » dans les données.",
+      "correct": "Le clustering découvre des groupes par similarité sans étiquette de vérité terrain ; les groupes n'ont pas de signification intrinsèque imposée."
+    },
+    {
+      "wrong": "Une précision de 100 % sur les données d'entraînement signifie un modèle parfait.",
+      "correct": "Cela peut révéler un surapprentissage : le modèle a mémorisé les données d'entraînement et échouera souvent sur des données nouvelles."
+    }
+  ],
+  "references": [
+    {
+      "title": "Apprendre le Machine Learning en une semaine (2024)",
+      "source": "Guillaume Saint-Cirgue, Machine Learnia",
+      "url": "https://www.machinelearnia.com"
+    },
+    {
+      "title": "scikit-learn — machine learning en Python",
+      "source": "Documentation scikit-learn",
+      "url": "https://scikit-learn.org"
+    },
+    {
+      "title": "Attention Is All You Need (architecture transformer, 2017)",
+      "source": "Vaswani et al., Google Research",
+      "url": "https://arxiv.org/abs/1706.03762"
+    }
+  ]
+}

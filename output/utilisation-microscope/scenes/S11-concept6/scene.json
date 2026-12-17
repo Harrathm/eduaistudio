@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "utilisation-microscope",
+  "engine": "remotion",
+  "title": "ما هو المحضر المجهري؟",
+  "durationSeconds": 15.5,
+  "durationFrames": 465,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/utilisation-microscope/utilisation-microscope-S11-concept.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S11-concept ../../output/utilisation-microscope/previews/utilisation-microscope-S11-concept.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx utilisation-microscope-S11-concept ../../output/utilisation-microscope/render/scenes/S11.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel",
+    "Icon"
+  ],
+  "status": "draft",
+  "notes": "مصطلح المحضر يتكرر في كل خطوات الوثيقة — تعريفه المبكر يمنع غموض لاحق.",
+  "engineSpecific": {
+    "compositionId": "utilisation-microscope-S11-concept"
+  }
+}

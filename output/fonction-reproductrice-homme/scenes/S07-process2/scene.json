@@ -1,0 +1,25 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S07",
+  "lessonSlug": "fonction-reproductrice-homme",
+  "engine": "manim",
+  "title": "تطور كمية ADN في الانقسام",
+  "durationSeconds": 26.5,
+  "durationFrames": 795,
+  "entryFile": "scene.py",
+  "previewCommand": "manim -ql --media_dir output/fonction-reproductrice-homme/render/media output/fonction-reproductrice-homme/scenes/S07-process2/scene.py S07ProcessScene",
+  "renderCommand": "Manim render",
+  "output": "render/scenes/S07.mp4",
+  "assetsUsed": [
+    "dna"
+  ],
+  "componentsUsed": [
+    "engines/manim/templates/process_scene.py",
+    "SceneShell"
+  ],
+  "status": "final",
+  "notes": "منحنى كمي دقيق مع عتبة النصف: نمط Manim المخصص | Integrated into final video 238s | Rendered",
+  "engineSpecific": {
+    "sceneClass": "S07ProcessScene"
+  }
+}

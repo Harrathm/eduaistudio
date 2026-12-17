@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "immunite-fr",
+  "engine": "remotion",
+  "title": "الاستجابة الخلطية مقابل الخلوية",
+  "durationSeconds": 32.5,
+  "durationFrames": 975,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-fr/immunite-fr-S09-comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S09-comparison ../../output/immunite-fr/render/scenes/S09.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-fr-S09-comparison ../../output/immunite-fr/render/scenes/S09.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [
+    "bacteria",
+    "cell"
+  ],
+  "componentsUsed": [
+    "ComparisonSplit",
+    "SmartArrow",
+    "CounterStat",
+    "CalloutBadge"
+  ],
+  "status": "draft",
+  "notes": "مقارنة استجابتين جنباً إلى جنب بأدلة نقل السيرم/اللمفوسيات → Remotion ComparisonSplit؛ F11 (عصية كوك 1882)",
+  "engineSpecific": {
+    "compositionId": "immunite-fr-S09-comparison"
+  }
+}

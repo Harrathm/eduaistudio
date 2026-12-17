@@ -1,0 +1,28 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S08",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Objectif opérationnel observable et évaluable",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S08_concept.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s08-concept4 ../../output/creation-cours-en-ligne/scenes/S08-concept4/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s08-concept4 ../../output/creation-cours-en-ligne/render/scenes/S08.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S08.mp4",
+  "assetsUsed": [
+    "assets/icons/check-circle.svg"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "LowerThird",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Concept objectif opérationnel : LowerThird côté gauche (LTR) titre + ref Mager 1962, icône check-circle (check absente, écart), panneau opaque, fondu enchaîné 8 frames, sortie fondu.",
+  "inputHash": "85af9bef75b4d02c",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s08-concept4"
+  }
+}

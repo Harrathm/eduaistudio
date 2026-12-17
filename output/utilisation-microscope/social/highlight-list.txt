@@ -1,0 +1,6 @@
+file 'E:\eduai-motion-studio-v3.8.1\output\utilisation-microscope\render\scenes\S01.mp4'
+file 'E:\eduai-motion-studio-v3.8.1\output\utilisation-microscope\render\scenes\S03.mp4'
+file 'E:\eduai-motion-studio-v3.8.1\output\utilisation-microscope\render\scenes\S07.mp4'
+file 'E:\eduai-motion-studio-v3.8.1\output\utilisation-microscope\render\scenes\S08.mp4'
+file 'E:\eduai-motion-studio-v3.8.1\output\utilisation-microscope\render\scenes\S27.mp4'
+file 'E:\eduai-motion-studio-v3.8.1\output\utilisation-microscope\render\scenes\S29.mp4'

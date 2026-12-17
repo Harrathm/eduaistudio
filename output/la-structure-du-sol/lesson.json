@@ -1,0 +1,211 @@
+{
+  "$schema": "schemas/lesson.schema.json",
+  "id": "SVT-7AF-SOL-01",
+  "language": "ar",
+  "slug": "la-structure-du-sol",
+  "title": "مكونات التربة وخصائصها",
+  "titleFr": "Composantes du sol et leurs propriétés",
+  "subject": "geology",
+  "level": "7ème Année Fondamentale",
+  "country": "Tunisia",
+  "durationTarget": {
+    "min": 360,
+    "max": 480
+  },
+  "objectives": [
+    "يميّز المتعلّم بين مكوّنات التربة الخمسة: المواد المعدنية الصلبة، المواد العضوية، الماء والأملاح المعدنية، الهواء، والكاشفات.",
+    "يصف كل مكوّن من مكوّنات التربة ومصدر نشأته داخل التربة.",
+    "يستعمل الكاشف المناسب لكل مكوّن: خدوش الصفيحة للرمل، العجينة اللدنة للطين، الدخان الأسود للدبّال، البخار والماء، الفوران للأملاح، وبقاعات الهواء.",
+    "يقارن بين أنواع التربة (الدبّالية، الكلسية، الرمليّة، الطينيّة) ويربط نفاذية التربة واستباقيّتها بنوعها."
+  ],
+  "prerequisites": [
+    "معرفة التربة بوصفها مكانًا تنمو فيه النباتات وتستقرّ فيها الحيوانات",
+    "معرفة أولية بالحالات الثلاثة للمادة: صلب، سائل، غاز"
+  ],
+  "keyTerms": [
+    {
+      "ar": "التربة",
+      "fr": "le sol",
+      "definition": "مزيج من عديد العناصر يتكوّن من مواد معدنية صلبة ومواد عضوية وماء وأملاح معدنيّة ذائبة وهواء."
+    },
+    {
+      "ar": "الرمل",
+      "fr": "le sable",
+      "definition": "مادة معدنية صلبة ناتجة عن تفتيت الصخرة الأم، تُكتشف بخدوش الصفيحتين الزجاجتين عند دلك التربة بينهما."
+    },
+    {
+      "ar": "الطين",
+      "fr": "l'argile",
+      "definition": "مادة معدنية صلبة ناتجة عن تفتيت الصخرة الأم، تُكتشف بتكوّن عجينة لدنة عند صبّ الماء على التربة."
+    },
+    {
+      "ar": "الدبّال",
+      "fr": "l'humus",
+      "definition": "مادة عضوية ناتجة عن تساقط الأوراق وبقايا الكائنات الحيّة الميّتة، تُكتشف بتصاعد دخان أسود عند حرق التربة في أنبوب فوق النار."
+    },
+    {
+      "ar": "الأملاح المعدنيّة الذائبة",
+      "fr": "les sels minéraux dissous",
+      "definition": "أملاح معدنيّة ذائبة ناتجة عن تحلّل الصخرة الأم وعن تفكيك المواد العضويّة، تُكتشف بفوران عند صبّ حمض كلور الماء فوق التربة."
+    },
+    {
+      "ar": "النفاذيّة",
+      "fr": "la perméabilité",
+      "definition": "مدى سماح التربة بمرور الماء عبر مسامها؛ تحسب: النفاذيّة = حجم الماء المسكوب ÷ زمن نفاذ الماء."
+    },
+    {
+      "ar": "الاستباقيّة",
+      "fr": "la capacité de rétention en eau",
+      "definition": "مدى قدرة التربة على احتباس الماء؛ تحسب: الاستباقيّة = حجم الماء المسكوب − حجم الماء النافذ."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "مكونات التربة",
+      "type": "structure",
+      "visualMetaphor": "مزيج من خمسة مكونات مرئية",
+      "engineSuggestion": "remotion",
+      "domain": "geology"
+    },
+    {
+      "name": "نفاذية التربة",
+      "type": "process",
+      "visualMetaphor": "ماء يمر عبر مسام التربة بسرعات مختلفة",
+      "engineSuggestion": "remotion",
+      "domain": "geology"
+    },
+    {
+      "name": "استباقية التربة",
+      "type": "process",
+      "visualMetaphor": "ماء محتبس في مسام التربة",
+      "engineSuggestion": "remotion",
+      "domain": "geology"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "value": "التربة مزيج من خمسة مكونات",
+      "unit": "",
+      "statementAr": "التربة مزيج من خمسة مكونات: مواد معدنية صلبة ومواد عضوية وماء وأملاح معدنية وهواء.",
+      "statementFr": "Le sol est un mélange de cinq composantes.",
+      "source": "manuel SVT 7ème année, p.56",
+      "confidence": "high"
+    },
+    {
+      "id": "F02",
+      "value": "الرمل مادة معدنية صلبة",
+      "unit": "",
+      "statementAr": "الرمل مادة معدنية صلبة ناتجة عن تفتيت الصخرة الأم.",
+      "statementFr": "Le sable est un matériau minéral solide issu du délitement de la roche mère.",
+      "source": "manuel SVT 7ème année, p.56",
+      "confidence": "high"
+    },
+    {
+      "id": "F03",
+      "value": "الطين مادة معدنية صلبة",
+      "unit": "",
+      "statementAr": "الطين مادة معدنية صلبة ناتجة عن تفتيت الصخرة الأم.",
+      "statementFr": "L'argile est un matériau minéral solide issu du délitement de la roche mère.",
+      "source": "manuel SVT 7ème année, p.56",
+      "confidence": "high"
+    },
+    {
+      "id": "F04",
+      "value": "الهوموس مادة عضوية",
+      "unit": "",
+      "statementAr": "الدبال مادة عضوية ناتجة عن تساقط الأوراق وبقايا الكائنات الحية الميتة.",
+      "statementFr": "L'humus est une matière organique issue de la décomposition des feuilles et des restes d'organismes morts.",
+      "source": "manuel SVT 7ème année, p.56",
+      "confidence": "high"
+    },
+    {
+      "id": "F05",
+      "value": "الأملاح المعدنية ذائبة",
+      "unit": "",
+      "statementAr": "الأملاح المعدنية الذائبة ناتجة عن تحلل الصخرة الأم وتفكيك المواد العضوية.",
+      "statementFr": "Les sels minéraux dissous proviennent de la décomposition de la roche mère et de la matière organique.",
+      "source": "manuel SVT 7ème année, p.56",
+      "confidence": "high"
+    },
+    {
+      "id": "F06",
+      "value": "الماء والهواء في مسام التربة",
+      "unit": "",
+      "statementAr": "الماء والهواء موجودان في مسام التربة.",
+      "statementFr": "L'eau et l'air sont présents dans les pores du sol.",
+      "source": "manuel SVT 7ème année, p.56",
+      "confidence": "high"
+    },
+    {
+      "id": "F07",
+      "value": "النفةذية = حجم الماء ÷ الزمن",
+      "unit": "",
+      "statementAr": "نفاذية التربة تساوي حجم الماء المسكوب مقسوما على زمن نفاذ الماء.",
+      "statementFr": "La perméabilité = volume d'eau versé ÷ temps d'écoulement.",
+      "source": "manuel SVT 7ème année, p.58",
+      "confidence": "high"
+    },
+    {
+      "id": "F08",
+      "value": "الاستباقية = حجم الماء المسكوب − حجم الماء النافذ",
+      "unit": "",
+      "statementAr": "استباقية التربة تساوي حجم الماء المسكوب ناقص حجم الماء النافذ.",
+      "statementFr": "La capacité de rétention = volume d'eau versé − volume d'eau écoulée.",
+      "source": "manuel SVT 7ème année, p.58",
+      "confidence": "high"
+    },
+    {
+      "id": "F09",
+      "value": "التربة الرمليّة نفاذية عالية، استباقية منخفضة",
+      "unit": "",
+      "statementAr": "التربة الرمليّة ذات نفاذية عالية واستباقية منخفضة.",
+      "statementFr": "Le sol sableux a une perméabilité élevée et une rétention faible.",
+      "source": "manuel SVT 7ème année, p.58",
+      "confidence": "high"
+    },
+    {
+      "id": "F10",
+      "value": "التربة الطينية نفاذية منخفضة، استباقية عالية",
+      "unit": "",
+      "statementAr": "التربة الطينية ذات نفاذية منخفضة واستباقية عالية.",
+      "statementFr": "Le sol argileux a une perméabilité faible et une rétention élevée.",
+      "source": "manuel SVT 7ème année, p.58",
+      "confidence": "high"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "مكونات التربة",
+      "summary": "تتكون التربة من خمسة مكونات: المواد المعدنية الصلبة (الرمل والطين)، المواد العضوية (الدبال)، الماء والأملاح المعدنية الذائبة، والهواء.",
+      "relatedConcepts": [
+        "مكونات التربة"
+      ]
+    },
+    {
+      "heading": "خواص التربة",
+      "summary": "تختلف أنواع التربة في نفاذيتها واستباقيتها حسب حجم مساماتها: التربة الرمليّة نفاذيتها عالية واستباقيتها منخفضة، والتربة الطينية نفاذيتها منخفضة واستباقيتها عالية.",
+      "relatedConcepts": [
+        "نفاذية التربة",
+        "استباقية التربة"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong": "التربة مكونة من مادة واحدة فقط",
+      "correct": "التربة مزيج من خمسة مكونات مختلفة"
+    },
+    {
+      "wrong": "جميع أنواع التربة لها نفس النفاذية",
+      "correct": "تختلف النفاذية بين أنواع التربة حسب حجم المسامات"
+    }
+  ],
+  "references": [
+    {
+      "title": "manuel scolaire SVT 7ème Année Fondamentale",
+      "source": "المنهاج التونسي، الصف السابع أساسي، علوم الحياة والأرض",
+      "pages": "56-58"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S10",
+  "lessonSlug": "identify-and-access-management",
+  "engine": "remotion",
+  "title": "Summary map: five IAM essentials",
+  "durationSeconds": 39.5,
+  "durationFrames": 1185,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/identify-and-access-management/S10_summary.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s10-summary ../../output/identify-and-access-management/render/scenes/S10.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s10-summary ../../output/identify-and-access-management/render/scenes/S10.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S10.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "SummaryMap",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "SummaryMap is the purpose-built Remotion component for recaps.",
+  "inputHash": "b0bf2ffe9420478a",
+  "engineSpecific": {
+    "compositionId": "identify-and-access-management-s10-summary"
+  }
+}

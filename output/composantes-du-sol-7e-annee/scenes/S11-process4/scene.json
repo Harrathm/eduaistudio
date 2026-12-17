@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S11",
+  "lessonSlug": "composantes-du-sol-7e-annee",
+  "engine": "remotion",
+  "title": "الكشف عن الهواء بالفقاعات",
+  "durationSeconds": 24.5,
+  "durationFrames": 735,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/composantes-du-sol-7e-annee/S11_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s11-process ../../output/composantes-du-sol-7e-annee/render/scenes/S11.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx composantes-du-sol-s11-process ../../output/composantes-du-sol-7e-annee/render/scenes/S11.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S11.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "LabShell",
+    "LeaderLabel",
+    "IndicatorVial",
+    "SpeedBadge"
+  ],
+  "status": "previewed",
+  "notes": "تجربة واحدة واضحة العنصر — Remotion يكفي لتوثيق الفقاعات دون حاجة لمحرك آليات أو ثلاثي الأبعاد. | Built manually (Science Lab, RTL): composantes-du-sol-s11-process",
+  "inputHash": "0d2c6fb2c0b33630",
+  "engineSpecific": {
+    "compositionId": "composantes-du-sol-s11-process"
+  }
+}

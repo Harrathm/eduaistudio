@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S03",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Promesse : l'ingénierie pédagogique",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S03_hook.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s03-hook2 ../../output/creation-cours-en-ligne/scenes/S03-hook2/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s03-hook2 ../../output/creation-cours-en-ligne/render/scenes/S03.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S03.mp4",
+  "assetsUsed": [
+    "assets/icons/target.svg"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "Icon",
+    "ChipRow",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Hook promesse : icône cible (compass absente du kiosque, écart R8), titre Playfair 72 blanc centré, puces mot-clé ChipRow stagger 6, fondu croisé 8 frames ease-out-expo, sortie fondu.",
+  "inputHash": "a377452561dc71df",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s03-hook2"
+  }
+}

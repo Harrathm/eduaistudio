@@ -1,0 +1,32 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S07",
+  "lessonSlug": "immunite-soi-non-soi",
+  "engine": "remotion",
+  "title": "قاعدة النقل الدموي",
+  "durationSeconds": 30.5,
+  "durationFrames": 915,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/immunite-soi-non-soi/S07_comparison.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S07-comparison ../../output/immunite-soi-non-soi/scenes/S07-comparison/preview.mp4 --scale=0.5 --frames=0-45",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx immunite-S07-comparison ../../output/immunite-soi-non-soi/render/scenes/S07.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S07.mp4",
+  "assetsUsed": [
+    "check-circle",
+    "alert-triangle",
+    "cell"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "ComparisonSplit",
+    "CalloutBadge",
+    "SmartArrow",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "قاعدة توافق قابلة للمسح + تصحيح تصورات خاطئة → Remotion ComparisonSplit؛ F13 القاعدة الموثقة",
+  "engineSpecific": {
+    "compositionId": "immunite-S07-comparison"
+  }
+}

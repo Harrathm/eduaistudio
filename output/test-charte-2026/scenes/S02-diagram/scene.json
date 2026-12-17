@@ -1,0 +1,23 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S02",
+  "lessonSlug": "test-charte-2026",
+  "engine": "remotion",
+  "title": "الخلية النباتية",
+  "durationSeconds": 8,
+  "durationFrames": 240,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/test-charte-2026/test-charte-2026-S02-diagram.tsx",
+  "previewCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx test-charte-2026-S02-diagram ../../output/test-charte-2026/previews/test-charte-2026-S02-diagram.mp4 --scale=0.5 --crf=28",
+  "renderCommand": "cd engines/remotion2d && node sync-assets.js && npx remotion render src/index.tsx test-charte-2026-S02-diagram ../../output/test-charte-2026/render/scenes/S02.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S02.mp4",
+  "assetsUsed": [],
+  "componentsUsed": [
+    "DiagramLabel",
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "يعرض ثلاثة مفاهيم علمية ويختبر التسميات العربية واتساق اللون في الرسم.",
+  "engineSpecific": {
+    "compositionId": "test-charte-2026-S02-diagram"
+  }
+}

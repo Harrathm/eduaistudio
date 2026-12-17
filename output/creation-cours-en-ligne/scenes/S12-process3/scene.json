@@ -1,0 +1,29 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S12",
+  "lessonSlug": "creation-cours-en-ligne",
+  "engine": "remotion",
+  "title": "Accessibilité numérique WCAG 2.1",
+  "durationSeconds": 6.0,
+  "durationFrames": 180,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/creation-cours-en-ligne/S12_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s12-process3 ../../output/creation-cours-en-ligne/scenes/S12-process3/preview.mp4 --frames=0-45 --scale=0.5",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx creation-cours-en-ligne-s12-process3 ../../output/creation-cours-en-ligne/render/scenes/S12.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S12.mp4",
+  "assetsUsed": [
+    "assets/icons/check-circle.svg"
+  ],
+  "componentsUsed": [
+    "SceneShell",
+    "AnimatedTitle",
+    "ChipRow",
+    "Icon",
+    "TransitionStack"
+  ],
+  "status": "previewed",
+  "notes": "Process accessibilité : titre Playfair 72 blanc centré + 4 pastilles WCAG 2.1 (Percevable/Utilisable/Compréhensible/Robuste) ChipRow stagger 6, icône check-circle (check absente, écart), fondu croisé 8 frames ease-out-expo, sortie fondu.",
+  "inputHash": "20f8fa82a61ec0ea",
+  "engineSpecific": {
+    "compositionId": "creation-cours-en-ligne-s12-process3"
+  }
+}

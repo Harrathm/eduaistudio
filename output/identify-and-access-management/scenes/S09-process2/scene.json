@@ -1,0 +1,26 @@
+{
+  "$schema": "schemas/scene.schema.json",
+  "sceneId": "S09",
+  "lessonSlug": "identify-and-access-management",
+  "engine": "remotion",
+  "title": "Identity provider and SSO: one login, many services",
+  "durationSeconds": 44.5,
+  "durationFrames": 1335,
+  "entryFile": "../../../../engines/remotion2d/src/scenes/identify-and-access-management/S09_process.tsx",
+  "previewCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s09-process ../../output/identify-and-access-management/render/scenes/S09.mp4 --scale=0.5 --frames=0-90",
+  "renderCommand": "cd engines/remotion2d && npx remotion render src/index.tsx identify-and-access-management-s09-process ../../output/identify-and-access-management/render/scenes/S09.mp4 --codec=h264 --crf=18",
+  "output": "render/scenes/S09.mp4",
+  "assetsUsed": [
+    "token",
+    "portal"
+  ],
+  "componentsUsed": [
+    "SmartArrow"
+  ],
+  "status": "draft",
+  "notes": "A federation flow with arrows is Remotion SmartArrow territory; no 3D volume required.",
+  "inputHash": "254627bea8f8e4a1",
+  "engineSpecific": {
+    "compositionId": "identify-and-access-management-s09-process"
+  }
+}

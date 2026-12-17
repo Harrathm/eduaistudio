@@ -1,0 +1,7 @@
+# EDUAI Reference Export (U10) — اعتماديات مولد المرجع الأكاديمي PDF
+# python 3.9+ — التثبيت: pip install -r engines/reference-export/requirements.txt
+reportlab>=4.0
+arabic-reshaper>=3.0
+python-bidi>=0.4.2
+# اختياري — يسرع قياس أبعاد اللوغو الرسمي PNG (وإلا يتخطاه المولد بأمان)
+pillow>=9.0

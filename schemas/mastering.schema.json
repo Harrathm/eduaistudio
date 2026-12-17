@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "mastering.schema.json",
+  "title": "Mastering — بيان الإتقان الصوتي والمرئي (Unit 5)",
+  "description": "master/<slug>_<profile>.json",
+  "type": "object",
+  "required": ["$schema", "lessonSlug", "profile", "outputs", "status"],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/mastering.schema.json" },
+    "lessonSlug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "profile": { "type": "string", "enum": ["standard", "clean", "burned-ar"] },
+    "profileDescription": { "type": "string" },
+    "audioMaster": { "type": ["string", "null"] },
+    "loudnessTargetLufs": { "type": "number", "maximum": 0 },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["file"],
+        "properties": {
+          "file": { "type": "string", "minLength": 5 },
+          "resolution": { "type": "string", "pattern": "^[0-9]+x[0-9]+$" },
+          "crf": { "type": "integer", "minimum": 0, "maximum": 51 }
+        }
+      }
+    },
+    "subtitles": {
+      "type": "object",
+      "properties": {
+        "mode": { "type": "string", "enum": ["soft-srt", "burn-ass", "none"] },
+        "burn": { "type": "boolean" }
+      }
+    },
+    "durationSeconds": { "type": "number", "exclusiveMinimum": 0 },
+    "status": { "type": "string", "enum": ["mastered", "partial", "failed"] }
+  }
+}

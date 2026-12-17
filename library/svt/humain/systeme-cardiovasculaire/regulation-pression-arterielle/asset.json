@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../../schemas/asset.manifest.schema.json",
+  "id": "svt-cardio-regulation-pression",
+  "title": {
+    "fr": "Régulation de la pression artérielle — baroréflexe en boucle fermée",
+    "ar": "تنظيم الضغط الدموي — المنعكس الضاغط في حلقة مغلقة"
+  },
+  "domain": "svt",
+  "chapter": "regulation-pression-arterielle",
+  "type": "diagram",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "status": "review",
+  "style": "hybrid",
+  "level": [
+    "4eme-sciences-experimentales"
+  ],
+  "curriculum": "SVT 4ème Sciences expérimentales (Tunisie) — regulation pression arterielle",
+  "tags": [
+    "pression-arterielle",
+    "baroreflexe",
+    "bulbe",
+    "coeur",
+    "vasomotricite",
+    "retroaction"
+  ],
+  "asset": {
+    "file": "regulation-pression-arterielle.svg",
+    "format": "svg",
+    "viewBox": "0 0 1920 1080",
+    "rtl": true
+  },
+  "files": {
+    "build": "regulation-pression-arterielle.svg"
+  },
+  "reuseFor": [
+    {
+      "video": "regulation-pression-arterielle",
+      "roles": [
+        "schéma fonctionnel du baroréflexe (ch.4 thème 4)"
+      ]
+    },
+    {
+      "video": "hypertension",
+      "roles": [
+        "hygiène cardiovasculaire — quand la boucle est déréglée"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStax — Anatomy and Physiology 2e, ch.20 Blood Vessels and Circulation",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-introduction",
+      "publisher": "OpenStax"
+    }
+  ],
+  "review": {
+    "status": "pending"
+  },
+  "origin": {
+    "lesson": "regulation-pression-arterielle",
+    "harvested": "2026-12-02"
+  },
+  "notes": "حلقة مغلقة: مستقبلات (جيوب سباتية) → مركز بصلي → قلب/أوعية → ضغط → رجوع سالب — بألوان التنظيم المعتمدة. · الكتاب المدرسي SVT 4ème Sciences expérimentales (CNP 2010) — Chapitre 4 : La régulation de la pression artérielle، ص 227-248"
+}

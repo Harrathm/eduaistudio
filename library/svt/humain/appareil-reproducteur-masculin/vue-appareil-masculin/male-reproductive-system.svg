@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Tajawal, 'Noto Sans Arabic', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#FF6B2B"/>
+    </marker>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#0D1B2A"/>
+
+  <!-- العنوان -->
+  <text x="1840" y="120" text-anchor="end" font-size="54" font-weight="700" fill="#FFFFFF">الجهاز التناسلي الرجالي</text>
+  <text x="1840" y="164" text-anchor="end" font-size="26" fill="#C4B5A5">Vue générale de l’appareil reproducteur masculin</text>
+
+  <!-- المثانة -->
+  <ellipse cx="980" cy="290" rx="150" ry="100" fill="#FFB347" fill-opacity="0.8" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- الحويصلتان المنويتان -->
+  <ellipse cx="745" cy="380" rx="85" ry="32" fill="#FFCF8D" transform="rotate(24 745 380)"/>
+  <ellipse cx="1215" cy="380" rx="85" ry="32" fill="#FFCF8D" transform="rotate(-24 1215 380)"/>
+  <!-- القناة الأسهر (يمين ثم يسار) -->
+  <path d="M 790,745 C 700,640 640,560 665,470 C 685,395 760,330 860,330 C 890,330 915,420 930,480" fill="none" stroke="#FF6B2B" stroke-width="13" stroke-linecap="round" marker-end="url(#flow)"/>
+  <path d="M 1170,745 C 1260,640 1320,560 1295,470 C 1275,395 1200,330 1100,330 C 1070,330 1045,420 1030,480" fill="none" stroke="#FF6B2B" stroke-width="13" stroke-linecap="round" marker-end="url(#flow)"/>
+  <!-- البروستات -->
+  <ellipse cx="980" cy="505" rx="90" ry="62" fill="#FFF8F0"/>
+  <!-- الإحليل -->
+  <path d="M 980,390 L 980,700 L 980,875" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-opacity="0.9"/>
+  <!-- القضيب -->
+  <rect x="945" y="690" width="70" height="190" rx="35" fill="#FFFFFF" fill-opacity="0.85"/>
+  <!-- البربخان -->
+  <ellipse cx="705" cy="790" rx="30" ry="95" fill="#FF6B2B" fill-opacity="0.9" transform="rotate(-8 705 790)"/>
+  <ellipse cx="1255" cy="790" rx="30" ry="95" fill="#FF6B2B" fill-opacity="0.9" transform="rotate(8 1255 790)"/>
+  <!-- الخصيتان -->
+  <ellipse cx="800" cy="790" rx="88" ry="112" fill="#FF8C42"/>
+  <ellipse cx="1160" cy="790" rx="88" ry="112" fill="#FF8C42"/>
+
+  <!-- خطوط الاستدلال + التسميات (يمين) -->
+  <g stroke="#8A7A6E" stroke-width="2" fill="none">
+    <line x1="1128" y1="285" x2="1290" y2="250"/>
+    <line x1="1252" y1="385" x2="1290" y2="420"/>
+    <line x1="1072" y1="515" x2="1290" y2="535"/>
+    <line x1="988" y1="620" x2="1290" y2="640"/>
+    <line x1="1018" y1="760" x2="1290" y2="770"/>
+  </g>
+  <text x="1300" y="245" font-size="36" font-weight="700" fill="#FFFFFF">المثانة البولية</text>
+  <text x="1300" y="282" font-size="24" fill="#C4B5A5">Vessie</text>
+  <text x="1300" y="425" font-size="36" font-weight="700" fill="#FFFFFF">الحويصلتان المنويتان</text>
+  <text x="1300" y="462" font-size="24" fill="#C4B5A5">Vésicules séminales</text>
+  <text x="1300" y="540" font-size="36" font-weight="700" fill="#FFFFFF">البروستات</text>
+  <text x="1300" y="577" font-size="24" fill="#C4B5A5">Prostate</text>
+  <text x="1300" y="645" font-size="36" font-weight="700" fill="#FFFFFF">الإحليل</text>
+  <text x="1300" y="682" font-size="24" fill="#C4B5A5">Urètre</text>
+  <text x="1300" y="775" font-size="36" font-weight="700" fill="#FFFFFF">القضيب</text>
+  <text x="1300" y="812" font-size="24" fill="#C4B5A5">Pénis</text>
+
+  <!-- خطوط الاستدلال + التسميات (يسار) -->
+  <g stroke="#8A7A6E" stroke-width="2" fill="none">
+    <line x1="672" y1="470" x2="575" y2="450"/>
+    <line x1="672" y1="790" x2="575" y2="800"/>
+    <line x1="712" y1="850" x2="575" y2="910"/>
+  </g>
+  <text x="565" y="445" text-anchor="end" font-size="36" font-weight="700" fill="#FFFFFF">القناة الأسهر</text>
+  <text x="565" y="482" text-anchor="end" font-size="24" fill="#C4B5A5">Déférent</text>
+  <text x="565" y="805" text-anchor="end" font-size="36" font-weight="700" fill="#FFFFFF">البربخ</text>
+  <text x="565" y="842" text-anchor="end" font-size="24" fill="#C4B5A5">Épididyme</text>
+  <text x="565" y="915" text-anchor="end" font-size="36" font-weight="700" fill="#FFFFFF">الخصيتان</text>
+  <text x="565" y="952" text-anchor="end" font-size="24" fill="#C4B5A5">Testicules</text>
+
+  <!-- شريط مسار النطائف -->
+  <rect x="560" y="985" width="800" height="62" rx="31" fill="#1A2E4A" stroke="#2C4A6E" stroke-width="2"/>
+  <text x="960" y="1025" text-anchor="middle" font-size="30" font-weight="700" fill="#FF6B2B">مسار النطائف : الخصية ← البربخ ← الأسهر ← الإحليل</text>
+  <text x="960" y="1070" text-anchor="middle" font-size="18" fill="#8A7A6E">Sens du parcours des spermatozoïdes</text>
+
+  <!-- المرجع -->
+  <text x="40" y="1058" font-size="20" fill="#8A7A6E">Réf. : OpenStax A&amp;P 2e §27.1 · Biology 2e §43.3 — schéma pédagogique simplifié (EDUAI Learning)</text>
+</svg>

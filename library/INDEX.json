@@ -1,0 +1,1825 @@
+{
+  "$comment": "INDEX généré par scripts/library.py index — ne pas éditer à la main.",
+  "generated": "2026-12-13",
+  "root": "library/",
+  "total": 58,
+  "byType": {
+    "3d-model": 30,
+    "chart": 1,
+    "diagram": 12,
+    "reference-image": 15
+  },
+  "byStatus": {
+    "review": 57,
+    "validated": 1
+  },
+  "byEngine": {
+    "blender": 45,
+    "remotion": 13
+  },
+  "assets": [
+    {
+      "id": "manuel-t1c1-images",
+      "title": {
+        "fr": "Images du manuel — La fonction reproductrice chez l'homme (T1·C1)",
+        "ar": "صور الكتاب المدرسي — الوظيفة التناسلية عند الرجل"
+      },
+      "chapter": "t1-c1-fonction-reproductrice-homme",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "fonction-reproductrice-homme",
+        "schema",
+        "micrographie",
+        "photo"
+      ],
+      "reuseFor": [
+        "fonction-reproductrice-homme",
+        "revision-fonction-reproductrice-homme"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t1-c1-fonction-reproductrice-homme"
+    },
+    {
+      "id": "manuel-t1c2-images",
+      "title": {
+        "fr": "Images du manuel — La fonction reproductrice chez la femme (T1·C2)",
+        "ar": "صور الكتاب المدرسي — الوظيفة التناسلية عند المرأة"
+      },
+      "chapter": "t1-c2-fonction-reproductrice-femme",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "fonction-reproductrice-femme",
+        "schema",
+        "graphique",
+        "micrographie"
+      ],
+      "reuseFor": [
+        "fonction-reproductrice-femme",
+        "revision-fonction-reproductrice-femme"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t1-c2-fonction-reproductrice-femme"
+    },
+    {
+      "id": "manuel-t1c3-images",
+      "title": {
+        "fr": "Images du manuel — La procréation (T1·C3)",
+        "ar": "صور الكتاب المدرسي — الولادة والإخصاب (التناسل)"
+      },
+      "chapter": "t1-c3-procreation",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "procreation",
+        "photo",
+        "micrographie",
+        "schema"
+      ],
+      "reuseFor": [
+        "procreation",
+        "revision-procreation"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t1-c3-procreation"
+    },
+    {
+      "id": "manuel-t2c1-images",
+      "title": {
+        "fr": "Images du manuel — Le brassage de l'information génétique (T2·C1)",
+        "ar": "صور الكتاب المدرسي — الخزم (إعادة الخلط) للمعلومة الوراثية"
+      },
+      "chapter": "t2-c1-brassage-information-genetique",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "brassage-genetique",
+        "photo",
+        "schema",
+        "micrographie"
+      ],
+      "reuseFor": [
+        "brassage-genetique",
+        "revision-brassage-genetique"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t2-c1-brassage-information-genetique"
+    },
+    {
+      "id": "manuel-t2c2-images",
+      "title": {
+        "fr": "Images du manuel — La génétique humaine (T2·C2)",
+        "ar": "صور الكتاب المدرسي — الوراثة البشرية"
+      },
+      "chapter": "t2-c2-genetique-humaine",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "genetique-humaine",
+        "schema",
+        "photo",
+        "micrographie"
+      ],
+      "reuseFor": [
+        "genetique-humaine",
+        "revision-genetique-humaine"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t2-c2-genetique-humaine"
+    },
+    {
+      "id": "manuel-t3evolution-images",
+      "title": {
+        "fr": "Images du manuel — L'évolution biologique — phylogénie et spéciation (T3)",
+        "ar": "صور الكتاب المدرسي — التطور الحيوي — التطور النوعي والتنوع النوعي"
+      },
+      "chapter": "t3-evolution-biologique",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "evolution-biologique",
+        "schema",
+        "photo"
+      ],
+      "reuseFor": [
+        "evolution-biologique",
+        "revision-evolution-biologique"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t3-evolution-biologique"
+    },
+    {
+      "id": "manuel-t4c1-images",
+      "title": {
+        "fr": "Images du manuel — Le tissu nerveux (T4·C1)",
+        "ar": "صور الكتاب المدرسي — النسيج العصبي"
+      },
+      "chapter": "t4-c1-tissu-nerveux",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "tissu-nerveux",
+        "schema",
+        "micrographie",
+        "photo"
+      ],
+      "reuseFor": [
+        "tissu-nerveux",
+        "revision-tissu-nerveux"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t4-c1-tissu-nerveux"
+    },
+    {
+      "id": "manuel-t4c2-images",
+      "title": {
+        "fr": "Images du manuel — Étude d'une réaction motrice : le réflexe myotatique (T4·C2)",
+        "ar": "صور الكتاب المدرسي — دراسة فعل حركي: المنعكس العضلي (المَيطاني)"
+      },
+      "chapter": "t4-c2-reflexe-myotatique",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "reflexe-myotatique",
+        "schema",
+        "graphique",
+        "micrographie"
+      ],
+      "reuseFor": [
+        "reflexe-myotatique",
+        "revision-reflexe-myotatique"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t4-c2-reflexe-myotatique"
+    },
+    {
+      "id": "manuel-t4c3-images",
+      "title": {
+        "fr": "Images du manuel — Le fonctionnement du muscle squelettique (T4·C3)",
+        "ar": "صور الكتاب المدرسي — عمل العضلة الهيكلية"
+      },
+      "chapter": "t4-c3-muscle-squelettique",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "muscle-squelettique",
+        "schema",
+        "graphique",
+        "micrographie"
+      ],
+      "reuseFor": [
+        "muscle-squelettique",
+        "revision-muscle-squelettique"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t4-c3-muscle-squelettique"
+    },
+    {
+      "id": "manuel-t4c4-images",
+      "title": {
+        "fr": "Images du manuel — La régulation de la pression artérielle (T4·C4)",
+        "ar": "صور الكتاب المدرسي — تنظيم الضغط الدموي (الشرياني)"
+      },
+      "chapter": "t4-c4-regulation-pression-arterielle",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "regulation-pression-arterielle",
+        "schema",
+        "graphique",
+        "photo"
+      ],
+      "reuseFor": [
+        "regulation-pression-arterielle",
+        "revision-regulation-pression-arterielle"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t4-c4-regulation-pression-arterielle"
+    },
+    {
+      "id": "manuel-t4c5-images",
+      "title": {
+        "fr": "Images du manuel — L'hygiène du système nerveux (T4·C5)",
+        "ar": "صور الكتاب المدرسي — نظافة الجهاز العصبي"
+      },
+      "chapter": "t4-c5-hygiene-systeme-nerveux",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "hygiene-systeme-nerveux",
+        "photo",
+        "schema"
+      ],
+      "reuseFor": [
+        "hygiene-systeme-nerveux",
+        "revision-hygiene-systeme-nerveux"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t4-c5-hygiene-systeme-nerveux"
+    },
+    {
+      "id": "manuel-t5c1-images",
+      "title": {
+        "fr": "Images du manuel — Le soi et le non soi (T5·C1)",
+        "ar": "صور الكتاب المدرسي — الذات واللاذات"
+      },
+      "chapter": "t5-c1-soi-non-soi",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "soi-non-soi",
+        "schema",
+        "photo",
+        "micrographie"
+      ],
+      "reuseFor": [
+        "soi-non-soi",
+        "revision-soi-non-soi"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t5-c1-soi-non-soi"
+    },
+    {
+      "id": "manuel-t5c2-images",
+      "title": {
+        "fr": "Images du manuel — Les acteurs de l'immunité spécifique (T5·C2)",
+        "ar": "صور الكتاب المدرسي — فعلة المناعة النوعية"
+      },
+      "chapter": "t5-c2-acteurs-immunite-specifique",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "acteurs-immunite-specifique",
+        "schema",
+        "photo",
+        "graphique"
+      ],
+      "reuseFor": [
+        "acteurs-immunite-specifique",
+        "revision-acteurs-immunite-specifique"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t5-c2-acteurs-immunite-specifique"
+    },
+    {
+      "id": "manuel-t5c3-images",
+      "title": {
+        "fr": "Images du manuel — Le déroulement de la réponse immunitaire spécifique (T5·C3)",
+        "ar": "صور الكتاب المدرسي — سير الاستجابة المناعية النوعية"
+      },
+      "chapter": "t5-c3-deroulement-reponse-immunitaire",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "deroulement-reponse-immunitaire",
+        "schema",
+        "micrographie",
+        "photo"
+      ],
+      "reuseFor": [
+        "deroulement-reponse-immunitaire",
+        "revision-deroulement-reponse-immunitaire"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t5-c3-deroulement-reponse-immunitaire"
+    },
+    {
+      "id": "manuel-t5c4-images",
+      "title": {
+        "fr": "Images du manuel — Le dysfonctionnement du système immunitaire (T5·C4)",
+        "ar": "صور الكتاب المدرسي — اختلال جهاز المناعة"
+      },
+      "chapter": "t5-c4-dysfonctionnement-immunitaire",
+      "domain": "manuel",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "reference-image",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "manuel-scolaire",
+        "reference-visuelle",
+        "dysfonctionnement-immunitaire",
+        "schema",
+        "photo",
+        "graphique"
+      ],
+      "reuseFor": [
+        "dysfonctionnement-immunitaire",
+        "revision-dysfonctionnement-immunitaire"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/manuel/4eme-sciences-experimentales/svt/t5-c4-dysfonctionnement-immunitaire"
+    },
+    {
+      "id": "svt-cellule-enzyme",
+      "title": {
+        "fr": "Action enzymatique — modèle clé-serrure en trois états",
+        "ar": "الفعل الأنزيمي — نموذج المفتاح والقفل في ثلاث حالات"
+      },
+      "chapter": "activite-enzymatique",
+      "domain": "svt",
+      "level": [
+        "3eme-sciences-experimentales",
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "enzyme",
+        "substrat",
+        "site-actif",
+        "catalyse",
+        "cle-serrure"
+      ],
+      "reuseFor": [
+        "activite-enzymatique",
+        "catalyse",
+        "digestion-enzymatique"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/biologie-cellulaire/action-enzymatique"
+    },
+    {
+      "id": "svt-cellule-adn",
+      "title": {
+        "fr": "ADN — double hélice et appariement des bases (A=T, G≡C)",
+        "ar": "الحمض النووي ADN — اللولب المزدوج وتزاوج القواعد A=T وG≡C"
+      },
+      "chapter": "genetique-moleculaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "adn",
+        "double-helice",
+        "bases-azotees",
+        "liaisons-hydrogene"
+      ],
+      "reuseFor": [
+        "structure-de-ladn",
+        "replication-de-ladn",
+        "mutations"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/biologie-cellulaire/adn"
+    },
+    {
+      "id": "svt-cellule-adn-proteine-schema",
+      "title": {
+        "fr": "Du gène à la protéine — transcription et traduction (schéma étiqueté)",
+        "ar": "من المورثة إلى البروتين — النسخ والترجمة (مخطط موسوم)"
+      },
+      "chapter": "genetique-moleculaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "adn",
+        "arnm",
+        "traduction",
+        "schema-general",
+        "rtl"
+      ],
+      "reuseFor": [
+        "structure-de-ladn",
+        "transcription",
+        "traduction",
+        "mutations"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/biologie-cellulaire/adn-vers-proteine"
+    },
+    {
+      "id": "svt-cellule-meiose",
+      "title": {
+        "fr": "Méiose — étapes clés de la prophase I à l'anaphase II",
+        "ar": "الانقسام الاختزالي — المراحل المفتاحية من النموذج الأول إلى النموذج الثاني"
+      },
+      "chapter": "brassage-genetique",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "meiose",
+        "prophase-1",
+        "chiasma",
+        "brassage",
+        "chromosomes-homologues"
+      ],
+      "reuseFor": [
+        "brassage-interchromosomique",
+        "brassage-intrachromosomique",
+        "gametogenese"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/biologie-cellulaire/meiose"
+    },
+    {
+      "id": "svt-cellule-synthese-proteines",
+      "title": {
+        "fr": "Synthèse des protéines — ribosome, ARNm, ARNt et chaîne naissante",
+        "ar": "تصنيع البروتينات — الريبوسوم والرنا الرسول والرنا الناقل والسلسلة النامية"
+      },
+      "chapter": "genetique-moleculaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "traduction",
+        "ribosome",
+        "arnm",
+        "arnt",
+        "code-genetique"
+      ],
+      "reuseFor": [
+        "traduction",
+        "transcription",
+        "code-genetique"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/biologie-cellulaire/synthese-proteines"
+    },
+    {
+      "id": "svt-vegetal-chloroplaste",
+      "title": {
+        "fr": "Chloroplaste — grana, lamelles, stroma, ADN et amidon",
+        "ar": "البلاستيدة الخضراء — الجرانا والصفيحات والستروما والـDNA والنشا"
+      },
+      "chapter": "photosynthese",
+      "domain": "svt",
+      "level": [
+        "1ere-sciences",
+        "2eme-sciences",
+        "3eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "chloroplaste",
+        "grana",
+        "thylakoide",
+        "photosynthese",
+        "stroma"
+      ],
+      "reuseFor": [
+        "photosynthese",
+        "phase-photochimique",
+        "phase-non-photochimique"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/biologie-vegetale/chloroplaste"
+    },
+    {
+      "id": "svt-evolution-phylogenie",
+      "title": {
+        "fr": "Arbre phylogénétique — parentés, homologies et spéciation",
+        "ar": "الشجرة التطورية — القرب التطوري والتماثلات والتنوع النوعي"
+      },
+      "chapter": "evolution-biologique",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "phylogenie",
+        "arbre",
+        "homologie",
+        "speciation",
+        "selection-naturelle"
+      ],
+      "reuseFor": [
+        "evolution-biologique",
+        "anatomie-comparee",
+        "selection-naturelle"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/evolution/arbre-phylogenetique"
+    },
+    {
+      "id": "svt-genetique-arbre-genealogique",
+      "title": {
+        "fr": "Arbre généalogique — transmission autosomique récessive (3 générations)",
+        "ar": "الشجرة العائلية — انتقال صفة جسمية متنحية عبر ثلاثة أجيال"
+      },
+      "chapter": "genetique-humaine",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "arbre-genealogique",
+        "pedigree",
+        "autosomal",
+        "recessif",
+        "consanguinite"
+      ],
+      "reuseFor": [
+        "genetique-humaine",
+        "consanguinite",
+        "conseil-genetique"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/genetique/arbre-genealogique"
+    },
+    {
+      "id": "svt-genetique-brassage",
+      "title": {
+        "fr": "Brassage génétique — crossing-over et échiquier de croisement",
+        "ar": "الخزم الوراثي — التصالب والمقعد التزاوجي (التصالب البيني والبيني)"
+      },
+      "chapter": "brassage-information-genetique",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "brassage",
+        "crossing-over",
+        "meiose",
+        "echiquier",
+        "dihybridisme",
+        "drosophile"
+      ],
+      "reuseFor": [
+        "brassage-information-genetique",
+        "linkage"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/genetique/brassage-genetique"
+    },
+    {
+      "id": "svt-genetique-caryotype",
+      "title": {
+        "fr": "Caryotype humain — 23 paires ordonnées, paire sexuelle XY ou XX",
+        "ar": "النمط النووي البشري — 23 زوجاً مرتبة والزوج الجنسي XY أو XX"
+      },
+      "chapter": "genetique-humaine",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "caryotype",
+        "chromosomes",
+        "autosomes",
+        "paire-sexuelle",
+        "trisomie"
+      ],
+      "reuseFor": [
+        "genetique-humaine",
+        "anomalies-chromosomiques",
+        "diagnostic-prenatal"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/genetique/caryotype"
+    },
+    {
+      "id": "svt-humain-cycle-sexuel",
+      "title": {
+        "fr": "Cycle sexuel féminin — courbes hormonales, follicule et endomètre (28 j)",
+        "ar": "الدورة الجنسية عند المرأة — منحنيات الهرمونات والجريب وبطانة الرحم (28 يوماً)"
+      },
+      "chapter": "fonction-reproductrice-femme",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "cycle",
+        "lh",
+        "fsh",
+        "oestrogenes",
+        "progesterone",
+        "endometre",
+        "ovulation"
+      ],
+      "reuseFor": [
+        "fonction-reproductrice-femme",
+        "regulation-cycle",
+        "contraception"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/humain/appareil-reproducteur-feminin/cycle-sexuel-feminin"
+    },
+    {
+      "id": "svt-humain-follicule-de-graaf",
+      "title": {
+        "fr": "Follicule mûr de De Graaf — thèques, granulosa, antrum et ovocyte I",
+        "ar": "جريب دي غراف الناضج — الأغلفة والحبيبات والجوف والبييضة"
+      },
+      "chapter": "fonction-reproductrice-femme",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "follicule-de-graaf",
+        "cumulus-oophorus",
+        "zone-pellucide",
+        "antrum",
+        "theques"
+      ],
+      "reuseFor": [
+        "fonction-reproductrice-femme",
+        "fecondation",
+        "cycle-sexuel"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/appareil-reproducteur-feminin/follicule-de-graaf"
+    },
+    {
+      "id": "svt-humain-ovaire-coupe",
+      "title": {
+        "fr": "Coupe d'ovaire — cortex, médulla et succession des stades folliculaires",
+        "ar": "مقطع مبيض — القشرة واللب وتعاقب الأطوار الجريبية"
+      },
+      "chapter": "fonction-reproductrice-femme",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "ovaire",
+        "folliculogenese",
+        "corps-jaune",
+        "cortex",
+        "medulla"
+      ],
+      "reuseFor": [
+        "fonction-reproductrice-femme",
+        "cycle-sexuel",
+        "menopause"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/appareil-reproducteur-feminin/ovaire-coupe"
+    },
+    {
+      "id": "svt-humain-appareil-feminin",
+      "title": {
+        "fr": "Appareil génital féminin — vue d'ensemble (utérus, trompes, pavillons, ovaires)",
+        "ar": "الجهاز التناسلي الأنثوي — نظرة عامة (رحم، بوقان، مهدبان، مبيضان)"
+      },
+      "chapter": "fonction-reproductrice-femme",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "uterus",
+        "trompes",
+        "ovaires",
+        "pavillon",
+        "vagin",
+        "anatomie-feminine"
+      ],
+      "reuseFor": [
+        "fonction-reproductrice-femme",
+        "cycle-sexuel",
+        "procreation"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/appareil-reproducteur-feminin/vue-appareil-feminin"
+    },
+    {
+      "id": "svt-humain-epididyme",
+      "title": {
+        "fr": "Épididyme — canal spiralé (tête, corps, queue)",
+        "ar": "البربخ — القناة الملتوية (رأس، جسم، ذيل)"
+      },
+      "chapter": "reproduction-humaine",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "epididyme",
+        "maturation-spermatozoides",
+        "stockage",
+        "voies-genitales"
+      ],
+      "reuseFor": [
+        "trajet-des-spermatozoides",
+        "spermatogenese",
+        "structure-du-testicule",
+        "organisation-du-tube-seminifere"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/appareil-reproducteur-masculin/epididyme"
+    },
+    {
+      "id": "svt-humain-glandes-annexes",
+      "title": {
+        "fr": "Glandes annexes — prostate, vésicules séminales, glandes de Cowper",
+        "ar": "الغدد الملحقة — البروستات والحويصلتان المنويتان وغدتا كاوبِر"
+      },
+      "chapter": "reproduction-humaine",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "prostate",
+        "vesicules-seminales",
+        "cowper",
+        "sperme",
+        "secretions"
+      ],
+      "reuseFor": [
+        "trajet-des-spermatozoides",
+        "structure-du-testicule",
+        "fonction-endocrine-du-testicule"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/appareil-reproducteur-masculin/glandes-annexes"
+    },
+    {
+      "id": "svt-humain-testicule",
+      "title": {
+        "fr": "Testicule — structure générale",
+        "ar": "الخصية — البنية العامة"
+      },
+      "chapter": "reproduction-humaine",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "validated",
+      "tags": [
+        "testicule",
+        "tunica-albuginea",
+        "tubes-seminiferes",
+        "spermatogenese",
+        "leydig"
+      ],
+      "reuseFor": [
+        "structure-du-testicule",
+        "organisation-du-tube-seminifere",
+        "spermatogenese",
+        "trajet-des-spermatozoides",
+        "fonction-endocrine-du-testicule"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/appareil-reproducteur-masculin/testicule"
+    },
+    {
+      "id": "svt-humain-voies-spermatiques",
+      "title": {
+        "fr": "Voies spermatiques — déférent, ampoule, jonction urétrale",
+        "ar": "الطرق المنوية — الأسهر والأمبولة والالتحام بالإحليل"
+      },
+      "chapter": "reproduction-humaine",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "vas-deferens",
+        "ampoule",
+        "uretre",
+        "trajet-spermatozoides"
+      ],
+      "reuseFor": [
+        "trajet-des-spermatozoides",
+        "structure-du-testicule",
+        "fonction-endocrine-du-testicule"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/appareil-reproducteur-masculin/voies-spermatiques"
+    },
+    {
+      "id": "svt-humain-vue-appareil-masculin",
+      "title": {
+        "fr": "Vue générale de l'appareil reproducteur masculin (schéma étiqueté)",
+        "ar": "الجهاز التناسلي الرجالي — مخطط عام موسوم"
+      },
+      "chapter": "reproduction-humaine",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "appareil-genital-masculin",
+        "schema-general",
+        "rtl",
+        "diagramme"
+      ],
+      "reuseFor": [
+        "structure-du-testicule",
+        "organisation-du-tube-seminifere",
+        "spermatogenese",
+        "trajet-des-spermatozoides",
+        "fonction-endocrine-du-testicule"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/humain/appareil-reproducteur-masculin/vue-appareil-masculin"
+    },
+    {
+      "id": "svt-humain-contraception",
+      "title": {
+        "fr": "Méthodes contraceptives — mécanismes et efficacité comparée",
+        "ar": "وسائل منع الحمل — الآليات ومقارنة الفعالية"
+      },
+      "chapter": "procreation",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "contraception",
+        "preservatif",
+        "pilule",
+        "diu",
+        "sterilet",
+        "mode-daction"
+      ],
+      "reuseFor": [
+        "procreation",
+        "hygiene-sexuelle"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/humain/procreation/contraception-methodes"
+    },
+    {
+      "id": "svt-humain-fecondation",
+      "title": {
+        "fr": "Fécondation — 4 étapes de l'approche à la réaction corticale",
+        "ar": "الإلقاح — أربع مراحل من الاقتراب إلى الردّ القشري"
+      },
+      "chapter": "procreation",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "fecondation",
+        "ovocyte-ii",
+        "zone-pellucide",
+        "corona-radiata",
+        "reaction-corticale"
+      ],
+      "reuseFor": [
+        "procreation",
+        "fecondation-in-vitro",
+        "contraception"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/procreation/fecondation"
+    },
+    {
+      "id": "svt-humain-embryon-premiers-stades",
+      "title": {
+        "fr": "Premiers stades embryonnaires — zygote à blastocyste (5 étapes)",
+        "ar": "الأطوار الجنينية الأولى — من البيضة إلى الكيسة الأريمية (5 مراحل)"
+      },
+      "chapter": "procreation",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "zygote",
+        "segmentation",
+        "morula",
+        "blastocyste",
+        "nidation"
+      ],
+      "reuseFor": [
+        "procreation",
+        "fecondation-in-vitro",
+        "diagnostic-prenatal"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/procreation/premiers-stades-embryon"
+    },
+    {
+      "id": "svt-humain-pma",
+      "title": {
+        "fr": "Procréation médicalement assistée — étapes de la FIVETE",
+        "ar": "الإخصاب طبي المساعد — مراحل الإلقاح في الأنبوب ونقل الجنين"
+      },
+      "chapter": "procreation",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "fivete",
+        "fiv",
+        "pma",
+        "sterilite",
+        "transfert-embryon"
+      ],
+      "reuseFor": [
+        "procreation",
+        "bioethique"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/humain/procreation/procreation-medicale"
+    },
+    {
+      "id": "svt-cardio-regulation-pression",
+      "title": {
+        "fr": "Régulation de la pression artérielle — baroréflexe en boucle fermée",
+        "ar": "تنظيم الضغط الدموي — المنعكس الضاغط في حلقة مغلقة"
+      },
+      "chapter": "regulation-pression-arterielle",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "pression-arterielle",
+        "baroreflexe",
+        "bulbe",
+        "coeur",
+        "vasomotricite",
+        "retroaction"
+      ],
+      "reuseFor": [
+        "regulation-pression-arterielle",
+        "hypertension"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/humain/systeme-cardiovasculaire/regulation-pression-arterielle"
+    },
+    {
+      "id": "svt-immunite-anticorps",
+      "title": {
+        "fr": "Anticorps (immunoglobuline G) — structure en Y",
+        "ar": "الجسم المضاد (الغلوبولين المناعي G) — البنية على شكل Y"
+      },
+      "chapter": "reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "anticorps",
+        "igg",
+        "site-de-liaison",
+        "immunite-humorale"
+      ],
+      "reuseFor": [
+        "reponse-immunitaire-specifique",
+        "vaccination",
+        "serotherapie",
+        "vihsida"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/anticorps"
+    },
+    {
+      "id": "svt-immunite-bacterie",
+      "title": {
+        "fr": "Bactérie (bacille) — paroi, nucléoïde, plasmides et flagelles",
+        "ar": "بكتيريا عصوية — الجدار والنيوكليويد والبلازميدات والسياط"
+      },
+      "chapter": "reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "bacterie",
+        "nucleoide",
+        "plasmide",
+        "flagelle",
+        "prokaryote"
+      ],
+      "reuseFor": [
+        "immunite-innee",
+        "phagocytose",
+        "antibioresistance"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/bacterie"
+    },
+    {
+      "id": "svt-immunite-cycle-vih",
+      "title": {
+        "fr": "Cycle du VIH — de la fixation CD4 au bourgeonnement (9 étapes)",
+        "ar": "دورة فيروس العوز المناعي — من التثبت على CD4 إلى التبرعم (9 مراحل)"
+      },
+      "chapter": "dysfonctionnement-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "vih",
+        "sida",
+        "lt4",
+        "cd4",
+        "transcriptase-inverse",
+        "provirus",
+        "bourgeonnement"
+      ],
+      "reuseFor": [
+        "dysfonctionnement-immunitaire",
+        "depistage",
+        "prevention"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/cycle-vih"
+    },
+    {
+      "id": "svt-immunite-ganglion",
+      "title": {
+        "fr": "Ganglion lymphatique — capsule, cortex à follicules et médulla",
+        "ar": "العقدة اللمفية — المحفظة والقشرة بالجريبات والنخاع"
+      },
+      "chapter": "reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "ganglion",
+        "follicule",
+        "medulla",
+        "vaisseaux-lymphatiques"
+      ],
+      "reuseFor": [
+        "reponse-immunitaire-specifique",
+        "vaccination",
+        "structure-systeme-immunitaire"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/ganglion-lymphatique"
+    },
+    {
+      "id": "svt-immunite-lymphocyte-b",
+      "title": {
+        "fr": "Lymphocyte B — récepteurs BCR et molécules MHC-II",
+        "ar": "اللمفاوية B — مستقبلات BCR وجزيئات MHC-II"
+      },
+      "chapter": "reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "lymphocyte-b",
+        "bcr",
+        "mhc-ii",
+        "immunite-humorale"
+      ],
+      "reuseFor": [
+        "reponse-immunitaire-specifique",
+        "immunite-humorale",
+        "serotherapie"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/lymphocyte-b"
+    },
+    {
+      "id": "svt-immunite-lymphocyte-t",
+      "title": {
+        "fr": "Lymphocyte T — récepteurs TCR et marqueurs CD",
+        "ar": "اللمفاوية T — مستقبلات TCR ومحددات CD"
+      },
+      "chapter": "reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "lymphocyte-t",
+        "tcr",
+        "cd4",
+        "immunite-cellulaire"
+      ],
+      "reuseFor": [
+        "reponse-immunitaire-specifique",
+        "vihsida",
+        "immunite-cellulaire"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/lymphocyte-t"
+    },
+    {
+      "id": "svt-immunite-macrophage",
+      "title": {
+        "fr": "Macrophage — cellule phagocytaire amiboïde",
+        "ar": "البلعم الكبير — خلية بلعمية أشبه بالأميبا"
+      },
+      "chapter": "reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "macrophage",
+        "phagocytose",
+        "pseudopodes",
+        "immunite-innee"
+      ],
+      "reuseFor": [
+        "immunite-innee",
+        "phagocytose",
+        "reponse-inflammatoire"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/macrophage"
+    },
+    {
+      "id": "svt-immunite-marqueurs-soi",
+      "title": {
+        "fr": "Marqueurs du soi — CMH-I (cellule somatique) vs CMH-II (cellule présentatrice)",
+        "ar": "معلّقات الذات — CMH-I في الخلية الجسمية مقابل CMH-II في الخلية العارضة"
+      },
+      "chapter": "soi-non-soi",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "cmh",
+        "mhc",
+        "marqueurs-du-soi",
+        "antigene",
+        "cellule-presentatrice"
+      ],
+      "reuseFor": [
+        "soi-non-soi",
+        "reponse-cellulaire",
+        "greffe-rejet"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/marqueurs-soi-cmh"
+    },
+    {
+      "id": "svt-immunite-phagocytose",
+      "title": {
+        "fr": "Phagocytose — séquence d'englobement d'une bactérie opsonisée",
+        "ar": "البلعمة — تعاقب ابتلاع بكتيريا مغطاة بالأجسام المضادة"
+      },
+      "chapter": "reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "phagocytose",
+        "opsonine",
+        "lysosome",
+        "immunite-innee"
+      ],
+      "reuseFor": [
+        "immunite-innee",
+        "phagocytose",
+        "reponse-inflammatoire"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/phagocytose"
+    },
+    {
+      "id": "svt-immunite-reponse-deux-voies",
+      "title": {
+        "fr": "Réponse immunitaire spécifique — les deux voies humorale et cellulaire",
+        "ar": "الاستجابة المناعية النوعية — المساران الخلطي والخلووي"
+      },
+      "chapter": "deroulement-reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "reponse-immunitaire",
+        "voie-humorale",
+        "voie-cellulaire",
+        "lt4",
+        "interleukines",
+        "cooperation"
+      ],
+      "reuseFor": [
+        "deroulement-reponse-immunitaire",
+        "vaccination",
+        "vihsida"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/reponse-immunitaire-deux-voies"
+    },
+    {
+      "id": "svt-immunite-virus",
+      "title": {
+        "fr": "Virus enveloppé — capside, enveloppe et spicules",
+        "ar": "فيروس مغلف — القفيصة والغلاف والأشواك السطحية"
+      },
+      "chapter": "reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "virus",
+        "capside",
+        "spicules",
+        "arn",
+        "vihsida"
+      ],
+      "reuseFor": [
+        "vihsida",
+        "vaccination",
+        "reponse-immunitaire-specifique"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/virus"
+    },
+    {
+      "id": "svt-immunite-vue-generale",
+      "title": {
+        "fr": "Vue d'ensemble du système immunitaire (schéma étiqueté)",
+        "ar": "الجهاز المناعي — مخطط عام موسوم"
+      },
+      "chapter": "reponse-immunitaire",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "diagram",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "systeme-immunitaire",
+        "immunite-innee",
+        "immunite-adaptative",
+        "schema-general",
+        "rtl"
+      ],
+      "reuseFor": [
+        "reponse-immunitaire-specifique",
+        "immunite-innee",
+        "vihsida",
+        "vaccination"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/humain/systeme-immunitaire/vue-generale-systeme-immunitaire"
+    },
+    {
+      "id": "svt-nerveux-arc-reflexe",
+      "title": {
+        "fr": "Arc réflexe myotatique — moelle, voie sensitive (Ia) et voie motrice",
+        "ar": "قوس المنعكس العضلي — النخاع والمسار الحسي والمسار المحرك"
+      },
+      "chapter": "reflexe-myotatique",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "reflexe-myotatique",
+        "moelle-epiniere",
+        "fuseau-neuromusculaire",
+        "corne-dorsale",
+        "corne-ventrale"
+      ],
+      "reuseFor": [
+        "reflexe-myotatique",
+        "tissu-nerveux",
+        "integration-nerveuse"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-nerveux/arc-reflexe-myotatique"
+    },
+    {
+      "id": "svt-nerveux-jonction-neuromusculaire",
+      "title": {
+        "fr": "Jonction neuromusculaire — terminaison motrice, ACh et plis sous-neuraux",
+        "ar": "المفصل العصبي العضلي — النهاية المحركة والأستيل كولين والأثنات"
+      },
+      "chapter": "muscle-squelettique",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "jonction-neuromusculaire",
+        "acetylcholine",
+        "plis-sous-neuraux",
+        "motoneurone"
+      ],
+      "reuseFor": [
+        "muscle-squelettique",
+        "effets-drogues",
+        "reflexe-myotatique"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-nerveux/jonction-neuromusculaire"
+    },
+    {
+      "id": "svt-nerveux-neurone",
+      "title": {
+        "fr": "Neurone — soma, dendrites, axone myélinisé et terminaisons",
+        "ar": "العصبون — جسم الخلية والتغصنات والمحوار المُميليني والنهايات"
+      },
+      "chapter": "tissu-nerveux",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "neurone",
+        "dendrites",
+        "axone",
+        "myeline",
+        "gaine-schwann"
+      ],
+      "reuseFor": [
+        "tissu-nerveux",
+        "message-nerveux",
+        "effets-drogues"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-nerveux/neurone"
+    },
+    {
+      "id": "svt-nerveux-potentiel-action",
+      "title": {
+        "fr": "Potentiel d'action — les 4 phases de la dépolarisation au retour au repos",
+        "ar": "كمون العمل — المراحل الأربع من الاستقطاب إلى العودة للراحة"
+      },
+      "chapter": "tissu-nerveux",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "chart",
+      "engine": "remotion",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "potentiel-action",
+        "depolarisation",
+        "repolarisation",
+        "canaux-na",
+        "canaux-k"
+      ],
+      "reuseFor": [
+        "tissu-nerveux",
+        "message-nerveux",
+        "anesthesie"
+      ],
+      "built": true,
+      "preview": false,
+      "path": "library/svt/humain/systeme-nerveux/potentiel-action"
+    },
+    {
+      "id": "svt-nerveux-sarcomere",
+      "title": {
+        "fr": "Sarcomère — glissement actine/myosine en deux états (repos/contraction)",
+        "ar": "القسيم العضلي — انزلاق الأكتين/الميوسين في حالتي راحة وانقباض"
+      },
+      "chapter": "muscle-squelettique",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "sarcomere",
+        "actine",
+        "myosine",
+        "ligne-z",
+        "theorie-filaments-glissants"
+      ],
+      "reuseFor": [
+        "muscle-squelettique",
+        "energie-musculaire",
+        "entrainement-sportif"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-nerveux/sarcomere"
+    },
+    {
+      "id": "svt-nerveux-synapse",
+      "title": {
+        "fr": "Synapse chimique — 4 états de la transmission (repos → fixation)",
+        "ar": "المشبك الكيميائي — أربع حالات للنقل (راحة → تثبيت)"
+      },
+      "chapter": "tissu-nerveux",
+      "domain": "svt",
+      "level": [
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "synapse",
+        "vesicules",
+        "neurotransmetteur",
+        "recepteurs",
+        "fente-synaptique"
+      ],
+      "reuseFor": [
+        "tissu-nerveux",
+        "effets-drogues",
+        "jonction-neuromusculaire"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-nerveux/synapse"
+    },
+    {
+      "id": "svt-respiration-alveole",
+      "title": {
+        "fr": "Échanges gazeux alvéolo-capillaires — diffusion O2 / CO2",
+        "ar": "التبادلات الغازية بين الحويصلة والشعرة — انتشار O2 وCO2"
+      },
+      "chapter": "respiration",
+      "domain": "svt",
+      "level": [
+        "3eme-sciences-experimentales",
+        "4eme-sciences-experimentales"
+      ],
+      "type": "3d-model",
+      "engine": "blender",
+      "version": "1.0.0",
+      "status": "review",
+      "tags": [
+        "alveole",
+        "capillaire",
+        "diffusion",
+        "o2",
+        "co2",
+        "hematie"
+      ],
+      "reuseFor": [
+        "echanges-gazeux",
+        "respiration",
+        "transport-des-gaz"
+      ],
+      "built": false,
+      "preview": false,
+      "path": "library/svt/humain/systeme-respiratoire/echange-gazeux-alveolaire"
+    }
+  ]
+}
