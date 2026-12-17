@@ -151,13 +151,17 @@ def _descendants(sid, adj, cache=None):
     return result
 
 
-def compute_scenes(scenes, lesson, dag, config=None):
+def compute_scenes(scenes, lesson, dag, config=None, bible=None):
     """
     Calcule incoming_context / outgoing_context pour chaque scène.
     Retourne la liste enrichie.
+
+    bible : dict optionnel indexé par id Vxx → {colorToken, colorValue, formStyle, position, proportions, movement, continuityConstraint}
+            Si fourni, incoming_context inclut visualRefConventions pour les V-refs de la scène seulement (pas toute la bible).
     """
     scene_by_id = {s.get("id"): s for s in scenes if s.get("id")}
     scene_ids = [s.get("id") for s in scenes if s.get("id")]
+    bible = bible or {}
 
     adj = defaultdict(list)      # from -> [to] (dépendants)
     adj_rev = defaultdict(list)  # to -> [from] (prérequis)
@@ -264,9 +268,26 @@ def compute_scenes(scenes, lesson, dag, config=None):
         except (TypeError, ValueError):
             pass
 
+        # conventions des V-refs de cette scène seulement (pas toute la bible)
+        scene_vrefs = set(s.get("visualRefs", []) or [])
+        visual_ref_conventions = []
+        for vr in sorted(scene_vrefs):
+            vr_entry = bible.get(vr, {})
+            visual_ref_conventions.append({
+                "id": vr,
+                "colorToken": vr_entry.get("colorToken", ""),
+                "colorValue": vr_entry.get("colorValue", ""),
+                "formStyle": vr_entry.get("formStyle", ""),
+                "position": vr_entry.get("position", ""),
+                "proportions": vr_entry.get("proportions", ""),
+                "movement": vr_entry.get("movement", ""),
+                "continuityConstraint": vr_entry.get("continuityConstraint", ""),
+            })
+
         incoming = {
             "establishedConcepts": sorted(established_concepts),
             "activeVisualRefs": sorted(active_visual_refs),
+            "visualRefConventions": visual_ref_conventions,
             "openNarrativeQuestion": open_question,
             "lastTransition": last_transition,
             "scienceDefinitions": science_defs,
@@ -390,7 +411,20 @@ def build_continuity(lesson_dir):
     lesson = load_json(lesson_path) if os.path.exists(lesson_path) else {}
 
     dag = build_dag(scenes)
-    scenes_ctx = compute_scenes(scenes, lesson, dag)
+
+    # Bible visuelle optionnelle (C4) — indexée par id Vxx
+    bible_path = os.path.join(lesson_dir, "visual_continuity_bible.json")
+    bible = {}
+    if os.path.exists(bible_path):
+        try:
+            bible_data = load_json(bible_path)
+            for el in bible_data.get("elements", []) or []:
+                if el.get("id"):
+                    bible[el["id"]] = el
+        except Exception:
+            bible = {}
+
+    scenes_ctx = compute_scenes(scenes, lesson, dag, bible=bible)
     transitions = compute_transitions(scenes)
     coverage = compute_coverage(scenes, lesson)
 
@@ -407,6 +441,11 @@ def build_continuity(lesson_dir):
         "transitions": transitions,
         "coverage": coverage,
     }
+    if bible:
+        continuity["bible"] = {
+            "elementCount": len(bible),
+            "elementIds": sorted(bible.keys()),
+        }
     return continuity
 
 

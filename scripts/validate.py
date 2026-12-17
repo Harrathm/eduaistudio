@@ -408,6 +408,34 @@ def _has_transition_justification(scenes):
     return False
 
 
+def _get_theme_color_tokens(theme):
+    """Extrait tous les tokens de couleur d'eduai.theme.json (nested dict)."""
+    tokens = set()
+    colors = theme.get("colors", {}) or {}
+    def walk(obj, prefix=""):
+        if isinstance(obj, dict):
+            for k, v in obj.items():
+                key = f"{prefix}.{k}" if prefix else k
+                if isinstance(v, str) and v.startswith("#"):
+                    tokens.add(key)
+                elif isinstance(v, dict):
+                    walk(v, key)
+    walk(colors)
+    return tokens
+
+
+def _forbidden_motif_found(text):
+    """Détecte un motif interdit de la charte v3.8 anti-slop dans un texte."""
+    if not text:
+        return None
+    text_l = text.lower()
+    for motif in ["glow", "pulsation", "halo", "vert hors palette", "vert_hors_palette",
+                  "dégradé décoratif", "degrade_decoratif", "ombre lumineuse", "vignette"]:
+        if motif in text_l:
+            return motif
+    return None
+
+
 def check_storyboard_continuity_v3(data, path, rep, config):
     """
     Contrôles continuité V3 (section 5.3 d) du rapport d'audit).
@@ -431,6 +459,16 @@ def check_storyboard_continuity_v3(data, path, rep, config):
     lang = resolve_lang(data, config) if config else "ar"
     preset = lang_preset(lang, config) if config else {"wpm": 130}
     wpm = preset.get("wpm", 130)
+
+    # Chargement du thème eduai.theme.json pour contrôle des couleurs (C2-8)
+    theme = None
+    theme_path = os.path.join(ROOT, "config", "eduai.theme.json")
+    if os.path.exists(theme_path):
+        try:
+            theme = load_json(theme_path)
+        except Exception:
+            theme = None
+    theme_color_tokens = _get_theme_color_tokens(theme) if theme else set()
 
     has_v3 = _has_v3_fields(scenes)
     has_narrative = _has_narrative_fields(scenes)
@@ -538,31 +576,61 @@ def check_storyboard_continuity_v3(data, path, rep, config):
                         rep.warn(sid, f"écart durée/mots > 20 % : déclarée {dur}s, "
                                      f"formule {round(duree_formule, 1)}s ({words} mots @ {wpm} wpm)")
 
-    # ---- C2-8 : visualRefs vs bible visuelle (si elle existe) ----
-    # Activé uniquement si visualRefs est renseigné
+    # ---- C2-8 : visualRefs vs bible visuelle, couleurs du thème, interdiction motifs v3.8 ----
+    # Activé uniquement si visualRefs est renseigné ou si une bible visuelle existe
     any_vrefs = any(s.get("visualRefs") for s in scenes)
-    if any_vrefs:
-        bible_path = os.path.join(sdir, "visual_continuity_bible.json")
-        bible_refs = set()
-        bible_exists = False
-        if os.path.exists(bible_path):
-            bible_exists = True
-            try:
-                bible = load_json(bible_path)
-                for v in bible.get("visual_refs", []) or []:
-                    if isinstance(v, str):
-                        bible_refs.add(v)
-                    elif isinstance(v, dict) and v.get("id"):
-                        bible_refs.add(v["id"])
-            except Exception:
-                bible_exists = False
+    bible_path = os.path.join(sdir, "visual_continuity_bible.json")
+    bible_exists = os.path.exists(bible_path)
+    bible_elements = {}
+    if bible_exists:
+        try:
+            bible_data = load_json(bible_path)
+            for el in bible_data.get("elements", []) or []:
+                if el.get("id"):
+                    bible_elements[el["id"]] = el
+        except Exception:
+            bible_exists = False
+            bible_elements = {}
+
+    if any_vrefs or bible_exists:
+        # 8a : visualRefs doivent exister dans la bible (si bible présente)
+        bible_refs = set(bible_elements.keys())
         if bible_exists:
             for s in scenes:
                 sid = s.get("id", "؟")
                 for vr in s.get("visualRefs", []) or []:
                     if vr not in bible_refs:
                         rep.warn(sid, f"visualRef '{vr}' absent de visual_continuity_bible.json")
-        else:
+
+        # 8b : colorToken des éléments de la bible doit être un token du thème
+        for el_id, el in bible_elements.items():
+            ct = el.get("colorToken", "")
+            if ct and theme_color_tokens and ct not in theme_color_tokens:
+                rep.warn(el_id, f"colorToken '{ct}' n'est pas un jeton de couleur du thème "
+                             f"eduai.theme.json (hex libre interdit)")
+            # 8c : formStyle ne doit pas contenir de motif interdit
+            motif = _forbidden_motif_found(el.get("formStyle", ""))
+            if motif:
+                rep.warn(el_id, f"motif interdit '{motif}' détecté dans formStyle (charte v3.8 anti-slop)")
+            # 8d : continuityConstraint ne doit pas contenir de motif interdit
+            motif2 = _forbidden_motif_found(el.get("continuityConstraint", ""))
+            if motif2:
+                rep.warn(el_id, f"motif interdit '{motif2}' détecté dans continuityConstraint (charte v3.8 anti-slop)")
+
+        # 8e : visualRefConventions du digest (si présentes) — couleur doit être un token du thème
+        for s in scenes:
+            sid = s.get("id", "؟")
+            ic = s.get("incoming_context", {}) or {}
+            for conv in ic.get("visualRefConventions", []) or []:
+                ct = conv.get("colorToken", "")
+                if ct and theme_color_tokens and ct not in theme_color_tokens:
+                    rep.warn(sid, f"colorToken '{ct}' pour visualRef '{conv.get('id')}' n'est pas "
+                             f"un jeton du thème eduai.theme.json")
+                motif = _forbidden_motif_found(conv.get("formStyle", ""))
+                if motif:
+                    rep.warn(sid, f"motif interdit '{motif}' détecté dans formStyle du visualRef "
+                             f"'{conv.get('id')}' (charte v3.8 anti-slop)")
+        if not bible_exists:
             rep.info("visualRefs", "visual_continuity_bible.json absente — les visualRefs ne peuvent "
                          "pas être croisées (bible attendue en C4)")
 

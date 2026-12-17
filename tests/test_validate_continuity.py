@@ -398,12 +398,13 @@ def test_c2_8_visual_refs_in_bible():
     scenes = [_make_scene("S01", facts_used=[])]
     scenes[0]["visualRefs"] = ["V01"]
     sb = _make_storyboard(scenes)
-    # Créer une bible
+    # Créer une bible au format éléments (C4)
     sdir = tempfile.mkdtemp()
     _write(os.path.join(sdir, "storyboard.json"), sb)
     _write(os.path.join(sdir, "lesson.json"), lesson)
     _write(os.path.join(sdir, "visual_continuity_bible.json"),
-           {"visual_refs": [{"id": "V01"}, {"id": "V02"}]})
+           {"elements": [{"id": "V01", "colorToken": "brand.primary"},
+                         {"id": "V02", "colorToken": "domain.biology"}]})
     rep = validate.Report("test")
     validate.check_storyboard_continuity_v3(sb, os.path.join(sdir, "storyboard.json"), rep, {})
     warns = [w for w in rep.warns if "visualRef" in w and "absent" in w]
@@ -421,12 +422,48 @@ def test_c2_8_visual_refs_not_in_bible():
     _write(os.path.join(sdir, "storyboard.json"), sb)
     _write(os.path.join(sdir, "lesson.json"), lesson)
     _write(os.path.join(sdir, "visual_continuity_bible.json"),
-           {"visual_refs": [{"id": "V01"}, {"id": "V02"}]})
+           {"elements": [{"id": "V01", "colorToken": "brand.primary"},
+                         {"id": "V02", "colorToken": "domain.biology"}]})
     rep = validate.Report("test")
     validate.check_storyboard_continuity_v3(sb, os.path.join(sdir, "storyboard.json"), rep, {})
     assert any("V99" in w and "absent" in w for w in rep.warns), (
         f"V99 absent de la bible doit générer un avertissement : {rep.warns}")
     print("  PASS test_c2_8_visual_refs_not_in_bible")
+
+
+def test_c2_8_color_token_not_theme():
+    """NÉGATIF : colorToken non conforme (pas un jeton du thème) → AVERTISSEMENT."""
+    lesson = _make_lesson(terms=[], facts=[])
+    scenes = [_make_scene("S01", facts_used=[])]
+    sb = _make_storyboard(scenes)
+    sdir = tempfile.mkdtemp()
+    _write(os.path.join(sdir, "storyboard.json"), sb)
+    _write(os.path.join(sdir, "lesson.json"), lesson)
+    _write(os.path.join(sdir, "visual_continuity_bible.json"),
+           {"elements": [{"id": "V01", "colorToken": "ma.couleur.inventee"}]})  # pas un jeton du thème
+    rep = validate.Report("test")
+    validate.check_storyboard_continuity_v3(sb, os.path.join(sdir, "storyboard.json"), rep, {})
+    assert any("n'est pas un jeton de couleur du thème" in w for w in rep.warns), (
+        f"colorToken non conforme doit générer un avertissement : {rep.warns}")
+    print("  PASS test_c2_8_color_token_not_theme")
+
+
+def test_c2_8_forbidden_motif():
+    """NÉGATIF : motif interdit (glow) dans formStyle → AVERTISSEMENT."""
+    lesson = _make_lesson(terms=[], facts=[])
+    scenes = [_make_scene("S01", facts_used=[])]
+    sb = _make_storyboard(scenes)
+    sdir = tempfile.mkdtemp()
+    _write(os.path.join(sdir, "storyboard.json"), sb)
+    _write(os.path.join(sdir, "lesson.json"), lesson)
+    _write(os.path.join(sdir, "visual_continuity_bible.json"),
+           {"elements": [{"id": "V01", "colorToken": "brand.primary",
+                          "formStyle": "cercle avec glow et halo"}]})
+    rep = validate.Report("test")
+    validate.check_storyboard_continuity_v3(sb, os.path.join(sdir, "storyboard.json"), rep, {})
+    assert any("motif interdit" in w and "glow" in w for w in rep.warns), (
+        f"motif glow interdit doit générer un avertissement : {rep.warns}")
+    print("  PASS test_c2_8_forbidden_motif")
 
 
 # =====================================================================
@@ -515,6 +552,8 @@ if __name__ == "__main__":
         test_c2_7_duration_words_inconsistent,
         test_c2_8_visual_refs_in_bible,
         test_c2_8_visual_refs_not_in_bible,
+        test_c2_8_color_token_not_theme,
+        test_c2_8_forbidden_motif,
         test_golden_fixture_strict_v3,
         test_broken_variant_fails_with_precise_message,
     ]

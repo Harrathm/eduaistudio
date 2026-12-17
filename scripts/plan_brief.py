@@ -323,7 +323,18 @@ def scene_digest(lesson_dir, sid):
     outgoing_context = {}
     if _CONTINUITY_AVAILABLE:
         dag = build_dag(scenes)
-        enriched = compute_scenes(scenes, lesson, dag)
+        # Bible visuelle optionnelle (C4) — indexée par id Vxx
+        bible = {}
+        bible_path = os.path.join(lesson_dir, "visual_continuity_bible.json")
+        if os.path.exists(bible_path):
+            try:
+                bible_data = load_json(bible_path)
+                for el in bible_data.get("elements", []) or []:
+                    if el.get("id"):
+                        bible[el["id"]] = el
+            except Exception:
+                bible = {}
+        enriched = compute_scenes(scenes, lesson, dag, bible=bible)
         for entry in enriched:
             if entry["id"] == sid:
                 incoming_context = entry.get("incoming_context", {})

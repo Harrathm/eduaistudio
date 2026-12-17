@@ -29,9 +29,10 @@ Ce digest retourne (clés clés) :
 5. **Budget timing** : respecter `budget.durationSeconds`. Prévoir 0,5 s de silence visuel après chaque concept difficile (`budget.breathingSeconds`).
 6. **Texte écran** : ≤ 12 mots par élément, langue du storyboard (`voiceoverLanguage`), terme français entre parenthèses au premier 등장 (ar) ou terme arabe optionnel (fr/en).
 7. **Charte 2026** : kaki `#0D1B2A` + orange `#FF6B2B` uniquement. Interdit : glow, pulsation, vert hors palette (voir storyboard.design.json).
+8. **Continuité visuelle (C4)** : respecter les `visualRefConventions` du `incoming_context` du digest (couleur jeton du thème, forme, position, proportions, mouvement). Un élément Vxx déjà établi ne doit jamais être redéfini avec une autre couleur ou un autre style. Les couleurs doivent provenir des jetons `eduai.theme.json` (ex: brand.primary, domain.biology), jamais un hex libre.
 
 ## Sortie
 Fichier `scenes/Sxx-*/scene.json` + code Remotion (composition `.tsx` + `index.ts`) prêt à être vérifié par `npm run verify` (Remotion) puis construit par `/build-scene Sxx`.
 
 ## Interdiction
-Ne jamais modifier le code des moteurs Remotion / Manim / Blender (R5). Ne jamais inventer de fait scientifique (R3).
+Ne jamais modifier le code des moteurs Remotion / Manim / Blender (R5). Ne jamais inventer de fait scientifique (R3). Ne jamais redéfinir un élément visuel Vxx déjà établi (casserait la continuité visuelle P6).

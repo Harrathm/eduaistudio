@@ -1,0 +1,96 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "schemas/visual-bible.schema.json",
+  "title": "Visual Bible — bible de continuité visuelle (v3.9)",
+  "description": "Registre des éléments visuels récurrents d'une leçon. Chaque élément récurrent reçoit un identifiant Vxx, un concept associé Cxx, une forme/style, une couleur issue des tokens du thème eduai.theme.json (jamais un hex libre), une position et des proportions, un comportement de mouvement, et la liste des scènes où il apparaît. Produit par le Visual Continuity Director. Tous les champs sont optionnels pour rétrocompatibilité (R3).",
+  "type": "object",
+  "required": [
+    "$schema", "kind", "version", "slug", "generatedAt", "elements"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/visual-bible.schema.json" },
+    "kind": { "type": "string", "const": "eduai-visual-bible" },
+    "version": { "type": "integer", "minimum": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "lessonId": { "type": "string", "minLength": 3 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "themeTokens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["token", "value"],
+        "properties": {
+          "token": { "type": "string", "minLength": 2, "description": "Jeton du thème eduai.theme.json (ex: brand.primary, bg.surface, domain.biology)" },
+          "value": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$|^rgba\\([0-9,. ]+\\)$", "description": "Valeur résolue du jeton dans le thème" }
+        }
+      },
+      "description": "Jets de thème utilisés dans cette bible (résolution depuis eduai.theme.json)"
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "concept", "kind", "colorToken", "scenes"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^V[0-9]{2}$", "description": "Identifiant de l'élément visuel récurrent (V01, V02…)" },
+          "concept": { "type": "string", "minLength": 3, "description": "Concept scientifique associé Cxx (lié à lesson.json → concepts)" },
+          "kind": {
+            "type": "string",
+            "enum": ["circuit", "hexLattice", "dnaHelix", "isometricCutaway", "vignetteInset", "microscope", "characters", "mascot", "tabletDashboard", "quizChips", "scoreCard", "chatBubbles", "leaderLine", "flowArrow", "badgePanel", "chipRow", "ctaPill", "footerBand", "icon", "label", "arrow", "panel", "badge", "chip"],
+            "description": "Type d'élément visuel (motif du langage visuel storyboard.design.json ou générique)"
+          },
+          "colorToken": {
+            "type": "string",
+            "pattern": "^[a-z]+\\.[a-z]+(\\.[a-z]+)?$",
+            "description": "Jeton de couleur du thème eduai.theme.json (ex: brand.primary, domain.biology, state.success) — jamais un hex libre"
+          },
+          "colorValue": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$|^rgba\\([0-9,. ]+\\)$",
+            "description": "Valeur résolue du jeton (déterministe, calculée depuis eduai.theme.json)"
+          },
+          "formStyle": {
+            "type": "string",
+            "minLength": 5,
+            "description": "Description de la forme et du style (vecteur plat, pas de halo, pas de glow, pas de dégradé décoratif — charte v3.8 anti-slop)"
+          },
+          "position": {
+            "type": "string",
+            "minLength": 2,
+            "description": "Position de l'élément à l'écran (ex: haut-gauche, centre-bas, superposé au concept X)"
+          },
+          "proportions": {
+            "type": "string",
+            "minLength": 2,
+            "description": "Proportions relatives (ex: 15% de la largeur, icône 24x24, ligne 2px)"
+          },
+          "movement": {
+            "type": "string",
+            "minLength": 5,
+            "description": "Comportement de mouvement (apparition ease-out-expo, stagger 6 images, zoom ≤ 110 %, pas de pulsation, pas de boucle d'attention)"
+          },
+          "scenes": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^S[0-9]{2}$" },
+            "description": "Scènes Sxx où cet élément apparaît (pour vérifier la cohérence visuelle inter-scènes)"
+          },
+          "continuityConstraint": {
+            "type": "string",
+            "minLength": 5,
+            "description": "Contrainte de continuité visuelle à respecter (ex: même couleur dans toutes les scènes)"
+          }
+        }
+      },
+      "description": "Éléments visuels récurrents de la leçon"
+    },
+    "forbiddenMotifs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["glow", "pulsation", "vert_hors_palette", "halo", "degrade_decoratif", "transparence_panneau", "ombre_lumineuse", "vignette"]
+      },
+      "description": "Motifs interdits par la charte v3.8 anti-slop — jamais autorisés dans cette bible"
+    },
+    "notes": { "type": "string", "minLength": 5 }
+  }
+}

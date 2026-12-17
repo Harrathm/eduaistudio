@@ -25,9 +25,10 @@ Mêmes clés que les autres moteurs : `scene`, `neighborScenes.previous/next`, `
 7. **Budget timing** : respecter `budget.durationSeconds` + `budget.breathingSeconds`.
 8. **Charte 2026** : `#0D1B2A` + `#FF6B2B`. Interdit : glow, pulsation, vert hors palette.
 9. **Prévisualisation** : construire d'abord en `detail="lite"`, puis `render_still(profile="draft")` avant validation (v3.7).
+10. **Continuité visuelle (C4)** : respecter les `visualRefConventions` du `incoming_context` du digest (couleur jeton du thème, forme, position, proportions, mouvement). Un élément Vxx déjà établi ne doit jamais être redéfini avec une autre couleur ou un autre style. Les couleurs doivent provenir des jetons `eduai.theme.json`, jamais un hex libre.
 
 ## Sortie
 Fichier `scenes/Sxx-*/scene.json` + script bpy. Vérifié par `validate.py` sur `scene.json`, puis construit par `/build-scene Sxx`.
 
 ## Interdiction
-Ne jamais modifier le code Blender (R5). Ne jamais inventer de fait scientifique.
+Ne jamais modifier le code Blender (R5). Ne jamais inventer de fait scientifique. Ne jamais redéfinir un élément visuel Vxx déjà établi (casserait la continuité visuelle P6).

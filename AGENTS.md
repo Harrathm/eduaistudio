@@ -262,7 +262,7 @@ python scripts/continuity_engine.py output/<slug>/storyboard.json
 الوكلاء المنفذون (motion-designer, manim-animator, blender-artist, voice-engineer,
 render-engineer, mastering-engineer, social-exporter) يحتفظون بأدوارهم الحالية.
 
-**Fiches d'agents créées (v3.9, C3)** : `.opencode/agent/curriculum-analyst.md`, `.opencode/agent/pedagogical-designer.md`, `.opencode/agent/narrative-architect.md` — toutes sur le modèle unique `opencode/nemotron-3.5-super-vl-free` (R6).
+**Fiches d'agents créées (v3.9, C3+C4)** : `.opencode/agent/curriculum-analyst.md`, `.opencode/agent/pedagogical-designer.md`, `.opencode/agent/narrative-architect.md`, `.opencode/agent/visual-continuity-director.md` — toutes sur le modèle unique `opencode/nemotron-3.5-super-vl-free` (R6).
 
 **Volumes d'entrée par agent (R2 — pas de fichier complet inutile)** :
 | Agent | Entrée | Volume estimé |
@@ -270,6 +270,7 @@ render-engineer, mastering-engineer, social-exporter) يحتفظون بأدوا�
 | Curriculum Analyst | lesson.json (champs level, subject, objectives, prerequisites, concepts, keyTerms, misconceptions, sections) + U8 + U9 | ~2-3 Ko |
 | Pedagogical Designer | curriculum_blueprint.md + lesson.json (misconceptions, sections, objectives, keyTerms) | ~3-5 Ko |
 | Narrative Architect | curriculum_blueprint.md + pedagogical_blueprint.md + lesson.json (concepts, facts, misconceptions) | ~5-8 Ko |
+| Visual Continuity Director | storyboard.json (champs ciblés) + lesson.json (concepts, keyTerms) + storyboard.design.json (motifs) + eduai.theme.json (tokens couleur) + narrative_architecture.md | ~3-5 Ko |
 
 ### 14.5 سير العمل الموحد — 14 خطوة (pipelines/00-workflow-14-etapes.md)
 

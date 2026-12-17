@@ -25,9 +25,10 @@ Mêmes clés que motion-designer : `scene`, `neighborScenes.previous/next`, `inc
 7. **Texte écran** : ≤ 12 mots par élément, langue du storyboard.
 8. **Charte 2026** : `#0D1B2A` + `#FF6B2B`. Interdit : glow, pulsation, vert hors palette.
 9. **Héritage** : la classe de scène doit hériter de `EduaiScene` (voir `eduai_style.py`).
+10. **Continuité visuelle (C4)** : respecter les `visualRefConventions` du `incoming_context` du digest (couleur jeton du thème, forme, position, proportions, mouvement). Un élément Vxx déjà établi ne doit jamais être redéfini avec une autre couleur ou un autre style. Les couleurs doivent provenir des jetons `eduai.theme.json`, jamais un hex libre.
 
 ## Sortie
 Fichier `scenes/Sxx-*/scene.json` + script Manim `scene.py` (classe `EduaiScene`). Vérifié par `validate.py` sur `scene.json`, puis construit par `/build-scene Sxx`.
 
 ## Interdiction
-Ne jamais modifier les moteurs Manim (R5). Ne jamais inventer de fait scientifique.
+Ne jamais modifier les moteurs Manim (R5). Ne jamais inventer de fait scientifique. Ne jamais redéfinir un élément visuel Vxx déjà établi (casserait la continuité visuelle P6).
