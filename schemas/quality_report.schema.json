@@ -1,0 +1,170 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "schemas/quality_report.schema.json",
+  "title": "Quality Assurance Report — rapport de contrôle qualité (v3.9)",
+  "description": "Rapport de scoring qualité sur 100 points produit par scripts/quality_score.py et le scientific-reviewer. Distingue la part déterministe (calculée par code) de la part qualitative (jugée par le reviewer). Le score n'est jamais une preuve automatique de qualité.",
+  "type": "object",
+  "required": [
+    "$schema", "kind", "version", "slug", "generatedAt", "lessonId",
+    "overallScore", "thresholds", "veto", "passes", "criteria"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/quality_report.schema.json" },
+    "kind": { "type": "string", "const": "eduai-quality-report" },
+    "version": { "type": "integer", "minimum": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "lessonId": { "type": "string", "minLength": 3 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "reviewer": { "type": "string", "minLength": 3, "description": "Nom ou identifiant du reviewer scientifique" },
+    "overallScore": { "type": "integer", "minimum": 0, "maximum": 100, "description": "Score global sur 100. Ne constitue JAMAIS une preuve automatique de qualité." },
+    "status": {
+      "type": "string",
+      "enum": ["validated", "conditional", "revision_required", "rejected"],
+      "description": "Décision finale : validated (90-100), conditional (80-89), revision_required (<80), rejected (veto appliqué)"
+    },
+    "veto": {
+      "type": "object",
+      "required": ["applied", "reason"],
+      "properties": {
+        "applied": { "type": "boolean", "description": "true si une erreur scientifique majeure ou contradiction pédagogique fondamentale a été détectée" },
+        "reason": { "type": "string", "minLength": 5, "description": "Justification du veto, avec référence à la scène et au fait concerné" },
+        "sceneId": { "type": "string", "pattern": "^S[0-9]{2}$", "description": "Scène concernée par le veto (si applicable)" },
+        "factId": { "type": "string", "pattern": "^F[0-9]{2}$", "description": "Fait Fxx concerné par le veto (si applicable)" }
+      },
+      "description": "Règle de veto impérative : si applied=true, le statut est 'rejected' quel que soit le score"
+    },
+    "thresholds": {
+      "type": "object",
+      "required": ["validated", "conditional", "revision_required"],
+      "properties": {
+        "validated": { "type": "string", "const": "90-100" },
+        "conditional": { "type": "string", "const": "80-89" },
+        "revision_required": { "type": "string", "const": "<80" }
+      }
+    },
+    "criteria": {
+      "type": "object",
+      "required": [
+        "scientificAccuracy", "pedagogicalCoherence", "narrativeContinuity",
+        "narrationAnimationCorrespondence", "visualContinuity", "audiovisualRhythm"
+      ],
+      "properties": {
+        "scientificAccuracy": {
+          "type": "object",
+          "required": ["score", "maxScore", "source", "justification", "sceneReferences"],
+          "properties": {
+            "score": { "type": "integer", "minimum": 0, "maximum": 25 },
+            "maxScore": { "type": "integer", "const": 25 },
+            "source": { "type": "string", "enum": ["code", "reviewer", "mixed"], "description": "code = calcul automatique par quality_score.py, reviewer = jugement du reviewer, mixed = combiné" },
+            "justification": { "type": "string", "minLength": 5 },
+            "sceneReferences": { "type": "array", "items": { "type": "string", "pattern": "^S[0-9]{2}$" } }
+          }
+        },
+        "pedagogicalCoherence": {
+          "type": "object",
+          "required": ["score", "maxScore", "source", "justification", "sceneReferences"],
+          "properties": {
+            "score": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "maxScore": { "type": "integer", "const": 20 },
+            "source": { "type": "string", "enum": ["code", "reviewer", "mixed"] },
+            "justification": { "type": "string", "minLength": 5 },
+            "sceneReferences": { "type": "array", "items": { "type": "string", "pattern": "^S[0-9]{2}$" } }
+          }
+        },
+        "narrativeContinuity": {
+          "type": "object",
+          "required": ["score", "maxScore", "source", "justification", "sceneReferences"],
+          "properties": {
+            "score": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "maxScore": { "type": "integer", "const": 20 },
+            "source": { "type": "string", "enum": ["code", "reviewer", "mixed"] },
+            "justification": { "type": "string", "minLength": 5 },
+            "sceneReferences": { "type": "array", "items": { "type": "string", "pattern": "^S[0-9]{2}$" } }
+          }
+        },
+        "narrationAnimationCorrespondence": {
+          "type": "object",
+          "required": ["score", "maxScore", "source", "justification", "sceneReferences"],
+          "properties": {
+            "score": { "type": "integer", "minimum": 0, "maximum": 15 },
+            "maxScore": { "type": "integer", "const": 15 },
+            "source": { "type": "string", "enum": ["code", "reviewer", "mixed"] },
+            "justification": { "type": "string", "minLength": 5 },
+            "sceneReferences": { "type": "array", "items": { "type": "string", "pattern": "^S[0-9]{2}$" } }
+          }
+        },
+        "visualContinuity": {
+          "type": "object",
+          "required": ["score", "maxScore", "source", "justification", "sceneReferences"],
+          "properties": {
+            "score": { "type": "integer", "minimum": 0, "maximum": 10 },
+            "maxScore": { "type": "integer", "const": 10 },
+            "source": { "type": "string", "enum": ["code", "reviewer", "mixed"] },
+            "justification": { "type": "string", "minLength": 5 },
+            "sceneReferences": { "type": "array", "items": { "type": "string", "pattern": "^S[0-9]{2}$" } }
+          }
+        },
+        "audiovisualRhythm": {
+          "type": "object",
+          "required": ["score", "maxScore", "source", "justification", "sceneReferences"],
+          "properties": {
+            "score": { "type": "integer", "minimum": 0, "maximum": 10 },
+            "maxScore": { "type": "integer", "const": 10 },
+            "source": { "type": "string", "enum": ["code", "reviewer", "mixed"] },
+            "justification": { "type": "string", "minLength": 5 },
+            "sceneReferences": { "type": "array", "items": { "type": "string", "pattern": "^S[0-9]{2}$" } }
+          }
+        }
+      }
+    },
+    "passes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["passNumber", "scope", "reviewedBy", "status", "correctionsRegister"],
+        "properties": {
+          "passNumber": { "type": "integer", "enum": [1, 2, 3], "description": "1 = script/documents, 2 = storyboard+continuité, 3 = rendu final" },
+          "scope": { "type": "string", "enum": ["script", "storyboard", "render"], "description": "script = lesson.json+blueprints ; storyboard = storyboard.json+continuity.json+bible ; render = vidéo assemblée" },
+          "reviewedBy": { "type": "string", "minLength": 3 },
+          "status": { "type": "string", "enum": ["pending", "completed", "blocked"] },
+          "correctionsRegister": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "passNumber", "sceneId", "severity", "status", "description"],
+              "properties": {
+                "id": { "type": "string", "minLength": 3, "description": "Identifiant unique de la correction (ex: C01)" },
+                "passNumber": { "type": "integer", "enum": [1, 2, 3] },
+                "sceneId": { "type": "string", "pattern": "^S[0-9]{2}$", "description": "Scène concernée (ou 'global' si transversale)" },
+                "severity": { "type": "string", "enum": ["high", "medium", "low"] },
+                "status": { "type": "string", "enum": ["open", "fixed", "re-reviewed", "rejected"] },
+                "description": { "type": "string", "minLength": 5 },
+                "reReviewRequired": { "type": "boolean", "description": "true si une re-review est obligatoire après correction" },
+                "reReviewedBy": { "type": "string", "minLength": 3, "description": "Reviewer ayant effectué la re-review" },
+                "reReviewedAt": { "type": "string", "format": "date-time" }
+              }
+            }
+          },
+          "notes": { "type": "string", "minLength": 5 }
+        }
+      }
+    },
+    "deterministicChecks": {
+      "type": "object",
+      "required": ["factsTraceability", "termsTraceability", "dagValidity", "transitionsMirror", "durationWordsCoherence", "visualRefsCoherence", "objectivesCoverage"],
+      "properties": {
+        "factsTraceability": { "type": "object", "required": ["checked", "passed", "failed", "details"], "properties": { "checked": { "type": "integer" }, "passed": { "type": "integer" }, "failed": { "type": "integer" }, "details": { "type": "array", "items": { "type": "string" } } } },
+        "termsTraceability": { "type": "object", "required": ["checked", "passed", "failed", "details"], "properties": { "checked": { "type": "integer" }, "passed": { "type": "integer" }, "failed": { "type": "integer" }, "details": { "type": "array", "items": { "type": "string" } } } },
+        "dagValidity": { "type": "object", "required": ["checked", "passed", "failed", "details"], "properties": { "checked": { "type": "integer" }, "passed": { "type": "integer" }, "failed": { "type": "integer" }, "details": { "type": "array", "items": { "type": "string" } } } },
+        "transitionsMirror": { "type": "object", "required": ["checked", "passed", "failed", "details"], "properties": { "checked": { "type": "integer" }, "passed": { "type": "integer" }, "failed": { "type": "integer" }, "details": { "type": "array", "items": { "type": "string" } } } },
+        "durationWordsCoherence": { "type": "object", "required": ["checked", "passed", "failed", "details"], "properties": { "checked": { "type": "integer" }, "passed": { "type": "integer" }, "failed": { "type": "integer" }, "details": { "type": "array", "items": { "type": "string" } } } },
+        "visualRefsCoherence": { "type": "object", "required": ["checked", "passed", "failed", "details"], "properties": { "checked": { "type": "integer" }, "passed": { "type": "integer" }, "failed": { "type": "integer" }, "details": { "type": "array", "items": { "type": "string" } } } },
+        "objectivesCoverage": { "type": "object", "required": ["checked", "passed", "failed", "details"], "properties": { "checked": { "type": "integer" }, "passed": { "type": "integer" }, "failed": { "type": "integer" }, "details": { "type": "array", "items": { "type": "string" } } } }
+      },
+      "description": "Part déterministe du scoring, calculée par scripts/quality_score.py. Ne peut pas être modifiée manuellement par le reviewer."
+    },
+    "reviewerNotes": { "type": "string", "minLength": 5, "description": "Jugement qualitatif du reviewer. Distinct du score déterministe." },
+    "finalDecision": { "type": "string", "enum": ["approved", "approved_with_corrections", "revision_required", "rejected"], "description": "Décision finale du reviewer, tenant compte du score ET du veto" },
+    "notAutomaticProof": { "type": "boolean", "const": true, "description": "Toujours true : rappel que le score n'est jamais une preuve automatique de qualité" }
+  }
+}

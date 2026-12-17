@@ -92,7 +92,7 @@ def test_positive_real_pilot():
 
     if not os.path.exists(bible_path) or not os.path.exists(sb_path):
         print("SKIP: fichiers du pilote absents")
-        return True
+        return
 
     bible = load_json(bible_path)
     sb = load_json(sb_path)
@@ -123,14 +123,11 @@ def test_positive_real_pilot():
                     errors.append(
                         f"{sid} → {vr} : couleurs {mentioned_colors} contredisent {expected_color}"
                     )
-            checked += 1
+                checked += 1
 
     print(f"Test positif — scènes vérifiées : {checked}")
-    if errors:
-        print(f"ERREURS : {errors}")
-        return False
+    assert not errors, f"ERREURS : {errors}"
     print("  ✓ Aucune contradiction sur le vrai pilote")
-    return True
 
 
 def test_negative_contradiction():
@@ -138,7 +135,7 @@ def test_negative_contradiction():
     bible_path = os.path.join(ROOT, "output", "pilote-evolution", "visual_continuity_bible.json")
     if not os.path.exists(bible_path):
         print("SKIP: bible absente")
-        return True
+        return
 
     bible = load_json(bible_path)
     bible_by_id = {el["id"]: el for el in bible.get("elements", []) if el.get("id")}
@@ -209,24 +206,13 @@ def test_negative_contradiction():
     for e in errors:
         print(f"  ✓ {e}")
 
-    # On s'attend à au moins une contradiction (orange vs gris-rosé)
-    if not errors:
-        print("  ✗ Aucune contradiction détectée — test négatif échoué")
-        return False
+    assert len(errors) >= 1, "Aucune contradiction détectée — test négatif échoué"
     print("  ✓ Contradiction correctement détectée")
-    return True
 
 
 if __name__ == "__main__":
-    results = []
-    results.append(("positif (vrai pilote)", test_positive_real_pilot()))
-    results.append(("négatif (contradiction injectée)", test_negative_contradiction()))
-
+    test_positive_real_pilot()
+    test_negative_contradiction()
     print("\n" + "=" * 60)
-    all_ok = True
-    for name, ok in results:
-        status = "RÉUSSI" if ok else "ÉCHEC"
-        print(f"  {name}: {status}")
-        all_ok = all_ok and ok
-
-    sys.exit(0 if all_ok else 1)
+    print("TESTS DE COHÉRENCE VISUELLE RÉELLE : RÉUSSIS")
+    print("=" * 60)

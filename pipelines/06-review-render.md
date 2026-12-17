@@ -10,12 +10,23 @@
    ```
 2. افحص وفق قائمة `templates/review-checklist.md` كاملة (الدقة العلمية 70% من
    الجهد، خصوصاً مشاهد Manim وBlender).
-3. اكتب `output/<slug>/review-report.md` بقرار صريح.
+3. احسب الجودة بواسطة `python scripts/quality_score.py output/<slug>` — 부분
+   определisé par code + الجزء النوعي من المراجع.
+4. اكتب `output/<slug>/quality_assurance_report.json` بقرار صريح (تم رفض / مشروط / مقبول).
 
 ### قرار «يحتاج تعديلات»
 
 يعيد المدير توزيع الإصلاحات على الوكلاء المختصين مشهداً مشهداً، ثم `/review` مجدداً.
 لا يفتح مسار التصدير قبل «مقبول».
+
+### portes de qualité avant exécution vidéo (v3.9, C5)
+
+Avant toute génération vidéo (étape 13), les conditions suivantes doivent être réunies :
+
+- `validate.py output/<slug>/storyboard.json` au vert (pas d'échec).
+- `quality_assurance_report.json` produit avec un statut autre que `rejected`.
+- Si `veto.applied: true` → arrêt immédiat, pas de génération vidéo.
+- Toutes les corrections de haute gravité (`severity: high`) doivent avoir `reReviewRequired: true` et avoir été re-reviewées.
 
 ## المرحلة ب: التصدير (المسؤول: render-engineer)
 

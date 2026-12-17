@@ -296,6 +296,26 @@ render-engineer, mastering-engineer, social-exporter) يحتفظون بأدوا�
 الحدود: 90-100 = قبول · 80-89 = قبول مشروط · أقل من 80 = مراجعة إلزامية.
 قاعدة الرفض الإلزامية: خطأ علمي كبير أو contradict تربية أساسي = رفض regardless من النقاط.
 
+### 14.6.1 trois passes du reviewer et registre de corrections (v3.9, C5)
+
+Le scientific-reviewer effectue trois passes obligatoires avant toute approbation :
+
+| Passe | Scope | Fichiers examinés |
+|-------|-------|-------------------|
+| Passe 1 | Script / documents | `lesson.json`, `curriculum_blueprint.md`, `pedagogical_blueprint.md`, `narrative_architecture.md` |
+| Passe 2 | Storyboard + continuité | `storyboard.json`, `continuity.json`, `visual_continuity_bible.json` |
+| Passe 3 | Rendu final | `merged.mp4` (vidéo assemblée), préviews des scènes |
+
+Chaque passe produit des entrées dans le **registre de corrections** (QA Register) avec : id (C01, C02…), passNumber, sceneId, severity (high/medium/low), status (open/fixed/re-reviewed/rejected), description, reReviewRequired, reReviewedBy, reReviewedAt.
+
+**Interdiction d'approuver sans avoir relu chaque correction** de haute gravité (severity: high → reReviewRequired: true).
+
+Le calcul du score se fait par `python scripts/quality_score.py output/<slug>` (part déterministe, code). Le reviewer complète ensuite la part qualitative (justification + références de scènes). Le résultat est sérialisé dans `quality_assurance_report.json` (schéma `schemas/quality_report.schema.json`) et le registre dans `qa_register.json` (schéma `schemas/qa_register.schema.json`).
+
+**Règle de veto** : si `veto.applied: true` (erreur scientifique majeure ou contradiction pédagogique fondamentale), le statut est `rejected` quel que soit le score. La commande `/qa-score` permet d'appliquer le veto : `python scripts/quality_score.py output/<slug> --veto --veto-reason "raison" --veto-scene Sxx`.
+
+**Le score n'est jamais une preuve automatique de qualité.** Le rapport distingue `source: "code"` (déterministe) de `source: "reviewer"` (jugement qualitatif).
+
 ### 14.7 المنتجات التسعة لكل مشروع فيديو
 
 1. `curriculum_blueprint.md`  2. `scientific_knowledge_base.md`  3. `pedagogical_blueprint.md`

@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "schemas/qa_register.schema.json",
+  "title": "QA Register — registre de corrections qualité (v3.9)",
+  "description": "Registre des corrections qualité produites lors des trois passes du scientific-reviewer. Chaque entrée a un id unique, un numéro de passe, une scène, une gravité, un statut et une traçabilité de re-review.",
+  "type": "object",
+  "required": [
+    "$schema", "kind", "version", "slug", "generatedAt", "lessonId", "corrections"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "const": "schemas/qa_register.schema.json" },
+    "kind": { "type": "string", "const": "eduai-qa-register" },
+    "version": { "type": "integer", "minimum": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "lessonId": { "type": "string", "minLength": 3 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "totalCorrections": { "type": "integer", "minimum": 0 },
+    "openCorrections": { "type": "integer", "minimum": 0 },
+    "fixedCorrections": { "type": "integer", "minimum": 0 },
+    "reReviewedCorrections": { "type": "integer", "minimum": 0 },
+    "rejectedCorrections": { "type": "integer", "minimum": 0 },
+    "corrections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "passNumber", "sceneId", "severity", "status", "description"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^C[0-9]{2}$", "description": "Identifiant unique de la correction (ex: C01, C02…)" },
+          "passNumber": { "type": "integer", "enum": [1, 2, 3], "description": "Passe de détection : 1=script/documents, 2=storyboard+continuité, 3=rendu final" },
+          "sceneId": { "type": "string", "pattern": "^S[0-9]{2}$", "description": "Scène concernée (ou 'global' si transversale à plusieurs scènes)" },
+          "severity": { "type": "string", "enum": ["high", "medium", "low"], "description": "Gravité de la correction" },
+          "status": { "type": "string", "enum": ["open", "fixed", "re-reviewed", "rejected"], "description": "Statut de la correction" },
+          "description": { "type": "string", "minLength": 5, "description": "Description précise de la correction attendue" },
+          "sceneReference": { "type": "string", "pattern": "^S[0-9]{2}$", "description": "Référence scène pour re-review" },
+          "reReviewRequired": { "type": "boolean", "description": "true si une re-review est obligatoire après correction" },
+          "reReviewedBy": { "type": "string", "minLength": 3, "description": "Reviewer ayant effectué la re-review" },
+          "reReviewedAt": { "type": "string", "format": "date-time", "description": "Date/heure de la re-review" },
+          "reReviewNotes": { "type": "string", "minLength": 5, "description": "Notes de la re-review" }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["totalOpen", "totalHighSeverity", "allHighSeverityReReviewed"],
+      "properties": {
+        "totalOpen": { "type": "integer", "minimum": 0 },
+        "totalHighSeverity": { "type": "integer", "minimum": 0 },
+        "allHighSeverityReReviewed": { "type": "boolean", "description": "true si toutes les corrections de haute gravité ont été re-reviewées" },
+        "blockingForApproval": { "type": "boolean", "description": "true si des corrections non résolues bloquent l'approbation finale" }
+      }
+    }
+  }
+}

@@ -69,28 +69,80 @@ tools:
 - ركز على المشاهد العلمية (Manim/Blender) أكثر — أعطها 70% من وقتك.
 - إن غاب مكون (لا معاينة مثلاً) سجله كخطورة «متوسطة» مع تحديد ما الغائب.
 
-## نظام scoring الجودة (100 نقطة)
+## trois passes du reviewer (obligatoire)
 
-تمنح النقاط حسب المحاور التالية، مع تبريرات ملموسة وإحالات إلى المشاهد المعنية:
+Avant toute décision, le reviewer doit effectuer les trois passes suivantes :
 
-| المحور | النقاط |
-|--------|--------|
-| الدقة العلمية | 25 |
-| الاتساق التربوي | 20 |
-| الاستمرارية السردية | 20 |
-| مطابقة السرد/الرسوم المتحركة | 15 |
-| الاستمرارية البصرية | 10 |
-| جودة الإيقاع السمعي البصري | 10 |
-| **المجموع** | **100** |
+| passe | scope | contenu |
+|-------|-------|---------|
+| **Passe 1** | script/documents | `lesson.json`, `curriculum_blueprint.md`, `pedagogical_blueprint.md`, `narrative_architecture.md` |
+| **Passe 2** | storyboard + continuité | `storyboard.json`, `continuity.json`, `visual_continuity_bible.json` |
+| **Passe 3** | rendu final | `merged.mp4` (vidéo assemblée), préviews des scènes |
+
+Chaque passe produit des entrées dans le registre de corrections (voir ci-dessous).
+**Interdiction d'approuver sans avoir relu chaque correction** (toute correction marquée `reReviewRequired: true` doit être re-vue par le reviewer).
+
+## Registre de corrections (QA Register)
+
+Chaque correction détectée doit être enregistrée avec :
+- **id** : identifiant unique (ex: C01, C02…)
+- **passNumber** : 1, 2 ou 3 (selon la passe de détection)
+- **sceneId** : scène concernée (S01… ou `global` si transversale)
+- **severity** : `high`, `medium` ou `low`
+- **status** : `open`, `fixed`, `re-reviewed` ou `rejected`
+- **description** : description précise de la correction attendue
+- **reReviewRequired** : true si une re-review est obligatoire après correction
+- **reReviewedBy** : nom du reviewer ayant effectué la re-review
+- **reReviewedAt** : date/heure de la re-review
+
+Le registre est sérialisé dans `quality_assurance_report.json` (champ `passes[].correctionsRegister`) et dans un fichier séparé selon `schemas/qa_register.schema.json`.
+
+## système scoring qualité (100 points)
+
+Le score est calculé par `python scripts/quality_score.py output/<slug>` (part déterministe, code) puis complété par le jugement du reviewer (part qualitative).
+
+| المحور | النقاط | source |
+|--------|--------|--------|
+| الدقة العلمية | 25 | code (traçabilité faits/termes, couverture objectifs) + reviewer (justification) |
+| الاتساق التربوي | 20 | code (couvre objectifs + DAG) + reviewer (justification) |
+| الاستمرارية السردية | 20 | code (DAG acyclique + transitions miroir) + reviewer (justification) |
+| مطابقة السرد/الرسوم المتحركة | 15 | code (durée/mots/respiration) + reviewer (justification) |
+| الاستمرارية البصرية | 10 | code (cohérence V-refs vs bible) + reviewer (justification) |
+| جودة الإيقاع السمعي البصري | 10 | code (durée/mots/respiration) + reviewer (justification) |
+| **المجموع** | **100** | |
 
 ### حدود القبول
 
-- **90 إلى 100**:validation.
-- **80 إلى 89**:validation مشروطة بتصحيحات بسيطة.
-- **أقل من 80**:مراجعة إلزامية.
+- **90 إلى 100**: validation.
+- **80 إلى 89**: validation مشروطة بتصحيحات simples tracées dans le registre.
+- **أقل من 80**: révision obligatoire.
 
-### قاعدة الرفض imperatif
+### قاعدة الرéfus impérative (veto)
 
-أخطأ علمي كبير أو تناقض تربوي أساسي يؤدي إلى **الرفض التام**، مهما كان المجموع العام. لا يُ aprové محتوى لمجرد أنه أُنتج من وكيل آخر.
+أخطأ علمي كبير أو تناقض تربوي أساسي entraîne le **rejet total**, quel que soit le score. Le champ `veto` dans le rapport force le statut `rejected`. Aucun contenu ne peut être approuvé si le veto est appliqué, même si le score > 90.
 
-يتم تسليم `quality_assurance_report.md` مع التبريرات وإحالات المشاهد.
+### Règle importante
+
+**Le score n'est JAMAIS une preuve automatique de qualité.** Le rapport distingue explicitement :
+- **mesuré par code** (champ `source: "code"` dans chaque critère, + `deterministicChecks`)
+- **jugé par reviewer** (champ `source: "reviewer"` ou `"mixed"`, + `reviewerNotes`)
+
+Le reviewer doit saisir la part qualitative avec justification + références de scènes pour chaque critère.
+
+## Résultat : `output/<slug>/quality_assurance_report.json`
+
+Schéma : `schemas/quality_report.schema.json`
+
+1. **Décision** : `approved` / `approved_with_corrections` / `revision_required` / `rejected`
+2. **Score global** : sur 100, avec décomposition par critère
+3. **Champ veto** : `applied: true` + raison + scène/fait concerné → rejet impératif
+4. **Registre de corrections** : dans `passes[].correctionsRegister` (id, passe, scène, gravité, statut, re-review)
+5. **Trois passes** : documentées dans `passes[]` (passNumber, scope, statut)
+
+## Règles strictes
+
+- Ne modifiez aucun code ou données — rôle de relecture uniquement. Exception unique : écriture du rapport qualité.
+- Concentrez-vous sur les scènes scientifiques (Manim/Blender) — accordez-leur 70 % de votre temps.
+- Si un composant manque (pas de prévisualisation par exemple), enregistrez-le comme gravité « moyenne » en précisant ce qui manque.
+- Toute correction de haute gravité (`severity: high`) doit faire l'objet d'une re-review (`reReviewRequired: true`) avant approbation.
+

@@ -897,6 +897,97 @@ def check_social(data, path, rep, config, strict_v3=False):
         rep.warn("thumbnails", "مجلد المصغرات المعلن غير موجود")
 
 
+# ------------------------------------------------- قواعد دلالية: quality_report (v3.9)
+
+def check_quality_report(data, path, rep, config, strict_v3=False):
+    # Vérifier que le veto est respecté : si veto.applied=true, statut doit être rejected
+    veto = data.get("veto", {}) or {}
+    if veto.get("applied") and data.get("status") != "rejected":
+        rep.fail("veto", "veto.applied=true mais le statut n'est pas 'rejected' — la règle de veto est impérative")
+    if veto.get("applied") and data.get("finalDecision") != "rejected":
+        rep.fail("veto", "veto.applied=true mais finalDecision n'est pas 'rejected'")
+
+    # Vérifier que le score ne dépasse pas 100
+    score = data.get("overallScore")
+    if score is not None and (score < 0 or score > 100):
+        rep.fail("overallScore", f"Le score {score} est hors de la plage [0, 100]")
+
+    # Vérifier que le statut est cohérent avec le score (sauf si veto)
+    if not veto.get("applied"):
+        if score is not None:
+            if score >= 90 and data.get("status") not in ("validated",):
+                rep.warn("status", f"Score {score} >= 90 mais le statut n'est pas 'validated'")
+            elif 80 <= score < 90 and data.get("status") not in ("conditional",):
+                rep.warn("status", f"Score {score} dans [80, 89) mais le statut n'est pas 'conditional'")
+            elif score < 80 and data.get("status") not in ("revision_required",):
+                rep.warn("status", f"Score {score} < 80 mais le statut n'est pas 'revision_required'")
+
+    # Vérifier que le champ notAutomaticProof est présent et vrai
+    if data.get("notAutomaticProof") is not True:
+        rep.warn("notAutomaticProof", "Le champ notAutomaticProof doit être true (le score n'est jamais une preuve automatique)")
+
+    # Vérifier que les 3 passes sont présentes
+    passes = data.get("passes", []) or []
+    pass_numbers = [p.get("passNumber") for p in passes if isinstance(p, dict)]
+    for required_pass in [1, 2, 3]:
+        if required_pass not in pass_numbers:
+            rep.warn("passes", f"La passe {required_pass} est manquante dans le registre")
+
+    # Vérifier que les corrections de haute gravité ont reReviewRequired=true
+    for p in passes:
+        corrections = p.get("correctionsRegister", []) or []
+        for c in corrections:
+            if not isinstance(c, dict):
+                continue
+            if c.get("severity") == "high" and not c.get("reReviewRequired"):
+                rep.fail("correctionsRegister", f"Correction {c.get('id')} de gravité haute sans reReviewRequired=true")
+
+    # Vérifier que chaque critère a une source valide
+    criteria = data.get("criteria", {}) or {}
+    valid_sources = {"code", "reviewer", "mixed"}
+    for crit_name, crit_data in criteria.items():
+        if isinstance(crit_data, dict):
+            source = crit_data.get("source")
+            if source and source not in valid_sources:
+                rep.fail("criteria", f"Critère {crit_name} a une source invalide '{source}' (doit être code/reviewer/mixed)")
+
+
+# ------------------------------------------------- قواعد دلالية: qa_register (v3.9)
+
+def check_qa_register(data, path, rep, config, strict_v3=False):
+    corrections = data.get("corrections", []) or []
+    # Vérifier que les IDs sont uniques
+    ids = [c.get("id") for c in corrections if isinstance(c, dict)]
+    if len(ids) != len(set(ids)):
+        rep.fail("corrections", "Des IDs de correction sont dupliqués dans le registre")
+
+    # Vérifier que chaque correction a un passNumber valide
+    for c in corrections:
+        if not isinstance(c, dict):
+            continue
+        pn = c.get("passNumber")
+        if pn not in [1, 2, 3]:
+            rep.fail("corrections", f"Correction {c.get('id')} a un passNumber invalide '{pn}'")
+
+        # Vérifier que si reReviewRequired=true, reReviewedBy est renseigné
+        if c.get("reReviewRequired") and not c.get("reReviewedBy"):
+            rep.warn("corrections", f"Correction {c.get('id')} a reReviewRequired=true mais pas de reReviewedBy")
+
+        # Une correction de haute gravité doit avoir reReviewRequired=true
+        if c.get("severity") == "high" and not c.get("reReviewRequired"):
+            rep.fail("correctionsRegister", f"Correction {c.get('id')} de gravité haute sans reReviewRequired=true")
+
+    # Vérifier la cohérence des totaux
+    summary = data.get("summary", {}) or {}
+    total = len(corrections)
+    if summary.get("totalCorrections") is not None and summary.get("totalCorrections") != total:
+        rep.warn("qa_register", f"totalCorrections ({summary.get('totalCorrections')}) ne correspond pas au nombre de corrections ({total})")
+
+    open_count = sum(1 for c in corrections if isinstance(c, dict) and c.get("status") == "open")
+    if summary.get("totalOpen") is not None and summary.get("totalOpen") != open_count:
+        rep.warn("qa_register", f"totalOpen ({summary.get('totalOpen')}) ne correspond pas au nombre de corrections ouvertes ({open_count})")
+
+
 # ------------------------------------------------------------ المشغل
 
 KIND_BY_SCHEMA = {
@@ -910,6 +1001,8 @@ KIND_BY_SCHEMA = {
     "schemas/curriculum.schema.json": ("curriculum", "curriculum.schema.json", check_curriculum),
     "schemas/pedagogical.schema.json": ("pedagogical", "pedagogical.schema.json", check_pedagogical),
     "schemas/narrative.schema.json": ("narrative", "narrative.schema.json", check_narrative),
+    "schemas/quality_report.schema.json": ("quality_report", "quality_report.schema.json", check_quality_report),
+    "schemas/qa_register.schema.json": ("qa_register", "qa_register.schema.json", check_qa_register),
 }
 
 def validate_file(path, config, strict_v3=False):
@@ -938,7 +1031,8 @@ def validate_file(path, config, strict_v3=False):
 def discover_all():
     files = []
     names = ("lesson.json", "storyboard.json", "scene.json", "voice.json",
-             "social-export.json", "reference.json")
+             "social-export.json", "reference.json",
+             "quality_assurance_report.json", "qa_register.json")
     for base in ("output", "examples"):
         for dirpath, _dirnames, filenames in os.walk(os.path.join(ROOT, base)):
             for name in names:

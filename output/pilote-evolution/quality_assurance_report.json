@@ -1,0 +1,127 @@
+{
+ "$schema": "schemas/quality_report.schema.json",
+ "kind": "eduai-quality-report",
+ "version": 1,
+ "slug": "pilote-evolution",
+ "lessonId": "SVT4SE-EVOL-ARBRE",
+ "generatedAt": "2026-12-17T00:00:00",
+ "reviewer": "",
+ "overallScore": 49,
+ "thresholds": {
+  "validated": "90-100",
+  "conditional": "80-89",
+  "revision_required": "<80"
+ },
+ "veto": {
+  "applied": false,
+  "reason": "",
+  "sceneId": null,
+  "factId": null
+ },
+ "criteria": {
+  "scientificAccuracy": {
+   "score": 16,
+   "maxScore": 25,
+   "source": "code",
+   "justification": "9/14 vérifications",
+   "sceneReferences": []
+  },
+  "pedagogicalCoherence": {
+   "score": 3,
+   "maxScore": 20,
+   "source": "code",
+   "justification": "1/6 vérifications",
+   "sceneReferences": []
+  },
+  "narrativeContinuity": {
+   "score": 20,
+   "maxScore": 20,
+   "source": "code",
+   "justification": "6/6 vérifications",
+   "sceneReferences": []
+  },
+  "narrationAnimationCorrespondence": {
+   "score": 0,
+   "maxScore": 15,
+   "source": "code",
+   "justification": "0/6 vérifications",
+   "sceneReferences": []
+  },
+  "visualContinuity": {
+   "score": 10,
+   "maxScore": 10,
+   "source": "code",
+   "justification": "10/10 vérifications",
+   "sceneReferences": []
+  },
+  "audiovisualRhythm": {
+   "score": 0,
+   "maxScore": 10,
+   "source": "code",
+   "justification": "0/6 vérifications",
+   "sceneReferences": []
+  }
+ },
+ "deterministicChecks": {
+  "factsTraceability": {
+   "checked": 5,
+   "passed": 5,
+   "failed": 0,
+   "details": []
+  },
+  "termsTraceability": {
+   "checked": 4,
+   "passed": 4,
+   "failed": 0,
+   "details": []
+  },
+  "dagValidity": {
+   "checked": 1,
+   "passed": 1,
+   "failed": 0,
+   "details": []
+  },
+  "transitionsMirror": {
+   "checked": 5,
+   "passed": 5,
+   "failed": 0,
+   "details": []
+  },
+  "durationWordsCoherence": {
+   "checked": 6,
+   "passed": 0,
+   "failed": 6,
+   "details": [
+    "S01: écart durée/mots 121% > 20% (déclarée 15.0s, formule 6.8s)",
+    "S02: écart durée/mots 114% > 20% (déclarée 18.0s, formule 8.4s)",
+    "S03: écart durée/mots 96% > 20% (déclarée 18.0s, formule 9.2s)",
+    "S04: écart durée/mots 80% > 20% (déclarée 18.0s, formule 10.0s)",
+    "S05: écart durée/mots 96% > 20% (déclarée 18.0s, formule 9.2s)",
+    "S06: écart durée/mots 88% > 20% (déclarée 18.0s, formule 9.6s)"
+   ]
+  },
+  "visualRefsCoherence": {
+   "checked": 10,
+   "passed": 10,
+   "failed": 0,
+   "details": []
+  },
+  "objectivesCoverage": {
+   "checked": 5,
+   "passed": 0,
+   "failed": 5,
+   "details": [
+    "objectif 'Identifier les structures homologues che…' non couvert par aucune scène",
+    "objectif 'Expliquer l'homologie embryologique entr…' non couvert par aucune scène",
+    "objectif 'Relier les homologies moléculaires (cyto…' non couvert par aucune scène",
+    "objectif 'Construire un arbre phylogénétique à par…' non couvert par aucune scène",
+    "objectif 'Synthétiser les preuves en une histoire …' non couvert par aucune scène"
+   ]
+  }
+ },
+ "reviewerNotes": "",
+ "finalDecision": "revision_required",
+ "notAutomaticProof": true,
+ "passes": [],
+ "status": "revision_required"
+}
