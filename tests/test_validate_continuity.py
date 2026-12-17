@@ -466,6 +466,48 @@ def test_c2_8_forbidden_motif():
     print("  PASS test_c2_8_forbidden_motif")
 
 
+def test_c2_8_color_form_collision_warn():
+    """NÉGATIF : deux éléments Vxx avec même couleur+forme → AVERTISSEMENT (défaut)."""
+    lesson = _make_lesson(terms=[], facts=[])
+    scenes = [_make_scene("S01", facts_used=[])]
+    sb = _make_storyboard(scenes)
+    sdir = tempfile.mkdtemp()
+    _write(os.path.join(sdir, "storyboard.json"), sb)
+    _write(os.path.join(sdir, "lesson.json"), lesson)
+    _write(os.path.join(sdir, "visual_continuity_bible.json"),
+           {"elements": [
+               {"id": "V01", "colorToken": "brand.primary", "formStyle": "cercle plat 24px"},
+               {"id": "V02", "colorToken": "brand.primary", "formStyle": "cercle plat 24px"},
+           ]})
+    rep = validate.Report("test")
+    validate.check_storyboard_continuity_v3(sb, os.path.join(sdir, "storyboard.json"), rep, {})
+    assert any("collision visuelle" in w for w in rep.warns), (
+        f"collision couleur+forme doit générer un avertissement : {rep.warns}")
+    assert not rep.fails, "sans --strict-v3, la collision ne doit pas être une erreur"
+    print("  PASS test_c2_8_color_form_collision_warn")
+
+
+def test_c2_8_color_form_collision_strict():
+    """NÉGATIF : deux éléments Vxx avec même couleur+forme → ERREUR en --strict-v3."""
+    lesson = _make_lesson(terms=[], facts=[])
+    scenes = [_make_scene("S01", facts_used=[])]
+    sb = _make_storyboard(scenes)
+    sdir = tempfile.mkdtemp()
+    _write(os.path.join(sdir, "storyboard.json"), sb)
+    _write(os.path.join(sdir, "lesson.json"), lesson)
+    _write(os.path.join(sdir, "visual_continuity_bible.json"),
+           {"elements": [
+               {"id": "V01", "colorToken": "brand.primary", "formStyle": "cercle plat 24px"},
+               {"id": "V02", "colorToken": "brand.primary", "formStyle": "cercle plat 24px"},
+           ]})
+    rep = validate.Report("test")
+    validate.check_storyboard_continuity_v3(sb, os.path.join(sdir, "storyboard.json"), rep, {},
+                                            strict_v3=True)
+    assert any("collision visuelle" in f for f in rep.fails), (
+        f"collision couleur+forme doit être une ERREUR en --strict-v3 : {rep.fails}")
+    print("  PASS test_c2_8_color_form_collision_strict")
+
+
 # =====================================================================
 # Golden test : fixture storyboard-v3-demo passe en --strict-v3
 # =====================================================================

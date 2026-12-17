@@ -123,7 +123,7 @@ def schema_validate(data, schema, rep):
 
 # ------------------------------------------------- قواعد دلالية: lesson
 
-def check_lesson(data, path, rep, config):
+def check_lesson(data, path, rep, config, strict_v3=False):
     # مطابقة slug مع اسم المجلد
     parent = os.path.basename(os.path.dirname(os.path.abspath(path)))
     if data.get("slug") and data["slug"] != parent:
@@ -151,7 +151,7 @@ def _format_def(data, config):
     fmts = (config or {}).get("storyboardFormats", {})
     return fmt, fmts.get(fmt)
 
-def check_storyboard(data, path, rep, config):
+def check_storyboard(data, path, rep, config, strict_v3=False):
     scenes = data.get("scenes", [])
     # v2.3: لغة الدرس — كل فحوص النص تتبعها
     lang = resolve_lang(data, config)
@@ -270,9 +270,9 @@ def check_storyboard(data, path, rep, config):
     # 8) قواعد de continuité (EDUAI Continuity Engine — partie intégrante de validate.py)
     check_storyboard_continuity(data, path, rep, config)
     # 9) Contrôles continuité V3 (optionnels, activés uniquement si champs présents)
-    check_storyboard_continuity_v3(data, path, rep, config)
+    check_storyboard_continuity_v3(data, path, rep, config, strict_v3)
 
-def check_storyboard_continuity(data, path, rep, config):
+def check_storyboard_continuity(data, path, rep, config, strict_v3=False):
     """
     Vérifie la continuité inter-scènes du storyboard :
     - traçabilité des faits (factsUsed ⊂ lesson.json → facts)
@@ -436,7 +436,7 @@ def _forbidden_motif_found(text):
     return None
 
 
-def check_storyboard_continuity_v3(data, path, rep, config):
+def check_storyboard_continuity_v3(data, path, rep, config, strict_v3=False):
     """
     Contrôles continuité V3 (section 5.3 d) du rapport d'audit).
     Tous activés UNIQUEMENT si les champs concernés sont présents (rétrocompatibilité R3).
@@ -630,6 +630,27 @@ def check_storyboard_continuity_v3(data, path, rep, config):
                 if motif:
                     rep.warn(sid, f"motif interdit '{motif}' détecté dans formStyle du visualRef "
                              f"'{conv.get('id')}' (charte v3.8 anti-slop)")
+
+        # 8f : détection de collision couleur+forme entre éléments Vxx différents
+        # Deux éléments de concepts différents ne doivent pas partager le même
+        # couple (colorToken, formStyle). En --strict-v3, c'est une ERREUR.
+        seen_signatures = {}
+        for el_id, el in bible_elements.items():
+            ct = el.get("colorToken", "")
+            fs = el.get("formStyle", "")
+            signature = (ct, fs)
+            if signature in seen_signatures:
+                other_id = seen_signatures[signature]
+                msg = (f"collision visuelle : '{el_id}' et '{other_id}' partagent le même "
+                       f"couleur '{ct}' et forme '{fs[:40]}…' — deux éléments de concepts "
+                       f"différents doivent être distinguables")
+                if strict_v3:
+                    rep.fail(el_id, msg)
+                else:
+                    rep.warn(el_id, msg)
+            else:
+                seen_signatures[signature] = el_id
+
         if not bible_exists:
             rep.info("visualRefs", "visual_continuity_bible.json absente — les visualRefs ne peuvent "
                          "pas être croisées (bible attendue en C4)")
@@ -639,7 +660,7 @@ def types_scenes(scenes):
 
 # ------------------------------------------------- قواعد دلالية: scene
 
-def check_scene(data, path, rep, config):
+def check_scene(data, path, rep, config, strict_v3=False):
     sdir = os.path.dirname(os.path.abspath(path))
     # مطابقة المعرف مع المجلد
     dirname = os.path.basename(sdir)
@@ -679,7 +700,7 @@ def check_scene(data, path, rep, config):
 
 # ------------------------------------------------- قواعد دلالية: voice (v2)
 
-def check_voice(data, path, rep, config):
+def check_voice(data, path, rep, config, strict_v3=False):
     # المعرفات يجب أن تطابق مشاهد الستوري بورد المجاور
     sb_path = os.path.join(os.path.dirname(os.path.dirname(path)), "storyboard.json")
     if os.path.exists(sb_path):
@@ -707,7 +728,7 @@ def check_voice(data, path, rep, config):
                 rep.warn(e["sceneId"], f"آخر كلمة تنتهي عند {words[-1]['end']} بعد مدة المقطع {d}")
 
 
-def check_reference(data, path, rep, config):
+def check_reference(data, path, rep, config, strict_v3=False):
     # v3.9 — المرجع الأكاديمي المرفق بالفيديو (U10)
     parent = os.path.basename(os.path.dirname(os.path.abspath(path)))
     if data.get("slug") and data["slug"] != parent:
@@ -728,7 +749,7 @@ def check_reference(data, path, rep, config):
 
 # ------------------------------------------------- قواعد دلالية: curriculum (v3.9)
 
-def check_curriculum(data, path, rep, config):
+def check_curriculum(data, path, rep, config, strict_v3=False):
     sdir = os.path.dirname(os.path.abspath(path))
     # Vérifier que les concepts Cxx et prérequis Pxx référencés existent
     lesson_path = os.path.join(sdir, "lesson.json")
@@ -755,7 +776,7 @@ def check_curriculum(data, path, rep, config):
 
 # ------------------------------------------------- قواعد دلالية: pedagogical (v3.9)
 
-def check_pedagogical(data, path, rep, config):
+def check_pedagogical(data, path, rep, config, strict_v3=False):
     sdir = os.path.dirname(os.path.abspath(path))
     lesson_path = os.path.join(sdir, "lesson.json")
     lesson = None
@@ -796,7 +817,7 @@ def check_pedagogical(data, path, rep, config):
 
 # ------------------------------------------------- قواعد دلالية: narrative (v3.9)
 
-def check_narrative(data, path, rep, config):
+def check_narrative(data, path, rep, config, strict_v3=False):
     sdir = os.path.dirname(os.path.abspath(path))
     lesson_path = os.path.join(sdir, "lesson.json")
     lesson = None
@@ -850,7 +871,7 @@ def check_narrative(data, path, rep, config):
 
 # --------------------------------------------- قواعد دلالية: mastering (v2)
 
-def check_mastering(data, path, rep, config):
+def check_mastering(data, path, rep, config, strict_v3=False):
     # كل مخرج معلن يجب أن يوجد فعلاً
     lesson_dir = os.path.dirname(os.path.dirname(path))
     for out in data.get("outputs", []):
@@ -863,7 +884,7 @@ def check_mastering(data, path, rep, config):
 
 # ----------------------------------------- قواعد دلالية: social-export (v2)
 
-def check_social(data, path, rep, config):
+def check_social(data, path, rep, config, strict_v3=False):
     lesson_dir = os.path.dirname(os.path.dirname(path))
     exports = data.get("exports", {})
     if data.get("status") == "exported":
@@ -891,7 +912,7 @@ KIND_BY_SCHEMA = {
     "schemas/narrative.schema.json": ("narrative", "narrative.schema.json", check_narrative),
 }
 
-def validate_file(path, config):
+def validate_file(path, config, strict_v3=False):
     rep = Report(path)
     try:
         data = load_json(path)
@@ -909,7 +930,7 @@ def validate_file(path, config):
     else:
         rep.warn("schema", f"المخطط غير موجود: {schema_path}")
     try:
-        semantic(data, path, rep, config)
+        semantic(data, path, rep, config, strict_v3)
     except Exception as e:
         rep.fail("semantic", f"خطأ أثناء الفحص الدلالي: {e}")
     return rep
@@ -944,7 +965,7 @@ def main():
         sys.exit(1)
 
     config = load_config()
-    reports = [validate_file(f, config) for f in files]
+    reports = [validate_file(f, config, strict_v3=args.strict_v3) for f in files]
     total_fails = total_warns = total_infos = 0
     for rep in reports:
         rel = os.path.relpath(rep.name, ROOT)

@@ -6,65 +6,65 @@
   "lessonId": "SVT4SE-EVOL-ARBRE",
   "generatedAt": "2026-12-17T18:30:00",
   "themeTokens": [
+    { "token": "domain.anatomy", "value": "#C4B5A5" },
     { "token": "brand.primary", "value": "#FF6B2B" },
-    { "token": "domain.biology", "value": "#FF6B2B" },
-    { "token": "bg.surface", "value": "#1A2E4A" },
+    { "token": "state.warning", "value": "#FFB347" },
     { "token": "text.primary", "value": "#FFFFFF" }
   ],
   "elements": [
     {
       "id": "V01",
       "concept": "C01-anatomie-comparee",
-      "kind": "icon",
-      "colorToken": "domain.biology",
-      "colorValue": "#FF6B2B",
-      "formStyle": "icône vecteur plat 24x24, trait 2px, pas de halo, pas de glow",
-      "position": "haut-gauche du panneau",
-      "proportions": "24x24 px, 3% de la largeur écran",
-      "movement": "apparition ease-out-expo, stagger 6 images, zoom ≤ 110 %, pas de pulsation",
+      "kind": "os-femoral-stylise",
+      "colorToken": "domain.anatomy",
+      "colorValue": "#C4B5A5",
+      "formStyle": "icône vectorielle plate représentant un os fémoral stylisé, trait 2px, remplissage plat gris-rosé, sans halo, sans glow, sans dégradé",
+      "position": "haut-gauche du panneau de scène",
+      "proportions": "hauteur 28px, largeur 24px, environ 1.5% de la surface écran",
+      "movement": "apparition par fondu progressif ease-out-expo, stagger 6 images, aucun zoom, pas de pulsation, pas de boucle d'attention",
       "scenes": ["S02", "S03", "S04", "S06"],
-      "continuityConstraint": "même couleur orange biologie dans toutes les scènes"
+      "continuityConstraint": "même couleur gris-rosé domain.anatomy et même forme d'os fémoral dans toutes les scènes où V01 apparaît"
     },
     {
       "id": "V02",
       "concept": "C02-embryologie",
-      "kind": "icon",
+      "kind": "oeuf-stylise",
       "colorToken": "brand.primary",
       "colorValue": "#FF6B2B",
-      "formStyle": "icône vecteur plat 24x24, trait 2px, pas de halo, pas de glow",
-      "position": "centre du panneau",
-      "proportions": "24x24 px, 3% de la largeur écran",
-      "movement": "apparition ease-out-expo, stagger 6 images, zoom ≤ 110 %, pas de pulsation",
+      "formStyle": "icône vectorielle plate représentant un œuf embryonnaire stylisé, contour 2px, remplissage plat orange, sans halo, sans glow",
+      "position": "centre du panneau de scène",
+      "proportions": "hauteur 26px, largeur 22px, environ 1.2% de la surface écran",
+      "movement": "apparition par glissement vertical ease-out-expo, stagger 6 images, aucun zoom, pas de pulsation",
       "scenes": ["S03", "S05"],
-      "continuityConstraint": "même couleur brand.primary dans toutes les scènes"
+      "continuityConstraint": "même couleur orange brand.primary et même forme d'œuf embryonnaire dans toutes les scènes où V02 apparaît"
     },
     {
       "id": "V03",
       "concept": "C03-biologie-moleculaire",
-      "kind": "icon",
-      "colorToken": "brand.primary",
-      "colorValue": "#FF6B2B",
-      "formStyle": "icône vecteur plat 24x24, trait 2px, pas de halo, pas de glow",
-      "position": "bas-droite du panneau",
-      "proportions": "24x24 px, 3% de la largeur écran",
-      "movement": "apparition ease-out-expo, stagger 6 images, zoom ≤ 110 %, pas de pulsation",
+      "kind": "chaîne-adn-abstraite",
+      "colorToken": "state.warning",
+      "colorValue": "#FFB347",
+      "formStyle": "chaîne d'acides aminés abstraite, 3 sphères reliées par lignes, trait 2px, remplissage plat orange-pâle, sans dégradé",
+      "position": "bas-droite du panneau de scène",
+      "proportions": "largeur 40px, hauteur 16px, environ 2.5% de la surface écran",
+      "movement": "apparition séquentielle par sphère ease-out-expo, stagger 6 images, aucun zoom, pas de pulsation",
       "scenes": ["S04", "S05"],
-      "continuityConstraint": "même couleur brand.primary dans toutes les scènes"
+      "continuityConstraint": "même couleur orange-pâle state.warning et même forme de chaîne 3 sphères dans toutes les scènes où V03 apparaît"
     },
     {
       "id": "V04",
       "concept": "C04-arbre-phylogenetique",
-      "kind": "flowArrow",
+      "kind": "flèche-phylogénétique",
       "colorToken": "text.primary",
       "colorValue": "#FFFFFF",
-      "formStyle": "flèche vecteur plat, trait 3px, pointe arrondie, pas de dégradé",
-      "position": "diagonale ascendante gauche-bas vers droite-haut",
-      "proportions": "longueur 40% de la largeur écran, trait 3px",
-      "movement": "tracé progressif ease-out-expo, pas de pulsation",
+      "formStyle": "flèche vectorielle plate, trait 3px, pointe en losange arrondi, sans dégradé, sans ombre portée",
+      "position": "diagonale ascendante de gauche-bas vers droite-haut",
+      "proportions": "longueur 40% de la largeur écran, trait 3px, pointe 8px",
+      "movement": "tracé progressif de la queue vers la tête ease-out-expo, pas de pulsation, pas de boucle d'attention",
       "scenes": ["S05", "S06"],
-      "continuityConstraint": "même couleur blanc et même forme de flèche dans S05 et S06"
+      "continuityConstraint": "même couleur blanc text.primary et même forme de flèche à pointe losange dans S05 et S06"
     }
   ],
   "forbiddenMotifs": ["glow", "pulsation", "vert_hors_palette", "halo", "degrade_decoratif"],
-  "notes": "Bible visuelle du pilote « arbre phylogénétique ». Tous les éléments utilisent des jetons de thème eduai.theme.json. Aucun motif interdit v3.8."
+  "notes": "Bible visuelle du pilote « arbre phylogénétique ». Chaque élément Vxx utilise un jeton de couleur distinct du thème eduai.theme.json. Aucun motif interdit v3.8."
 }
